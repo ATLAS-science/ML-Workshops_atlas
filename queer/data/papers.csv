@@ -1,0 +1,86 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,queer2020.txt
+1,2020,talk,Workshop Welcome,Luke Stark,Talks and panels,,queer2020.txt
+1,2020,talk,"Anna Hoffmann: ""Something Had Been Ruined Forever: Interrupting AI Ethics",Anna Lauren Hoffmann,Talks and panels,,queer2020.txt
+1,2020,talk,Beyond the Binary,Laura Montoya,Talks and panels,,queer2020.txt
+1,2020,session,Organizers,,,,queer2020.txt
+1,2020,talk,Organizing committee,Raphael Gontijo Lopes (organizer); Luke Stark (organizer); Melvin Selim Atay (organizer); ST John (organizer),Organizers,,queer2020.txt
+2,2021,paper,Joint Content-Context Analysis of Scientific Publications: Identifying Opportunities for Collaboration in Cognitive Science,Lu Cheng; Harlin Lee; Girish Ganesan; William L. He; Daniel Silverston; Jacob G. Foster,,,queer2021.txt
+2,2021,paper,Rebuilding Trust: Queer in AI Approach to Artificial Intelligence Risk Management,William Agnew; Arjun Subramonian; Juan Pajaro Velasquez; Ashwin S,,,queer2021.txt
+2,2021,session,Talks and panels,,,,queer2021.txt
+2,2021,talk,Classification,Safinah Arshad Ali,Talks and panels,,queer2021.txt
+2,2021,talk,Are We There Yet? – Building an equitable future with low-resource and endangered language research,Milind Agarwal,Talks and panels,,queer2021.txt
+2,2021,talk,Telling Stories of Transitions,Mariah A. Knowles,Talks and panels,,queer2021.txt
+2,2021,talk,Mementorium: Learning about LGBTQ+ marginalization in STEM fields using virtual reality,Dylan Paré,Talks and panels,,queer2021.txt
+2,2021,session,Organizers,,,,queer2021.txt
+2,2021,talk,Organizing committee,Claas Voelcker (organizer); Arjun Subramonian (organizer); Vishakha Agrawal (organizer); Luca Soldaini (organizer); Pan Xu (organizer); Pranav A (organizer); William Agnew (organizer); Juan Pajaro Velasquez (organizer); Yanan Long (organizer); Sharvani Jha (organizer); Ashwin S (organizer); Mary Anne Smart (organizer); Patrick Feeney (organizer); Ruchira Ray (organizer),Organizers,,queer2021.txt
+3,2024,paper,Queer Creative Storytelling,Léa Demeule; Ashrita Kumar; Theresa J Tanenbaum,,,queer2024.txt
+3,2024,paper,Participatory AI and Data Governance,A. Feder Cooper; Bernardo Fico; Serena Oduro; Anaelia Ovalle; Irene Solaiman,,,queer2024.txt
+3,2024,paper,Armadillo: Robust Secure Aggregation for Federated Learning with Input Validation,Yiping Ma; Yue Guo; Harish Karthikeyan; Antigoni Polychroniadou,,,queer2024.txt
+3,2024,paper,$\mathsf{OPA}$: One-shot Private Aggregation with Single Client Interaction and its Applications to Federated Learning,Harish Karthikeyan; Antigoni Polychroniadou,,,queer2024.txt
+3,2024,paper,Community Content Moderation,Jennifer Chien; Aaron Broukhim; Maya Mundell; Andrea Brown; Margaret Roberts,,,queer2024.txt
+3,2024,paper,Embracing Queer and Crip Complexity in Machine Learning: Dirty Resilience and Sweaty AI,Gopinaath Kannabiran; Sacha Knox,,,queer2024.txt
+3,2024,paper,The Root Shapes the Fruit: On the Persistence of Gender-Exclusive Harms in Aligned Language Models,Anaelia Ovalle; Krunoslav Lehman Pavasovic; Louis Martin; Luke Zettlemoyer; Eric Michael Smith; Kai-Wei Chang; Adina Williams; Levent Sagun,,,queer2024.txt
+3,2024,paper,Mitigating Bias in Queer Representation within Large Language Models: A Collaborative Agent Approach,Tianyi Huang; Arya Somasundaram,,,queer2024.txt
+3,2024,paper,Hybrid Context Retrieval Augmented Generation Pipeline: LLM-Augmented Knowledge Graphs and Vector Database for Accreditation Reporting Assistance,Candace Edwards,,,queer2024.txt
+3,2024,session,Talks and panels,,,,queer2024.txt
+3,2024,talk,Designing Technology for Gender Transition,Tee Chuanromanee,Talks and panels,,queer2024.txt
+3,2024,talk,Queer Producing in Latin America,Be Zilberman,Talks and panels,,queer2024.txt
+3,2024,talk,Depictions of Queer Mental Health by Grok-2,Declan Grabb,Talks and panels,,queer2024.txt
+3,2024,talk,The Queer Algorithm,Guillaume Chevillon,Talks and panels,,queer2024.txt
+3,2024,talk,Gender Trouble in Word Embeddings: A Critical Audit of BERT Guided by Gender Performativity Theory,Franziska Sofia Hafner,Talks and panels,,queer2024.txt
+3,2024,session,Organizers,,,,queer2024.txt
+3,2024,talk,Organizing committee,Jaidev Shriram (organizer); Sarthak Arora (organizer),Organizers,,queer2024.txt
+4,2025,paper,Estrannai.se Demo,Lea; alix,,,queer2025.txt
+4,2025,session,Talks and panels,,,,queer2025.txt
+4,2025,talk,Quouch Demo,Nora von Breitenbach,Talks and panels,,queer2025.txt
+4,2025,talk,Name Change Tool Demo,Pranav A,Talks and panels,,queer2025.txt
+4,2025,talk,Queering the Map Demo,Lucas LaRochelle,Talks and panels,,queer2025.txt
+4,2025,talk,Takt Demo,Lina Pfeiffer,Talks and panels,,queer2025.txt
+4,2025,talk,"The Loving Grace of Machines: Queerness, Games and More-than-human Play",Merlyn Seller,Talks and panels,,queer2025.txt
+4,2025,talk,Queer Traps,Alex Hanna,Talks and panels,,queer2025.txt
+4,2025,panel,Queer-Coded Tech Panel,alix; Nora von Breitenbach; Lina Pfeiffer; Lucas LaRochelle; Pranav A; Nikolay Malkin,Talks and panels,,queer2025.txt
+4,2025,session,Organizers,,,,queer2025.txt
+4,2025,talk,Organizing committee,Franziska Sofia Hafner (organizer); Sarthak Arora (organizer),Organizers,,queer2025.txt
+5,2026,paper,Escaping the Obvious: Reinforcement Learning for Conceptually Diverse Generation,Sophie Broderick; Qiawen Liu; Benjamin Eysenbach,,,queer2026.txt
+5,2026,paper,"Towards Robust, Performance-Based Contamination Detection for LLMs",Allenna Tang; Jackie CK Cheung,,,queer2026.txt
+5,2026,paper,What Makes a Robotic Failure Legible?,Claas A. Voelcker; Arpit Bahety; Jiahui Chen; Roberto Martín-Martín,,,queer2026.txt
+5,2026,paper,"Dress to Transgress"": Semiotics in Victorian Fashion",Becca Cohen; Naitian Zhou; David Bamman; Ted Underwood,,,queer2026.txt
+5,2026,paper,Temperature Scaling in Discrete Sequence (Language) Models,Hannah Scheufele; Peter Blohm; Vikas Garg,,,queer2026.txt
+5,2026,paper,Textual Entailment is not a Better Bias Metric than Token Probability,Virginia K. Felkner; Allison Lim; Jonathan May,,,queer2026.txt
+5,2026,paper,ATLAS: Adaptive Attackers Learn Latent Adversarial Level Sets with Active Learning,Marsalis Gibson; Claire Tomlin; Shankar Sastry,,,queer2026.txt
+5,2026,paper,Straightened or Caricatured: How Text-to-Image Models Portray Queer Gender Identities,Jamie Kahle; Amaya Dharmasiri; Vikram V. Ramaswamy,,,queer2026.txt
+5,2026,paper,"Reading Between the Lines: How LGBTQ+ Users Turn to AI Chatbots for Mental Health, Gender, and Sexuality Advice",Jacob Hobbs; Ashray Gupta; Dennis Ulmer; Geetanjali Aich; Ian Rios-Sialer; Jennifer Mickel; Jordan Taylor; Morgan Scheuerman; Nolan Golden; Rohit Mujumdar; Yanan Long; William Agnew,,,queer2026.txt
+5,2026,paper,Nationwide AI Models for Depression Prediction: Regional Generalizability and Culturally Sensitive Variable Selection,Alissa Valentine; Helen Coupland; Eike Petersen; Emily E Beaman; Merete Osler; Aasa Feragen; Melanie Ganz-Benjaminsen,,,queer2026.txt
+5,2026,paper,Beyond Accuracy: Distilling Foundation Models into Interpretable and Stable Predictors,Athyrson Ribeiro; Caio Rhoden; Marcos M. Raimundo,,,queer2026.txt
+5,2026,paper,Generative AI for Developers with Disabilities,Daria Ana-Maria Mogoș; Ayushi Rastogi; Emeralda Sesari; Federica Sarro,,,queer2026.txt
+5,2026,paper,One-Night Personalization Improves YASA-Target Wearable Sleep-Duration Estimation in Autistic Adolescents,Rohit Ramachandran; Shreyas Chatterjee,,,queer2026.txt
+5,2026,paper,Language models reduce news variety and national outlets' visibility for users in Latin America,Francisco W Kerche; Franziska Sofia Hafner; Felix M Simon; Luc Rocher,,,queer2026.txt
+5,2026,paper,Applying Frame-Based Semantic Patterns for The Identification of Violence Against the LGBTQIAPN+ Population,Kenneth Brown; Tiago Timponi Torrent; Arthur Lorenzi,,,queer2026.txt
+5,2026,paper,Beyond Accuracy: A Survey of Generalized Additive Models and the Underutilization of Their Interpretability,Athyrson Ribeiro; Marcos M. Raimundo,,,queer2026.txt
+5,2026,paper,From Trait Vectors to Circuits: Tracing Refusal and Sycophancy Through Language Models,Oscar Miró López-Feliu; Maya Ozbayoglu,,,queer2026.txt
+5,2026,session,Talks and panels,,,,queer2026.txt
+5,2026,invited,Talk,Aditya Joshi,Talks and panels,,queer2026.txt
+5,2026,invited,Keynote by Jordan,Jordan Taylor,Talks and panels,,queer2026.txt
+5,2026,talk,Fun Things About How Robots Fail,Claas A. Voelcker,Talks and panels,,queer2026.txt
+5,2026,talk,"Collaborative Discussion Pt 1: AI, Social Media, Slop, & Censorship",Sharvani Jha,Talks and panels,,queer2026.txt
+5,2026,talk,"Collaborative Discussion Pt 2: AI, Social Media, Slop, & Censorship",Sharvani Jha,Talks and panels,,queer2026.txt
+5,2026,talk,Genome-to-Metabolome Linking as a Retrieval Task for Natural-Product Drug Discovery,Rosalie G Wang,Talks and panels,,queer2026.txt
+5,2026,talk,The Margins of Realism The Realism of Margins,B. D Bogart,Talks and panels,,queer2026.txt
+5,2026,talk,Offline RAG with Small Language Models Optimized for Resource-Constrained Environments: Natural Disaster Safety Advice,Alex Seohyeon Lee,Talks and panels,,queer2026.txt
+5,2026,talk,When Attribution and Intervention Diverge in Gender-Conditioned Machine Translation,Yanan Long,Talks and panels,,queer2026.txt
+5,2026,talk,Beyond Default Behaviors: Reimagining Autonomous Mobility for Safe Interaction,Ross Greer,Talks and panels,,queer2026.txt
+5,2026,talk,Generative Modeling of Post-Fire Disturbance Vegetation Recovery in Boreal Peatlands,Michelle Lin,Talks and panels,,queer2026.txt
+5,2026,talk,Art in the AI of the Beholder: How Queer Art and Artists Challenge Algorithmic Aesthetics,Jordan Taylor,Talks and panels,,queer2026.txt
+5,2026,talk,Reclaiming Agency: Perspectives on Inclusive AI Research,Levent Sagun,Talks and panels,,queer2026.txt
+5,2026,talk,Fair and Representative Clustering for Data Summarization,Ashwin Singh,Talks and panels,,queer2026.txt
+5,2026,talk,The right to inclusion in AI-infused education,Beckett LeClair,Talks and panels,,queer2026.txt
+5,2026,talk,Excluded by default: The hostile design of binary gender as state-algorithmic infrastructures,Christoffer Andersen,Talks and panels,,queer2026.txt
+5,2026,talk,Measuring Queerness: Operationalization of Gender and Sexuality in AI Benchmarks,Laura Pföhler,Talks and panels,,queer2026.txt
+5,2026,talk,"False Rejections, True Identities: Facial Biometric Verification and the Structural Exclusion of Transgender Users in Brazil's Digital Identity Infrastructure",JAYSA K S BARBOSA,Talks and panels,,queer2026.txt
+5,2026,talk,Resisting Surveillance AI: Mechanisms of Accountability Evasion and Community Engagement,Pranav Agrawal,Talks and panels,,queer2026.txt
+5,2026,talk,When AI Knows Your Politics: How Chatbots Change Their Responses about LGBTQ+ People and Immigrants,Bendegúz H V,Talks and panels,,queer2026.txt
+5,2026,talk,Enabling Accessible Eye Screening: Privileged Bilateral Learning for Monocular Inference in Individuals with Disabilities,Lisa Tang,Talks and panels,,queer2026.txt
+5,2026,talk,Where Does Reasoning Fail? Controlled Analogy Evaluation for Lower-Resource Languages,Ashray Gupta,Talks and panels,,queer2026.txt
+5,2026,session,Organizers,,,,queer2026.txt
+5,2026,talk,Organizing committee,Sharvani Jha (organizer); B.V. Alaka (organizer); Esmeralda S. Whitammer (organizer); Alex Markham (organizer); Claas A. Voelcker (organizer); Pranav Agrawal (organizer); Maria Skoularidou (organizer); William Agnew (organizer); Organizers of QueerinAI (organizer); Siyan Li (organizer); Kaiser Sun (organizer); Beckett LeClair (organizer); Alissa Valentine (organizer); Ashwin Singh (organizer); Virginia K. Felkner (organizer),Organizers,,queer2026.txt

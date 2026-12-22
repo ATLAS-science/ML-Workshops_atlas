@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Lessons from the deployment of data science during the COVID-19 response in Africa,Morine Amutorine; Alessandra Tosi,,,dmml2022.txt
+1,2022,paper,Taking federated analytics from theory to practice,Graham Cormode; Alessandra Tosi,,,dmml2022.txt
+1,2022,paper,Deploying Imitation Learning using VR Hand Tracking in Robot Manipulation Tasks,Jinchul Choi; Chanwon Park; JUN HEE PARK,,,dmml2022.txt
+1,2022,paper,Tree DNN: A Deep Container Network,Brijraj Singh; Swati Gupta; Mayukh Das; Praveen Doreswamy Naidu; Sharan Allur,,,dmml2022.txt
+1,2022,paper,A Case for Rejection in Low Resource ML Deployment,Jerome White; Jigar Doshi; Pulkit Madaan; Nikhil Shenoy; Apoorv Agnihotri; Makkunda Sharma,,,dmml2022.txt
+1,2022,paper,Post-Training Neural Network Compression With Variational Bayesian Quantization,Zipei Tan; Robert Bamler,,,dmml2022.txt
+1,2022,paper,Continual learning on deployment pipelines for Machine Learning Systems,Li Qiang; Chongyu Zhang,,,dmml2022.txt
+1,2022,paper,Desiderata for next generation of ML model serving,Sherif Akoush; Andrei Paleyes; Arnaud Van Looveren; Clive Cox,,,dmml2022.txt
+1,2022,paper,Gumbel-Softmax Selective Networks,Mahmoud Salem; Fred Tung; Gabriel Oliveira,,,dmml2022.txt
+1,2022,paper,A Preliminary Study of MLOps Practices in GitHub,Fabio Calefato; Filippo Lanubile; Luigi Quaranta,,,dmml2022.txt
+1,2022,paper,A Human-Centric Take on Model Monitoring,Murtuza Shergadwala; Himabindu Lakkaraju; Krishnaram Kenthapadi,,,dmml2022.txt
+1,2022,paper,AutoSlicer: Scalable Automated Data Slicing for ML Model Analysis,Zifan Liu; Evan Rosen; Paul Suganthan,,,dmml2022.txt
+1,2022,paper,Bandits for Online Calibration: An Application to Content Moderation on Social Media Platforms,Vashist Avadhanula; Omar Abdul Baki; Hamsa Bastani; Osbert Bastani; Caner Gocmen; Daniel Haimovich; Darren Hwang; Dmytro Karamshuk; Thomas Leeper; Jiayuan Ma; Gregory macnamara; Jake Mullet; Christopher Palow; Sung Park; Varun S Rajagopal; Kevin Schaeffer; Parikshit Shah; Deeksha Sinha; Nicolas Stier-Moses; Ben Xu,,,dmml2022.txt
+1,2022,paper,Just Following AI Orders: When Unbiased People Are Influenced By Biased AI,Hammaad Adam; Aparna Balagopalan; Emily Alsentzer; Fotini Christia; Marzyeh Ghassemi,,,dmml2022.txt
+1,2022,paper,Characterizing Anomalies with Explainable Classifiers,Naveen Durvasula; Valentine d Hauteville; Keegan Hines; John Dickerson,,,dmml2022.txt
+1,2022,paper,SEIFER: Scalable Edge Inference for Deep Neural Networks,Arjun Parthasarathy; Bhaskar Krishnamachari,,,dmml2022.txt
+1,2022,paper,Property-Driven Evaluation of RL-Controllers in Self-Driving Datacenters,Arnav Chakravarthy; Nina Narodytska; Asmitha Rathis; Marius Vilcu; Mahmood Sharif; Gagandeep Singh,,,dmml2022.txt
+1,2022,paper,Practical differential privacy,Yu-Xiang Wang; Fariba Yousefi,,,dmml2022.txt
+1,2022,session,Talks and panels,,,,dmml2022.txt
+1,2022,talk,MLOps: Open Challenges from Hardware and Software Perspective in TinyML Devices,Seong Oun Hwang,Talks and panels,,dmml2022.txt
+1,2022,talk,MLOps for Compositional AI,Debmalya Biswas,Talks and panels,,dmml2022.txt
+1,2022,talk,Reinforcement learning in large-scale heterogeneous dynamic systems,Ivana Dusparic,Talks and panels,,dmml2022.txt
+1,2022,talk,Reinforcement learning in large-scale heterogeneous dynamic systems,Ivana Dusparic,Talks and panels,,dmml2022.txt
+1,2022,talk,Security in production machine learning systems,Alejandro Saucedo,Talks and panels,,dmml2022.txt
+1,2022,talk,Security in production machine learning systems,Alejandro Saucedo,Talks and panels,,dmml2022.txt
+1,2022,talk,MLOps for Compositional AI,Debmalya Biswas,Talks and panels,,dmml2022.txt
+1,2022,panel,Panel on Open Problems in Machine Learning Systems,Ivana Dusparic; Stephen J Roberts; Morine Amutorine; Jerome White; Murtuza Shergadwala,Talks and panels,,dmml2022.txt
+1,2022,panel,Panel on Privacy and Security in Machine Learning Systems,Graham Cormode; Borja Balle; Yu-Xiang Wang; Alejandro Saucedo; Neil Lawrence,Talks and panels,,dmml2022.txt
+1,2022,session,Organizers,,,,dmml2022.txt
+1,2022,talk,Organizing committee,Alessandra Tosi (organizer); Andrei Paleyes (organizer); Christian Cabrera (organizer); Fariba Yousefi (organizer); Stephen J Roberts (organizer),Organizers,,dmml2022.txt

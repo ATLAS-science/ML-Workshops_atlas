@@ -1,0 +1,128 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,robotlearn2017.txt
+1,2017,talk,Organizing committee,Ingmar Posner (organizer); Raia Hadsell (organizer); Martin Riedmiller (organizer); Markus Wulfmeier (organizer); Rohan Paul (organizer),Organizers,,robotlearn2017.txt
+2,2019,session,Organizers,,,,robotlearn2019.txt
+2,2019,talk,Organizing committee,Roberto Calandra (organizer); Markus Wulfmeier (organizer); Kate Rakelly (organizer); Sanket Kamthe (organizer); Danica Kragic (organizer); Stefan Schaal (organizer),Organizers,,robotlearn2019.txt
+3,2020,session,Talks and panels,,,,robotlearn2020.txt
+3,2020,invited,Walking the Boundary of Learning and Interaction,Dorsa Sadigh; Erdem Biyik,Talks and panels,,robotlearn2020.txt
+3,2020,invited,Object- and Action-Centric Representational Robot Learning,Pete Florence; Daniel Seita,Talks and panels,,robotlearn2020.txt
+3,2020,invited,State of Robotics @ Google,Carolina Parada,Talks and panels,,robotlearn2020.txt
+3,2020,invited,Learning-based Control of a Legged Robot,Jemin Hwangbo; JooWoong Byun,Talks and panels,,robotlearn2020.txt
+3,2020,talk,"Accelerating Reinforcement Learning with Learned Skill Priors"" (Best Paper Runner-Up)",Karl Pertsch,Talks and panels,,robotlearn2020.txt
+3,2020,talk,"Multi-Robot Deep Reinforcement Learning via Hierarchically Integrated Models"" (Best Paper)",Yijun Kang,Talks and panels,,robotlearn2020.txt
+3,2020,panel,Discussion Panel,Pete Florence; Dorsa Sadigh; Carolina Parada; Jeannette Bohg; Roberto Calandra; Peter Stone; Fabio Ramos,Talks and panels,,robotlearn2020.txt
+3,2020,session,Organizers,,,,robotlearn2020.txt
+3,2020,talk,Organizing committee,Masha Itkina (organizer); Alex Bewley (organizer); Roberto Calandra (organizer); Igor Gilitschenski (organizer); Julien PEREZ (organizer); Ransalu Senanayake (organizer); Markus Wulfmeier (organizer); Vincent Vanhoucke (organizer),Organizers,,robotlearn2020.txt
+4,2021,paper,Continual Learning of Semantic Segmentation using Complementary 2D-3D Data Representations,Jonas Frey; Hermann Blum; Francesco Milano; Roland Siegwart; Cesar Cadena,,,robotlearn2021.txt
+4,2021,paper,Lifelong Robotic Reinforcement Learning by Retaining Experiences,Annie Xie; Chelsea Finn,,,robotlearn2021.txt
+4,2021,paper,Solving Occlusion in Terrain Mapping using Neural Networks,Maximilian Stölzle; Martin Azkarate; Marco Hutter,,,robotlearn2021.txt
+4,2021,paper,Assistive Tele-op: Leveraging Transformers to Collect Robotic Task Demonstrations,Henry Clever; Ankur Handa; Hammad Mazhar; Qian Wan; Yashraj Narang; Maya Cakmak; Dieter Fox,,,robotlearn2021.txt
+4,2021,paper,Sample-Efficient Policy Search with a Trajectory Autoencoder,Alexander Fabisch; Frank Kirchner,,,robotlearn2021.txt
+4,2021,paper,Learning Design and Construction with Varying-Sized Materials via Prioritized Memory Resets,Yunfei Li; Lei Li; YI WU,,,robotlearn2021.txt
+4,2021,paper,Visual Affordance-guided Policy Optimization,Oier Mees; Jessica Borja; Gabriel Kalweit; Lukas Hermann; Joschka Boedecker; Wolfram Burgard,,,robotlearn2021.txt
+4,2021,paper,panda-gym : Open-source goal-conditioned enviroments for robotic learning,Quentin Gallouédec; Emmanuel Dellandrea; Liming Chen,,,robotlearn2021.txt
+4,2021,paper,Versatile Inverse Reinforcement Learning via Cumulative Rewards,Niklas Freymuth; Philipp Becker; Gerhard Neumann,,,robotlearn2021.txt
+4,2021,paper,Is Curiosity All You Need? On the Utility of Emergent Behaviours from Curious Exploration,Oliver Groth; Markus Wulfmeier; Giulia Vezzani; Vibhavari Dasagi; Tim Hertweck; Roland Hafner; Nicolas Heess; Martin Riedmiller,,,robotlearn2021.txt
+4,2021,paper,Using Dense Object Descriptors for Picking Cluttered General Objects with Reinforcement Learning,Hoang-Giang Cao; Weihao Zeng; I-Chen Wu,,,robotlearn2021.txt
+4,2021,paper,ADHERENT: Learning Human-like Trajectory Generators for Whole-body Control of Humanoid Robots,Paolo Maria Viceconte; Raffaello Camoriano; Giulio Romualdi; Diego Ferigo; Stefano Dafarra; Silvio Traversaro; Giuseppe Oriolo; Lorenzo Rosasco; Daniele Pucci,,,robotlearn2021.txt
+4,2021,paper,Open-Access Physical Robotics Environment for Real-World Reinforcement Learning Benchmark and Research,Ashish Kumar; John Lanier; Qiaozhi Wang; Alicia Kavelaars; Ilya Kuzovkin,,,robotlearn2021.txt
+4,2021,paper,What Would the Expert do()?: Causal Imitation Learning,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,robotlearn2021.txt
+4,2021,paper,Guiding Evolutionary Strategies by Differentiable Robot Simulators,Vladislav Kurenkov; Bulat Maksudov,,,robotlearn2021.txt
+4,2021,paper,Object Representations Guided By Optical Flow,Jianing Qian; Dinesh Jayaraman,,,robotlearn2021.txt
+4,2021,paper,IL-flOw: Imitation Learning from Observation using Normalizing Flows,Wei-Di Chang; Juan Camilo Gamboa Higuera; Scott Fujimoto; David Meger; Gregory Dudek,,,robotlearn2021.txt
+4,2021,paper,Maximum Likelihood Constraint Inference on Continuous State Spaces,Kaylene Stocking; David McPherson; Robert Matthew; Claire Tomlin,,,robotlearn2021.txt
+4,2021,paper,Task-Independent Causal State Abstraction,Zizhao Wang; Xuesu Xiao; Yuke Zhu; Peter Stone,,,robotlearn2021.txt
+4,2021,paper,Variational Inference MPC for Robot Motion with Normalizing Flows,Thomas Power; Dmitry Berenson,,,robotlearn2021.txt
+4,2021,paper,Bridge Data: Boosting Generalization of Robotic Skills with Cross-Domain Datasets,Frederik Ebert; Yanlai Yang; Karl Schmeckpeper; Bernadette Bucher; Kostas Daniilidis; Chelsea Finn; Sergey Levine,,,robotlearn2021.txt
+4,2021,paper,Hybrid Imitative Planning with Geometric and Predictive Costs in Offroad Environments,Dhruv Shah; Daniel Shin; Nick Rhinehart; Ali Agha; David D Fan; Sergey Levine,,,robotlearn2021.txt
+4,2021,paper,Demonstration-Guided Q-Learning,Ikechukwu Uchendu; Ted Xiao; Yao Lu; Mengyuan Yan; Karol Hausman,,,robotlearn2021.txt
+4,2021,paper,Simultaneous Human Action and Motion Prediction,Kourosh Darvish; Daniele Pucci,,,robotlearn2021.txt
+4,2021,session,Organizers,,,,robotlearn2021.txt
+4,2021,talk,Organizing committee,Alex Bewley (organizer); Masha Itkina (organizer); Hamidreza Kasaei (organizer); Jens Kober (organizer); Nathan Lambert (organizer); Julien PEREZ (organizer); Ransalu Senanayake (organizer); Vincent Vanhoucke (organizer); Markus Wulfmeier (organizer); Igor Gilitschenski (organizer),Organizers,,robotlearn2021.txt
+5,2022,paper,DALL-E-Bot: Introducing Web-Scale Diffusion Models to Robotics,Ivan Kapelyukh; Vitalis Vosylius; Edward Johns,,,robotlearn2022.txt
+5,2022,paper,Robust Forecasting for Robotic Control: A Game-Theoretic Approach,Shubhankar Agarwal; David Fridovich-Keil; Sandeep Chinchali,,,robotlearn2022.txt
+5,2022,paper,Certifiably-correct Control Policies for Safe Learning and Adaptation in Assistive Robotics,Keyvan Majd; GEOFFEY CLARK; Tanmay Khandait; Sriram Sankaranarayanan; Georgios Fainekos; Heni Ben Amor,,,robotlearn2022.txt
+5,2022,paper,Visual Backtracking Teleoperation: A Data Collection Protocol for Offline Image-Based RL,David Brandfonbrener; Stephen Tu; Avi Singh; Stefan Welker; Chad Boodoo; Nikolai Matni; Jacob Varley,,,robotlearn2022.txt
+5,2022,paper,Conformal Semantic Keypoint Detection with Statistical Guarantees,Heng Yang; Marco Pavone,,,robotlearn2022.txt
+5,2022,paper,A Contextual Bandit Approach for Learning to Plan in Environments with Probabilistic Goal Configurations,Sohan Rudra; Saksham Goel; Anirban Santara; Claudio Gentile; Laurent Perron; Fei Xia; Vikas Sindhwani; Carolina Parada; Gaurav Aggarwal,,,robotlearn2022.txt
+5,2022,paper,Imitating careful experts to avoid catastrophic events,Jack Hanslope; Laurence Aitchison,,,robotlearn2022.txt
+5,2022,paper,Infrastructure-based End-to-End Learning and Prevention of Driver Failure,Noam Buckman; Shiva Sreeram; Mathias Lechner; Yutong Ban; Ramin Hasani; Sertac Karaman; Daniela Rus,,,robotlearn2022.txt
+5,2022,paper,Formal Controller Synthesis for Stochastic Dynamical Models with Epistemic Uncertainty,Thom Badings; Licio Romao; Alessandro Abate; Nils Jansen,,,robotlearn2022.txt
+5,2022,paper,A Benchmark for Out of Distribution Detection in Point Cloud 3D Semantic Segmentation,Lokesh Veeramacheneni; Matias Valdenegro-Toro,,,robotlearn2022.txt
+5,2022,paper,VIP: Towards Universal Visual Reward and Representation via Value-Implicit Pre-Training,Jason Yecheng Ma; Shagun Sodhani; Dinesh Jayaraman; Osbert Bastani; Vikash Kumar; Amy Zhang,,,robotlearn2022.txt
+5,2022,paper,Learning Certifiably Robust Controllers Using Fragile Perception,Dawei Sun; Negin Musavi; Geir Dullerud; Sanjay Shakkottai; Sayan Mitra,,,robotlearn2022.txt
+5,2022,paper,PARTNR: Pick and place Ambiguity Resolving by Trustworthy iNteractive leaRning,Jelle Luijkx; Zlatan Ajanovic; Laura Ferranti; Jens Kober,,,robotlearn2022.txt
+5,2022,paper,MAEA: Multimodal Attribution Framework for Embodied AI,Vidhi Jain; Jayant Sravan Tamarapalli; Sahiti Yerramilli; Yonatan Bisk,,,robotlearn2022.txt
+5,2022,paper,Safety-Guaranteed Skill Discovery for Robot Manipulation Tasks,Sunin Kim; Jaewoon Kwon; Taeyoon Lee; Younghyo Park; Julien PEREZ,,,robotlearn2022.txt
+5,2022,paper,Insights towards Sim2Real Contact-Rich Manipulation,Michael Noseworthy; Iretiayo Akinola; Yashraj Narang; Fabio Ramos; Lucas Manuelli; Ankur Handa; Dieter Fox,,,robotlearn2022.txt
+5,2022,paper,"Train Offline, Test Online: A Real Robot Learning Benchmark",Gaoyue Zhou; Victoria Dean; Mohan Kumar Srirama; Aravind Rajeswaran; Jyothish Pari; Kyle Hatch; Aryan Jain; Tianhe Yu; Pieter Abbeel; Lerrel Pinto; Chelsea Finn; Abhinav Gupta,,,robotlearn2022.txt
+5,2022,paper,Learning a Meta-Controller for Dynamic Grasping,Yinsen Jia; Jingxi Xu; Dinesh Jayaraman; Shuran Song,,,robotlearn2022.txt
+5,2022,paper,Real World Offline Reinforcement Learning with Realistic Data Source,Gaoyue Zhou; Liyiming Ke; Siddhartha Srinivasa; Abhinav Gupta; Aravind Rajeswaran; Vikash Kumar,,,robotlearn2022.txt
+5,2022,paper,Interactive Language: Talking to Robots in Real Time,Corey Lynch; Pete Florence; Jonathan Tompson; Ayzaan Wahid; Tianli Ding; James Betker; Robert Baruch; Travis Armstrong,,,robotlearn2022.txt
+5,2022,paper,Robotic Skill Acquistion via Instruction Augmentation with Vision-Language Models,Ted Xiao; Harris Chan; Pierre Sermanet; Ayzaan Wahid; Anthony Brohan; Karol Hausman; Sergey Levine; Jonathan Tompson,,,robotlearn2022.txt
+5,2022,paper,Capsa: A Unified Framework for Quantifying Risk in Deep Neural Networks,Sadhana Lolla; Iaroslav Elistratov; Alejandro Perez; Elaheh Ahmadi; Daniela Rus; Alexander Amini,,,robotlearn2022.txt
+5,2022,session,Talks and panels,,,,robotlearn2022.txt
+5,2022,talk,Language as Robot Middleware - Andy Zeng & Jacky Liang,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Angela Schoellig,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Uncertainty Aware Machine Learning for Robotics - Stefanie Tellex,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Real Robots Learn with Structure - Georgia Chalvatzaki,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,My Hopes and Dreams of Communicating with Machines and Where to Begin - Beem Kim,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Why Robots Need Social Skills - Leila Takayama,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Representing Interactions for Robot Navigation - Katherine Driggs-Campbell & Zhe Huang,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Towards Certifiably Safe Nonlinear Control with Sensor and Dynamics Uncertainties - Sarah Dean & Andrew Taylor,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,A Vision for Certifiable Perception: from Outlier-Robust Estimation to Self-Supervised Learning - Luca Carlone & Rajat Talak,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Self-driving Cars - Matthew Johnson-Roberson,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,A Generalist Agent (GATO) - Scott Reed & Gabriel Barth-Maron & Jackie Kay,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,talk,Language as a Connective Tissue for Robotics - Karol Hausman & Brian Ichter,Hamidreza Kasaei,Talks and panels,,robotlearn2022.txt
+5,2022,panel,Debate: Robotics for Good,Karol Hausman; Katherine Driggs-Campbell; Luca Carlone; Sarah Dean; Matthew Johnson-Roberson; Animesh Garg,Talks and panels,,robotlearn2022.txt
+5,2022,session,Organizers,,,,robotlearn2022.txt
+5,2022,talk,Organizing committee,Alex Bewley (organizer); Roberto Calandra (organizer); Anca Dragan (organizer); Igor Gilitschenski (organizer); Emily Hannigan (organizer); Masha Itkina (organizer); Hamidreza Kasaei (organizer); Jens Kober (organizer); Danica Kragic (organizer); Nathan Lambert (organizer); Julien PEREZ (organizer); Fabio Ramos (organizer); Ransalu Senanayake (organizer); Jonathan Tompson (organizer); Vincent Vanhoucke (organizer); Markus Wulfmeier (organizer),Organizers,,robotlearn2022.txt
+6,2023,paper,Decomposing the Generalization Gap in Imitation Learning for Visual Robotic Manipulation,Annie Xie; Lisa Lee; Ted Xiao; Chelsea Finn,,,robotlearn2023.txt
+6,2023,paper,Pre-Trained Binocular ViTs for Image-Goal Navigation,Guillaume Bono; Leonid Antsfeld; Boris Chidlovskii; Philippe Weinzaepfel; Christian Wolf,,,robotlearn2023.txt
+6,2023,paper,Sample-Efficient Online Imitation Learning using Pretrained Behavioural Cloning Policies,Joe Watson; Jan Peters,,,robotlearn2023.txt
+6,2023,paper,DINOBot: Robot Manipulation via Retrieval and Alignment with Vision Foundation Models,Norman Di Palo; Edward Johns,,,robotlearn2023.txt
+6,2023,paper,MultiReAct: Multimodal Tools Augmented Reasoning-Acting Traces for Embodied Agent Planning,Zhouliang Yu; Jie Fu; Yao Mu; Chenguang Wang; Lin Shao; Yaodong Yang,,,robotlearn2023.txt
+6,2023,paper,Reinforcement-learning robotic sailboats: simulator and preliminary results,Eduardo Vasconcellos; Ronald M. Sampaio; ANDRE PAULO ARAUJO; Esteban CLUA; philippe preux; Luiz Marcos Garcia Goncalves; Luis Martí,,,robotlearn2023.txt
+6,2023,paper,Learning to Act from Actionless Videos through Dense Correspondences,Po-Chen Ko; Jiayuan Mao; Yilun Du; Shao-Hua Sun; Josh Tenenbaum,,,robotlearn2023.txt
+6,2023,paper,EvIL: Evolution Strategies for Generalisable Imitation Learning,Silvia Sapora; Chris Lu; Gokul Swamy; Yee Whye Teh; Jakob Foerster,,,robotlearn2023.txt
+6,2023,paper,A Statistical Guarantee for Representation Transfer in Multitask Imitation Learning,Bryan Chan; James Bergstra; Karime Pereida,,,robotlearn2023.txt
+6,2023,paper,CAJun: Continuous Adaptive Jumping using a Learned Centroidal Controller,Yuxiang Yang; Guanya Shi; Xiangyun Meng; Wenhao Yu; Tingnan Zhang; Jie Tan; Byron Boots,,,robotlearn2023.txt
+6,2023,paper,Plan-Seq-Learn: Language Model Guided RL for Solving Long Horizon Robotics Tasks,Murtaza Dalal; Tarun Chiruvolu; Devendra Singh Chaplot; Russ Salakhutdinov,,,robotlearn2023.txt
+6,2023,paper,"TD-MPC2: Scalable, Robust World Models for Continuous Control",Nicklas Hansen; Hao Su; Xiaolong Wang,,,robotlearn2023.txt
+6,2023,paper,Reasoning with Latent Diffusion in Offline Reinforcement Learning,Siddarth Venkatraman; Shivesh Khaitan; Ravi Tej Akella; John Dolan; Jeff Schneider; Glen Berseth,,,robotlearn2023.txt
+6,2023,paper,Knolling bot 2.0: Enhancing Object Organization with Self-supervised Graspability Estimation,Yuhang Hu; Zhizhuo Zhang; Hod Lipson,,,robotlearn2023.txt
+6,2023,paper,Open X-Embodiment: Robotic Learning Datasets and RT-X Models,Quan Vuong; Ajinkya Jain; Alex Bewley; Alexander Irpan; Alexander Khazatsky; Anant Rai; Anikait Singh; Antonin Raffin; Ayzaan Wahid; Beomjoon Kim; Bernhard Schölkopf; brian ichter; Cewu Lu; Charles Xu; Chelsea Finn; Chenfeng Xu; Cheng Chi; Chenguang Huang; Chuer Pan; Chuyuan Fu; Coline Devin; Danny Driess; Deepak Pathak; Dhruv Shah; Dieter Büchler; Dmitry Kalashnikov; Dorsa Sadigh; Edward Johns; Federico Ceola; Fei Xia; Freek Stulp; Gaoyue Zhou; Gaurav Sukhatme; Gautam Salhotra; Ge Yan; Giulio Schiavi; Hao Su; Hao-Shu Fang; Haochen Shi; Heni Ben Amor; Henrik Christensen; Hiroki Furuta; Homer Walke; Hongjie Fang; Igor Mordatch; Ilija Radosavovic; Isabel Leal; Jacky Liang; Jaehyung Kim; Jan Schneider; Jasmine Hsu; Jeannette Bohg; Jiajun Wu; Jialin Wu; Jianlan Luo; Jiayuan Gu; Jie Tan; Jitendra Malik; Jonathan Tompson; Jonathan Yang; Joseph Lim; João Silvério; Junhyek Han; Kanishka Rao; Karl Pertsch; Karol Hausman; Keegan Go; Keerthana Gopalakrishnan; Ken Goldberg; Kevin Zhang; Keyvan Majd; Krishan Rana; Krishnan Srinivasan; Lawrence Yunliang Chen; Lerrel Pinto; Liam Tan; Lionel Ott; Lisa Lee; Masayoshi TOMIZUKA; Michael Ahn; Mingyu Ding; Mohan Kumar Srirama; Mohit Sharma; Moo J Kim; Nicklas Hansen; Nicolas Heess; Nikhil Joshi; Niko Suenderhauf; Norman Di Palo; Nur Muhammad Shafiullah; Oier Mees; Oliver Kroemer; Pannag Sanketi; Paul Wohlhart; Peng Xu; Pierre Sermanet; Priya Sundaresan; Rafael Rafailov; Ran Tian; Ria Doshi; Roberto Martín-Martín; Russell Mendonca; Rutav Shah; Ryan Hoque; Ryan Julian; Samuel Bustamante; Sean Kirmani; Sergey Levine; Sherry Q Moore; Shikhar Bahl; Shivin Dass; Shuran Song; Sichun Xu; Siddhant Haldar; Simeon Adebola; Simon Guist; Soroush Nasiriany; Stefan Schaal; Stefan Welker; Stephen Tian; Sudeep Dasari; Suneel Belkhale; Takayuki Osa; Tatsuya Harada; Tatsuya Matsushima; Ted Xiao; Tianhe Yu; Tianli Ding; Todor Davchev; Tony Zhao; Trevor Darrell; Vidhi Jain; Vincent Vanhoucke; Wei Zhan; Wenxuan Zhou; Wolfram Burgard; Xi Chen; Xiaolong Wang; Xinghao Zhu; Xuanlin Li; Yao Lu; Yevgen Chebotar; Yifan Zhou; Yifeng Zhu; Yonatan Bisk; Yoonyoung Cho; Youngwoon Lee; Yuchen Cui; Yueh-Hua Wu; Yujin Tang; Yuke Zhu; Yunzhu Li; Yusuke Iwasawa; Yutaka Matsuo; Zhuo Xu; Zichen Cui; Alexander Herzog; Abhishek Padalkar; Acorn Pooley; Anthony Brohan; Ben Burgess-Limerick; Christine Chan; Jeffrey Bingham; Jihoon Oh; Kendra Byrne; Kenneth Oslund; Kento Kawaharazuka; Maximilian Du; Mingtong Zhang; Naoaki Kanazawa; Travis Armstrong; Ying Xu; Yixuan Wang; Jan Peters,,,robotlearn2023.txt
+6,2023,paper,T3GDT: Three-Tier Tokens to Guide Decision Transformer for Offline Meta Reinforcement Learning,Zhe Wang; Haozhu Wang; Yanjun Qi,,,robotlearn2023.txt
+6,2023,paper,Dream2Real: Zero-Shot 3D Object Rearrangement with Vision-Language Models,Ivan Kapelyukh; Yifei Ren; Ignacio Alzugaray; Edward Johns,,,robotlearn2023.txt
+6,2023,paper,Policy-Guided Diffusion,Matthew T Jackson; Michael Matthews; Cong Lu; Jakob Foerster; Shimon Whiteson,,,robotlearn2023.txt
+6,2023,paper,$\texttt{PREMIER-TACO}$ is a Few-Shot Policy Learner: Pretraining Multitask Representation via Temporal Action-Driven Contrastive Loss,Ruijie Zheng; Yongyuan Liang; Xiyao Wang; Shuang Ma; Hal Daumé III; Huazhe Xu; John Langford; Praveen Palanisamy; Kalyan Basu; Furong Huang,,,robotlearn2023.txt
+6,2023,paper,IG-Net: Image-Goal Network for Offline Visual Navigation on A Large-Scale Game Map,Pushi Zhang; Baiting Zhu; Xin-Qiang Cai; Li Zhao; Masashi Sugiyama; Jiang Bian,,,robotlearn2023.txt
+6,2023,paper,Robotic Task Generalization via Hindsight Trajectory Sketches,Jiayuan Gu; Sean Kirmani; Paul Wohlhart; Yao Lu; Montserrat Gonzalez Arenas; Kanishka Rao; Wenhao Yu; Chuyuan Fu; Keerthana Gopalakrishnan; Zhuo Xu; Priya Sundaresan; Peng Xu; Hao Su; Karol Hausman; Chelsea Finn; Quan Vuong; Ted Xiao,,,robotlearn2023.txt
+6,2023,paper,Hybrid Inverse Reinforcement Learning,Juntao Ren; Gokul Swamy; Steven Wu; James Bagnell; Sanjiban Choudhury,,,robotlearn2023.txt
+6,2023,paper,RoboAgent: Towards Sample Efficient Robot Manipulation with Semantic Augmentations and Action Chunking,Homanga Bharadhwaj; Jay Vakil; Mohit Sharma; Abhinav Gupta; Shubham Tulsiani; Vikash Kumar,,,robotlearn2023.txt
+6,2023,paper,Adapt On-the-Go: Behavior Modulation for Single-Life Robot Deployment,Annie Chen; Govind Chada; Laura Smith; Archit Sharma; Zipeng Fu; Sergey Levine; Chelsea Finn,,,robotlearn2023.txt
+6,2023,paper,D$^3$Fields: Dynamic 3D Descriptor Fields for Zero-Shot Generalizable Robotic Manipulation,Yixuan Wang; Zhuoran Li; Mingtong Zhang; Katherine Driggs-Campbell; Jiajun Wu; Fei-Fei Li; Yunzhu Li,,,robotlearn2023.txt
+6,2023,paper,How to Prompt Your Robot: A PromptBook for Manipulation Skills with Code as Policies,Montserrat Gonzalez Arenas; Ted Xiao; Sumeet Singh; Vidhi Jain; Allen Z. Ren; Quan Vuong; Jake Varley; Alexander Herzog; Isabel Leal; Sean Kirmani; Dorsa Sadigh; Vikas Sindhwani; Kanishka Rao; Jacky Liang; Andy Zeng,,,robotlearn2023.txt
+6,2023,paper,World Model Based Sim2Real Transfer for Visual Navigation,Kiran Lekkala; Chen Liu; Laurent Itti,,,robotlearn2023.txt
+6,2023,paper,Robotic Offline RL from Internet Videos via Value-Function Pre-Training,Chethan Bhateja; Derek Guo; Dibya Ghosh; Anikait Singh; Manan Tomar; Quan Vuong; Yevgen Chebotar; Sergey Levine; Aviral Kumar,,,robotlearn2023.txt
+6,2023,paper,RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot,Hao-Shu Fang; Hongjie Fang; Zhenyu Tang; Jirong Liu; Chenxi Wang; Junbo Wang; Haoyi Zhu; Cewu Lu,,,robotlearn2023.txt
+6,2023,paper,Exploitation-Guided Exploration for Semantic Embodied Navigation,Justin Wasserman; Girish Chowdhary; Abhinav Gupta; Unnat Jain,,,robotlearn2023.txt
+6,2023,paper,A$^2$Nav: Action-Aware Zero-Shot Robot Navigation Using Vision-Language Ability of Foundation Models,Peihao Chen; Xinyu Sun; Hongyan Zhi; Runhao Zeng; Thomas Li; Mingkui Tan; Chuang Gan,,,robotlearn2023.txt
+6,2023,paper,LocoMuJoCo: A Comprehensive Imitation Learning Benchmark for Locomotion,Firas Al-Hafez; Davide Tateo; Jan Peters,,,robotlearn2023.txt
+6,2023,paper,Swarm-GPT: Combining Large Language Models with Safe Motion Planning for Robot Choreography Design,Aoran Jiao; Tanmay Patel; Sanjmi Khurana; Anna-Mariya Korol; Lukas Brunke; Vivek Adajania; Utku Culha; SiQi Zhou; Angela Schoellig,,,robotlearn2023.txt
+6,2023,paper,Human Scene Transformer,Tim Salzmann; Hao-Tien Lewis Chiang; Markus Ryll; Dorsa Sadigh; Carolina Parada; Alex Bewley,,,robotlearn2023.txt
+6,2023,paper,Low-Cost Exoskeletons for Learning Whole-Arm Manipulation in the Wild,Hongjie Fang; Hao-Shu Fang; Yiming Wang; Jieji Ren; Jingjing Chen; Ruo Zhang; Weiming Wang; Cewu Lu,,,robotlearn2023.txt
+6,2023,paper,Drive Anywhere: Generalizable End-to-end Autonomous Driving with Multi-modal Foundation Models,Tsun-Hsuan Johnson Wang; Alaa Maalouf; Wei Xiao; Yutong Ban; Alexander Amini; Guy Rosman; Sertac Karaman; Daniela Rus,,,robotlearn2023.txt
+6,2023,paper,LLM Augmented Hierarchical Agents,Bharat Prakash; Tim Oates; Tinoosh Mohsenin,,,robotlearn2023.txt
+6,2023,paper,Robot Fine-Tuning Made Easy: Pre-Training Rewards and Policies for Autonomous Real-World Reinforcement Learning,Jingyun Yang; Max Sobol Mark; Brandon Vu; Archit Sharma; Jeannette Bohg; Chelsea Finn,,,robotlearn2023.txt
+6,2023,paper,Vision-Language Models Provide Promptable Representations for Reinforcement Learning,William Chen; Oier Mees; Aviral Kumar; Sergey Levine,,,robotlearn2023.txt
+6,2023,paper,Trajeglish: Learning the Language of Driving Scenarios,Jonah Philion; Xue Bin Peng; Sanja Fidler,,,robotlearn2023.txt
+6,2023,paper,Zero-Shot Robotic Manipulation with Pre-Trained Image-Editing Diffusion Models,Kevin Black; Mitsuhiko Nakamoto; Pranav Atreya; Homer Walke; Chelsea Finn; Aviral Kumar; Sergey Levine,,,robotlearn2023.txt
+6,2023,paper,Causal Influence Aware Counterfactual Data Augmentation,Núria Armengol Urpí; Georg Martius,,,robotlearn2023.txt
+6,2023,paper,LoHoRavens: A Long-Horizon Language-Conditioned Benchmark for Robotic Tabletop Manipulation,Shengqiang Zhang; Philipp Wicke; Lütfi Kerem Senel; Luis Figueredo; Abdeldjallil Naceri; Sami Haddadin; Barbara Plank; Hinrich Schuetze,,,robotlearn2023.txt
+6,2023,session,Talks and panels,,,,robotlearn2023.txt
+6,2023,talk,Formalizing Lines of Research on Generalization in Deep Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,robotlearn2023.txt
+6,2023,session,Organizers,,,,robotlearn2023.txt
+6,2023,talk,Organizing committee,Dhruv Shah (organizer); Paula Wulkop (organizer); Claas Voelcker (organizer); Georgia Chalvatzaki (organizer); Alex Bewley (organizer); Hamidreza Kasaei (organizer); Ransalu Senanayake (organizer); Julien PEREZ (organizer); Jonathan Tompson (organizer),Organizers,,robotlearn2023.txt
+7,2026,session,Organizers,,,,robotlearn2026.txt
+7,2026,talk,Organizing committee,Kuang-Huei Lee (organizer); Hiroki Furuta (organizer); Homanga Bharadhwaj (organizer); Wenhao Yu (organizer); Joycelyn (Jing-Wen) Chen (organizer); Ruoshi Liu (organizer); Zeyi Liu (organizer); Yifu QIU (organizer); Alex Bewley (organizer); Andrey Kolobov (organizer); Hamidreza Kasaei (organizer); Roberto Calandra (organizer); Johannes V Busch (organizer); Moritz Reuss (organizer); Jiaxu Xing (organizer); Jen Jen Chung (organizer),Organizers,,robotlearn2026.txt

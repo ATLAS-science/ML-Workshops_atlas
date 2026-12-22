@@ -1,0 +1,42 @@
+edition,year,kind,title,people,session,track,programme
+1,2017,session,Organizers,,,,vigil2017.txt
+1,2017,talk,Organizing committee,Florian Strub (organizer); Harm de Vries (organizer); Abhishek Das (organizer); Satwik Kottur (organizer); Stefan Lee (organizer); Mateusz Malinowski (organizer); Olivier Pietquin (organizer); Devi Parikh (organizer); Dhruv Batra (organizer); Aaron C. Courville (organizer); Jeremie MARY (organizer),Organizers,,vigil2017.txt
+2,2018,session,Organizers,,,,vigil2018.txt
+2,2018,talk,Organizing committee,Florian Strub (organizer); Harm de Vries (organizer); Erik Wijmans (organizer); Samyak Datta (organizer); Ethan Perez (organizer); Mateusz Malinowski (organizer); Stefan Lee (organizer); Peter Anderson (organizer); Aaron C. Courville (organizer); Jeremie MARY (organizer); Dhruv Batra (organizer); Devi Parikh (organizer); Olivier Pietquin (organizer); Chiori HORI (organizer); Tim Marks (organizer); Anoop Cherian (organizer),Organizers,,vigil2018.txt
+3,2019,paper,A perspective on multi-agent communication for information fusion,Homagni Saha; Vijay Venkataraman; Alberto Speranzon; Soumik Sarkar,,,vigil2019.txt
+3,2019,paper,CLOSURE: Assessing Systematic Generalization of CLEVR Models,Harm de Vries; Dzmitry Bahdanau; Shikhar Murty; Aaron C. Courville; Philippe Beaudoin,,,vigil2019.txt
+3,2019,paper,Learning from Observation-Only Demonstration for Task-Oriented Language Grounding via Self-Examination,Tsu-Jui Fu; Yuta Tsuboi; Sosuke Kobayashi; Yuta Kikuchi,,,vigil2019.txt
+3,2019,paper,General Evaluation for Instruction Conditioned Navigation using Dynamic Time Warping,Gabriel Ilharco; Vihan Jain; Alexander Ku; Eugene Ie; Jason Baldridge,,,vigil2019.txt
+3,2019,paper,Analyzing Compositionality in Visual Question Answering,Sanjay Subramanian; Sameer Singh; Matt Gardner,,,vigil2019.txt
+3,2019,paper,Visually Grounded Video Reasoning in Selective Attention Memory,T. S. Jayram; Vincent Albouy; Tomasz Kornuta; Emre Sevgen; Ahmet S. Ozcan,,,vigil2019.txt
+3,2019,paper,Language Grounding through Social Interactions and Curiosity-Driven Multi-Goal Learning,Nicolas Lair; Cédric Colas; Rémy Portelas; Jean-Michel Dussoux; Peter F. Dominey; Pierre-Yves Oudeyer,,,vigil2019.txt
+3,2019,paper,Situated Grounding Facilitates Multimodal Concept Learning for AI,Nikhil Krishnaswamy; James Pustejovsky,,,vigil2019.txt
+3,2019,paper,Recurrent Instance Segmentation using Sequences of Referring Expressions,Alba Maria Hererra-Palacio; Carles Ventura; Carina Silberer; Ionut-Teodor Sorodoc; Gemma Boleda; Xavier Giró-i-Nieto,,,vigil2019.txt
+3,2019,paper,Shaping Visual Representations with Language for Few-shot Classification,Jesse Mu; Percy Liang; Noah D. Goodman,,,vigil2019.txt
+3,2019,paper,Induced Attention Invariance: Defending VQA Models against Adversarial Attacks,Vasu Sharma; Ankita Kalra; Louis-Philippe Morency,,,vigil2019.txt
+3,2019,paper,On Agreements in Visual Understanding,Yassine Mrabet; Dina Demner-Fushman,,,vigil2019.txt
+3,2019,paper,VideoNavQA: Bridging the Gap between Visual and Embodied Question Answering,Catalina Cangea; Eugene Belilovsky; Pietro Liò; Aaron C. Courville,,,vigil2019.txt
+3,2019,paper,"Help, Anna! Visual Navigation with Natural Multimodal Assistance via Retrospective Curiosity-Encouraging Imitation Learning",Khanh Nguyen; Hal Daumé III,,,vigil2019.txt
+3,2019,paper,Contextual Grounding of Natural Language Entities in Images,Farley Lai; Ning Xie; Derek Doran; Asim Kadav,,,vigil2019.txt
+3,2019,paper,What is needed for simple spatial language capabilities in VQA?,Alexander Kuhnle; Ann A. Copestake,,,vigil2019.txt
+3,2019,paper,Not All Actions Are Equal: Learning to Stop in Language-Grounded Urban Navigation,Jiannan Xiang; Xin Wang; William Yang Wang,,,vigil2019.txt
+3,2019,paper,Cross-Modal Mapping for Generalized Zero-Shot Learning by Soft-Labeling,Shabnam Daghaghi; Anshumali Shrivastava; Tharun Medini,,,vigil2019.txt
+3,2019,paper,Commonsense and Semantic-Guided Navigation through Language in Embodied Environment,Dian Yu; Chandra Khatri; Alexandros Papangelis; Andrea Madotto; Mahdi Namazifar; Joost Huizinga; Adrien Ecoffet; Huaixiu Zheng; Piero Molino; Jeff Clune; Zhou Yu; Kenji Sagae; Gökhan Tür,,,vigil2019.txt
+3,2019,paper,Community size effect in artificial learning systems,Olivier Tieleman; Angeliki Lazaridou; Shibl Mourad; Charles Blundell; Doina Precup,,,vigil2019.txt
+3,2019,paper,Modulated Self-attention Convolutional Network for VQA,Jean-Benoit Delbrouck,,,vigil2019.txt
+3,2019,paper,Learning Language from Vision,Candace Ross; Cheahuychou Mao; Boris Katz; Andrei Barbu,,,vigil2019.txt
+3,2019,paper,Natural Language Grounded Multitask Navigation,Xin Wang; Vihan Jain; Eugene Ie; William Yang Wang; Zornitsa Kozareva; Sujith Ravi,,,vigil2019.txt
+3,2019,paper,Deep compositional robotic planners that follow natural language commands,Yen-Ling Kuo; Boris Katz; Andrei Barbu,,,vigil2019.txt
+3,2019,paper,Self-Educated Language Agent with Hindsight Experience Replay for Instruction Following,Geoffrey Cideron; Mathieu Seurin; Florian Strub; Olivier Pietquin,,,vigil2019.txt
+3,2019,paper,Visual Dialog for Radiology: Data Curation and FirstSteps,Olga Kovaleva; Chaitanya Shivade; Satyananda Kashyap; Karina Kanjaria; Adam Coy; Deddeh Ballah; Yufan Guo; Joy T. Wu; Alexandros Karargyris; David Beymer; Anna Rumshisky; Vandana V. Mukherjee,,,vigil2019.txt
+3,2019,paper,Supervised Multimodal Bitransformers for Classifying Images and Text,Douwe Kiela; Suvrat Bhooshan; Hamed Firooz; Davide Testuggine,,,vigil2019.txt
+3,2019,paper,Multimodal Generative Learning Utilizing Jensen-Shannon-Divergence,Thomas M. Sutter; Imant Daunhawer; Julia E. Vogt,,,vigil2019.txt
+3,2019,paper,A Comprehensive Analysis of Semantic Compositionality in Text-to-Image Generation,Chihiro Fujiyama; Ichiro Kobayashi,,,vigil2019.txt
+3,2019,paper,Can adversarial training learn image captioning ?,Jean-Benoit Delbrouck,,,vigil2019.txt
+3,2019,paper,Learning Question-Guided Video Representation for Multi-Turn Video Question Answering,Guan-Lin Chao; Abhinav Rastogi; Semih Yavuz; Dilek Hakkani-Tür; Jindong Chen; Ian R. Lane,,,vigil2019.txt
+3,2019,paper,A Simple Baseline for Visual Commonsense Reasoning,Jingxiang Lin; Unnat Jain; Alexander G. Schwing,,,vigil2019.txt
+3,2019,paper,Hidden State Guidance: Improving Image Captioning Using an Image Conditioned Autoencoder,Jialin Wu; Raymond J. Mooney,,,vigil2019.txt
+3,2019,paper,Leveraging Topics and Audio Features with Multimodal Attention for Audio Visual Scene-Aware Dialog,Shachi H. Kumar; Eda Okur; Saurav Sahay; Jonathan Huang; Lama Nachman,,,vigil2019.txt
+3,2019,paper,Structural and functional learning for learning language use,Angeliki Lazaridou; Anna Potapenko; Olivier Tieleman,,,vigil2019.txt
+3,2019,session,Organizers,,,,vigil2019.txt
+3,2019,talk,Organizing committee,Florian Strub (organizer); Abhishek Das (organizer); Erik Wijmans (organizer); Harm de Vries (organizer); Stefan Lee (organizer); Alane Suhr (organizer); Dor Arad Hudson (organizer),Organizers,,vigil2019.txt

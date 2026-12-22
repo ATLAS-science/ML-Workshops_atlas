@@ -1,0 +1,189 @@
+edition,year,kind,title,people,session,track,programme
+1,2018,paper,Iroko: A Framework to Prototype Reinforcement Learning for Data Center Traffic Control,Fabian Ruffy; Michael Przystupa; Ivan Beschastnikh,,,mlforsys2018.txt
+1,2018,paper,Learning to Optimize Tensor Programs,Tianqi Chen; Lianmin Zheng; Eddie Q. Yan; Ziheng Jiang; Thierry Moreau; Luis Ceze; Carlos Guestrin; Arvind Krishnamurthy,,,mlforsys2018.txt
+1,2018,paper,Learning to Design Circuits,Hanrui Wang; Jiacheng Yang; Hae-Seung Lee; Song Han,,,mlforsys2018.txt
+1,2018,paper,ReLeQ: A Reinforcement Learning Approach for Deep Quantization of Neural Networks,Ahmed T. Elthakeb; Prannoy Pilligundla; Amir Yazdanbakhsh; Sean Kinzer; Hadi Esmaeilzadeh,,,mlforsys2018.txt
+1,2018,session,Organizers,,,,mlforsys2018.txt
+1,2018,talk,Organizing committee,Anna Goldie (organizer); Azalia Mirhoseini (organizer); Jonathan Raiman (organizer); Kevin Swersky (organizer); Milad Hashemi (organizer),Organizers,,mlforsys2018.txt
+2,2019,session,Organizers,,,,mlforsys2019.txt
+2,2019,talk,Organizing committee,Milad Hashemi (organizer); Azalia Mirhoseini (organizer); Anna Goldie (organizer); Kevin Swersky (organizer); Xinlei XU (organizer); Jonathan Raiman (organizer),Organizers,,mlforsys2019.txt
+3,2020,session,Organizers,,,,mlforsys2020.txt
+3,2020,talk,Organizing committee,Anna Goldie (organizer); Azalia Mirhoseini (organizer); Jonathan Raiman (organizer); Martin Maas (organizer); Xinlei XU (organizer),Organizers,,mlforsys2020.txt
+4,2021,paper,Towards instance-optimized data systems,Tim Kraska,,,mlforsys2021.txt
+4,2021,paper,Towards Intelligent Load Balancing in Data Centers,Zhiyuan Yao; Thomas Heide Clausen,,,mlforsys2021.txt
+4,2021,paper,Learning to Combine Instructions in LLVM Compiler,sandya mannarswamy; Dibyendu Das,,,mlforsys2021.txt
+4,2021,paper,Generative Optimization Networks for Memory Efficient Data Generation,Shreshth Tuli; Shikhar Tuli; Giuliano Casale; Nicholas Jennings,,,mlforsys2021.txt
+4,2021,paper,DeepRNG: Towards Deep Reinforcement Learning-Assisted Generative Testing of Software,Chuan-Yung Tsai; Graham Taylor,,,mlforsys2021.txt
+4,2021,paper,Interpretability of Machine Learning in Computer Systems: Analyzing a Caching Model,Leon Sixt; Evan Liu; Marie Pellat; James Wexler; Milad Hashemi; Been Kim; Martin Maas,,,mlforsys2021.txt
+4,2021,paper,Automap: Towards Ergonomic Automated Parallelism for ML Models,Michael Schaarschmidt; Adam Paszke,,,mlforsys2021.txt
+4,2021,paper,Resource Allocation in Disaggregated Data Centre Systems with Reinforcement Learning,Zacharaya Shabka; Georgios Zervas,,,mlforsys2021.txt
+4,2021,paper,Reinforced Workload Distribution Fairness,Zhiyuan Yao; Zihan Ding; Thomas Heide Clausen,,,mlforsys2021.txt
+4,2021,paper,Community Infrastructure for Applying Reinforcement Learning to Compiler Optimizations,Chris Cummins; Bram Wasti; Brandon Cui; Olivier Teytaud; Benoit Steiner; Yuandong Tian; Hugh Leather,,,mlforsys2021.txt
+4,2021,paper,Neuroevolution-Enhanced Multi-Objective Optimization for Mixed-Precision Quantization,Santiago Miret; Vui Seng Chua; Mattias Marder; Mariano Phielipp; Nilesh Jain; Somdeb Majumdar,,,mlforsys2021.txt
+4,2021,paper,Low-Precision Training in Logarithmic Number System using Multiplicative Weight Update,Jiawei Zhao; Steve Dai; Rangha Venkatesan; Brian Zimmer; Mustafa Ali; Ming-Yu Liu; Brucek Khailany; Anima Anandkumar,,,mlforsys2021.txt
+4,2021,paper,Data-Driven Offline Optimization for Architecting Hardware Accelerators,Aviral Kumar; Amir Yazdanbakhsh; Milad Hashemi; Kevin Swersky; Sergey Levine,,,mlforsys2021.txt
+4,2021,paper,Achieving Low Complexity Neural Decoders via Iterative Pruning,Vikrant Malik; Rohan Ghosh; Mehul Motani,,,mlforsys2021.txt
+4,2021,session,Talks and panels,,,,mlforsys2021.txt
+4,2021,talk,Accelerating Systems and ML for Science,Anima Anandkumar,Talks and panels,,mlforsys2021.txt
+4,2021,talk,Learning Neurosymbolic Performance Models,Michael Carbin,Talks and panels,,mlforsys2021.txt
+4,2021,talk,Learned Compiler Optimizations,Luis Ceze,Talks and panels,,mlforsys2021.txt
+4,2021,talk,ML for Autotuning Production ML Compilers,Phitchaya Phothilimtha,Talks and panels,,mlforsys2021.txt
+4,2021,talk,ML-guided iterative refinement for system optimization,Yuandong Tian,Talks and panels,,mlforsys2021.txt
+4,2021,session,Organizers,,,,mlforsys2021.txt
+4,2021,talk,Organizing committee,Benoit Steiner (organizer); Jonathan Raiman (organizer); Martin Maas (organizer); Azade Nova (organizer); Mimee Xu (organizer); Anna Goldie (organizer),Organizers,,mlforsys2021.txt
+5,2022,paper,A code superoptimizer through neural Monte-Carlo tree search,Wenda Zhou; Olga Solodova; Ryan Adams,,,mlforsys2022.txt
+5,2022,paper,Predicting Network Buffer Capacity for BBR Fairness,Ibrahim Umit Akgun; Santiago Vargas; Andrew Burford; Michael McNeill; Michael Arkhangelskiy; Aruna Balasubramanian; Anshul Gandhi; Erez Zadok,,,mlforsys2022.txt
+5,2022,paper,HEAT: Hardware-Efficient Automatic Tensor Decomposition for Transformer Compression,Jiaqi Gu; Ben Keller; Jean Kossaifi; Anima Anandkumar; Brucek Khailany; David Pan,,,mlforsys2022.txt
+5,2022,paper,Learning to Drive Software-Defined Storage,Jian Huang; Daixuan Li; Jinghan Sun,,,mlforsys2022.txt
+5,2022,paper,Multi-Agent Reinforcement Learning for Microprocessor Design Space Exploration,Srivatsan Krishnan; Natasha Jaques; Shayegan Omidshafiei; Dan Zhang; Izzeddin Gur; Vijay Janapa Reddi; Aleksandra Faust,,,mlforsys2022.txt
+5,2022,paper,Implementing Reinforcement Learning Datacenter Congestion Control in NVIDIA NICs,Benjamin Fuhrer; Yuval Shpigelman; Chen Tessler; Shie Mannor; Gal Chechik; Eitan Zahavi; Gal Dalal,,,mlforsys2022.txt
+5,2022,paper,Towards Continually Learning Application Performance Models,Ray Sinurat; Sandeep Madireddy; Anurag Daram; Haryadi Gunawi; Robert Ross,,,mlforsys2022.txt
+5,2022,paper,LoopStack: ML-friendly ML Compiler Stack,Bram Wasti; Dejan Grubisic; Benoit Steiner; Aleksandar Zlateski,,,mlforsys2022.txt
+5,2022,paper,Automatic Discovery of Composite SPMD Partitioning Strategies in PartIR,Sami Alabed; Dominik Grewe; Juliana Franco; Bart Chrzaszcz; Tom Natan; Tamara Norman; Norman Rink; Dimitrios Vytiniotis; Michael Schaarschmidt,,,mlforsys2022.txt
+5,2022,paper,Multi-objective Reinforcement Learning with Adaptive Pareto Reset for Prefix Adder Design,Jialin Song; Rajarshi Roy; Jonathan Raiman; Robert Kirby; Neel Kant; Saad Godil; Bryan Catanzaro,,,mlforsys2022.txt
+5,2022,paper,Preference-Aware Constrained Multi-Objective Bayesian Optimization For Analog Circuit Design,Alaleh Ahmadianshalchi; Syrine Belakaria; Jana Doppa,,,mlforsys2022.txt
+5,2022,paper,The Case for Learning Machine Language,Guangda Liu; Chieh-Jan Mike Liang; Shijie Cao; Shuai Lu; Leendert van Doorn,,,mlforsys2022.txt
+5,2022,paper,HloEnv: A Graph Rewrite Environment for Deep Learning Compiler Optimization Research,Chin Yang Oh; Kunhao Zheng; Bingyi Kang; Xinyi Wan; Zhongwen Xu; Shuicheng Yan; Min Lin; Yangzihao Wang,,,mlforsys2022.txt
+5,2022,paper,Robust Scheduling with GFlowNets,David Zhang; Corrado Rainone; Markus Peschl; Roberto Bondesan,,,mlforsys2022.txt
+5,2022,paper,Target-independent XLA optimization using Reinforcement Learning,Milan Ganai; Haichen Li; Theodore Enns; Yida Wang; Randy Huang,,,mlforsys2022.txt
+5,2022,paper,An Efficient One-Class SVM for Novelty Detection in IoT,Kun Yang; Samory Kpotufe; Nicholas Feamster,,,mlforsys2022.txt
+5,2022,paper,NeuralFuse: Improving the Accuracy of Access-Limited Neural Network Inference in Low-Voltage Regimes,Hao-Lun Sun; Lei Hsiung; Nandhini Chandramoorthy; Pin-Yu Chen; Tsung-Yi Ho,,,mlforsys2022.txt
+5,2022,paper,Lattice Quantization,Clément Metz; Thibault Allenet; Johannes Thiele; Antoine DUPRET; Olivier BICHLER,,,mlforsys2022.txt
+5,2022,paper,An Adversarial Active Sampling-based Data Augmentation Framework for Manufacturable Chip Design,Mingjie Liu; Haoyu Yang; David Pan; Brucek Khailany; Mark Ren,,,mlforsys2022.txt
+5,2022,session,Talks and panels,,,,mlforsys2022.txt
+5,2022,invited,Talk,Jeff Dean,Talks and panels,,mlforsys2022.txt
+5,2022,invited,Talk,Dawn Song,Talks and panels,,mlforsys2022.txt
+5,2022,invited,Steve Keckler - Invited Talk: Applying ML to Practical System Design,Stephen Keckler,Talks and panels,,mlforsys2022.txt
+5,2022,invited,Talk,Newsha Ardalani,Talks and panels,,mlforsys2022.txt
+5,2022,invited,Talk,Riyadh Baghdadi,Talks and panels,,mlforsys2022.txt
+5,2022,session,Organizers,,,,mlforsys2022.txt
+5,2022,talk,Organizing committee,Neel Kant (organizer); Martin Maas (organizer); Azade Nova (organizer); Benoit Steiner (organizer); Xinlei XU (organizer); Dan Zhang (organizer),Organizers,,mlforsys2022.txt
+6,2023,paper,10th Place Winner,Habib Bukhari; Maxim Shugaev,,,mlforsys2023.txt
+6,2023,paper,2nd Place Winner,Denis Divitsky; David Robert Pugh; Dmitrii Khizbullin,,,mlforsys2023.txt
+6,2023,paper,1st Place Winner,Matheus Pedroza Ferreira; Eduardo Rocha de Andrade,,,mlforsys2023.txt
+6,2023,paper,SmartChoices: Augmenting Software with Learned Implementations,Daniel Golovin; Gábor Bartók; Eric Chen; Emily Donahue; Tzu-Kuo Huang; Effrosyni Kokiopoulou; Ruoyan Qin; Nikhil Sarda; Justin Sybrandt; Vincent Tjeng,,,mlforsys2023.txt
+6,2023,paper,Choice-Based Learning in JAX,Daniel Zheng; Shangyin Tan; Gordon Plotkin; Ningning Xie,,,mlforsys2023.txt
+6,2023,paper,Early notice: GenAI-based Datarace Fix for Real-World Golang Programs,Feiyang Jin; Zhizhou Zhang; Rajkishore Barik; Gautam Korlam; Milind Chabbi,,,mlforsys2023.txt
+6,2023,paper,Learning Bit Allocations for Z-Order Layouts in Analytic Data Systems,Jenny Gao; Jialin Ding; SIVAPRASAD SUDHIR; Samuel Madden,,,mlforsys2023.txt
+6,2023,paper,Learning Distributed Protocols with Zero Knowledge,Yujie Hui; Drew Ripberger; Xiaoyi Lu; Yang Wang,,,mlforsys2023.txt
+6,2023,paper,ComPile: A Large IR Dataset from Production Sources,Aiden Grossman; Ludger Paehler; Konstantinos Parasyris; Tal Ben-Nun; Jacob Hegna; William Moses; Mircea Trofin; Johannes Doerfert,,,mlforsys2023.txt
+6,2023,paper,PLPilot: Benchmark an Automated Programming Language Design Framework Enabled by Large Language Models,Kaiyan Chang; kubn wang; Mengdi Wang; shengwen Liang; Yinhe Han; Huawei Li; Xiaowei Li; ying wang,,,mlforsys2023.txt
+6,2023,paper,Predicting User Experience on Laptops from Hardware Specifications,Saswat Padhi; Sunil Bhasin; Udaya Kiran Ammu; Alex Bergman; Allan Knies,,,mlforsys2023.txt
+6,2023,paper,Redco: A Lightweight Tool to Automate Distributed Training of LLMs on Any GPU/TPUs,Bowen Tan; Yun Zhu; Lijuan Liu; Hongyi Wang; Yonghao Zhuang; Jindong Chen; Eric Xing; Zhiting Hu,,,mlforsys2023.txt
+6,2023,paper,ACLTuner: A Profiling-Driven Fast Tuning to Optimized Deep Learning Inference,Yongin Kwon; Joo Hyoung Cha; Jubin Lee; Misun Yu; Jeman Park; Jemin Lee,,,mlforsys2023.txt
+6,2023,paper,Accelerating Text-to-image Editing via Cache-enabled Sparse Diffusion Inference,Zihao Yu; Haoyang Li; Fangcheng Fu; Xupeng Miao; Bin CUI,,,mlforsys2023.txt
+6,2023,paper,On a Foundation Model for Operating Systems,Divyanshu Saxena; Nihal Sharma; Donghyun Kim; Rohit Dwivedula; Jiayi Chen; Chenxi Yang; Sriram Ravula; Zichao Hu; Aditya Akella; Joydeep Biswas; Swarat Chaudhuri; Isil Dillig; Alex Dimakis; Daehyeok Kim; Christopher J. Rossbach,,,mlforsys2023.txt
+6,2023,paper,Learning Collaborative Information Dissemination with Graph-based Multi-Agent Reinforcement Learning,Raffaele Galliera; K. Brent Venable; Matteo Bassani; Niranjan Suri,,,mlforsys2023.txt
+6,2023,paper,Mitigating Tail Catastrophe in Steered Database Query Optimization with Risk-Averse Contextual Bandits,Mónika Farsang; Paul Mineiro; Wangda Zhang,,,mlforsys2023.txt
+6,2023,paper,DeePref: Deep Reinforcement Learning For Video Prefetching In Content Delivery Networks,Nawras Alkassab; Tania Lorido Botran; Chin-Tser Huang,,,mlforsys2023.txt
+6,2023,paper,ZeRO++: Extremely Efficient Collective Communication for Large Model Training,Guanhua Wang; Heyang Qin; Sam Jacobs; Xiaoxia Wu; Connor Holmes; Zhewei Yao; Samyam Rajbhandari; Olatunji Ruwase; Feng Yan; Lei Yang; Yuxiong He,,,mlforsys2023.txt
+6,2023,paper,MASE: An Efficient Representation for Software-Defined ML Hardware System Exploration,Cheng Zhang; Jianyi Cheng; Zhewen Yu; Yiren Zhao,,,mlforsys2023.txt
+6,2023,paper,VMR2L: Virtual Machines Rescheduling Using Reinforcement Learning in Data Centers,Xianzhong Ding; Yunkai Zhang; Binbin Chen; Donghao Ying; Tieying Zhang; Jianjun Chen; Lei Zhang; Alberto Cerpa; Wan Du,,,mlforsys2023.txt
+6,2023,paper,Enhancing ML model accuracy for Digital VLSI circuits using diffusion models: A study on synthetic data generation,Prasha Srivastava; Pawan Kumar; Zia Abbas,,,mlforsys2023.txt
+6,2023,paper,CloudEval-YAML: A Realistic and Scalable Benchmark for Cloud Configuration Generation,Yifei Xu; Yuning Chen; Xumiao Zhang; Xianshang Lin; Pan Hu; Yunfei Ma; Songwu Lu; Wan Du; Zhuoqing Morley Mao; Ennan Zhai; Dennis Cai,,,mlforsys2023.txt
+6,2023,paper,Silhouette: Toward Performance-Conscious and Transferable CPU Embeddings,Tarikul Islam Papon; Abdul Wasay,,,mlforsys2023.txt
+6,2023,paper,Improving Large Language Model Hardware Generating Quality through Post-LLM Search,Kaiyan Chang; Haimeng Ren; Mengdi Wang; shengwen Liang; Yinhe Han; Huawei Li; Xiaowei Li; ying wang,,,mlforsys2023.txt
+6,2023,paper,On the Promise and Challenges of Foundation Models for Learning-based Cloud Systems Management,Haoran Qiu; Weichao Mao; Chen Wang; Hubertus Franke; Zbigniew Kalbarczyk; Tamer Basar; Ravishankar Iyer,,,mlforsys2023.txt
+6,2023,paper,PARM: Adaptive Resource Allocation for Datacenter Power Capping,Haoran Qiu; Linghao Zhang; Chen Wang; Hubertus Franke; Zbigniew Kalbarczyk; Ravishankar Iyer,,,mlforsys2023.txt
+6,2023,paper,Multi-Agent Join,Arash Termehchy; Bakhtiyar Doskenov; Bharghav Srikhakollu; Summit Haque; Huazheng Wang,,,mlforsys2023.txt
+6,2023,paper,Can Semi-Supervised Learning Improve Prediction of Deep Learning Model Resource Consumption?,Karthick Panner Selvam; Mats Brorsson,,,mlforsys2023.txt
+6,2023,paper,Renamer: A Transformer Architecture Invariant to Variable Renaming,Zachary Ankner; Alex Renda; Michael Carbin,,,mlforsys2023.txt
+6,2023,paper,Efficient Prompt Caching for Large Language Model Inference via Embedding Similarity,Hanlin Zhu; Banghua Zhu; Jiantao Jiao,,,mlforsys2023.txt
+6,2023,paper,Reinforcement Learning for FPGA Placement,shang wang; Deepak Ranganatha Sastry Mamillapalli; Qianxi Li; Tianpei Yang; Matthew Taylor,,,mlforsys2023.txt
+6,2023,paper,Performance Roulette: How Cloud Weather Affects ML-Based System Optimization,Johannes Freischuetz; Konstantinos Kanellis; Brian Kroth; Shivaram Venkataraman,,,mlforsys2023.txt
+6,2023,paper,Secrecy and Sensitivity: Privacy-Performance Trade-Offs in Encrypted Traffic Classification,Spencer Giddens; Raphael Labaca-Castro; Dan Zhao; Sandra Guasch; Parth Mishra; Nicolas Gama,,,mlforsys2023.txt
+6,2023,paper,LLM4DV: Using Large Language Models for Hardware Test Stimuli Generation,Zixi Zhang; Greg Chadwick; Hugo McNally; Yiren Zhao; Robert Mullins,,,mlforsys2023.txt
+6,2023,paper,Ad-Rec: Advanced Feature Interactions to Address Covariate-Shifts in Recommendation Networks,Muhammad Adnan; Yassaman Ebrahimzadeh Maboud; Divya Mahajan; Prashant Nair,,,mlforsys2023.txt
+6,2023,session,Talks and panels,,,,mlforsys2023.txt
+6,2023,invited,Atlas Wang - Invited Talk,"Zhangyang ""Atlas"" Wang",Talks and panels,,mlforsys2023.txt
+6,2023,talk,Competition Track Highlights,Mangpo Phothilimthana,Talks and panels,,mlforsys2023.txt
+6,2023,talk,5th Place Winner,Kenshin Abe,Talks and panels,,mlforsys2023.txt
+6,2023,talk,3rd Place Winner,Janis Fluri,Talks and panels,,mlforsys2023.txt
+6,2023,session,Organizers,,,,mlforsys2023.txt
+6,2023,talk,Organizing committee,Xinlei XU (organizer); Dan Zhang (organizer); Mangpo Phothilimthana (organizer); Beidi Chen (organizer); Yawen Wang (organizer); Divya Mahajan (organizer),Organizers,,mlforsys2023.txt
+7,2024,paper,"Don't Transform the Code, Code the Transforms: Towards Precise Code Rewriting using LLMs (Chris Cummins, Meta)",Chris Cummins; Volker Seeker; Hugh Leather; Jordi Armengol-Estapé; Aram Markosyan; Gabriel Synnaeve,,,mlforsys2024.txt
+7,2024,paper,"The Unreasonable Effectiveness of LLMs for Query Optimization (Peter Akioyamen, UPenn)",Peter Akioyamen; Zixuan Yi; Ryan Marcus,,,mlforsys2024.txt
+7,2024,paper,"Scalable RL for Systems via Offline Imitation from Multiple Baselines: A Case Study in Compiler Optimization (Teodor V. Marinov, Google)",Teodor Vanislavov Marinov; Alekh Agarwal; Mircea Trofin,,,mlforsys2024.txt
+7,2024,paper,"WarpDrive: An Agentic Workflow for Ninja GPU Transformations (Siva Hari, NVIDIA)",Sana Damani; Siva Kumar Sastry Hari; Mark Stephenson; Christos Kozyrakis,,,mlforsys2024.txt
+7,2024,paper,$\text{ML$^2$Tuner}$ : Efficient Code Tuning via Multi-Level Machine Learning Models,JooHyoung Cha; Munyoung Lee; Jinse Kwon; Jubin Lee; Jemin Lee; Yongin Kwon,,,mlforsys2024.txt
+7,2024,paper,BladeDISC++: Memory Optimizations Based On Symbolic Shape,Xiulong Yuan; Xu Yan; Wenting Shen; Xiafei Qiu; Ang Wang; Jie Zhang; Yong Li; Wei Lin,,,mlforsys2024.txt
+7,2024,paper,V“Mean”ba: Visual State Space Models only need 1 hidden dimension,TienYu Chi; Hung-Yueh Chiang; Chi-Chih Chang; Ning-Chi Huang; Kai-Chiang Wu,,,mlforsys2024.txt
+7,2024,paper,$\texttt{Mycroft}$: Towards Effective and Efficient External Data Augmentation,Zain Sarwar; Van Tran; Arjun Bhagoji; Nicholas Feamster; Ben Zhao; Supriyo Chakraborty,,,mlforsys2024.txt
+7,2024,paper,The Unreasonable Effectiveness of LLMs for Query Optimization,Peter Akioyamen; Zixuan Yi; Ryan Marcus,,,mlforsys2024.txt
+7,2024,paper,Predicting LLM Inference Latency: A Roofline-Driven ML Method,Saki Imai; Rina Nakazawa; Marcelo Amaral; Sunyanan Choochotkaew; Tatsuhiro Chiba,,,mlforsys2024.txt
+7,2024,paper,Eagle: Efficient Training-Free Router for Multi-LLM Inference,Zesen Zhao; Shuowei Jin; Zhuoqing Morley Mao,,,mlforsys2024.txt
+7,2024,paper,FlexFlood: Efficiently Updatable Learned Multi-dimensional Index,FUMA HIDAKA; Yusuke Matsui,,,mlforsys2024.txt
+7,2024,paper,On the Role of Context Granularity in LLM-Driven Program Repair,Tyler Holloway; Ethan Elenberg,,,mlforsys2024.txt
+7,2024,paper,FALCON: Long Short Term Memory Feedback-Driven Adaptive Code Generation for Enhanced Automated Programming Systems,Zeyuan Li; Yangfan He; Yuchen Li; TIANYU SHI; Bin Lei; Jianhui Wang; Lewei He; qiu wu chen,,,mlforsys2024.txt
+7,2024,paper,Reward Copilot for RL-driven Systems Optimization,Karan Tandon; Manav Mishra; Gagan Somashekar; Mayukh Das; Nagarajan Natarajan,,,mlforsys2024.txt
+7,2024,paper,LLMSteer: Improving Long-Context LLM Inference by Steering Attention on Reused Contexts,Zhuohan Gu; Jiayi Yao; Kuntai Du; Junchen Jiang,,,mlforsys2024.txt
+7,2024,paper,WarpDrive: An Agentic Workflow for Ninja GPU Transformations,Sana Damani; Siva Kumar Sastry Hari; Mark Stephenson; Christos Kozyrakis,,,mlforsys2024.txt
+7,2024,paper,Scalable RL for Systems via Offline Imitation from Multiple Baselines: A Case Study in Compiler Optimization,Teodor Vanislavov Marinov; Alekh Agarwal; Mircea Trofin,,,mlforsys2024.txt
+7,2024,paper,Chiplet Placement and Routing Optimization: A Novel Benchmark and Neural Solver,HAEYEON KIM; Federico Berto; Chuanbo Hua; Minsu Kim; joungho kim; Jinkyoo Park,,,mlforsys2024.txt
+7,2024,paper,Exploring CXL-based KV Cache Storage for LLM Serving,Yupeng Tang; Runxiang Cheng; Ping Zhou; Tongping Liu; Fei Liu; Wei Tang; Kyoungryun Bae; Jianjun Chen; Wu Xiang; Rui Shi,,,mlforsys2024.txt
+7,2024,paper,IFMoE: An Inference Framework Design for Fine-grained MoE,Yuwei An; Zhuoming Chen; Beidi Chen,,,mlforsys2024.txt
+7,2024,paper,Understanding and Alleviating Memory Issue in RLHF for LLMs,Jin Zhou; Hanmei Yang; Steven Jiaxun Tang; Mingcan Xiang; Hui Guan; Tongping Liu,,,mlforsys2024.txt
+7,2024,paper,TurboMoE: Enhancing MoE Model Training with Smart Kernel-Fusion and Data Transformation,Reza Yazdani Aminabadi; Connor Holmes; Samyam Rajbhandari; Zhewei Yao; Yuxiong He,,,mlforsys2024.txt
+7,2024,paper,Fixrleak: GenAI-based Resource Leak Fix for Real-World Java Programs,Zhizhou Zhang; Akshay Utture; Manu Sridharan; Jens Palsberg,,,mlforsys2024.txt
+7,2024,paper,CubicML: Automated ML for Large ML Systems Co-design with ML Prediction of Performance,WEI WEN; Quanyu Zhu; Weiwei Chu; Wen-Yen Chen; Jiyan Yang,,,mlforsys2024.txt
+7,2024,paper,OMPar: Automatic Parallelization with AI-Driven Source-to-Source Compilation,Tal Kadosh; Niranjan Hasabnis; Prema Soundararajan; Vy Vo; Mihai Capotă; Nesreen K. Ahmed; Yuval Pinter; Gal Oren,,,mlforsys2024.txt
+7,2024,paper,Accelerating Malware Classification: A Vision Transformer Solution,Shrey Bavishi; Shrey Modi,,,mlforsys2024.txt
+7,2024,paper,"Don't Transform the Code, Code the Transforms: Towards Precise Code Rewriting using LLMs",Chris Cummins; Volker Seeker; Hugh Leather; Jordi Armengol-Estapé; Aram Markosyan; Gabriel Synnaeve,,,mlforsys2024.txt
+7,2024,paper,Debug-HD: Debugging TinyML models on-device using Hyper-Dimensional computing,Nikhil Pratap Ghanathe; Steve Wilton,,,mlforsys2024.txt
+7,2024,session,Talks and panels,,,,mlforsys2024.txt
+7,2024,talk,Advances in Machine Learning for Systems,Jeff Dean,Talks and panels,,mlforsys2024.txt
+7,2024,talk,Multi-Agent Reinforcement Learning for Systems,Natasha Jaques,Talks and panels,,mlforsys2024.txt
+7,2024,talk,Navigating Scaling and Efficiency Challenges of ML Systems,Richard Ho,Talks and panels,,mlforsys2024.txt
+7,2024,talk,ML and Generative AI for Data Systems,Tim Kraska,Talks and panels,,mlforsys2024.txt
+7,2024,talk,"OpenAI's o1 Competing on IOI (Amhed, OpenAI)",Ahmed El-Kishky,Talks and panels,,mlforsys2024.txt
+7,2024,talk,Subnormal Number Attacks on Binarized Neural Networks,Nicolás Berrios,Talks and panels,,mlforsys2024.txt
+7,2024,panel,"Jeff Dean, Natasha Jaques, Tim Kraska, Lidong Zhou",Jeff Dean; Natasha Jaques; Tim Kraska; Lidong Zhou,Talks and panels,,mlforsys2024.txt
+7,2024,session,Organizers,,,,mlforsys2024.txt
+7,2024,talk,Organizing committee,Xinlei XU (organizer); Dan Zhang (organizer); Mangpo Phothilimthana (organizer); Divya Mahajan (organizer); Haoran Qiu (organizer); Patrick Musau (organizer),Organizers,,mlforsys2024.txt
+8,2025,paper,Sustainable Control of Geo-Distributed Datacenters by Distilling Numerical Experts into Adaptive LLM Agents,Antonio Guillen-Perez; Ashwin Ramesh Babu; Sahand Ghorbanpour; Avisek Naug; Vineet Gundecha; Sifat Abdullah; Ricardo Luna Gutierrez; Soumyendu Sarkar,,,mlforsys2025.txt
+8,2025,paper,Retrieval on Verilog Repositories: A Knowledge-Graph Based Solution,Adi Szeskin; Itay Lieder; Divyasree T; Amitai Armon,,,mlforsys2025.txt
+8,2025,paper,A Data-driven ML Approach for Maximizing Performance in LLM-Adapter Serving,Ferran Agulló López; Joan Torra; Chen Wang; Alberto Gutierrez-Torre; Olivier Tardieu; Alaa Youssef; Jordi Torres; Josep Lluís Berral,,,mlforsys2025.txt
+8,2025,paper,ASAP: an Agentic Solution to Auto-optimize Performance of Large-Scale LLM Training,Yuran Ding; Xinwei Chen; Xiaofan Zhang; Zongwei Zhou,,,mlforsys2025.txt
+8,2025,paper,Towards Agentic OS: An LLM Agent Framework for Linux Schedulers,YUSHENG ZHENG; YanPeng Hu; Wei Zhang; Andi Quinn,,,mlforsys2025.txt
+8,2025,paper,How Should We Evaluate Data Deletion in Graph-Based ANN Indexes?,Tomohiro Yamashita; Daichi Amagata; Yusuke Matsui,,,mlforsys2025.txt
+8,2025,paper,"Small, Fast, and Certain: Developing a Specialized Verilog Code Completion Solution for the Enterprise",Eran Avidan; Lior Tondovsky; Amitai Armon,,,mlforsys2025.txt
+8,2025,paper,Small Language Models as Compiler Experts: Auto-Parallelization for Heterogeneous Systems,Prathamesh Devadiga,,,mlforsys2025.txt
+8,2025,paper,Ultra-Efficient Decoding for End-to-End Neural Compression and Reconstruction,Ethan Rogers; Cheng Wang,,,mlforsys2025.txt
+8,2025,paper,APCE: Adaptive Progressive Context Expansion for Long Context Processing,Baisub Lee; Sanghyun Byun; Mohanad Odema; Jung Ick Guack; Jacob Song; Woo Seong Chung,,,mlforsys2025.txt
+8,2025,paper,QAQ: Query-adaptive Mixed-precision Quantization for Large Language Models,Shuxing Li; Huanrong Liu; Zelin Wang; Ruoyang Du; S Lee; Chunlin Tian; Qingbiao Li,,,mlforsys2025.txt
+8,2025,paper,ML-Guided Cold Plate Design and Thermal Analysis for Liquid-Cooled HPC Servers,Refik Cam; Avisek Naug; Andrew Shao; Soumyendu Sarkar,,,mlforsys2025.txt
+8,2025,paper,Towards Automatically Optimizing Retrieval Augmented AI Systems,Melissa Z Pan; Negar Arabzadeh; Mathew Jacob; Fiodar Kazhamiaka; Esha Choukse; Matei A Zaharia,,,mlforsys2025.txt
+8,2025,paper,SwizzlePerf: Hardware-Aware LLMs for GPU Kernel Performance Optimization,Arya Tschand; Kesavan Ramakrishnan; Muhammad Awad; Ryan Swann; Jeffrey Ma; Keith Lowery; Vijay Janapa Reddi,,,mlforsys2025.txt
+8,2025,paper,Leveraging Large Language Models to Enhance Machine-Learning-Driven HPC Job Scheduling,Kshitij Bhardwaj; Torrey Wagner; Edgar A. Leon,,,mlforsys2025.txt
+8,2025,paper,Adversarial Query Synthesis via Bayesian Optimization,Yimeng Zeng; Jeffrey Tao; Haydn Jones; Natalie Maus; Osbert Bastani; Jacob Gardner; Ryan Marcus,,,mlforsys2025.txt
+8,2025,paper,LLM-Box : An Agentic Framework for Guided Black-Box Optimization in Mapping LLMs onto Specialized Hardware Accelerators,Sujay Pandit; Akanksha Jain; Rami Cohen; Zhijie Deng; Sagar Karandikar; Sagi Perel; Anand Raghunathan; Parthasarathy Ranganathan,,,mlforsys2025.txt
+8,2025,paper,LLMVisor: A Real-Time Latency Attribution Model for Multi-Tenant LLM Serving,Shuowei Jin; Xueshen Liu; Jiaxin Shan; Le Xu; Tieying Zhang; Liguang Xie; Zhuoqing Morley Mao,,,mlforsys2025.txt
+8,2025,paper,MoE-GPS: Guidlines for Prediction Strategy with Expert Duplication in MoE Load Balancing,Haiyue Ma; Zhixu Du; Yiran Chen,,,mlforsys2025.txt
+8,2025,paper,Carbon-Aware RL-LLM Control for Energy-Efficient Liquid-Cooled HPC Data Centers,Avisek Naug; Sahand Ghorbanpour; Ashwin Ramesh Babu; Antonio Guillen-Perez; Vineet Gundecha; Ricardo Luna Gutierrez; Soumyendu Sarkar,,,mlforsys2025.txt
+8,2025,paper,Automated Multi-Agent Workflows for RTL Design,Amulya Bhattaram; Janani Ramamoorthy; Ranit Gupta; Diana Marculescu; Dimitrios Stamoulis,,,mlforsys2025.txt
+8,2025,paper,Agentic Bridge Framework: Closing the Gap Between Agentic Capability and Performance Benchmarks,Yun Du; Rubens Lacouture; Qizheng Zhang; Genghan Zhang; Tian Zhao; Kunle Olukotun,,,mlforsys2025.txt
+8,2025,paper,Mind the Gap: Time-of-Check to Time-of-Use Vulnerabilities in LLM-Enabled Agents,Derek Lilienthal; Sanghyun Hong,,,mlforsys2025.txt
+8,2025,paper,MXNorm: Reusing block scales for efficient tensor normalisation,Callum McLean; Luke Prince; Alexandre Payot; Paul Balanca; Carlo Luschi,,,mlforsys2025.txt
+8,2025,paper,Attention-Informed Surrogates for Navigating Power-Performance Trade-offs in HPC,Ashna Nawar Ahmed; Banooqa Banday; Terry Jones; Tanzima Islam,,,mlforsys2025.txt
+8,2025,paper,Optimized Learned Count-Min Sketch,Kyosuke Nishishita; Atsuki Sato; Yusuke Matsui,,,mlforsys2025.txt
+8,2025,paper,When to Reason: Semantic Router for vLLM,Chen Wang; Xunzhuo Liu; Yuhan Liu; Yue Zhu; Xiangxi Mo; Junchen Jiang; Huamin Chen,,,mlforsys2025.txt
+8,2025,paper,NeuSym-HLS: Learning-Driven Symbolic Distillation in High-Level Synthesis of Hardware Accelerators,Chung-Mou Pan; Salma Elmalaki; Yasser Shoukry; Sitao Huang,,,mlforsys2025.txt
+8,2025,paper,Advancing Routing-Awareness in Analog ICs Floorplanning,Davide Basso; Luca Bortolussi; Mirjana Videnovic-Misic; Husni Habal,,,mlforsys2025.txt
+8,2025,paper,Deep-Learning-Driven Prefetching for Far Memory,Yutong Huang; Zhiyuan Guo; Yiying Zhang,,,mlforsys2025.txt
+8,2025,paper,PORT: Efficient Training-Free Online Routing for High-Volume Multi-LLM Serving,Fangzhou Wu; Sandeep Silwal,,,mlforsys2025.txt
+8,2025,paper,Autocomp: LLM-Driven Code Optimization for Tensor Accelerators,Charles Hong; Sahil Bhatia; Alvin Cheung; Sophia Shao,,,mlforsys2025.txt
+8,2025,paper,Learning to Shard: RL for Co-optimizing the Parallelism Degrees and Per-operator Sharding Dimensions in Distributed LLM Inference,Ruokai Yin; Sattwik Mishra; Xuan Zuo; Hokchhay Tann; Apala Guha,,,mlforsys2025.txt
+8,2025,paper,An Expert in Residence: LLM Agents for Always-On Operating System Tuning,Georgios Liargkovas; Vahab Jabrayilov; Hubertus Franke; Kostis Kaffes,,,mlforsys2025.txt
+8,2025,paper,LLM-Guided Autoscheduling for Large-Scale Sparse Machine Learning,Rubens Lacouture; Genghan Zhang; Konstantin Hossfeld; Tian Zhao; Kunle Olukotun,,,mlforsys2025.txt
+8,2025,paper,NetGent : Agent-Based Automation of Network Application Workflows,Jaber Daneshamooz; Eugene Vuong; Laasya Koduru; Sanjay Chandrasekaran; Arpit Gupta,,,mlforsys2025.txt
+8,2025,paper,OptRot: Mitigating Weight Outliers via Data-Free Rotations for Post-Training Quantization,Advait Gadhikar; Riccardo Grazzi; James Hensman,,,mlforsys2025.txt
+8,2025,paper,InfraGym: Empowering LLM Agents for Real-World Computer System Optimization,Huaizheng Zhang; Lei Zhang; Yuanming Li; Yizheng Huang; Xiaotong Yang; Kuntai Du; Yihua Cheng; Junchen Jiang; Wencong Xiao,,,mlforsys2025.txt
+8,2025,paper,"GraphFaaS: Serverless GNN Inference for Burst-Resilient, Real-Time Intrusion Detection",Lingzhi Wang; Vinod Yegneswaran; Xinyi Shi; Ziyu Li; Ashish Gehani; Yan Chen,,,mlforsys2025.txt
+8,2025,paper,A Joint Learning Approach to Hardware Caching and Prefetching,Samuel Yuan; Divyanshu Saxena; Jiayi Chen; Nihal Sharma; Aditya Akella,,,mlforsys2025.txt
+8,2025,paper,Forecasting machine degradation of GPU Clusters,Shengnan Cai; Shuxin Nie; Zhehui Chen; Nupur Gulalkari; George Vanica; Chetna Jain; Sethu Sankaran,,,mlforsys2025.txt
+8,2025,session,Talks and panels,,,,mlforsys2025.txt
+8,2025,talk,Inductive Matrix Completion with Embedding Memory and Bandit Exploration for Safe Hint Recommendation,Raahim Lone,Talks and panels,,mlforsys2025.txt
+8,2025,session,Organizers,,,,mlforsys2025.txt
+8,2025,talk,Organizing committee,Dan Zhang (organizer); Xinlei XU (organizer); Mangpo Phothilimthana (organizer); Divya Mahajan (organizer); Haoran Qiu (organizer); Patrick Musau (organizer),Organizers,,mlforsys2025.txt
+9,2026,session,Organizers,,,,mlforsys2026.txt
+9,2026,talk,Organizing committee,Dan Zhang (organizer); Xinlei XU (organizer); Mangpo Phothilimthana (organizer); Divya Mahajan (organizer); Haoran Qiu (organizer); Patrick Musau (organizer),Organizers,,mlforsys2026.txt

@@ -1,0 +1,79 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,The Discovery of Binding Modes Requires Rethinking Docking Generalization,Gabriele Corso; Arthur Deng; Nicholas Polizzi; Regina Barzilay; Tommi Jaakkola,,,genbio2023.txt
+1,2023,paper,Exploring the building blocks of cell organization as high-order network motifs with graph isomorphism network,Yang Yu; Shuang Wang; Dong Xu; Juexin Wang,,,genbio2023.txt
+1,2023,paper,CodonBERT: Large Language Models for mRNA design and optimization,Sizhen Li; Saeed Moayedpour; Ruijiang Li; Michael Bailey; Saleh Riahi; Milad Miladi; Jacob Miner; Dinghai Zheng; Jun Wang; Akshay Balsubramani; Khang Tran; Minnie; Monica Wu; Xiaobo Gu; Ryan Clinton; Carla Asquith; Joseph Skaleski; Lianne Boeglin; Sudha Chivukula; Anusha Dias; Fernando Ulloa Montoya; Vikram Agarwal; Ziv Bar-Joseph; Sven Jager,,,genbio2023.txt
+1,2023,paper,AntiFold: Improved antibody structure design using inverse folding,Magnus H Høie; Alissa M Hummer; Tobias Olsen; Morten Nielsen; Charlotte Deane,,,genbio2023.txt
+1,2023,paper,Binding Oracle: Fine-Tuning From Stability to Binding Free Energy,Chengyue Gong; Adam Klivans; Jordan Wells; James Loy; Qiang Liu; Alex Dimakis; Daniel Diaz,,,genbio2023.txt
+1,2023,paper,Protein Discovery with Discrete Walk-Jump Sampling,Nathan Frey; Dan Berenberg; Karina Zadorozhny; Joseph Kleinhenz; Julien Lafrance-Vanasse; Isidro Hotzel; Yan Wu; Stephen Ra; Richard Bonneau; Kyunghyun Cho; Vladimir Gligorijevic; Saeed Saremi,,,genbio2023.txt
+1,2023,paper,Amalga: Designable Protein Backbone Generation with Folding and Inverse Folding Guidance,Shugao Chen; Ziyao Li; xiangxiang Zeng; Guolin Ke,,,genbio2023.txt
+1,2023,paper,AlphaFold Meets Flow Matching for Generating Protein Ensembles,Bowen Jing; Bonnie Berger; Tommi Jaakkola,,,genbio2023.txt
+1,2023,paper,SecretoGen: towards prediction of signal peptides for efficient protein secretion,Felix Teufel; Carsten Stahlhut; Jan Refsgaard; Henrik Nielsen; Ole Winther; Dennis Madsen,,,genbio2023.txt
+1,2023,paper,ProteinRL: Reinforcement learning with generative protein language models for property-directed sequence design,Matt Sternke; Joel Karpiak,,,genbio2023.txt
+1,2023,paper,Protein generation with evolutionary diffusion,Sarah Alamdari; Nitya Thakkar; Rianne van den Berg; Alex X Lu; Nicolo Fusi; Ava Amini; Kevin Yang,,,genbio2023.txt
+1,2023,paper,Unexplored regions of the protein sequence-structure map revealed at scale by a library of “foldtuned” language models,Arjuna Subramanian; Matt Thomson,,,genbio2023.txt
+1,2023,paper,Targeting tissues via dynamic human systems modeling in generative design,Zachary Fox; Nolan English; Belinda S Akpa,,,genbio2023.txt
+1,2023,paper,Transition Path Sampling with Boltzmann Generator-based MCMC Moves,Michael Plainer; Hannes Stärk; Charlotte Bunne; Stephan Günnemann,,,genbio2023.txt
+1,2023,paper,Causal Inference in Gene Regulatory Networks with GFlowNet: Towards Scalability in Large Systems,Trang Nguyen; Alexander Tong; Kanika Madan; Yoshua Bengio; Dianbo Liu,,,genbio2023.txt
+1,2023,paper,Masked autoencoders are scalable learners of cellular morphology,Oren Kraus; Kian Kenyon-Dean; Saber Saberian; Maryam Fallah; Peter McLean; Jess Leung; Vasudev Sharma; Ayla Khan; Jia Balakrishnan; Safiye Celik; Maciej Sypetkowski; Chi Cheng; Kristen Morse; Maureen Makes; Ben Mabey; Berton Earnshaw,,,genbio2023.txt
+1,2023,paper,DSMBind: an unsupervised generative modeling framework for binding energy prediction,Wengong Jin; Caroline Uhler; Nir HaCohen,,,genbio2023.txt
+1,2023,paper,Analysis of cellular phenotypes with image-based generative models,Ruben Fonnegra; Mohammad Vali Sanian; Zitong Sam Chen; Lassi Paavolainen; Juan C. Caicedo,,,genbio2023.txt
+1,2023,paper,Delta Score: Improving the Binding Assessment of Structure-Based Drug Design Methods,Minsi Ren; Bowen Gao; Bo Qiang; Yanyan Lan,,,genbio2023.txt
+1,2023,paper,On Complex Network Dynamics of an In-Vitro Neuronal System during Rest and Gameplay,Moein Khajehnejad; Forough Habibollahi; Alon Loeffler; Brett J. Kagan; Adeel Razi,,,genbio2023.txt
+1,2023,paper,Contextualized Networks Reveal Heterogeneous Transcriptomic Regulation in Tumors at Sample-Specific Resolution,Caleb Ellington; Ben Lengerich; Thomas Watkins; Jiekun Yang; Hanxi Xiao; Manolis Kellis; Eric Xing,,,genbio2023.txt
+1,2023,paper,Target Conditioned GFlowNet for Drug Design,Tony Shen; Mohit Pandey; Martin Ester,,,genbio2023.txt
+1,2023,paper,Microenvironment Flows as Protein Engineers,Chengyue Gong; Lemeng Wu; Daniel Diaz; Xingchao Liu; James Loy; Adam Klivans; Qiang Liu,,,genbio2023.txt
+1,2023,paper,DynamicBind: Predicting ligand-specific protein-ligand complex structure with a deep equivariant generative model,Wei Lu; Jixian Zhang; Huang Weifeng; Ziqiao Zhang; Chengtao Li; Shuangjia Zheng,,,genbio2023.txt
+1,2023,paper,Guiding diffusion models for antibody sequence and structure co-design with developability properties,Amelia Villegas-Morcillo; Jana M. Weber; Marcel Reinders,,,genbio2023.txt
+1,2023,paper,Improving few-shot learning-based protein engineering with evolutionary sampling,Muhammad Zaki Jawaid; Aayushma Gautam; T. Gainous; Dan Hart; Robin Yeo; Timothy Daley,,,genbio2023.txt
+1,2023,paper,Protein Inpainting Co-Design with ProtFill,Elizaveta Kozlova; Arthur Valentin; Daniel Nakhaee-Zadeh Gutierrez,,,genbio2023.txt
+1,2023,paper,Accelerating Inference in Molecular Diffusion Models with Latent Representations of Protein Structure,Ian Dunn; David Koes,,,genbio2023.txt
+1,2023,paper,Evaluating Zero-Shot Scoring for In Vitro Antibody Binding Prediction with Experimental Validation,Divya Nori; Simon Mathis; Amir Shanehsazzadeh,,,genbio2023.txt
+1,2023,paper,Fine-tuned protein language models capture T cell receptor stochasticity,Lewis Cornwall; Grisha Szep; James Day; S R Gokul Krishnan; David Carter; Jamie Blundell; Lilly Wollman; Neil Dalchau; Aaron Sim,,,genbio2023.txt
+1,2023,paper,Harmonic Prior Self-conditioned Flow Matching for Multi-Ligand Docking and Binding Site Design,Hannes Stärk; Bowen Jing; Regina Barzilay; Tommi Jaakkola,,,genbio2023.txt
+1,2023,paper,Conditional Generation of Antigen Specific T-cell Receptor Sequences,Dhuvarakesh Karthikeyan; Colin Raffel; Benjamin Vincent; Alex Rubinsteyn,,,genbio2023.txt
+1,2023,paper,Enhancing Language Models for Technical Domains with Dynamic Token Injection,Giorgio Giannone; Neil Tenenholtz; James B Hall; Nicolo Fusi; David Alvarez-Melis,,,genbio2023.txt
+1,2023,paper,Scalable Multimer Structure Prediction using Diffusion Models,Peter Pao-Huang; Bowen Jing; Bonnie Berger,,,genbio2023.txt
+1,2023,paper,Generative Antibody Design for Complementary Chain Pairing Sequences through Encoder-Decoder Language Model,Kit Sang Chu; Kathy Wei,,,genbio2023.txt
+1,2023,paper,Generative design for gene therapy: An $\textit{in vivo}$ validated method,Farhan Damani; David Brookes; Jeffrey Chan; Rishi Jajoo; Alexander Mijalis; Joyce Samson; Flaviu Vadan; Cameron Webster; Stephen Malina; Sam Sinai,,,genbio2023.txt
+1,2023,paper,Bending and Binding: Predicting Protein Flexibility upon Ligand Interaction using Diffusion Models,Xuejin Zhang; Tomas Geffner; Matt McPartlon; Mehmet Akdel; Dylan Abramson; Graham Holt; Alexander Goncearenco; Luca Naef; Michael Bronstein,,,genbio2023.txt
+1,2023,paper,Generating Molecular Conformer Fields,Yuyang Wang; Ahmed Elhag; Navdeep Jaitly; Joshua Susskind; Miguel Angel Bautista,,,genbio2023.txt
+1,2023,paper,PoseCheck: Generative Models for 3D Structure-based Drug Design Produce Unrealistic Poses,Charles Harris; Kieran Didi; Arian Jamasb; Chaitanya K. Joshi; Simon Mathis; Pietro Lió; Tom Blundell,,,genbio2023.txt
+1,2023,paper,A deep generative model of single-cell methylomic data,Ethan Weinberger; Su-In Lee,,,genbio2023.txt
+1,2023,paper,Shape-conditioned 3D Molecule Generation via Equivariant Diffusion Models,Ziqi Chen; Bo Peng; Srinivasan Parthasarathy; Xia Ning,,,genbio2023.txt
+1,2023,paper,Sampling Protein Language Models for Functional Protein Design,Jeremie Theddy Darmawan; Yarin Gal; Pascal Notin,,,genbio2023.txt
+1,2023,paper,Parameter-Efficient Fine-Tune on Open Pre-trained Transformers for Genomic Sequence,Huixin Zhan; Zijun Frank Zhang,,,genbio2023.txt
+1,2023,paper,Approximation of Intractable Likelihood Functions in Systems Biology via Normalizing Flows,Vincent Zaballa; Elliot Hui,,,genbio2023.txt
+1,2023,paper,regLM: Designing realistic regulatory DNA with autoregressive language models,Avantika Lal; Tommaso Biancalani; Gokcen Eraslan,,,genbio2023.txt
+1,2023,paper,Epitope-specific antibody design using diffusion models on the latent space of ESM embeddings,Tomer Cohen; Dina Schneidman,,,genbio2023.txt
+1,2023,paper,An Energy Based Model for Incorporating Sequence Priors for Target-Specific Antibody Design,Steffanie Paul; Yining Huang; Debora Marks,,,genbio2023.txt
+1,2023,paper,Preference Optimization for Molecular Language Models,Ryan Park; Ryan Theisen; Rayees Rahman; Anna Cichonska; Marcel Patek; Navriti Sahni,,,genbio2023.txt
+1,2023,paper,Genomic language model predicts protein co-regulation and function,Yunha Hwang; Andre Cornman; Sergey Ovchinnikov; Peter Girguis,,,genbio2023.txt
+1,2023,paper,Fine-tuning protein Language Models by ranking protein fitness,Minji Lee; Kyungmin Lee; Jinwoo Shin,,,genbio2023.txt
+1,2023,paper,Integrating Protein Structure Prediction and Bayesian Optimization for Peptide Design,Negin Manshour; Fei He; Duolin Wang; Dong Xu,,,genbio2023.txt
+1,2023,paper,Generative AI for designing and validating easily synthesizable and structurally novel antibiotics,Kyle Swanson; Gary Liu; Denise Catacutan; James Zou; Jonathan Stokes,,,genbio2023.txt
+1,2023,paper,UMD-fit: Generating Realistic Ligand Conformations for Distance-Based Deep Docking Models,Eric Alcaide; Ziyao Li; Hang Zheng; Zhifeng Gao; Guolin Ke,,,genbio2023.txt
+1,2023,paper,DiffDock-Site: A Novel Paradigm for Enhanced Protein-Ligand Predictions through Binding Site Identification,Huanlei Guo; Song LIU; Mingdi HU; Yilun Lou; Bingyi Jing,,,genbio2023.txt
+1,2023,paper,Through the looking glass: navigating in latent space to optimize over combinatorial synthesis libraries,Aryan Pedawi; Saulo de Oliveira; Henry van den Bedem,,,genbio2023.txt
+1,2023,paper,Generative Flow Networks Assisted Biological Sequence Editing,Pouya M. Ghari; Alex Tseng; Gokcen Eraslan; Romain Lopez; Tommaso Biancalani; Gabriele Scalia; Ehsan Hajiramezanali,,,genbio2023.txt
+1,2023,paper,Combining Structure and Sequence for Superior Fitness Prediction,Steffanie Paul; Aaron Kollasch; Pascal Notin; Debora Marks,,,genbio2023.txt
+1,2023,paper,Improving Precision in Language Models Learning from Invalid Samples,Niels Larsen; Giorgio Giannone; Ole Winther; Kai Blin,,,genbio2023.txt
+1,2023,paper,Machine learning derived embeddings of bulk multi-omics data enable clinically significant representations in a pan-cancer cohort,Sanjay Nagaraj; ZACHARY MCCAW; Theofanis Karaletsos; Daphne Koller; Anna Shcherbina,,,genbio2023.txt
+1,2023,paper,Target-Aware Variational Auto-Encoders for Ligand Generation with Multi-Modal Protein Modeling,Khang Ngo; Truong Son Hy,,,genbio2023.txt
+1,2023,paper,TopoDiff: Improve Protein Backbone Generation with Topology-aware Latent Encoding,Yuyang Zhang; Zinnia Ma; Haipeng Gong,,,genbio2023.txt
+1,2023,paper,CoarsenConf: Equivariant Coarsening with Aggregated Attention for Molecular Conformer Generation,Danny Reidenbach; Aditi Krishnapriyan,,,genbio2023.txt
+1,2023,paper,De Novo Drug Design with Joint Transformers,Adam Izdebski; Ewelina Weglarz-Tomczak; Ewa Szczurek; Jakub Tomczak,,,genbio2023.txt
+1,2023,paper,DGFN: Double Generative Flow Networks,Elaine Lau; Nikhil Murali Vemgal; Doina Precup; Emmanuel Bengio,,,genbio2023.txt
+1,2023,paper,AMP-Diffusion: Integrating Latent Diffusion with Protein Language Models for Antimicrobial Peptide Generation,Tianlai Chen; Pranay Vure; Rishab Pulugurta; Pranam Chatterjee,,,genbio2023.txt
+1,2023,paper,Identifying Neglected Hypotheses in Neurodegenerative Disease with Large Language Models,Spencer Hey; Darren Angle; Christopher Chatham,,,genbio2023.txt
+1,2023,paper,Autoregressive fragment-based diffusion for pocket-aware ligand design,Mahdi Ghorbani; Leo Gendelev; Paul Beroza; Michael Keiser,,,genbio2023.txt
+1,2023,session,Talks and panels,,,,genbio2023.txt
+1,2023,invited,Talk,Ellen Zhong,Talks and panels,,genbio2023.txt
+1,2023,invited,Talk,Debora Marks,Talks and panels,,genbio2023.txt
+1,2023,invited,Talk,Shuiwang Ji,Talks and panels,,genbio2023.txt
+1,2023,invited,Talk,Anima Anandkumar,Talks and panels,,genbio2023.txt
+1,2023,talk,Geometric deep learning for protein understanding,Jian Tang,Talks and panels,,genbio2023.txt
+1,2023,talk,Neural ODEs and Flows to generate cell fate and regulatory network rewiring,Smita Krishnaswamy,Talks and panels,,genbio2023.txt
+1,2023,talk,$\textit{In vitro}$ validated antibody design against multiple therapeutic antigens using generative inverse folding,Amir Shanehsazzadeh,Talks and panels,,genbio2023.txt
+1,2023,panel,Panel discussion,Max Welling; Kyunghyun Cho; Evan Feinberg; SONG LE,Talks and panels,,genbio2023.txt
+1,2023,session,Organizers,,,,genbio2023.txt
+1,2023,talk,Organizing committee,Minkai Xu (organizer); Regina Barzilay (organizer); Jure Leskovec (organizer); Wenxian Shi (organizer); Menghua Wu (organizer); Zhenqiao Song (organizer); Lei Li (organizer); Fan Yang (organizer); Stefano Ermon (organizer),Organizers,,genbio2023.txt

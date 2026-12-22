@@ -1,0 +1,36 @@
+# LatinX in AI 2026, held with NeurIPS 2026
+# source: https://neurips.cc/virtual/2026/workshop/137770 (read 2026-12-22)
+# source: https://neurips.cc/virtual/2026/workshop/137775 (read 2026-12-22)
+FUSA-Net: Notation-Aware Cross-Modal Retrieval for Fine-Grained Audio-Score Alignment | Rodrigo Pozo {Rodrigo Pozo Dblpefcxjcei}; Rodrigo F Cádiz {Rodrigo F Cádiz Dblpjhxicfh}; Denis Parra {Denis Parra Dblpajxhefi}; Marcelo Mendoza {Marcelo Mendoza Dblpcbxdeii}
+DP-SKETCH: Constant-Budget Differentially Private Text Sanitization via Sketch-and-Reconstruct | Luis Miranda {Luis Miranda Dblpcegxfacg}; Matías Toro {Matías Toro Dblpbgjxgidg}; Jocelyn Dunstan {Jocelyn Dunstan Dblpcgixafhd}; Federico Olmedo {Federico Olmedo Dblphjxhdjh}
+Class-Level Complementarity of Clinical Text and Structured Variables in Spanish Emergency Triage | Felipe Tirado Maraboli; Xaviera Cortes
+Predicting When Cheap Simulators Break Neural Inference of Bursty Gene Expression | Rafael Velasquez {Rafael Velasquez Dblpecaxjcbi}; Pablo Arbelaez {Pablo Arbelaez Dblpebxgdj}
+Comparative Study of EEG Feature Representations for Visual Decoding with EEGNet and EEG Conformer | Cesar Agustin Corona-Patricio; Carolina Reta {Carolina Reta Dblpbexicbi}; Jose Antonio Cantoral-Ceballos {Jose Antonio Cantoral-Ceballos Dblpcbixhccb}
+Clustering-Based Query Expansion for EEG-Driven Image Retrieval | Cesar Agustin Corona-Patricio; Carolina Reta {Carolina Reta Dblpbexicbi}; Jose Antonio Cantoral-Ceballos {Jose Antonio Cantoral-Ceballos Dblpcbixhccb}
+Your Ground Truth Is Running the Same Biased Estimator as Your Method: Incorporation Bias in the Geometric Evaluation of Segmentation Pipelines | Manuel Josue Malla Campoverde; Eduardo Tusa {Eduardo Tusa Dblpdahxheih}
+Stable Counts, Shifting Signals: A Longitudinal Stress Test of Enterprise GenAI Telemetry | Perla Molina {Perla Molina Dblpeeexbhgc}; Isabel Metzger {Isabel Metzger Dblpcfixbaag}; Zach Whitman; Richard Speidel
+Authority Is a Claim, Not a Lineage: Provenance Blindness in Instruction-Tuned Models | Jose Duarte {Jose Duarte Dblpjcxjhge}; Jose Jaramillo {Jose Jaramillo Dblpcijxbfae}
+Protocol-Aware Auditing of Domain-Blind Feature Attribution in Network Intrusion Detection | Emmanuelli El-Mahmoud {Emmanuelli El-Mahmoud Dblpedaxffhh}; Abanisenioluwa Orojo {Abanisenioluwa Orojo Dblpdjhxjefh}; Pablo Rivas {Pablo Rivas Dblpihxific}; Erika Leal
+The Curvature Shadow: An Apparent Failure of Maximum-Entropy Equilibrium Selection is a Removable Artifact | Luis Leal {Luis Leal Dblpchhxagec}
+Building and Evaluating an Intent-to-Code Agent for Enterprise Software Customization | Felipe Leno da Silva {Felipe Leno da Silva Dblpbhhxjfbd}; Anuj Bhatnagar; Abel Milash; Aadharsh Kannan {Aadharsh Kannan Dblpbjixddei}; Suyash Kshirsagar; Alexander Peck
+Robustness Within a Fairness Budget: Parity Frontiers and Equal-Opportunity Reversal | Pablo Rivas {Pablo Rivas Dblpihxific}; Jeremy Frank {Jeremy Frank Dblpdcxgh}
+An open dataset and lightweight model for dermatological image quality assessment | Pedro H Carvalho {Pedro H Carvalho Dblpceexhjai}; Eduarda T Ferri; Bruno D de Oliveira; Joselisa P de Paiva; Thiago F de Camargo; Brunna Furriel; Luis A de Souza; Andre Pacheco
+Retention-Constrained Post-Training Quantization of Cellpose–SAM for Stem Cell Microscopy | Sebastián A. Cruz Romero {Sebastián A. Cruz Romero Dblpeedxaibh}
+Different Paths to Authenticity: Vision Transformers and ResNet Learn Distinct Cues for Real vs. Generated Image Classification | Maria Fernanda Cortes Soler; Sharon Arandia
+LLM-based SQL Query Optimization through Meta-prompting with Verifiable Query Equivalence | Felipe Leno da Silva {Felipe Leno da Silva Dblpbhhxjfbd}; Christopher Lewis {Christopher Lewis Dblpjgxeijc}; Dmitry Mikhaylov {Dmitry Mikhaylov Dblpbfaxfjii}; Alexander Peck
+The Wall is Disjunction, Not Abstraction: Sparse Autoencoders on a Game-Playing Network | Jonathan Zea; Lorena Barona; ANGEL LEONARDO VALDIVIESO CARAGUAY {ANGEL LEONARDO VALDIVIESO CARAGUAY Dblpbehxaega}; Marco Benalcazar {Marco Benalcazar Dblpbbhxdddb}
+@session Talks and panels |
+@talk Developing General-Purpose Robots from Massively Parallel Computation | Fabio Ramos {Fabio Ramos Dblpccxceii}
+@talk New Challenges in Clinical AI Evaluation in the Age of Generative and Agentic AI | Blanca Gallego {Blanca Gallego Dblpggxhcdg}
+@talk Latin American Challenges for Global AI Opportunities | Jose Cordova-Garcia {Jose Cordova-Garcia Dblpbfjxbccc}
+@talk Building Better Agents: Context and Evaluation | Maria Emilia Mazzolenis {Maria Emilia Mazzolenis Dblpebdxghgg}
+@talk Morphosyntactic Features for CEFR Text Classification of L2 Spanish: An Acquisition-Informed Comparison Against L1-Designed Readability Tools | Paulina Andrea Valenzuela Lagos
+@talk Do Brain MRI Foundation Models Encode Epilepsy-Relevant Concepts? A Confound-Aware Linear Probing Study on Focal Cortical Dysplasia | Jade Satyko Hatanaka Marques
+@talk ANFIS and NARX Surrogate Models for Nonlinear MPC-Based Artificial Pancreas Control | Karen Tatiana Bravo Rodríguez
+@talk Beyond Expected Value: PPO with Distributional Critics for Systematic Conservation Planning | Ana María Quintero-Ossa {Ana María Quintero-Ossa Dblpdddxaice}
+@talk Output Interface, Clause Order, and Inference Budget in State-Conditioned Action Selection across Tuteo and Rioplatense Voseo | Tomas Laurenzo {Tomas Laurenzo Dblpffxhjid}
+@talk Bruno Castro da Silva: TBD | Bruno C. da Silva {Bruno C. da Silva Dblphfxdbdj}
+@talk Brayan Impatá: From product understanding to self-improving customer experiences | Brayan Impata {Brayan Impata Dblpdehxjcbb}
+@talk Perceptual Crowdsourcing Under Bias: A Reinforcement Learning Framework for Urban Image Comparisons | Adrian Vera
+@session Organizers |
+@talk Organizing committee | Ana María Quintero-Ossa {Ana María Quintero-Ossa Dblpdddxaice} [organizer]; Laura Montoya {Laura Montoya Dblpeedxijbi} [organizer]; Rafael Mateus {Rafael Mateus Dblpdgjxfedj} [organizer]; Paula Feldman {Paula Feldman Dblpdfbxbajf} [organizer]; Michell Mercedes Payano Pérez [organizer]; Melissa Montes [organizer]

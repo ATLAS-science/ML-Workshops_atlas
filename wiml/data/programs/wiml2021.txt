@@ -1,0 +1,120 @@
+# WiML 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/22882 (read 2026-12-22)
+WiML Opening remarks | Boyi Li; Mariya Vasileva {Mariya Vasileva Dblpefaxdhfj}
+Regret Minimization in Heavy-Tailed Bandits | Shubhada Agrawal {Shubhada Agrawal Dblpcehxjgfd}; Sandeep Juneja {Sandeep Juneja Dblpjixfdjj}; Wouter Koolen {Wouter Koolen Dblpaixcgje}
+Flood Segmentation on Sentinel-1 SAR Imagery with Semi-Supervised Learning | Siddha Ganju {Siddha Ganju Dblpbjjxcdde}; Sayak Paul {Sayak Paul Dblpcebxjgag}
+Generating Thermal Human Faces for Physiological Assessment using Thermal Sensor Auxiliary Labels | Catherine Ordun {Catherine Ordun Dblpcgexfeaj}; Sanjay Purushotham {Sanjay Purushotham Dblpfaxhgcg}; Edward Raff {Edward Raff Dblpcaexddgj}
+Gaussian Process Bandits with Aggregated Feedback | Mengyan Zhang {Mengyan Zhang Dblpchhxbfagyb}; Russell Tsuchida {Russell Tsuchida Dblpcbaxcfgj}; Cheng Soon Ong {Cheng Soon Ong Dblpfixccid}
+Interpretable Machine Learning with Symbolic Regression | Aurélie Boisbunon {Aurélie Boisbunon Dblpbeixjigb}; Ingrid Grenet {Ingrid Grenet Dblpccgxjhgd}; Marc Schoenauer {Marc Schoenauer Dblpghxfcdf}
+Identifying Hijacked Reviews | Monika Daryani {Monika Daryani Dblpcjhxddji}; James Caverlee {James Caverlee Dblpffxdgjh}
+Car Damage Detection and Patch-to-Patch Self-supervised Image Alignment | Hanxiao Chen {Hanxiao Chen Dblpcffxfcce}
+Importance of Data Re-Sampling and Dimensionality Reduction in Predicting Students’ Success | Eluwumi Buraimoh; Ritesh Ajoodha {Ritesh Ajoodha Dblpccdxchcf}; Kershree Padayachee {Kershree Padayachee Dblpeahxdbed}
+Adversarial Training for Improving Model Robustness? Look at Both Prediction and Interpretation | Hanjie Chen {Hanjie Chen Dblpbjexbgab}; Yangfeng Ji {Yangfeng Ji Dblpjexidcd}
+Syntax-enhanced Dialogue Summarization using Syntax-aware information | Seolhwa Lee {Seolhwa Lee Dblpbjaxfeje}; Kisu Yang {Kisu Yang Dblpcedxhbag}; Chanjun Park; Heuiseok Lim {Heuiseok Lim Dblpbchxeiib}
+COVID-Net Clinical ICU: Enhanced Prediction of ICU Admission for COVID-19 Patients via Explainability and Trust Quantification | Audrey Chung {Audrey Chung Dblpbgexhgbj}; Mahmoud Famouri {Mahmoud Famouri Dblpbhdxcjag}; Andrew Hryniowski {Andrew Hryniowski Dblpcdaxdije}; Alexander Wong {Alexander Wong Dblpfcxeeab}
+Using computer vision to measure spatial-temporal change of building conditions in neighborhoods with street view imagery | Evelyn Fitzgerald; Tingyan Deng {Tingyan Deng Dblpdajxcidj}; Lijing Wang {Lijing Wang Dblpeixgceiyb}
+Polaris: accurate spot detection for biological images with deep learning and weak supervision | Emily Laubscher; William Graf; David Van Valen {David Van Valen Dblpdajxifje}
+Drought and Nitrogen Induced Stress Identification for Maize Crop using Deep Learning deployed on Unmanned Aerial Vehicles (Drones) | Tejasri Nampally {Tejasri Nampally Dblpddaxacee}; G Ujwal Sai; Siddha Ganju {Siddha Ganju Dblpbjjxcdde}; Ajay Kumar; Balaji Banothu {Balaji Banothu Dblpccgxihhj}
+A Neural Network Ensemble Approach to System Identification | Elisa Negrini {Elisa Negrini Dblpchexbija}; Giovanna Citti {Giovanna Citti Dblpdaxfeci}
+Two Sides of the Same Coin: Heterophily and Oversmoothing in Graph Convolutional Neural Networks | Yujun Yan {Yujun Yan Dblpcbjxbhdg}; Milad Hashemi {Milad Hashemi Dblpbchxjaeg}; Kevin Swersky {Kevin Swersky Dblpdfxjdib}; Yaoqing Yang {Yaoqing Yang Dblpdbfxajjhyc}; Danai Koutra {Danai Koutra Dblpjbxjjih}
+Feedforward Omnimatte | Sharon Zhang {Sharon Zhang Dblpchhxahgh}; Jonathan Huang {Jonathan Huang Dblpffxcecb}; Vivek Rathod {Vivek Rathod Dblpbebxhgac}
+Predicting Fake News and Real News Spreaders' Influence | Amy Zhang; Aaron Brookhouse {Aaron Brookhouse Dblpcfgxgbga}; Francesca Spezzano {Francesca Spezzano Dblpibxhjah}
+Harms of Gender Exclusivity and Challenges in Non-Binary Representation in Language Technologies | Sunipa Dev {Sunipa Dev Dblpcccxbgda}; Masoud Monajatipoor {Masoud Monajatipoor Dblpcigxidbc}; Anaelia Ovalle {Anaelia Ovalle Dblpccixjgeb}; Arjun Subramonian {Arjun Subramonian Dblpcicxabgi}; Jeff M. Phillips {Jeff M. Phillips Dblpbhxdjdd}; Kai-Wei Chang {Kai-Wei Chang Dblpbixceciyb}
+Learning Aerodynamics and Instrument behavior to Fly in Dangerous Conditions | Cynthia Koopman {Cynthia Koopman Dblpdifxccea}; David Zammit Mangion {David Zammit Mangion Dblpbfjxdifj}; Alexiei Dingli {Alexiei Dingli Dblphgxbgdg}
+Effectiveness of Transformers on Session-Based Recommendation | SARA RABHI {SARA RABHI Dblpchfxaaei}; Ronay Ak {Ronay Ak Dblpbcdxdfhd}; Gabriel Moreira {Gabriel Moreira Dblpcjfxceeb}; Jeong Min Lee; Even Oldridge {Even Oldridge Dblpcchxafgh}
+Decaying Clipping Range in Proximal Policy Optimization | Mónika Farsang {Mónika Farsang Dblpcigxbhba}; Luca Szegletes {Luca Szegletes Dblpbfaxjebh}
+Reading the Road: Leveraging Meta-Learning to Learn Other Driver Behavior | Anat Kleiman {Anat Kleiman Dblpchaxifdb}; Ryan Adams {Ryan Adams Dblpdcxjaj}
+Identifying ATT&CK Tactics in Android Malware Control Flow Graph Through Graph Representation Learning and Interpretability | Christine patterson {Christine patterson Dblpcdjxbajc}; Edoardo Serra {Edoardo Serra Dblpcgxhhij}
+Self-Supervised Visual Representation Learning for Time-series Clustering | Gaurangi Anand {Gaurangi Anand Dblpbfhxadef}; Richi Nayak {Richi Nayak Dblpjjxbahb}
+The Two-sample Problem in High Dimension: A Ranking-based Method | Myrto Limnios {Myrto Limnios Dblpceexjfgd}; Stephan Clémençon {Stephan Clémençon Dblpifxghbe}; Nicolas Vayatis {Nicolas Vayatis Dblpaaxfic}
+Causal meta-learning by making informative interventions about the functional form | Chentian Jiang {Chentian Jiang Dblpcejxdcjf}; Chris Lucas
+A Data-driven Approach to Infer Latent Dynamics of COVID-19 Transmission Model | Sujin Ahn {Sujin Ahn Dblpacxbbbhh}; Minhae Kwon {Minhae Kwon Dblpbbjxijhd}
+Maintenance planning framework using online and offline deep reinforcement learning | Zaharah Bukhsh {Zaharah Bukhsh Dblpdegxacag}; Nils Jansen {Nils Jansen Dblpdcxiecbyb}
+Machine Learning-based Mobility Assessment from Passively Sensed Digital Biomarkers | Emese Sükei {Emese Sükei Dblpdbbxedjd}; Pablo Olmos {Pablo Olmos Dblpidxicgb}
+Soil Moisture Estimation with cycleGANs for Time-series Gap Filing | Nataliia Efremova {Nataliia Efremova Dblpbdjxfhce}; Esra Erten {Esra Erten Dblpdcxijfc}
+Parkinson’s Disease Detection using Imputed Multimodal Datasets | Hetvi Jethwani {Hetvi Jethwani Dblpcjhxajfi}; Bhumika Chopra
+Combining semantic search and twin product classification for recognition of purchasable items in voice shopping | Dieu Thu Le {Dieu Thu Le Dblpcexfdja}; Anna Weber {Anna Weber Dblpcjcxdjhi}
+Efficient evaluation metrics for evaluating the performance of GANs Architecture | Ramat Salami; Sakinat Folorunso {Sakinat Folorunso Dblpddhxggag}
+Automated deep lineage tree analysis using a Bayesian single cell tracking approach | Kristina Ulicna {Kristina Ulicna Dblpdafxegec}; Giulia Vallardi {Giulia Vallardi Dblpdafxfaag}; Guillaume Charras {Guillaume Charras Dblpdafxfada}; Alan R Lowe {Alan R Lowe Dblpdcjxejca}
+Targeted active semi supervised learning for new customers in virtual assistants | Dieu Thu Le {Dieu Thu Le Dblpcexfdja}; Anna Weber {Anna Weber Dblpcjcxdjhi}
+Evaluating the Impact of Embedding Representations on Deception Detection | Ellyn Ayton {Ellyn Ayton Dblpcahxhefc}; Maria Glenski {Maria Glenski Dblpbgexgaed}
+Commit-Checker: A human-centric approach for adopting bug inducing commit detection using machine learning models | Naz Zarreen Oishie {Naz Zarreen Oishie Dblpddgxbgga}; Banani Roy {Banani Roy Dblpjjxchfa}
+Getting Started with Model Cards | Maitreyi Chitale; Anoush Najarian {Anoush Najarian Dblpeaexagad}; Helen Chigirinskaya {Helen Chigirinskaya Dblpeaexaaed}; Louvere Walker-Hannon; Sindhuja Parimalarangan {Sindhuja Parimalarangan Dblpcacxghad}; Rajasi Desai
+Using Embeddings to Estimate Peer Influence on Social Networks | Irina Cristali {Irina Cristali Dblpdaexcjdc}; Victor Veitch {Victor Veitch Dblpbghxfgfa}
+Sequential Decision Making with Limited Resources | Hallee Wong; Maggie Makar {Maggie Makar Dblpcbbxgjjf}; Aniruddh Raghu {Aniruddh Raghu Dblpcaaxihjd}; John Guttag {John Guttag Dblpgxjohnvguttag}
+Mitigating Overlap Violations in Causal Inference with Text Data | Lin Gui {Lin Gui Dblpbdexfjaeyh}; Victor Veitch {Victor Veitch Dblpbghxfgfa}
+Interpretable & Hierarchical Topic Models using Hyperbolic Geometry | Simra Shahid {Simra Shahid Dblpcdjxfgcj}; Tanay Anand {Tanay Anand Dblpdehxiggi}; Nikaash Puri {Nikaash Puri Dblpbhbxccda}; Balaji Krishnamurthy {Balaji Krishnamurthy Dblphjxbahg}
+As easy as APC: Leveraging self-supervised learning in the context of time series classification with varying levels of sparsity and severe class imbalance | Fiorella Wever {Fiorella Wever Dblpcjgxbjde}; T. Anderson Keller {T. Anderson Keller Dblpcbixgfdj}; Victor Garcia {Victor Garcia Dblpbfdxaghg}; Laura Symul {Laura Symul Dblpcdcxeceg}
+SPP-EEGNET: An Input-Agnostic Self-supervised EEG Representation Model for Inter-Dataset Transfer Learning | Xiaomin Li {Xiaomin Li Dblpahxhffi}; Vangelis Metsis {Vangelis Metsis Dblpiaxgcac}
+Maintaining fairness across distribution shifts: do we have viable solutions for real-world applications? | Jessica Schrouff {Jessica Schrouff Dblpjgxjeej}; Natalie Harris {Natalie Harris Dblpdabxcfdc}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}; Ibrahim Alabdulmohsin {Ibrahim Alabdulmohsin Dblpbfdxfdjd}; Eva Schnider {Eva Schnider Dblpchfxhibi}; Diana Mincu {Diana Mincu Dblpchixcgff}; Christina Chen {Christina Chen Dblpchixcieh}; Awa Dieng {Awa Dieng Dblpcccxdbih}; Yuan Liu {Yuan Liu Dblpihxcjei}; Vivek Natarajan {Vivek Natarajan Dblpfbxbbaeh}; Katherine Heller {Katherine Heller Dblpdcxeead}; Alexander D'Amour {Alexander D'Amour Dblpcajxeijc}
+How Much Data Analytics is Enough?: The ROI of Machine Learning Classification and its Application to Requirements Dependency Classification | Gouri Deshpande {Gouri Deshpande Dblpccixefhg}; Guenther Ruhe {Guenther Ruhe Dblpecxgbdb}
+Automatic Curricula via Expert Demonstrations | Siyu Dai {Siyu Dai Dblpcdaxdghj}; Andreas Hofmann {Andreas Hofmann Dblphexfgac}; Brian Williams {Brian Williams Dblpddxcbfdyb}
+Across the Pond and Back: Evaluation of News Deception Detection Approaches Across Natural and Synthetic Regional Dialects | Robin Cosbey {Robin Cosbey Dblpcedxghgb}; Maria Glenski {Maria Glenski Dblpbgexgaed}
+Machine learning powered quantitative histologic assessment of disease severity in ulcerative colitis | Kathleen Sucipto {Kathleen Sucipto Dblpbidxbjcc}; Maryam Pouryahya {Maryam Pouryahya Dblpcebxhcbc}; Victoria Mountain
+Application of an interpretable graph neural network to predict gene expression in histopathological images | Ciyue Shen {Ciyue Shen Dblpchbxaija}; Victoria Mountain; Maryam Pouryahya {Maryam Pouryahya Dblpcebxhcbc}
+Graph Neural Networks for automated histologic scoring of NASH liver biopsy | Maryam Pouryahya {Maryam Pouryahya Dblpcebxhcbc}; Victoria Mountain
+Improved robustness to disfluencies in RNN-Transducer based Speech Recognition | Valentin Mendelev {Valentin Mendelev Dblpbghxfabc}; Tina Raissi {Tina Raissi Dblpccaxeagf}; Guglielmo Camporese {Guglielmo Camporese Dblpcgdxbibd}; Manuel Giollo {Manuel Giollo Dblpbcaxghec}
+A Graph Perspective on Neural Network Dynamics | Fatemeh Vahedian {Fatemeh Vahedian Dblpbdgxdibf}; Ruiyu Li {Ruiyu Li Dblpbhgxbejh}; Puja Trivedi {Puja Trivedi Dblpchexcaia}; Di Jin {Di Jin Dblpghxbigbyb}; Danai Koutra {Danai Koutra Dblpjbxjjih}
+Propagation on Multi-relational Graphs for Node Regression | Eda Bayram {Eda Bayram Dblpccdxiidj}
+The Many Hats We Wear as Machine Learning Practitioners for Marine Mammal Conservation | Louisa van Zeeland {Louisa van Zeeland Dblpdggxhhbj}; Gracie Ermi {Gracie Ermi Dblpccixbffa}
+Self-supervised pragmatic reasoning | Jennifer Hu; Roger Levy {Roger Levy Dblpcdxja}; Noga Zaslavsky {Noga Zaslavsky Dblpbgaxiida}
+Graph Convolutional Networks for Multi-modality Movie Scene Segmentation | Yaoxin Li {Yaoxin Li Dblpcdcxjega}; Alexander Wong {Alexander Wong Dblpfcxeeab}; Mohammad Javad Shafiee {Mohammad Javad Shafiee Dblpdbxiiec}
+AI-Driven Predictive Analytics to Inform Nuclear Proliferation Detection in Urban Environments | Anastasiya Usenko {Anastasiya Usenko Dblpdbixdabc}; Ellyn Ayton {Ellyn Ayton Dblpcahxhefc}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+Do You See What I See: Using Augmented Reality and Artificial Intelligence | Shruti Karulkar; Louvere Walker-Hannon; Sarah Mohamed {Sarah Mohamed Dblpbiaxghhf}
+Measuring the Cause and Effect in Scientific Productivity: A Case Study of the ACL Community | Jasmine Eshun {Jasmine Eshun Dblpdbixdcdh}; Maria Glenski {Maria Glenski Dblpbgexgaed}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+Data Efficient Domain Adaptation using FiLM | Sinjini Mitra {Sinjini Mitra Dblpbbxcjcj}; Rushil Anirudh {Rushil Anirudh Dblpbdgxfdjb}; Jayaraman Thiagarajan {Jayaraman Thiagarajan Dblpbgxhiad}; Pavan Turaga {Pavan Turaga Dblpiaxbgic}
+Strategic Clustering | Ana-Andreea Stoica {Ana-Andreea Stoica Dblpcbhxedfi}; Christos Papadimitriou {Christos Papadimitriou Dblppxchpapadimitriou}
+Deep Generative Models for Task-Based fMRI Analysis | Daniela de Albuquerque {Daniela de Albuquerque Dblpdbjxbcie}; Jack Goffinet {Jack Goffinet Dblpbiexgdic}; Rachael Wright {Rachael Wright Dblpdbjxbdee}; John Pearson {John Pearson Dblpcbxjbej}
+How we browse: Measurement and analysis of digital behavior | Yuliia Lut {Yuliia Lut Dblpcejxjchj}; Rachel Cummings {Rachel Cummings Dblpfgxjieb}
+Augment Your Deterministic Model with Monte Carlo Dropout to Combat Noisy Labels | Li Chen; Ilknur Kaynar Kabul {Ilknur Kaynar Kabul Dblpcbixfigi}
+Occlusion-Aware Crowd Navigation Using People as Sensors | Ye-Ji Mun {Ye-Ji Mun Dblpceixheac}; Masha Itkina {Masha Itkina Dblpcdjxifeb}; Katherine Driggs-Campbell {Katherine Driggs-Campbell Dblpbeaxhfid}
+Active Noise Cancellation for Spatial Computing | Li Chen; David Yang; Xiang Gao; Ilknur Kaynar Kabul {Ilknur Kaynar Kabul Dblpcbixfigi}
+Physics-assisted Machine Learning | Abhilasha Katariya; Jin Ye {Jin Ye Dblpddxcafiyc}
+An Interpretable Approach to Hateful Meme Detection | Tanvi Deshpande {Tanvi Deshpande Dblpdaaxeejh}; Nitya Mani {Nitya Mani Dblpchjxjhjb}
+Self-Supervision for Scene Graph Embeddings | Brigit Schroeder {Brigit Schroeder Dblpcejxcgbd}; Adam Smith {Adam Smith Dblpaexfahc}; Subarna Tripathi {Subarna Tripathi Dblpidxdcid}
+Solving the super rural and super dense delivery with asset-light programs | Jin Ye {Jin Ye Dblpddxcafiyc}; Abhilasha Katariya
+Topological characterizations of neuronal fibers and its implications in comparing brain connectomes | FNU Shailja; B.S. Manjunath {B.S. Manjunath Dblpmxbsmanjunath}
+Bayesian Network Structure Learning with Structured Representations | Charupriya Sharma {Charupriya Sharma Dblpbgdxgdcd}; Peter van Beek {Peter van Beek Dblpbxpetervanbeek}
+Towards Automated Evaluation of Explanations in Graph Neural Networks | Vanya BK {Vanya BK Dblpcjfxjhef}; Balaji Ganesan {Balaji Ganesan Dblpcafxadhh}; Devbrat Sharma {Devbrat Sharma Dblpcjfxjcbg}; Arvind Agarwal {Arvind Agarwal Dblpbixheec}
+Model-Free Learning for Continuous Timing as an Action | Helen Zhou {Helen Zhou Dblpffxbbbaf}; David Childers {David Childers Dblpcgbxjjgh}; Zachary Lipton {Zachary C. Lipton Dblpbecxcidj}
+Accurate Multi-Endpoint Molecular Toxicity Predictions in Humans with Contrastive Explanations | Bhanushee Sharma {Bhanushee Sharma Dblpchfxdjab}; Vijil Chenthamarakshan {Vijil Chenthamarakshan Dblpibxbfia}; Amit Dhurandhar {Amit Dhurandhar Dblpggxdcij}; James Hendler {James Hendler Dblphxjamesahendler}; Jonathan S. Dordick {Jonathan S. Dordick Dblpijxbbbc}; Payel Das {Payel Das Dblpfgxhjcg}
+Graph Representation Learning on Trajectory-Encoded Volumetric Heatmaps for Human Motion Generation | Michelle Wu {Michelle Wu Dblpddjxbjjc}; zhidong xiao {zhidong xiao Dblpbgbxghdf}; Hammadi Nait-charif {Hammadi Nait-charif Dblpagxeaj}
+Depth without the Magic: Inductive Biases of Natural Gradient Descent | Anna Mészáros {Anna Mészáros Dblpcihxeejc}; Anna Kerekes {Anna Kerekes Dblpbihxcbch}; Ferenc Huszar {Ferenc Huszar Dblphixbafej}
+Accelerating Symmetric Rank 1 Quasi-Newton Method with Nesterov's Gradient | Indrapriyadarsini Sendilkkumaar; Hiroshi Ninomiya {Hiroshi Ninomiya Dblpfgxffii}; Takeshi Kamio {Takeshi Kamio Dblpfcxghjd}; Hideki Asai {Hideki Asai Dblpdhxdjcg}
+Transformer-based Self-Supervised Learning for Medical Images | Mariia Dobko {Mariia Dobko Dblpcfgxjihc}; Mariia Kokshaikyna {Mariia Kokshaikyna Dblpdccxcbdd}
+Fixed Neural Network Steganography: Train the images, not the network | Varsha Kishore {Varsha Kishore Dblpcdjxfgjg}; Xiangyu Chen {Xiangyu Chen Dblpiexhfedyh}; Yan Wang {Yan Wang Dblpfjxccchyfb}; Boyi Li {Boyi Li Dblpbdbxbbceyb}; Kilian Weinberger {Kilian Weinberger Dblpiixeiab}
+@session Talks and panels |
+@invited Machine Learning as a Service: The Challenges of Serving diverse client Distributions | Sunita Sarawagi {Sunita Sarawagi Dblpsxsunitasarawagi}
+@invited Learning physics models that generalize | Meire Fortunato {Meire Fortunato Dblpbgexgbgd}
+@invited The Unreasonable Effectiveness of Collaborative Research - The Masakhane Story, Jade Abbott, Perez Ogayo, and | Orevaoghene Ahia {Orevaoghene Ahia Dblpcffxfdhg}; Jade Abbott; Atieno P Ogayo
+@invited Seeing the unseen: Inferring unobserved information from limited sensory data, Adriana Romero Soriano | Adriana Romero {Adriana Romero Dblpfexbahhb}
+@invited Trustworthy Machine Learning via Logic Inference | Bo Li {Bo Li Dblpfaxdeacycg}
+@talk D&I Remarks | Danielle Belgrave {Danielle Belgrave Dblpcbdxbgih}
+@talk Privacy-Preseving Federated Multi-Task Linear Regression: A One-shot Linear Mixing Approach Inspired by Graph Regularization | Harlin Lee {Harlin Lee Dblpcebxjiag}
+@talk Machine Learning API in NASA’s WorldView Satellite Image Search System | Kai Priester
+@talk Visual Question Answering (VQA) Models for Hypothetical Reasoning | Shailaja Keyur Sampat {Shailaja Keyur Sampat Dblpccixagdb}
+@talk Classification of Shoulder Impingement Syndrome using Transfer Learning model | Raquel Marasigan
+@talk Comparative Analysis of Machine Learning Techniques for Breast Cancer Detection | Jesutofunmi Afolayan
+@talk Scene statistics and noise determine the relative arrangement of receptive field mosaics | Na Young Jun {Na Young Jun Dblpdaaxiifg}
+@talk Predictive classification of clinical ball catching trials with recurrent neural networks | Jana Lang {Jana Lang Dblpchexfabb}
+@talk The impact of weather information on machine-learning probabilistic electricity demand predictions | Yifu Ding {Yifu Ding Dblpcbjxbjjfyb}
+@talk Combining Transfer Learning And Transformer Attention Mechanism to Increase Aqueous Solubility Prediction Performance | Magdalena Wiercioch {Magdalena Wiercioch Dblpcafxajcd}
+@talk Leveraging Resource Allocation and Approximation for Faster Hyperparameter Exploration | Lynn Liu
+@talk ``We Don't Talk Anymore?": An analysis of cross-cutting political discussion on Reddit | Dulshani Withana Thanthri Gamage
+@talk Exploiting Hyperdimensional Computing and Probabilistic Inference for Reasoning Across Levels of Abstraction in Dynamic Biosignal-Based Applications | Laura Isabel Galindez Olascoaga {Laura Isabel Galindez Olascoaga Dblpbjaxahhc}
+@talk Application of a Bayesian CAR Prior to Analyzing Ancient Statistical Records of the Inca Empire | Anastasiya Travina
+@talk A Vision-Based Gait Analysis Framework for Predicting Multiple Sclerosis | Rachneet Kaur {Rachneet Kaur Dblpccjxagfi}
+@talk TaxonBags: Clustering and Vote for Precise Metagenomic Taxonomic Classification | Induja Chandrakumar {Induja Chandrakumar Dblpdiexefgg}
+@talk Apple - Machine Learning at Apple | Lizi Ottens {Lizi Ottens Dblpcigxbfdg}
+@talk Capital One - AI & ML at Capital One (Cat Posey) | Jeffrey Cooke
+@talk DeepMind - Machine Learning at DeepMind (Mihaela Rosca, Feryal Behbahani, Kate Parkyn) | James Robson {James Robson Dblpcbixehja}
+@talk Waymo - Machine Learning for Autonomous Driving at Waymo | Chen Wu {Chen Wu Dblphixdcbd}
+@talk SambaNova Systems - ML Accelerators & Performance | Qinghua Li {Qinghua Li Dblpdexehff}
+@talk Microsoft - Advancing real-world few-shot learning with the new ORBIT dataset | Daniela Massiceti {Daniela Massiceti Dblpbigxibei}
+@talk D. E. Shaw Research - Machine Learning Initiatives at D. E. Shaw Research (Jocelyn Sunseri) | Jane Chen {Jane Chen Dblpdcbxgffb}
+@talk Syntax-enhanced Dialogue Summarization | Seolhwa Lee {Seolhwa Lee Dblpbjaxfeje}
+@talk Causal meta-learning by making informative interventions about the functional form | Chentian Jiang {Chentian Jiang Dblpcejxdcjf}
+@talk A Graph Perspective on Neural Network Dynamics | Fatemeh Vahedian {Fatemeh Vahedian Dblpbdgxdibf}
+@panel Career and Life: Panel Discussion - Bo Li, Adriana Romero-Soriano, Devi Parikh, and Emily Denton | Emily Denton {Emily Denton Dblpbbhxecce}; Devi Parikh {Devi Parikh Dblpgexcbcb}; Bo Li {Bo Li Dblpfaxdeacycg}; Adriana Romero {Adriana Romero Dblpfexbahhb}
+@session Organizers |
+@talk Organizing committee | Soomin Aga Lee {Soomin Aga Lee Dblpibxebff} [organizer]; Meera Desai [organizer]; Nezihe Merve Gürel {Nezihe Merve Gürel Dblpcbfxfaad} [organizer]; Boyi Li {Boyi Li Dblpbdbxbbceyb} [organizer]; Linh Tran {Linh Tran Dblpbdaxiegf} [organizer]; Akiko Eriguchi {Akiko Eriguchi Dblpbdgxigif} [organizer]; Jieyu Zhao [organizer]; Salomey Osei {Salomey Osei Dblpchfxjjca} [organizer]; Sirisha Rambhatla {Sirisha Rambhatla Dblpbcdxeiai} [organizer]; Geeticka Chauhan {Geeticka Chauhan Dblpccaxaihe} [organizer]; Nwamaka (Amaka) Okafor [organizer]; Mariya Vasileva {Mariya Vasileva Dblpefaxdhfj} [organizer]

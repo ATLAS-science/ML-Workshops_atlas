@@ -1,0 +1,159 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Performance and utility trade-off in interpretable sleep staging,Irfan Al-Hussaini; Cassie Mitchell,,,ts4h2022.txt
+1,2022,paper,Learning Absorption Rates in Glucose-Insulin Dynamics from Meal Covariates,Ke Alexander Wang; Matthew Levine; Jiaxin Shi; Emily Fox,,,ts4h2022.txt
+1,2022,paper,Real-world Challenges in Leveraging Electrocardiograms for Coronary Artery Disease Classification,Jessica De Freitas; Alexander Charney; Isotta Landi,,,ts4h2022.txt
+1,2022,paper,Empirical Evaluation of Data Augmentations for Biobehavioral Time Series Data with Deep Learning,Huiyuan Yang; Han Yu; Akane Sano,,,ts4h2022.txt
+1,2022,paper,"Supervised change-point detection with dimension reduction, applied to physiological signals",Charles Truong; Laurent Oudre,,,ts4h2022.txt
+1,2022,paper,An Electrocardiogram-Based Risk Score for Cardiovascular Mortality,John Hughes; David Ouyang; Pierre Elias; James Zou; Euan Ashley; Marco Perez,,,ts4h2022.txt
+1,2022,paper,A Framework for the Evaluation of Clinical Time Series Models,Michael Gao; Jiayu Yao; Ricardo Henao,,,ts4h2022.txt
+1,2022,paper,Fair Multimodal Checklists for Interpretable Clinical Time Series Prediction,Qixuan Jin; Haoran Zhang; Tom Hartvigsen; Marzyeh Ghassemi,,,ts4h2022.txt
+1,2022,paper,PiRL: Participant-Invariant Representation Learning for Health Care using Wearable Data,Zhaoyang Cao; Han Yu; Huiyuan Yang; Akane Sano,,,ts4h2022.txt
+1,2022,paper,Dynamic outcomes-based clustering of disease progression in mechanically ventilated patients,Emma Rocheteau; Ioana Bica; Pietro Lió; Ari Ercole,,,ts4h2022.txt
+1,2022,paper,Treatment-RSPN: Recurrent Sum-Product Networks for Sequential Treatment Regimes,Adam Dejl; Jonathan Fei; Ardavan Saeedi; Li-wei Lehman,,,ts4h2022.txt
+1,2022,paper,A Preliminary Study on Pattern Reconstruction for Optimal Storage of Wearable Sensor Data,Sazia Mahfuz; Farhana Zulkernine,,,ts4h2022.txt
+1,2022,paper,Joint Point Process Model for Counterfactual Treatment-Outcome Trajectories Under Policy Interventions,Çağlar Hızlı; ST John; Anne Juuti; Tuure Saarinen; Kirsi Pietiläinen; Pekka Marttinen,,,ts4h2022.txt
+1,2022,paper,Continual Learning on Auxiliary tasks via Replayed Experiences: CLARE,Bohdan Naida; Addison Weatherhead; Sana Tonekaboni; Anna Goldenberg,,,ts4h2022.txt
+1,2022,paper,Predicting Individual Depression Symptoms from Acoustic Features During Speech,Sebastian Rodriguez; Sri Harsha Dumpala; Katerina Dikaios; Sheri Rempel; Rudolf Uher; Sageev Oore,,,ts4h2022.txt
+1,2022,paper,Deep Neural Imputation: A Framework for Recovering Incomplete Brain Recordings,Sabera Talukder; Jennifer J Sun; Matthew Leonard; Bingni Brunton; Yisong Yue,,,ts4h2022.txt
+1,2022,paper,Improving ECG-based COVID-19 diagnosis and mortality predictions using pre-pandemic medical records at population-scale,Weijie Sun; Sunil Vasu Kalmady; Nariman Sepehrvand; Luan Chu; Zihan Wang; Amir Salimi; Abram Hindle; Russell Greiner; Padma Kaul,,,ts4h2022.txt
+1,2022,paper,Performative Prediction in Time Series: A Case Study,Rupali Bhati; Jennifer Jones; Audrey Durand,,,ts4h2022.txt
+1,2022,paper,Semi-Supervised Learning and Data Augmentation for Wearable-based Health Monitoring System in the Wild,Han Yu; Akane Sano,,,ts4h2022.txt
+1,2022,paper,"Deep-learning-based characterization of glucose biomarkers to identify type 2 diabetes, prediabetes, and healthy individuals",Sina Akbarian; Qayam Jetha; Jouhyun Jeon,,,ts4h2022.txt
+1,2022,paper,Temporal patterns in insulin needs for Type 1 diabetes,Isabella Degen; Zahraa Abdallah,,,ts4h2022.txt
+1,2022,paper,Deep Fitness Inference for Drug Discovery with Directed Evolution,Nathaniel Diamant; Ziqing Lu; Christina Helmling; Kangway Chuang; Christian Cunningham; Tommaso Biancalani; Gabriele Scalia; Max Shen,,,ts4h2022.txt
+1,2022,paper,On the Importance of Clinical Notes in Multi-modal Learning for EHR Data,Severin Husmann; Hugo Yèche; Gunnar Rätsch; Rita Kuznetsova,,,ts4h2022.txt
+1,2022,paper,Prediction-Constrained Markov Models for Medical Time Series with Missing Data and Few Labels,Preetish Rath; Gabe Hope; Kyle Heuton; Erik Sudderth; Michael Hughes,,,ts4h2022.txt
+1,2022,paper,Time-constrained decision making in deceased donor kidney allocation,Nikhil Agarwal; Itai Ashlagi; Grace Guan; Paulo Somaini; Jiacheng Zou,,,ts4h2022.txt
+1,2022,paper,Unsupervised Deep Metric Learning for the inference of hemodynamic value with Electrocardiogram signals,Hyewon Jeong; Marzyeh Ghassemi; Collin Stultz,,,ts4h2022.txt
+1,2022,paper,Wearable-based Human Activity Recognition with Spatio-Temporal Spiking Neural Networks,Yuhang Li; Ruokai Yin; Hyoungseob Park; Youngeun Kim; Priyadarshini Panda,,,ts4h2022.txt
+1,2022,paper,Sleep and Activity Prediction for Type 2 Diabetes Management using Continuous Glucose Monitoring,Kimmo Karkkainen; Gregory Lyng; Brian Hill; Kailas Vodrahalli; Jeffrey Hertzberg; Eran Halperin,,,ts4h2022.txt
+1,2022,paper,Contrastive Pre-Training for Multimodal Medical Time Series,Aniruddh Raghu; Payal Chandak; Ridwan Alam; John Guttag; Collin Stultz,,,ts4h2022.txt
+1,2022,paper,Dynamic Survival Transformers for Causal Inference with Electronic Health Records,Prayag Chatha; Yixin Wang; Zhenke Wu; Jeffrey Regier,,,ts4h2022.txt
+1,2022,paper,sEHR-CE: Language modelling of structured EHR data for efficient and generalizable patient cohort expansion,Anna Munoz-Farre; Harry Rose; Aylin Cakiroglu,,,ts4h2022.txt
+1,2022,paper,Continuous Time Evidential Distributions for Processing Irregular Time Series,Taylor Killian; Ava Soleimany,,,ts4h2022.txt
+1,2022,paper,An SNN Based ECG Classifier For Wearable Edge Devices,Dighanchal Banerjee; Sounak Dey; Arpan Pal,,,ts4h2022.txt
+1,2022,paper,DeepJoint: Robust Survival Modelling Under Clinical Presence Shift,Vincent Jeanselme; Glen Martin; Niels Peek; Matthew Sperrin; Brian Tom; Jessica Barrett,,,ts4h2022.txt
+1,2022,paper,Are you asleep when your phone is asleep? Semi-supervised methods to infer sleep from smart devices,PRIYANKA MARY MAMMEN; Prashant Shenoy,,,ts4h2022.txt
+1,2022,paper,"Multi-modal 3D Human Pose Estimation using mmWave, RGB-D, and Inertial Sensors",Sizhe An; Yin Li; Umit Ogras,,,ts4h2022.txt
+1,2022,paper,Automatic Sleep Scoring from Large-scale Multi-channel Pediatric EEG,Harlin Lee; Aaqib Saeed,,,ts4h2022.txt
+1,2022,paper,SurviVAEl: Variational Autoencoders for Clustering Time Series,Stefan Groha; Alexander Gusev; Sebastian Schmon,,,ts4h2022.txt
+1,2022,paper,Generalizable Semi-supervised Learning Strategies for Multiple Learning Tasks using 1-D Biomedical Signals,Luca Cerny Oliveira; Zhengfeng Lai; Heather Siefkes; Chen-Nee Chuah,,,ts4h2022.txt
+1,2022,paper,MAEEG: Masked Auto-encoder for EEG Representation Learning,Sherry Chien; Hanlin Goh; Christopher Sandino; Joseph Cheng,,,ts4h2022.txt
+1,2022,paper,Inferring mood disorder symptoms from multivariate time-series sensory data,Bryan Li; Filippo Corponi; Gerard Anmella; Ariadna Mas Musons; Miriam Sanabra; Diego Hidalgo-Mazzei; Antonio Vergari,,,ts4h2022.txt
+1,2022,paper,Contrastive Learning of Electrodermal Activity Representations for Stress Detection,Katie Matton; Robert Lewis; John Guttag; Rosalind Picard,,,ts4h2022.txt
+1,2022,paper,Improving Counterfactual Explanations for Time Series Classification Models in Healthcare Settings,Tina Han; Jette Henderson; Pedram Akbarian Saravi; Joydeep Ghosh,,,ts4h2022.txt
+1,2022,paper,Contactless Oxygen Monitoring with Gated Transformer,Hao He; Yuan Yuan; Yingcong Chen; Peng Cao; Dina Katabi,,,ts4h2022.txt
+1,2022,paper,Modeling Heart Rate Response to Exercise with Wearables Data,Achille Nazaret; Sana Tonekaboni; Gregory Darnell; Shirley Ren; Guillermo Sapiro; Andrew Miller,,,ts4h2022.txt
+1,2022,paper,Adversarial Masking for Pretraining ECG Data Improves Downstream Model Generalizability,Jessica Yi Fei Bo; Hen-Wei Huang; Alvin Chan; Giovanni Traverso,,,ts4h2022.txt
+1,2022,paper,Masked Autoencoder-Based Self-Supervised Learning for Electrocardiograms to Detect Left Ventricular Systolic Dysfunction,Shinnosuke Sawano; satoshi kodera; Hirotoshi Takeuchi; Issei Sukeda; Susumu Katsushika; Issei Komuro,,,ts4h2022.txt
+1,2022,paper,FastCPH: Efficient Survival Analysis for Neural Networks,Xuelin Yang; Louis F Abraham; Sejin Kim; Petr Smirnov; Feng Ruan; Benjamin Haibe-Kains; Robert Tibshirani,,,ts4h2022.txt
+1,2022,session,Talks and panels,,,,ts4h2022.txt
+1,2022,talk,Identifying Structure in the MIMIC ICU Dataset,Qi Qi Chin,Talks and panels,,ts4h2022.txt
+1,2022,session,Organizers,,,,ts4h2022.txt
+1,2022,talk,Organizing committee,Sana Tonekaboni (organizer); Tom Hartvigsen (organizer); Satya Narayan Shukla (organizer); Gunnar Rätsch (organizer); Marzyeh Ghassemi (organizer); Anna Goldenberg (organizer),Organizers,,ts4h2022.txt
+2,2025,paper,Computationally Efficient and Generalizable Machine Learning Algorithms for Seizure Detection from EEG Signals,Zheyun Shou; Erik Fransén; Gonzalo Uribarri,,,ts4h2025.txt
+2,2025,paper,Pretraining Patient Foundation Models on Multimodal Patient Journeys,Daniel P Jeong; Suhana Bedi; Cliff Wong; Sheng Zhang; Jeya Maria Jose Valanarasu; Qianchu Liu; Reuben Tan; Zelalem Gero; Jaspreet Bagga; Juan M Zambrano Chaves; Naoto Usuyama; Hanwen Xu; Roshanthi Weerasinghe; Rom Leidner; Brian Piening; carlo bifulco; Tristan Naumann; Hoifung Poon,,,ts4h2025.txt
+2,2025,paper,Time-Aware Synthetic Control,Saeyoung Rho; Cyrus Illick; Samhitha Narasipura; Alberto Abadie; Daniel Hsu; Vishal Misra,,,ts4h2025.txt
+2,2025,paper,Self-DANA: A Resource-Efficient Channel-Adaptive Self-Supervised Approach for Foundation Models,Giuliana Monachino; Nicolò La Porta; Beatrice Zanchi; Luigi Fiorillo; Alvise Dei Rossi; Georgiy Farina; Francesca Faraci,,,ts4h2025.txt
+2,2025,paper,CAST: Causal Modeling of Time-Varying Treatment Effects on Head and Neck Cancer,Everest Yang; Ria Vasishtha; Luqman Dad; Lisa Kachnic; Andrew Hope; Eric Wang; Xiao Wu; Yading Yuan; David Brenner; Igor Shuryak,,,ts4h2025.txt
+2,2025,paper,Uncovering Trajectory and Topological Signatures in Multimodal Pediatric Sleep Embeddings,Scott Ye; Harlin Lee,,,ts4h2025.txt
+2,2025,paper,Volatility-Aware Masking Improves Performance and Efficiency of Pretrained EHR Foundation Models,Rajna Fani; Rafi Al Attrach; Yugang jia; David Restrepo; Peter Schüffler; Leo Anthony Celi,,,ts4h2025.txt
+2,2025,paper,Towards Evaluating Robustness of EEG-based Sleep Trackers,PRIYANKA MARY MAMMEN; Prashant Shenoy,,,ts4h2025.txt
+2,2025,paper,Let the Experts Speak: Improving Survival Prediction & Calibration via Mixture-of-Experts Heads,Todd Morrill; Aahlad Manas Puli; Murad Megjhani; Soojin Park; Richard Zemel,,,ts4h2025.txt
+2,2025,paper,Towards Self-Supervised Foundation Models for Critical Care Time Series,Katja Jagd; Rachael DeVries; Ole Winther,,,ts4h2025.txt
+2,2025,paper,A novel approach to classification of ECG arrhythmia types with latent ODEs,Angelina Yan; Matt Sampson; Peter Melchior,,,ts4h2025.txt
+2,2025,paper,DuLPA: Dual-Level Prototype Alignment for Unsupervised Domain Adaptation in Activity Recognition from Wearables,Kishor Kumar Bhaumik; Jia Chen; Vagelis Papalexakis,,,ts4h2025.txt
+2,2025,paper,Exploring Time-Step Size in Reinforcement Learning for Sepsis Treatment,Yingchuan Sun; Shengpu Tang,,,ts4h2025.txt
+2,2025,paper,Video CLIP Model for Multi-View Echocardiography Interpretation,Ryo Takizawa; satoshi kodera; Tempei Kabayama; Ryo Matsuoka; Yuta Ando; Yuto Nakamura; Haruki Settai; NORIHIKO TAKEDA,,,ts4h2025.txt
+2,2025,paper,Neo-InstructTime: Editing Deceleration Events in Neonatal Vital Signs Using Natural Language,Jiaxing (Joy) Qiu; Medhasweta Sen; Brynne Sullivan; Teague Henry; Tom Hartvigsen,,,ts4h2025.txt
+2,2025,paper,Tokenizing Single-Channel EEG with Time-Frequency Motif Learning,Jathurshan Pradeepkumar; Xihao Piao; Zheng Chen; Jimeng Sun,,,ts4h2025.txt
+2,2025,paper,"TrendGNN: Towards Understanding of Epidemics, Beliefs, and Behaviors",Mulin Tian; Ajitesh Srivastava,,,ts4h2025.txt
+2,2025,paper,Convolutional Monge Mapping between EEG Datasets to Support Independent Component Labeling,Austin Meek; Carlos Mendoza; Austin Brockmeier,,,ts4h2025.txt
+2,2025,paper,dynAmiC: Dynamic Domain Adaptation with Efficient Coreset Selection,Manasa Madabhushi; RITIKA JAIN,,,ts4h2025.txt
+2,2025,paper,No Imputation Needed: A Switch Approach to Irregularly Sampled Time Series,Rohit Agarwal; Aman Sinha; Ayan Vishwakarma; Xavier Coubez; Marianne Clausel; Mathieu Constant; Dilip K. Prasad; Alexander Horsch,,,ts4h2025.txt
+2,2025,paper,Segment-Then-Connect: Change Point Dynamic Connectivity for Early MCI Detection,Martin Ondrus; Ivor Cribben,,,ts4h2025.txt
+2,2025,paper,ECG-MoE: Mixture-of-Expert Electrocardiogram Foundation Model,Yuhao Xu; Xiaoda Wang; Yi Wu; Wei Jin; Xiao Hu; Carl Yang,,,ts4h2025.txt
+2,2025,paper,Probabilistic Digital Twin for Data-driven Smart Weaning of Mechanical Circulatory Devices,Sophia Sun; Aysin Tumay; Sonia Fereidooni; Aaron Dumas; Elise Jortberg; Rose Yu,,,ts4h2025.txt
+2,2025,paper,Decoding Type 2 Diabetes Progression via Metabolic Hormone Time-Series,Hesam Abouali; Sanjana Srikant; Nicole Barra; Ali Etemad; Jonathan Schertzer; Mahla Poudineh,,,ts4h2025.txt
+2,2025,paper,Contrastive Learning for Multi-Label ECG Classification with Jaccard Score–Based Sigmoid Loss,Junichiro Takahashi; Masataka sato; satoshi kodera; NORIHIKO TAKEDA,,,ts4h2025.txt
+2,2025,paper,Estimating Clinical Lab Test Result Trajectories from PPG using Physiological Foundation Model and Patient-Aware State Space Model – a UNIPHY+ Approach,Minxiao Wang; Runze Yan; Carol Li; Saurabh Kataria; Xiao Hu; Matthew Clark; Timothy Ruchti; Timothy Buchman; Randall Lee; Sivasubramanium Bhavani,,,ts4h2025.txt
+2,2025,paper,Wavelet-Based Masked Multiscale Reconstruction for PPG Foundation Models,Megha Thukral; Cyrus Tanade; Simon Lee; Juhyeon Lee; Sharanya Desai,,,ts4h2025.txt
+2,2025,paper,TIDAL: A Temporal Causal Diffusion Framework for Visualizing Knee Osteoarthritis Treatment Outcomes,Anthony Cuturrufo; Fred Xu; Arvind Vepa; David Bakal; Veena Ranganath; Yizhou Sun; Wei Wang,,,ts4h2025.txt
+2,2025,paper,Peak-R1: Instruction-Tuned Large Language Models for Robust J-Peak Detection in Cardiomechanical Signals,Jiahui Li; Yida Zhang; Zixuan Zeng; Jiayu Chen; Xiang Zhang; Jin Lu; WenZhan Song; Fei Dou,,,ts4h2025.txt
+2,2025,paper,Two-Stage Modeling for Dynamic Survival Prediction from Longitudinal Data,Tomoya Ogawa; Masakazu Iwamura; Soichiro Nakako; Hiroshi Okamura; Akinori Nishikawa; Koichi Kise,,,ts4h2025.txt
+2,2025,paper,Multi–Cancer Risk Prediction Using Transformers Trained on Large-Scale Longitudinal EHR Data,Mohammad Asif Khan; Daniel Ritter; Chunlei Zheng; Duncan Forster; Moshir Harsh; Artem Gazizov; Debora Marks; Nathanael Fillmore; Chris Sander,,,ts4h2025.txt
+2,2025,paper,Towards On-device Foundation Models for Raw Wearable Signals,Simon Lee; Cyrus Tanade; Hao Zhou; Juhyeon Lee; Megha Thukral; Baiying Lu; Sharanya Desai,,,ts4h2025.txt
+2,2025,paper,A Second-Order SpikingSSM for Wearables,Kartikay Agrawal; Abhijeet Vikram; Vedant Sharma; Vaishnavi Nagabhushana; Ayon Borthakur,,,ts4h2025.txt
+2,2025,paper,Non-invasive electromyographic speech neuroprosthesis: a geometric perspective,Harshavardhana Gowda; Lee Miller,,,ts4h2025.txt
+2,2025,paper,A study on intensive care early event prediction: How well do clinicians perform against AI?,Manuel Burger; Jérôme Pasquier; Quinten Johnson; Xinrui Lyu; Dinara Veshchezerova; Carmen Pfortmueller; Joerg Schefold; Tobias Merz; David Berger; Martin Faltys; Gunnar Rätsch,,,ts4h2025.txt
+2,2025,paper,Explaining Temporal Effects in Sepsis Prediction,Chaehyeon Kim; Eric Wong,,,ts4h2025.txt
+2,2025,paper,Transient Neural Dynamics Reconstruction,Anima Kujur; Zahra Monfared; Shervin Safavi,,,ts4h2025.txt
+2,2025,paper,Autoregressive ConvLSTM Framework for fMRI Time Series Forecasting in Alzheimer’s Disease,Ahmed Alshembari; Anima Kujur; Zahra Monfared,,,ts4h2025.txt
+2,2025,paper,Interpretable Graph Learning on Irregular Clinical Time Series,Andrea Zerio; Maya Bechler-Speicher; Maor Huri; Marie Vestergaard; Ran Gilad-Bachrach; Tine Jess; Samir Bhatt; Aleksejs Sazonovs,,,ts4h2025.txt
+2,2025,paper,Learning Representations from Incomplete EHR Data with Dual-Masked Autoencoding,Xiao Xiang; David Restrepo; Hyewon Jeong; Yugang jia; Leo Anthony Celi,,,ts4h2025.txt
+2,2025,paper,Towards Characterizing Knowledge Distillation of PPG Heart Rate Estimation Models,Kanav Arora; Girish Narayanswamy; Shwetak Patel; Richard Li,,,ts4h2025.txt
+2,2025,paper,Flow-Guided Neural Operator for Self-Supervised Learning on Time Series Data,Duy Nguyen; Jiayun (Peter) Wang; Jiachen Yao; Julius Berner; Animashree Anandkumar,,,ts4h2025.txt
+2,2025,paper,Phase-driven Generalizable Representation Learning for Nonstationary Time Series Classification,Payal Mohapatra; Lixu Wang; Qi Zhu,,,ts4h2025.txt
+2,2025,paper,Task-Aware Functional Hypergraph Learning for Brain State Classification via Information Bottleneck,Mingyang Xia; Yonggang Shi,,,ts4h2025.txt
+2,2025,paper,PULSE-LAB: A Multimodal Hybrid State-Space Model for Forecasting the Presence of Thoracic Pathologies from ECG Time Series and Laboratory Data,Ismael Villanueva Miranda; Zifan Gu; Donghan Yang; Yang Xie; Guanghua Xiao,,,ts4h2025.txt
+2,2025,paper,Black Box to Bedside: Distilling Reinforcement Learning for Sepsis Time Series,Ella Lan; Andrea Yu; Sergio Charles,,,ts4h2025.txt
+2,2025,paper,Realistic CDSS Drug Dosing with End-to-end Recurrent Q-learning for Dual Vasopressor Control,Youzhi (Will) Zou; Jean Feng; Alexandre Kalimouttou; Jennifer Yuntong Zhang; Christopher Seymour; Romain Pirracchio,,,ts4h2025.txt
+2,2025,paper,A Time-Series Vision–Language Model for Predicting Progression of Diabetic Retinopathy,Gongyu Zhang; YT; Jiayu Huo; M. Jorge Cardoso; Timothy Jackson; Christos Bergeles,,,ts4h2025.txt
+2,2025,paper,Exploring multi-site dataset shifts in electronic health records using time series features,Jeffrey Feng; Chandler Beon; Andrew Melehy; Richard Leuchter; Alex Bui,,,ts4h2025.txt
+2,2025,paper,Foundation Models for Hemodynamic Time Series: A New Paradigm in Cardiovascular Data Modeling,Khuong Vo; Arash Shokouhmand; Arghavan Arafati; Cristhian Potes,,,ts4h2025.txt
+2,2025,paper,Riemannian Transfer Learning in Motor Imagery decoding: Reproducibility and Standardized Benchmarks,Vishwa Ramkumar; Chandra Lakshminarayanan,,,ts4h2025.txt
+2,2025,paper,CAND: Cross-Sign Ambiguity Inference for Early Detecting Nuanced Illness Deterioration,Lo Pang-Yun Ting; Zhen Tan; Hong-Pei Chen; Cheng-Te Li; Po-Lin Chen; Kun-Ta Chuang; huan liu,,,ts4h2025.txt
+2,2025,paper,NEUROSKY–EPI: The First Open Single–Electrode Epilepsy EEG Dataset with Context–Aware Modeling and Clinically Grounded Metadata,H M Shadman Tabib; Hasnaen Adil; Ayesha Rahman; Ahmmad Swapnil; Maoyejatun Hasana; A. B. M. Alim Al Islam,,,ts4h2025.txt
+2,2025,paper,RAxSS: Retrieval-Augmented Sparse Sampling for Explainable Variable-Length Medical Time Series Classification,Aydin Javadov; Samir Garibov; Tobias Hoesli; Qiyang Sun; Joseph Ollier; Florian von Wangenheim; Björn Schuller,,,ts4h2025.txt
+2,2025,paper,Early Warning of In-Hospital Cardiac Arrest from Photoplethysmography Using Deep Residual Networks,Somin M Lee; Hyeonhoon Lee; Hyung-Chul Lee,,,ts4h2025.txt
+2,2025,paper,Blind Source Separation for Fetal PPG with Rate-Based Proxy Supervision,Weitai Qian; Rishad Joarder; Randall Fowler; Begum Kasap; Mahya Saffarpour; Soheil Ghiasi,,,ts4h2025.txt
+2,2025,paper,JETS: A Self-Supervised Joint Embedding Time Series Foundation Model for Behavioral Data in Healthcare,Erik Xie; Wyatt Chang; Raquel Martinez; Brandon Ballinger,,,ts4h2025.txt
+2,2025,paper,ACUMEN: Active Cross-Entropy Method with Uncertainty-driven Neural ODEs for Data-Efficient System Identification in Healthcare,Amirhossein Afkhami Ardekani; Mahmoud Zeydabadinezhad; Babak Mahmoudi,,,ts4h2025.txt
+2,2025,paper,PPG-Distill: Efficient Photoplethysmography Signals Analysis via Foundation Model Distillation,Juntong Ni; Saurabh Kataria; Shengpu Tang; Carl Yang; Xiao Hu; Wei Jin,,,ts4h2025.txt
+2,2025,paper,Evaluating Language Models as Descriptors of Neonatal Heart Rate in Mortality Prediction,Medhasweta Sen; Jiaxing (Joy) Qiu; Tom Hartvigsen,,,ts4h2025.txt
+2,2025,paper,"Transfering Clinical Knowledge into ECGs Representation: A Self-Supervised Approach for Interpretable, Unimodal-at-Inference Diagnosis",Jose Geraldo Fernandes; Luiz Facury de Souza; Pedro Dutenhefner; Gisele Pappa; Wagner Meira Jr,,,ts4h2025.txt
+2,2025,paper,SleepLong: Towards Generating Long-Sequence Sleep Heart Rate Signals with Conditional Diffusion,Manasa Mammen; PRIYANKA MARY MAMMEN; Emil Joswin,,,ts4h2025.txt
+2,2025,paper,Translating Deep Learning to Clinical Practice: External Validation and Clinical Benefit of an Electrocardiogram-Based Neural Network for Detecting Low Ejection Fraction,Nicole Hakim; Greg Lee; David Vidmar; Loren Wagner; Matthew Trachtenberg; Christopher Haggerty; Brandon Fornwalt; John Pfeifer,,,ts4h2025.txt
+2,2025,paper,Subject-Aware Contrastive Learning for EEG Foundation Models,Antonis Karantonis; Konstantinos Barmpas; Dimitrios Adamos; N Laskaris; Stefanos Zafeiriou; Yannis Panagakis,,,ts4h2025.txt
+2,2025,paper,Biological Pathway Informed Models with Graph Attention Networks (GAT),Gavin Wong; Ping Ho; Ivan Yeung; Ka Chun Cheung; Simon See,,,ts4h2025.txt
+2,2025,paper,High-Fidelity Synthetic ECG Generation via Mel-Spectrogram Informed Diffusion Training,Zhuoyi Huang; anamika kumari; Girish Kumar; Nutan Sahoo; Kexuan Cai; Shixing Cao; Yue Kang; Somya Sharma; Tian Xia; Nicholas Hausman; Aidan Jay; Eric Rosenthal; Soundararajan Srinivasan; Sadid A. Hasan; Alex Fedorov; Sulaiman Vesal,,,ts4h2025.txt
+2,2025,paper,Contrastive Time Series Representation Learning for Neurochemical Concentration Prediction,Na Dai; Abdallah Daha; Joshua Labbe; Zhengxu Tang; Yunnuo Zhang; Jinxing Li,,,ts4h2025.txt
+2,2025,paper,Speech Foundation Models Generalize to Time Series Tasks from Wearable Sensor Data,Jaya Narain; Zakaria Aldeneh; Shirley Ren,,,ts4h2025.txt
+2,2025,paper,PathoFM: Toward a Foundation Model for Pathological Gait,Sharmita Dey; Diego Paez-Granados,,,ts4h2025.txt
+2,2025,paper,Safe Active Learning of Cerebrospinal Fluid Dynamics,Fabian Flürenbrock; Johannes Köhler; Marianne Daners; Melanie Zeilinger,,,ts4h2025.txt
+2,2025,paper,Signals of Decline: Machine Learning driven Biomarkers for Alzheimer’s Disease,Marisa Ripoll; Moritz Andres; Abbas Sohrabpour; Christoph Dinh; Klaus Diepold; Sheraz Khan,,,ts4h2025.txt
+2,2025,paper,Improving Forecasts of Suicide Attempts for Patients with Little Data,Genesis Hang; Hope Neveux; Matthew Nock; Yaniv Yacoby,,,ts4h2025.txt
+2,2025,paper,GI-Clust: Deep Clustering for Early Gastrointestinal Cancer Detection,Katarina Vukosavljević; Emma Bailey; Jun Wang; Julia Hippisley-Cox; Tingting Zhu,,,ts4h2025.txt
+2,2025,paper,Mapping the Dynamics of Atrial Fibrillation with Spatiotemporal Graph Neural Networks,Alexander Jenkins; Andrea Cini; Joseph Barker; Danilo Mandic; Cesare Alippi; Fu Siong Ng,,,ts4h2025.txt
+2,2025,paper,Temporal Gaze Dynamics as Zero-Shot Prompts for Volumetric Medical Segmentation,Tatyana Shmykova; Ilya Pershin,,,ts4h2025.txt
+2,2025,paper,Predicting Mortality in ICU Patient with Hypertension Using Machine Learning on EHR Data,Rishabh Goel; Andrew Gumbert; Stephanie Chen,,,ts4h2025.txt
+2,2025,paper,SSM-CGM: Interpretable State-Space Forecasting Model of Continuous Glucose Monitoring for Personalized Diabetes Management,Shakson Isaac; Yentl Collin; Chirag J. Patel,,,ts4h2025.txt
+2,2025,paper,A Time Series Foundation Model for Cancer Management,CHENLIAN FU; Ruian (Ian) Shi; Michele Waters; Nikolaus Schultz; Justin Jee; Quaid Morris,,,ts4h2025.txt
+2,2025,paper,AttentiveGRUAE: An Attention-Based GRU Autoencoder for Temporal Clustering and Behavioral Characterization of Depression from Wearable Data,Nidhi Soley; Vishal Patel; Casey Taylor,,,ts4h2025.txt
+2,2025,paper,Using LLMs for Late Multimodal Sensor Fusion for Activity Recognition,Ilker Demirel; Karan Thakkar; Benjamin Elizalde; Shirley Ren; Jaya Narain,,,ts4h2025.txt
+2,2025,paper,Self-Supervised Learning for Gestational Age Estimation from Low-Cost Doppler Ultrasound in Low-Resource Settings,Mohsen Shirazi; Edlyn Ramos; Suchitra Chandrasekaran; Reza Sameni; Peter Rohloff; Gari Clifford; Nasim Katebi,,,ts4h2025.txt
+2,2025,paper,Learning Model Parameter Dynamics in a Combination Therapy for Bladder Cancer from Sparse Biological Data,Kayode Olumoyin; Lamees El Naqa; Katarzyna Rejniak,,,ts4h2025.txt
+2,2025,paper,Integrating Slow Neural Oscillations and Physiological Burden for Trait Anxiety Prediction,Jung Youn Min; Jiong Chen; Jingxuan Bao; Shu Yang; Zhao; Li Shen; Duy Duong-Tran,,,ts4h2025.txt
+2,2025,paper,Prune or Quantize? Layer-wise Compression of Time-Series ECG Foundation Networks,Tushar Shinde; Sudhanshu Gaurhar; Anil Kumar Tiwari,,,ts4h2025.txt
+2,2025,paper,Don’t Sleep on Sleep Data: Influence of Sleep Physiological Signals on Stress Detection,Soundarya Ramesh; Takahiro Masuda; Lee Woon; Yongquan Hu; Suranga Nanayakkara,,,ts4h2025.txt
+2,2025,paper,Healthcare TimeSeries Reasoning Benchmarks at Scale,Malgorzata Gwiazda; Yifu Cai; Mononito Goswami; Artur Dubrawski,,,ts4h2025.txt
+2,2025,paper,A CNN-based Local-Global Self-Attention via Averaged Window Embeddings for Hierarchical ECG Analysis,ARTHUR BUZELIN; Yan Aquino; Pedro Bento; Samira Malaquias; Victoria Estanislau; Arthur Chagas; Pedro Dutenhefner; Turi Rezende; Gisele Pappa; Wagner Meira Jr,,,ts4h2025.txt
+2,2025,paper,Dual Mixture-of-Experts Framework for Discrete-Time Survival Analysis,Hyeonjun Lee; Hyungseob Shin; Gunhee Nam; Hyeonsoo Lee,,,ts4h2025.txt
+2,2025,paper,Predicting Dementia Risk Using Longitudinal Electronic Health Records Data,Iona Biggart; Antigone Fogel; Payam Barnaghi,,,ts4h2025.txt
+2,2025,paper,RoseCDL: Robust and Scalable Convolutional Dictionary Learning for Rare-event Detection,Jad Yehya; Mansour Benbakoura; Cédric Allain; Benoît Malézieux; Matthieu Kowalski; Thomas Moreau,,,ts4h2025.txt
+2,2025,paper,Projection-based Robust Interpretable Signal Mixing for Remote Heart Rate Estimation,Cecilia G Morales; Chi-En Teh; Kai Li; Pushpak Agrawal; Artur Dubrawski,,,ts4h2025.txt
+2,2025,session,Talks and panels,,,,ts4h2025.txt
+2,2025,talk,Towards building a reasoning agent for electrocardiogram,Edward Choi,Talks and panels,,ts4h2025.txt
+2,2025,talk,Towards Foundation Models for Time Series in Healthcare,Anna Goldenberg,Talks and panels,,ts4h2025.txt
+2,2025,talk,Foundation Models & Agentic AI that Supports Healthy Living,Daniel McDuff,Talks and panels,,ts4h2025.txt
+2,2025,talk,"Causal Modeling, Neuroscience, Genomics",Emily Fox,Talks and panels,,ts4h2025.txt
+2,2025,talk,Foundation Models for Structured Electronic Health Record Data,Matthew McDermott,Talks and panels,,ts4h2025.txt
+2,2025,talk,Data efficient learning and generalization with sensors and speech [In-Person Only],Jaya Narain,Talks and panels,,ts4h2025.txt
+2,2025,talk,Symptom Radar: Exploring the Transition from Reactive Detection to Proactive Prediction [In-Person Only],Xi Zhang,Talks and panels,,ts4h2025.txt
+2,2025,talk,Causal Emergent Representation Learning Under Distribution Shift in Critical Care Time Series,Shashank Yadav,Talks and panels,,ts4h2025.txt
+2,2025,talk,Causal Representation Learning from Multimodal EHRs under Non-Random Modality Missingness,Ruoxuan Xiong,Talks and panels,,ts4h2025.txt
+2,2025,talk,RAF: A Model Agnostic Framework for Retrieval Augmented Zero Shot Time Series Forecasting,Md Younus Ahamed,Talks and panels,,ts4h2025.txt
+2,2025,talk,Collective Data Bargaining for Fairness in Health Time Series AI,Gokul Srinath Seetha Ram,Talks and panels,,ts4h2025.txt
+2,2025,talk,"4 Hz, 4 Pages: Just-in-Time Substance Use Relapse Risk Detection from Wearable Time Series Data",Abhishek S Dhadwal,Talks and panels,,ts4h2025.txt
+2,2025,session,Organizers,,,,ts4h2025.txt
+2,2025,talk,Organizing committee,Max Xu (organizer); Hyewon Jeong (organizer); Wanting Mao (organizer); Girish Narayanswamy (organizer); Sujay Nagaraj (organizer); Tom Hartvigsen (organizer); Xin Liu (organizer); Sana Tonekaboni (organizer); James Rehg (organizer),Organizers,,ts4h2025.txt

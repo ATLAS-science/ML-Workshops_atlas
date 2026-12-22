@@ -1,0 +1,68 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Causal Dynamics Learning for Task-Independent State Abstraction,Zizhao Wang; Xuesu Xiao; Zifan Xu; Yuke Zhu; Peter Stone,,,genplan2023.txt
+1,2023,paper,Learning Abstract World Models for Value-preserving Planning with Options,Rafael Rodriguez Sanchez; George Konidaris,,,genplan2023.txt
+1,2023,paper,Reinforcement Learning with Augmentation Invariant Representation: A Non-contrastive Approach,Nasik Muhammad Nafi; William Hsu,,,genplan2023.txt
+1,2023,paper,Explore to Generalize in Zero-Shot RL,Ev Zisselman; Itai Lavie; Daniel Soudry; Aviv Tamar,,,genplan2023.txt
+1,2023,paper,GOOSE: Learning Domain-Independent Heuristics,Dillon Chen; Felipe Trevizan; Sylvie Thiebaux,,,genplan2023.txt
+1,2023,paper,Hierarchical Reinforcement Learning with AI Planning Models,Junkyu Lee; Michael Katz; Don Joven Agravante; Miao Liu; Geraud Nangue Tasse; Tim Klinger; Shirin Sohrabi Araghi,,,genplan2023.txt
+1,2023,paper,Epistemic Exploration for Generalizable Planning and Learning in Non-Stationary Stochastic Settings,Rushang Karia; Pulkit Verma; Gaurav Vipat; Siddharth Srivastava,,,genplan2023.txt
+1,2023,paper,POMRL: No-Regret Learning-to-Plan with Increasing Horizons,Khimya Khetarpal; Claire Vernade; Brendan O'Donoghue; Satinder Singh; Tom Zahavy,,,genplan2023.txt
+1,2023,paper,A Theoretical Explanation of Deep RL Performance in Stochastic Environments,Cassidy Laidlaw; Banghua Zhu; Stuart J Russell; Anca Dragan,,,genplan2023.txt
+1,2023,paper,Addressing Long-Horizon Tasks by Integrating Program Synthesis and State Machines,Yu-An Lin; Chen-Tao Lee; Guan-Ting Liu; Pu-Jen Cheng; Shao-Hua Sun,,,genplan2023.txt
+1,2023,paper,PADDLE: Logic Program Guided Policy Reuse in Deep Reinforcement Learning,Hao Zhang; Tianpei Yang; YAN ZHENG; Jianye Hao; Matthew Taylor,,,genplan2023.txt
+1,2023,paper,RL3: Boosting Meta Reinforcement Learning via RL inside RL2,Abhinav Bhatia; Samer Nashed; Shlomo Zilberstein,,,genplan2023.txt
+1,2023,paper,Towards General-Purpose In-Context Learning Agents,Louis Kirsch; James Harrison; Daniel Freeman; Jascha Sohl-Dickstein; Jürgen Schmidhuber,,,genplan2023.txt
+1,2023,paper,Massively Scalable Inverse Reinforcement Learning for Route Optimization,Matt Barnes; Matthew Abueg; Oliver Lange; Matt Deeds; Jason Trader; Denali Molitor; Markus Wulfmeier; Shawn O'Banion,,,genplan2023.txt
+1,2023,paper,Reasoning with Language Model is Planning with World Model,Shibo Hao; Yi Gu; Haodi Ma; Joshua Hong; Zhen Wang; Daisy Zhe Wang; Zhiting Hu,,,genplan2023.txt
+1,2023,paper,Robustness and Regularization in Reinforcement Learning,Esther Derman; Yevgeniy Men; Matthieu Geist; Shie Mannor,,,genplan2023.txt
+1,2023,paper,Learning Generalizable Visual Task Through Interaction,Weiwei Gu; Anant Sah; Nakul Gopalan,,,genplan2023.txt
+1,2023,paper,Non-adaptive Online Finetuning for Offline Reinforcement Learning,Audrey Huang; Mohammad Ghavamzadeh; Nan Jiang; Marek Petrik,,,genplan2023.txt
+1,2023,paper,Learning Interactive Real-World Simulators,Sherry Yang; Yilun Du; Kamyar Ghasemipour; Jonathan Tompson; Dale Schuurmans; Pieter Abbeel,,,genplan2023.txt
+1,2023,paper,Agent-Centric State Discovery for Finite-Memory POMDPs,Lili Wu; Ben Evans; Riashat Islam; Raihan Seraj; Yonathan Efroni; Alex Lamb,,,genplan2023.txt
+1,2023,paper,Simple Data Sharing for Multi-Tasked Goal-Oriented Problems,Ying Fan; Jingling Li; Adith Swaminathan; Aditya Modi; Ching-An Cheng,,,genplan2023.txt
+1,2023,paper,Leveraging Behavioral Cloning for Representation Alignment in Cross-Domain Policy Transfer,Hayato Watahiki; Ryo Iwase; Ryosuke Unno; Yoshimasa Tsuruoka,,,genplan2023.txt
+1,2023,paper,Understanding Representations Pretrained with Auxiliary Losses for Embodied Agent Planning,Yuxuan (Effie) Li; Luca Weihs,,,genplan2023.txt
+1,2023,paper,Contrastive Abstraction for Reinforcement Learning,Vihang Patil; Markus Hofmarcher; Elisabeth Rumetshofer; Sepp Hochreiter,,,genplan2023.txt
+1,2023,paper,Work-in-Progress: Using Symbolic Planning with Deep RL to Improve Learning,Tianpei Yang; Srijita Das; Christabel Wayllace; Matthew Taylor,,,genplan2023.txt
+1,2023,paper,Graph Neural Networks and Graph Kernels For Learning Heuristics: Is there a difference?,Dillon Chen; Felipe Trevizan; Sylvie Thiebaux,,,genplan2023.txt
+1,2023,paper,Learning How to Create Generalizable Hierarchies for Robot Planning,Naman Shah; Siddharth Srivastava,,,genplan2023.txt
+1,2023,paper,Plansformer: Generating Symbolic Plans using Transformers,Vishal Pallagani; Bharath Muppasani; Keerthiram Murugesan; Francesca Rossi; Lior Horesh; Biplav Srivastava; Francesco Fabiano; Andrea Loreggia,,,genplan2023.txt
+1,2023,paper,Learning Task Embeddings for Teamwork Adaptation in Multi-Agent Reinforcement Learning,Lukas Schäfer; Filippos Christianos; Amos Storkey; Stefano Albrecht,,,genplan2023.txt
+1,2023,paper,Towards More Likely Models for AI Planning,Turgay Caglar; Sirine Belhaj; Tathagata Chakraborti; Michael Katz; Sarath Sreedharan,,,genplan2023.txt
+1,2023,paper,Learning AI-System Capabilities under Stochasticity,Pulkit Verma; Rushang Karia; Gaurav Vipat; Anmol Gupta; Siddharth Srivastava,,,genplan2023.txt
+1,2023,paper,Contextual Pre-Planning on Reward Machine Abstractions for Enhanced Transfer in Deep Reinforcement Learning,Guy Azran; Mohamad Hosein Danesh; Stefano Albrecht; Sarah Keren,,,genplan2023.txt
+1,2023,paper,Exploiting Contextual Structure to Generate Useful Auxiliary Tasks,Benedict Quartey; Ankit Shah; George Konidaris,,,genplan2023.txt
+1,2023,paper,Normalization Enhances Generalization in Visual Reinforcement Learning,Lu Li; Jiafei Lyu; Guozheng Ma; Zilin Wang; Zhenjie Yang; Xiu Li; Zhiheng Li,,,genplan2023.txt
+1,2023,paper,Subwords as Skills: Tokenization for Sparse-Reward Reinforcement Learning,David Yunis; Justin Jung; Falcon Dai; Matthew Walter,,,genplan2023.txt
+1,2023,paper,Contrastive Representations Make Planning Easy,Benjamin Eysenbach; Vivek Myers; Sergey Levine; Russ Salakhutdinov,,,genplan2023.txt
+1,2023,paper,Inverse Reinforcement Learning with Multiple Planning Horizons,Jiayu Yao; Finale Doshi-Velez; Barbara Engelhardt,,,genplan2023.txt
+1,2023,paper,Stochastic Safe Action Model Learning,Zihao Deng; Brendan Juba,,,genplan2023.txt
+1,2023,paper,Learning Discrete Models for Classical Planning Problems,Forest Agostinelli; Misagh Soltani,,,genplan2023.txt
+1,2023,paper,Multi-Agent Learning of Efficient Fulfilment and Routing Strategies in E-Commerce,Omkar Shelke; Pranavi Pathakota; Anandsingh Chauhan; Hardik Meisheri; Harshad Khadilkar; Balaraman Ravindran,,,genplan2023.txt
+1,2023,paper,Integrating Planning and Deep Reinforcement Learning via Automatic Induction of Task Substructures,Jung-Chun Liu; Chi-Hsien Chang; Shao-Hua Sun; Tian-Li Yu,,,genplan2023.txt
+1,2023,paper,Learning Generalizable Symbolic Options for Transfer in Reinforcement Learning,Rashmeet Kaur Nayyar; Shivanshu Verma; Siddharth Srivastava,,,genplan2023.txt
+1,2023,paper,Inductive Generalization in Reinforcement Learning from Specifications,Rohit kushwah; Vignesh Subramanian; Suguman Bansal; Subhajit Roy,,,genplan2023.txt
+1,2023,paper,MERMAIDE: Learning to Align Learners using Model-Based Meta-Learning,Arundhati Banerjee; Soham Phade; Stefano Ermon; Stephan Zheng,,,genplan2023.txt
+1,2023,paper,Modeling Boundedly Rational Agents with Latent Inference Budgets,Athul Jacob; Abhishek Gupta; Jacob Andreas,,,genplan2023.txt
+1,2023,paper,Mini-BEHAVIOR: A Procedurally Generated Benchmark for Long-horizon Decision-Making in Embodied AI,Emily Jin; Jiaheng Hu; Zhuoyi Huang; Ruohan Zhang; Jiajun Wu; Fei-Fei Li; Roberto Martín-Martín,,,genplan2023.txt
+1,2023,paper,Learning Safe Action Models with Partial Observability,Brendan Juba; Hai Le; Ron T Stern,,,genplan2023.txt
+1,2023,paper,Value Iteration with Value of Information Networks,Samantha Johnson; Michael Buice; Koosha Khalvati,,,genplan2023.txt
+1,2023,paper,Zero-Shot Robotic Manipulation with Pre-Trained Image-Editing Diffusion Models,Kevin Black; Mitsuhiko Nakamoto; Pranav Atreya; Homer Walke; Chelsea Finn; Aviral Kumar; Sergey Levine,,,genplan2023.txt
+1,2023,paper,COPlanner: Plan to Roll Out Conservatively but to Explore Optimistically for Model-Based RL,Xiyao Wang; Ruijie Zheng; Yanchao Sun; ruonan jia; Wichayaporn Wongkamjan; Huazhe Xu; Furong Huang,,,genplan2023.txt
+1,2023,paper,General and Reusable Indexical Policies and Sketches,Blai Bonet; Dominik Drexler; Hector Geffner,,,genplan2023.txt
+1,2023,paper,Improving Generalization in Reinforcement Learning Training Regimes for Social Robot Navigation,Adam Sigal; Hsiu-Chin Lin; AJung Moon,,,genplan2023.txt
+1,2023,paper,Conservative World Models,Scott Jeen; Tom Bewley; Jonathan Cullen,,,genplan2023.txt
+1,2023,paper,Targeted Uncertainty Reduction in Robust MDPs,Uri Gadot; Kaixin Wang; Esther Derman; Navdeep Kumar; Kfir Y. Levy; Shie Mannor,,,genplan2023.txt
+1,2023,paper,Quantized Local Independence Discovery for Fine-Grained Causal Dynamics Learning in Reinforcement Learning,Inwoo Hwang; Yun-hyeok Kwak; Suhyung Choi; Byoung-Tak Zhang; Sanghack Lee,,,genplan2023.txt
+1,2023,paper,Relating Goal and Environmental Complexity for Improved Task Transfer: Initial Results,Sunandita Patra; Paul Rademacher; Kristen Jacobson; Kyle Hassold; Onur Kulaksizoglu; Laura Hiatt; Mark Roberts; Dana Nau,,,genplan2023.txt
+1,2023,paper,Uncertainty-Aware Action Repeating Options,Joongkyu Lee; Seung Joon Park; Yunhao Tang; Min-hwan Oh,,,genplan2023.txt
+1,2023,paper,Robust Driving Across Scenarios via Multi-residual Task Learning,Vindula Jayawardana; Sirui Li; Cathy Wu; Yashar Farid; Kentaro Oguchi,,,genplan2023.txt
+1,2023,paper,Forecaster: Towards Temporally Abstract Tree-Search Planning from Pixels,Thomas Jiralerspong; Flemming Kondrup; Doina Precup; Khimya Khetarpal,,,genplan2023.txt
+1,2023,paper,A Study of Generalization in Offline Reinforcement Learning,Ishita Mediratta; Qingfei You; Minqi Jiang; Roberta Raileanu,,,genplan2023.txt
+1,2023,session,Talks and panels,,,,genplan2023.txt
+1,2023,talk,Value-Based Abstractions for Planning,Amy Zhang,Talks and panels,,genplan2023.txt
+1,2023,talk,Learning General Policies and Sketches,Hector Geffner,Talks and panels,,genplan2023.txt
+1,2023,talk,"Logic, Automata, and Games in Linear Temporal Logics on Finite Traces",Giuseppe De Giacomo,Talks and panels,,genplan2023.txt
+1,2023,talk,In-Context Learning of Sequential Decision-Making Tasks,Roberta Raileanu,Talks and panels,,genplan2023.txt
+1,2023,session,Organizers,,,,genplan2023.txt
+1,2023,talk,Organizing committee,Pulkit Verma (organizer); Siddharth Srivastava (organizer); Aviv Tamar (organizer); Felipe Trevizan (organizer),Organizers,,genplan2023.txt

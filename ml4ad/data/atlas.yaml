@@ -1,0 +1,24 @@
+# Settings of the ML4AD atlas. It has no repository of its own: it lives in
+# the folder ml4ad/ of the atlas of machine learning workshops, and its page is docs/ml4ad/
+# (build: ATLAS_SUB=ml4ad). Made by tools/import_workshops.py.
+id: ml4ad
+short: "ML4AD (MLITS)"
+name: "Machine Learning for Autonomous Driving (Machine Learning for Intelligent Transportation Systems)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/ml4ad/
+intro: >-
+  Every circle is a person who took part in ML4AD (Machine Learning for Autonomous Driving).
+  It is about cars that drive themselves.
+  It was held together with NeurIPS, the Conference on Neural Information Processing Systems (2007, 2016-2022), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops before 2020 (their pages name the organizers, but not the people of the talks), and the workshops held with other conferences than NeurIPS.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

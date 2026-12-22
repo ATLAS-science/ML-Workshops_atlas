@@ -1,0 +1,65 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Cross-Layer Design for Near-Field mmWave Beam Management and Scheduling under Delay-Sensitive Traffic,Zijun Wang; Anjali Omer; Nicholas Mastronarde; Jacob Chakareski; Rui Zhang,,,ai4nextg2025.txt
+1,2025,paper,Building the Cognitive Network: Pillars of AI-Native Wireless ecosystem,Supratik Bhattacharjee; Sharad Sambhwani,,,ai4nextg2025.txt
+1,2025,paper,PEARL: Peer-Enhanced Adaptive Radio via On-Device LLM,Juhyung Lee; Yanqing Lu; Klaus Doppler,,,ai4nextg2025.txt
+1,2025,paper,End-to-End Waveform Design for Nonlinear Satellite Links with a Convolutional Autoencoder,Yara Huleihel; Rom Hirsch; haim permuter,,,ai4nextg2025.txt
+1,2025,paper,A Study of Neural Polar Decoders for Communication,Rom Hirsch; Ziv Aharoni; haim permuter; Henry Pfister,,,ai4nextg2025.txt
+1,2025,paper,"XAI-on-RAN: Explainable, AI-native, and GPU-Accelerated RAN Towards 6G",Osman Tugay Basaran; Falko Dressler,,,ai4nextg2025.txt
+1,2025,paper,Masked Symbol Modeling for Demodulation of Oversampled Baseband Communication Signals in Impulsive Noise-Dominated Channels,Oguz Bedir; Nurullah Sevim; Mostafa Ibrahim; Sabit Ekin,,,ai4nextg2025.txt
+1,2025,paper,Physics-Informed Neural Networks for Wireless Channel Estimation with Limited Pilot Signals,Seyed Alireza Javid; Nuria Prelcic,,,ai4nextg2025.txt
+1,2025,paper,Satisficing with Binary Feedback: Multi-User mmWave Beam and Rate Adaptation via Combinatorial Bandits,Emre Özyıldırım; Barış Yaycı; Umut Akturk; Cem Tekin,,,ai4nextg2025.txt
+1,2025,paper,Optimal Neural Compressors for the Rate-Distortion-Perception Tradeoff,Eric Lei; Hamed Hassani; Shirin Saeedi Bidokhti,,,ai4nextg2025.txt
+1,2025,paper,Managing Conflicts Among Black-Box RAN Apps via Multi-Fidelity Game-Theoretic Optimization,Yunchuan Zhang; Osvaldo Simeone,,,ai4nextg2025.txt
+1,2025,paper,WISE: Wireless Analog Computing at Radio Frequency for Disaggregated Deep Learning Inference,Zhihui Gao; Sri Vadlaman; Kfir Sulimany; Dirk Englund; Tingjun Chen,,,ai4nextg2025.txt
+1,2025,paper,Federated Model-Based Offline Multi-Agent Reinforcement Learning for Wireless Networks,Dohyeok Kwon; Yeonseo Jeong; Sungweon Hong; Songnam Hong,,,ai4nextg2025.txt
+1,2025,paper,Retrieval-Augmented Generation for Reliable Interpretation of Radio Regulations,Zakaria El Kassimi; Fares Fourati; Mohamed-Slim Alouini,,,ai4nextg2025.txt
+1,2025,paper,Dynamic Features Adaptation in Networking: Toward Flexible training and Explainable inference,Yannis Belkhiter; Seshu Tirupathi; Giulio Zizzo; Merim Dzaferagic; John Kelleher,,,ai4nextg2025.txt
+1,2025,paper,Network Traffic Foundation Model with Adaptation via In-Context Learning and Mixture-of-Experts,Miru Kim; Minhae Kwon,,,ai4nextg2025.txt
+1,2025,paper,Asynchronous Unsupervised Online Learning of Bayesian Deep Receivers,Nicole Uzlaner; Nir Shlezinger,,,ai4nextg2025.txt
+1,2025,paper,Conformal Sparsification for Bandwidth-Efficient Edge–Cloud Speculative Decoding,Payel Bhattacharjee; Fengwei Tian; Meiyu Zhong; Guangyi Zhang; Osvaldo Simeone; Ravi Tandon,,,ai4nextg2025.txt
+1,2025,paper,Single-Step Online Adaptation of Modular Bayesian Deep Receivers with Streaming Data,Yakov Gusakov; Osvaldo Simeone; Tirza Routtenberg; Nir Shlezinger,,,ai4nextg2025.txt
+1,2025,paper,The Pathway to Adaptive Lightweight AI Transceivers (Vision Paper),Nimrod Glazer; Nir Shlezinger; Tirza Routtenberg,,,ai4nextg2025.txt
+1,2025,paper,Long-term Wireless Link Scheduling with State-Augmented Graph Neural Networks,Romina Garcia Camargo; Zhiyang Wang; Navid NaderiAlizadeh; Alejandro Ribeiro,,,ai4nextg2025.txt
+1,2025,paper,Physics-based Meta Learning for Channel Transformation,Satyavrat Wagle; Akshay Malhotra; Shahab Hamidi-Rad; Aditya Sant; Christopher Brinton,,,ai4nextg2025.txt
+1,2025,paper,Federated learning over physical channels: adaptive algorithms with near-optimal guarantees,Rui Zhang; Wenlong Mou,,,ai4nextg2025.txt
+1,2025,paper,ConTwin: Contrastive Learning for Robust Digital Twin CSI Prediction,Sagnik Bhattacharya; Abhiram Gorle; John Cioffi,,,ai4nextg2025.txt
+1,2025,paper,Position: There Is No Ground Truth -- Rethinking Evaluation in AI-Driven Channel Prediction,Abhiram Gorle; John Cioffi,,,ai4nextg2025.txt
+1,2025,paper,Through the telecom lens: Are all training samples important?,Shruti Bothe; Illyyne Saffar; Aurélie Boisbunon; Hasan Farooq; Julien Forgeat; Moin Chowdhury,,,ai4nextg2025.txt
+1,2025,paper,Constrained Network Slice Assignment via Large Language Models,Sagar Sudhakara; Pankaj Rajak,,,ai4nextg2025.txt
+1,2025,paper,Mixture-of-Experts for Multi-Task Semantic Communications with CSI-Free Multiple Access,sujin kook; Jihong Park; Seong-Lyun Kim; Seung-Woo Ko,,,ai4nextg2025.txt
+1,2025,paper,Constrained Multi-Agent Reinforcement Learning for Task Offloading in Wireless Edge Networks,Andrea Fox; Francesco De Pellegrini; Eitan Altman,,,ai4nextg2025.txt
+1,2025,paper,Neuro-Cognitive Radios for Dynamic Spectrum Access,Rodrigo Ferreira; Pedro Lustosa Rege Botelho; Yubo Zhang; Igor Kadota,,,ai4nextg2025.txt
+1,2025,paper,LLM Agent Communication Protocol (LACP) Requires Urgent Standardization: A Telecom-Inspired Protocol is Necessary,Xin Li; Mengbing Liu; Chau Yuen,,,ai4nextg2025.txt
+1,2025,paper,VLF-MSC: Vision-Language Feature-Based Multimodal Semantic Communication System,Gwang-Yeon Ahn; Jiwan Seo; Joonhyuk Kang,,,ai4nextg2025.txt
+1,2025,paper,Towards Building a Foundation Model for Wireless Sensing: A Pilot Study with FMCW Radar Sensor,Omer Serbetci; Aditya Padaki; Prasad Shamain; Koushik Manjunatha,,,ai4nextg2025.txt
+1,2025,paper,MAR-FL: A Communication Efficient Peer-to-Peer Federated Learning System,Felix Mulitze; Herbert Woisetschläger; Hans Arno Jacobsen,,,ai4nextg2025.txt
+1,2025,paper,Frequency Extrapolation for Carrier Aggregation as a Super-Resolution Problem: Rethinking Conventional Forecasting Methods,Daoud Burghal; Yan Xin; Jianzhong Zhang,,,ai4nextg2025.txt
+1,2025,paper,Robust Channel Representation for Wireless: A Multi-Task Masked Contrastive Approach,Berkay Guler; Hamid Jafarkhani; Giovanni Geraci,,,ai4nextg2025.txt
+1,2025,paper,Block ModShift: Model Privacy via Dynamic Designed Shifts,Nomaan Kherani; Urbashi Mitra,,,ai4nextg2025.txt
+1,2025,paper,In-Context Radio Map Estimation via Ripple Autoregressive Modeling,Yuanzhe Peng; Jie Xu,,,ai4nextg2025.txt
+1,2025,paper,Multi-Task Transformer Receiver for OFDM Channel Estimation and Symbol Detection,Zhoubin Kou; Renpu Liu; Jing Yang; Cong Shen,,,ai4nextg2025.txt
+1,2025,paper,Few Features are Enough: Communication-Efficient AI-RAN,Dayoung Choi; Siyoun Park; Jungmin Kwon; Hyunggon Park,,,ai4nextg2025.txt
+1,2025,paper,Towards Achieving Integer and Load-balancing User Association in Wireless Networks with a Reparameterized Attention-based GNN,Qing Lyu; Mai Vu,,,ai4nextg2025.txt
+1,2025,paper,Reasoning Meets Representation: Envisioning Neuro-Symbolic Wireless Foundation Models,Jaron Fontaine; Mohammad Cheraghinia; John Strassner; Adnan Shahid; Eli De Poorter,,,ai4nextg2025.txt
+1,2025,paper,CHAST: Attention Aided SISO OFDM Channel Estimation,Mehmetcan Gok; John Zhou; Supratik Bhattacharjee; Sharad Sambhwani; Huaning Niu,,,ai4nextg2025.txt
+1,2025,paper,Privacy via Scheduling and Connectivity Design in Decentralized Federated Learning,Feng Wang; Zixi Wang; M. Cenk Gursoy; Senem Velipasalar,,,ai4nextg2025.txt
+1,2025,paper,Channel Simulation and Distributed Compression with Ensemble Rejection Sampling,Truong Buu Phan; Ashish Khisti,,,ai4nextg2025.txt
+1,2025,paper,AURA: Adaptive Unified Reasoning and Automation with LLM-Guided MARL for NextG Cellular Networks,Narjes Nourzad; Mingyu Zong; Bhaskar Krishnamachari,,,ai4nextg2025.txt
+1,2025,paper,Tele-LLM-Hub: Building Context-Aware Multi-Agent LLM Systems for Telecom Networks,Vijay K Shah; Cong Shen,,,ai4nextg2025.txt
+1,2025,paper,Preference-centric Bandits in Wireless Communications: Theory and Applications,Meltem Tatlı; Ali Tajer,,,ai4nextg2025.txt
+1,2025,paper,Beyond Prompts: Preserving Semantics in Diffusion-based Communication,Wonjung Kim; Nakyung Lee; Sangwoo Hong; Jungwoo Lee,,,ai4nextg2025.txt
+1,2025,paper,The LLM as a Network Operator: A Vision for Generative AI in the 6G Radio Access Network,Oluwaseyi Giwa; Michael Adewole; Tobi Awodumila; Pelumi Aderinto,,,ai4nextg2025.txt
+1,2025,paper,Foundation Model-aided Multi-agent Reinforcement Learning for Random Access Network Optimization,Myeung Suk Oh; Alvaro Velasquez; Jia (Kevin) Liu,,,ai4nextg2025.txt
+1,2025,paper,Realism and Fidelity: Two Sides of a Coin in Deep Joint Source-Channel Coding,Haotian Wu; Weichen Wang; Di You; Pier Luigi Dragotti; Deniz Gunduz,,,ai4nextg2025.txt
+1,2025,paper,SafeCOMM: Investigating Safety Degradation in Fine-Tuned Telecom Large Language Models,Aladin Djuhera; Swanand Kadhe; Farhan Ahmed; Syed Zawad; Fernando Koch; Walid Saad; Holger Boche,,,ai4nextg2025.txt
+1,2025,paper,Conditional Denoising Diffusion Autoencoders for Wireless Semantic Communications,Mehdi Letafati; Samad Ali; Matti Latva-aho,,,ai4nextg2025.txt
+1,2025,paper,"Data-Free Quantization of Neural Receivers: When 4-Bit Succeeds, Why 6-Bit Matters for 6G",SaiKrishna Yellapragada; Esa Ollila; Mário Costa,,,ai4nextg2025.txt
+1,2025,paper,A Probabilistic Approach to Pose Synchronization for Multi-Reference Alignment with applications to MIMO wireless communication systems,Rob Romijnders; Gabriele Cesa; Christos Louizos; Kumar Pratik; Arash Behboodi,,,ai4nextg2025.txt
+1,2025,paper,From Simulation to Practice: Generalizable Deep Reinforcement Learning for Cellular Schedulers,Petteri Kela; Bryan Liu; Alvaro Valcarce Rial,,,ai4nextg2025.txt
+1,2025,paper,Adaptive GNN-based Proportional-Fair Scheduling in MIMO Networks for Non-stationary Channels,Yirong Cheng; Divyanshu Pandey; Ashutosh Sabharwal,,,ai4nextg2025.txt
+1,2025,paper,Fairness-Oracular MARL with Competitor-Aware Signals for Collaborative Inference,Hansong Zhou; Xiaonan Zhang,,,ai4nextg2025.txt
+1,2025,paper,Adaptive Cooperative Transmission Design for Ultra-Reliable Low-Latency Communications via Deep Reinforcement Learning,Hyemin Yu; Hong-Chuan Yang,,,ai4nextg2025.txt
+1,2025,session,Talks and panels,,,,ai4nextg2025.txt
+1,2025,talk,A Compression Algorithm for Distributed LMMs with Different Information Fusion Techniques,Eren Balevi,Talks and panels,,ai4nextg2025.txt
+1,2025,session,Organizers,,,,ai4nextg2025.txt
+1,2025,talk,Organizing committee,Cong Shen (organizer); Christopher Brinton (organizer); Gauri Joshi (organizer); Hyeji Kim (organizer); Osvaldo Simeone (organizer); Shiqiang Wang (organizer); Taesang Yoo (organizer); Jun Zhang (organizer),Organizers,,ai4nextg2025.txt

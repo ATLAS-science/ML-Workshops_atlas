@@ -1,0 +1,70 @@
+# AI for Earth Sciences 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16105 (read 2026-12-22)
+DeepFish: A realistic fish‑habitat dataset to evaluate algorithms for underwater visual analysis | Alzayat Saleh {Alzayat Saleh Dblpcebxjfdi}; Issam Hadj Laradji {Issam Hadj Laradji Dblpbecxaaed}; David Vázquez {David Vázquez Dblpjexigfd}
+Automatic three‐dimensional mapping for tree diameter measurements in inventory operations | Jean-François Tremblay {Jean-François Tremblay Dblpcajxiceb}; Martin Beland {Martin Beland Dblpdjxjgbj}; Richard Gagnon {Richard Gagnon Dblpcdjxfabi}; François Pomerleau {François Pomerleau Dblphbxcbci}; Philippe Giguère {Philippe Giguère Dblpjdxeifb}
+Graph Learning for Inverse Landscape Genetics | Prathamesh Dharangutte {Prathamesh Dharangutte Dblpcghxjgdb}; Christopher Musco {Christopher Musco Dblpbejxcced}
+Understanding Climate Impacts on Vegetation with Gaussian Processes in Granger Causality | Miguel Morata-Dolz {Miguel Morata-Dolz Dblpciaxddib}; Diego Bueso {Diego Bueso Dblpccjxgeci}; Maria Piles {Maria Piles Dblpefxijfi}; Gustau Camps-Valls {Gustau Camps-Valls Dblpdcxfcjd}
+Efficient Reservoir Management through Deep Reinforcement Learning | Xinrun Wang {Xinrun Wang Dblpbjjxgebd}; Tarun Nair {Tarun Nair Dblpciaxdebj}; Haoyang Li {Haoyang Li Dblpbbixaaae}; Yuh Sheng Reuben Wong {Yuh Sheng Reuben Wong Dblpciaxddjd}; Nachiket Kelkar {Nachiket Kelkar Dblpciaxcjji}; Srinivas Vaidyanathan {Srinivas Vaidyanathan Dblpciaxdefb}; Rajat Nayak {Rajat Nayak Dblpciaxdecf}; Bo An {Bo An Dblpecxgbhiyb}; Jagdish Krishnaswamy {Jagdish Krishnaswamy Dblpbjdxheag}; Milind Tambe {Milind Tambe Dblpghxcggh}
+Generating Synthetic Multispectral Satellite Imagery from Sentinel-2 | Tharun Mohandoss {Tharun Mohandoss Dblpcdcxbhhe}; Aditya Kulkarni {Aditya Kulkarni Dblpjdxigdg}; Daniel Northrup {Daniel Northrup Dblpciaxdaee}; Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh}; Hamed Alemohammad {Hamed Alemohammad Dblpcdaxefai}
+WildfireDB: A Spatio-Temporal Dataset Combining Wildfire Occurrence with Relevant Covariates | Samriddhi Singla {Samriddhi Singla Dblpccjxigih}; Tina Diao {Tina Diao Dblpchgxgjbb}
+LandCoverNet: A global benchmark land cover classification training dataset | Hamed Alemohammad {Hamed Alemohammad Dblpcdaxefai}; Kevin Booth {Kevin Booth Dblpciaxdibj}
+Applying Machine Learning to Crowd-sourced Data from Earthquake Detective | Omkar Ranadive {Omkar Ranadive Dblpchaxccaf}; Suzan van der Lee {Suzan van der Lee Dblpchixcdii}; Vivian Tang {Vivian Tang Dblpchixdcci}; Kevin Chao {Kevin Chao Dblpjcxbacie}
+Developing High Quality Training Samples for Deep Learning Based Local Climate Classification in Korea | Minho Kim {Minho Kim Dblphhxcdfe}; Doyoung Jeong {Doyoung Jeong Dblpchhxjcbd}; Hyoungwoo Choi {Hyoungwoo Choi Dblpchhxjeib}; Yongil Kim {Yongil Kim Dblpjgxehbc}
+Optimising Placement of Pollution Sensors in Windy Environments | Sigrid Passano Hellan {Sigrid Passano Hellan Dblpcibxhici}; Christopher G. Lucas {Christopher G. Lucas Dblpgjxdajd}; Nigel H. Goddard {Nigel H. Goddard Dblpdfxba}
+Unsupervised Regionalization of Particle-resolved Aerosol Mixing State Indices on the Global Scale | Zhonghua Zheng {Zhonghua Zheng Dblpbicxaafb}; Joseph Ching {Joseph Ching Dblpciaxdabf}; Jeffrey H. Curtis {Jeffrey H. Curtis Dblpbiexihci}; Yu Yao {Yu Yao Dblpeaxdhhi}; Peng Xu {Peng Xu Dblpiexfig}; Matthew West {Matthew West Dblpbgxbhcgyb}; Nicole Riemer {Nicole Riemer Dblpcedxbfai}
+Semantic Segmentation of Medium-Resolution Satellite Imagery using Conditional Generative Adversarial Networks | Aditya Kulkarni {Aditya Kulkarni Dblpjdxigdg}; Tharun Mohandoss {Tharun Mohandoss Dblpcdcxbhhe}; Daniel Northrup {Daniel Northrup Dblpciaxdaee}; Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh}; Hamed Alemohammad {Hamed Alemohammad Dblpcdaxefai}
+Spectral Unmixing With Multinomial Mixture Kernel and Wasserstein Generative Adversarial Loss | Savas Özkan {Savas Özkan Dblpbegxcdci}; Gozde Bozdagi Akar {Gozde Bozdagi Akar Dblpaxgbakar}
+Towards Automated Satellite Conjunction Management with Bayesian Deep Learning | Francesco Pinto {Francesco Pinto Dblpcibxhehh}; Giacomo Acciarini {Giacomo Acciarini Dblpchdxiefi}; Sascha Metz {Sascha Metz Dblpcibxhehi}; Sarah Boufelja {Sarah Boufelja Dblpbfhxhihc}; Sylvester Kaczmarek {Sylvester Kaczmarek Dblpcibxhgeg}; Klaus Merz {Klaus Merz Dblpchcxeccd}; José A. Martinez-Heras {José A. Martinez-Heras Dblpcibxiajb}; Francesca Letizia {Francesca Letizia Dblpcgdxdaji}; Christopher Bridges {Christopher Bridges Dblpcibxhgce}; Atilim Günes Baydin {Atilim Günes Baydin Dblpdhxdcfi}
+Inductive Predictions of Extreme Hydrologic Events in The Wabash River Watershed | Nicholas Majeske {Nicholas Majeske Dblpccexjhaj}; Bidisha Abesh {Bidisha Abesh Dblpcjbxefdc}; Chen Zhu {Chen Zhu Dblpfjxbafcc}; Ariful Azad {Ariful Azad Dblphjxiedg}
+@session Talks and panels |
+@talk Sensors and Sampling | Johanna Hansen {Johanna Hansen Dblpcafxdaji}
+@talk Yogesh Girdhar - Enabling Vision Guided Interactive Exploration in Bandwidth Limited Environments | Yogesh A Girdhar {Yogesh A Girdhar Dblpafxgdji}
+@talk Eyes in the sky without boots on the ground: Using satellites and machine learning to monitor agriculture and food security during COVID-19 | Hannah Kerner {Hannah Kerner Dblpcbixcgeg}
+@talk Autonomous Robot Manipulation for Planetary Science: Mars Sample Return, Climbing Lava Tubes | Renaud Detry {Renaud Detry Dblpdbxfjhh}
+@talk Ecology | Natasha Dudek
+@talk Talk | Dan Morris
+@talk Talk | Giulio De Leo
+@talk Segmentation of Soil Degradation Sites in Swiss Alpine Grasslands with Deep Learning | Maxim Samarin {Maxim Samarin Dblpcdcxedag}
+@talk Novel application of Convolutional Neural Networks for the meta-modeling of large-scale spatial data | Kiri Stern
+@talk Interpreting the Impact of Weather on Crop Yield Using Attention | Tryambak Gangopadhyay {Tryambak Gangopadhyay Dblpcgixfedh}
+@talk Water | Surya Karthik Mukkavilli {Surya Karthik Mukkavilli Dblpcebxfaig}
+@talk Talk | Pierre Gentine {Pierre Gentine Dblpcabxifha}
+@talk A Machine Learner's Guide to Streamflow Prediction | Martin Gauch {Martin Gauch Dblpcdfxaddf}
+@talk A Deep Learning Architecture for Conservative Dynamical Systems: Application to Rainfall-Runoff Modeling | Grey Nearing {Grey Nearing Dblpcefxchdb}
+@talk Dynamic Hydrology Maps from Satellite-LiDAR Fusion | Gonzalo M García {Gonzalo M García Dblpdihxfahc}
+@talk Talk | Milind Tambe {Milind Tambe Dblpghxcggh}
+@talk Atmosphere | Tom Beucler {Tom Beucler Dblpcedxdgdg}
+@talk Michael Pritchard | Mike Pritchard {Mike Pritchard Dblpcgdxgidc}
+@talk Elizabeth Barnes | Elizabeth A. Barnes {Elizabeth A. Barnes Dblpcffxhbbj}
+@talk Spatio-temporal segmentation and tracking of weather patterns with light-weight Neural Networks | Lukas Kapp-Schwoerer {Lukas Kapp-Schwoerer Dblpcjaxbjib}
+@talk Leveraging Lightning with Convolutional Recurrent AutoEncoder and ROCKET for Severe Weather Detection | Nadia Ahmed {Nadia Ahmed Dblpbeixgigh}
+@talk Towards Data-Driven Physics-Informed Global Precipitation Forecasting from Satellite Imagery | Valentina Zantedeschi {Valentina Zantedeschi Dblpbhjxcbih}
+@talk Simulations, Physics-guided, and ML Theory | Karthik Kashinath {Karthik Kashinath Dblpbiaxigdb}
+@talk Talk | Stephan Mandt {Stephan Mandt Dblpbehxfabi}
+@talk Talk | Rose Yu {Rose Yu Dblpbgexhdbe}
+@talk Multiresolution Tensor Learning for Efficient and Interpretable Spatiotemporal Analysis | Raechel Walker {Raechel Walker Dblpddaxggaj}
+@talk Climate-StyleGAN : Modeling Turbulent ClimateDynamics Using Style-GAN | Rishabh Gupta {Rishabh Gupta Dblpidxgfff}
+@talk Interpretable Deep Generative Spatio-Temporal Point Processes | Shixiang Zhu {Shixiang Zhu Dblpbddxdifd}
+@talk Completing physics-based model by learning hidden dynamics through data assimilation | Arthur Filoche {Arthur Filoche Dblpcicxaafd}
+@talk People-Earth | Mayur Mudigonda {Mayur Mudigonda Dblpbegxaaee}
+@talk Solid Earth | Kelly Kochanski {Kelly Kochanski Dblpcedxcgfc}
+@talk Soft Attention Convolutional Neural Networks for Rare Event Detection in Sequences | Mandar Kulkarni
+@talk An End-to-End Earthquake Monitoring Method for Joint Earthquake Detection and Association using Deep Learning | Weiqiang Zhu
+@talk Single-Station Earthquake Location Using Deep Neural Networks | S. Mostafa Mousavi
+@talk Framework for automatic globally optimal well log correlation | Oleh Datskiv
+@talk Benchmark Datasets | Karthik Kashinath {Karthik Kashinath Dblpbiaxigdb}
+@talk Talk | Stephan Rasp
+@talk RainBench: Enabling Data-Driven Precipitation Forecasting on a Global Scale | Catherine Tong {Catherine Tong Dblpcbgxgfcf}
+@talk An Active Learning Pipeline to Detect Hurricane Washover in Post-Storm Aerial Images | Evan Goldstein {Evan Goldstein Dblpcbhxcfhb}
+@talk Workshop Closing Remarks | Surya Karthik Mukkavilli {Surya Karthik Mukkavilli Dblpcebxfaig}
+@talk Bias correction of global climate model using machine learning algorithms to determine meteorological variables in different tropical climates of Indonesia | Juan Nathaniel {Juan Nathaniel Dblpdbbxaaic}
+@talk Temporally Weighting Machine Learning Models for High-Impact Severe Hail Prediction | Amanda Burke {Amanda Burke Dblpdbixdidj}
+@talk Integrating data assimilation with structurally equivariant spatial transformers: Physically consistent data-driven models for weather forecasting | Ashesh Chattopadhyay {Ashesh Chattopadhyay Dblpbjbxafci}
+@talk MonarchNet: Differentiating Monarch Butterflies from Those with Similar Appearances | Thomas Chen {Thomas Chen Dblpgfxbjce}
+@talk Nowcasting Solar Irradiance Over Oahu | Peter Sadowski {Peter Sadowski Dblpbdjxbdaf}
+@talk Interpretability in Convolutional Neural Networks for Building Damage Classification in Satellite Imagery | Thomas Chen {Thomas Chen Dblpgfxbjce}
+@talk Domain Adaptive Shake-shake Residual Network for Corn Disease Recognition | Yuan Fang {Yuan Fang Dblpccxjibyb}
+@talk A Comparison of Data-Driven Models for Predicting Stream Water Temperature | Helen Weierbach {Helen Weierbach Dblpdjbxfgch}
+@talk Predicting Streamflow By Using BiLSTM with Attention from heterogeneous spatiotemporal remote sensing products | Udit Bhatia - IITGN
+@session Organizers |
+@talk Organizing committee | Surya Karthik Mukkavilli {Surya Karthik Mukkavilli Dblpcebxfaig} [organizer]; Johanna Hansen {Johanna Hansen Dblpcafxdaji} [organizer]; Natasha Dudek [organizer]; Tom Beucler {Tom Beucler Dblpcedxdgdg} [organizer]; Kelly Kochanski {Kelly Kochanski Dblpcedxcgfc} [organizer]; Mayur Mudigonda {Mayur Mudigonda Dblpbegxaaee} [organizer]; Karthik Kashinath {Karthik Kashinath Dblpbiaxigdb} [organizer]; Amy McGovern {Amy McGovern Dblpgbxcaa} [organizer]; Paul D Miller [organizer]; Chad Frischmann [organizer]; Pierre Gentine {Pierre Gentine Dblpcabxifha} [organizer]; Gregory Dudek {Gregory Dudek Dblpdxgregorydudek} [organizer]; Aaron Courville {Aaron Courville Dblpeeexhdhc} [organizer]; Daniel Kammen {Daniel Kammen Dblpebhxegcd} [organizer]; Vipin Kumar [organizer]

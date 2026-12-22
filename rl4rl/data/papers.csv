@@ -1,0 +1,37 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,An Empirical Evaluation of Posterior Sampling for Constrained Reinforcement Learning,Danil Provodin; Pratik Gajane; Mykola Pechenizkiy; Maurits Kaptein,,,rl4rl2022.txt
+1,2022,paper,MARLIM: Multi-Agent Reinforcement Learning for Inventory Management,Rémi Leluc; Elie Kadoche; Antoine Bertoncello; Sébastien Gourvénec,,,rl4rl2022.txt
+1,2022,paper,A Versatile and Efficient Reinforcement Learning Approach for Autonomous Driving,Guan Wang; Haoyi Niu; desheng zhu; Jianming HU; Xianyuan Zhan; Guyue Zhou,,,rl4rl2022.txt
+1,2022,paper,Semi-analytical Industrial Cooling System Model for Reinforcement Learning,Yuri Chervonyi; Praneet Dutta,,,rl4rl2022.txt
+1,2022,paper,Structured Q-learning For Antibody Design,Alexander Cowen-Rivers; Philip John Gorinski; aivar sootla; Asif Khan; Jun WANG; Jan Peters; Haitham Bou Ammar,,,rl4rl2022.txt
+1,2022,paper,Hierarchical Reinforcement Learning for Furniture Layout in Virtual Indoor Scenes,Xinhan Di; Pengqian Yu,,,rl4rl2022.txt
+1,2022,paper,Learning an Adaptive Forwarding Strategy for Mobile Wireless Networks: Resource Usage vs. Latency,Victoria Manfredi; Alicia Wolfe; Xiaolan Zhang; Bing Wang,,,rl4rl2022.txt
+1,2022,paper,Safe Reinforcement Learning for Automatic Insulin Delivery in Type I Diabetes,Maxime Louis; Hector Romero Ugalde; Pierre Gauthier; Alice Adenis; Yousra Tourki; Erik Huneker,,,rl4rl2022.txt
+1,2022,paper,Power Grid Congestion Management via Topology Optimization with AlphaZero,Matthias Dorfer; Anton R. Fuxjaeger; Kristián Kozák; Patrick Blies; Marcel Wasserer,,,rl4rl2022.txt
+1,2022,paper,Multi-Agent Reinforcement Learning with Shared Resources for Inventory Management,Yuandong Ding; Mingxiao Feng; Guozi Liu; Wei Jiang; Chuheng Zhang; Li Zhao; Lei Song; Houqiang Li; Yan Jin; Jiang Bian,,,rl4rl2022.txt
+1,2022,paper,LibSignal: An Open Library for Traffic Signal Control,Hao Mei; Xiaoliang Lei; Longchao Da; Bin Shi; Hua Wei,,,rl4rl2022.txt
+1,2022,paper,Implementing Reinforcement Learning Datacenter Congestion Control in NVIDIA NICs,Benjamin Fuhrer; Yuval Shpigelman; Chen Tessler; Shie Mannor; Gal Chechik; Eitan Zahavi; Gal Dalal,,,rl4rl2022.txt
+1,2022,paper,Provably Efficient Reinforcement Learning for Online Adaptive Influence Maximization,Kaixuan Huang; Yu Wu; Xuezhou Zhang; Shenyinying Tu; Qingyun Wu; Mengdi Wang; Huazheng Wang,,,rl4rl2022.txt
+1,2022,paper,Pareto-Optimal Diagnostic Policy Learning in Clinical Applications via Semi-Model-Based Deep Reinforcement Learning,zheng Yu; Yikuan Li; Joseph Kim; Kaixuan Huang; Yuan Luo; Mengdi Wang,,,rl4rl2022.txt
+1,2022,paper,tinyMAN: Lightweight Energy Manager using Reinforcement Learning for Energy Harvesting Wearable IoT Devices,Toygun Basaklar; Yigit Tuncel; Umit Ogras,,,rl4rl2022.txt
+1,2022,paper,Optimizing Audio Recommendations for the Long-Term,Lucas Maystre; Daniel Russo; Yu Zhao,,,rl4rl2022.txt
+1,2022,paper,Controlling Commercial Cooling Systems Using Reinforcement Learning,Jerry Luo; Cosmin Paduraru; Octavian Voicu; Yuri Chervonyi; Scott Munns; Jerry Li; Crystal Qian; Praneet Dutta; Daniel Mankowitz; Jared Quincy Davis; Ningjia Wu; Xingwei Yang; Chu-Ming Chang; Ted Li; Rob Rose; Mingyan Fan; Hootan Nakhost; Tinglin Liu; Deeni Fatiha; Neil Satra; Juliet Rothenberg; Molly Carlin; Satish Tallapaka; Sims Witherspoon; David Parish; Peter Dolan; Chenyu Zhao,,,rl4rl2022.txt
+1,2022,paper,Multi-Agent Reinforcement Learning for Fast-Timescale Demand Response,Vincent Mai; Philippe Maisonneuve; Tianyu Zhang; Jorge Montalvo Arvizu; Liam Paull; Antoine Lesage-Landry,,,rl4rl2022.txt
+1,2022,paper,Identifying Disparities in Sepsis Treatment by Learning the Expert Policy,Hyewon Jeong; Siddharth Nayak; Taylor Killian; Sanjat Kanjilal; Marzyeh Ghassemi,,,rl4rl2022.txt
+1,2022,paper,Bandits for Online Calibration: An Application to Content Moderation on Social Media Platforms,Vashist Avadhanula; Omar Abdul Baki; Hamsa Bastani; Osbert Bastani; Caner Gocmen; Daniel Haimovich; Darren Hwang; Dmytro Karamshuk; Thomas Leeper; Jiayuan Ma; Gregory macnamara; Jake Mullet; Christopher Palow; Sung Park; Varun S Rajagopal; Kevin Schaeffer; Parikshit Shah; Deeksha Sinha; Nicolas Stier-Moses; Ben Xu,,,rl4rl2022.txt
+1,2022,paper,Beyond CAGE: Investigating Generalization of Learned Autonomous Network Defense Policies,Melody Wolk; Andy Applebaum; Camron Dennler; Patrick Dwyer; Marina Moskowitz; Harold Nguyen; Nicole Nichols; Nicole Park; Paul Rachwalski; Frank Rau; Adrian Webster,,,rl4rl2022.txt
+1,2022,paper,Optimizing Industrial HVAC Systems with Hierarchical Reinforcement Learning,William Wong; Praneet Dutta; Octavian Voicu; Yuri Chervonyi; Cosmin Paduraru; Jerry Luo,,,rl4rl2022.txt
+1,2022,paper,Reinforcement Learning Approaches for Traffic Signal Control under Missing Data,Hao Mei; Junxian Li; Bin Shi; Hua Wei,,,rl4rl2022.txt
+1,2022,paper,Reinforcement Learning-Based Air Traffic Deconfliction,Denis Osipychev; Dragos Margineantu,,,rl4rl2022.txt
+1,2022,paper,Automatic Evaluation of Excavator Operators using Learned Reward Functions,Pranav Agarwal; Marek Teichmann; Sheldon Andrews; Samira Ebrahimi Kahou,,,rl4rl2022.txt
+1,2022,paper,Function Approximations for Reinforcement Learning Controller for Wave Energy Converters,Soumyendu Sarkar; Vineet Gundecha; Alexander Shmakov; Sahand Ghorbanpour; Ashwin Ramesh Babu; Alexandre Pichard; Mathieu Cocho,,,rl4rl2022.txt
+1,2022,session,Talks and panels,,,,rl4rl2022.txt
+1,2022,invited,Outracing Champion Gran Turismo Drivers with Deep Reinforcement Learning,Peter Stone,Talks and panels,,rl4rl2022.txt
+1,2022,invited,"Scaling reinforcement learning in the real world, from gaming to finance to manufacturing",Robert Nishihara,Talks and panels,,rl4rl2022.txt
+1,2022,invited,Deep Reinforcement Learning for Real-World Inventory Management,Dhruv Madeka,Talks and panels,,rl4rl2022.txt
+1,2022,invited,AlphaTensor: Discovering faster matrix multiplication algorithms with RL,Matej Balog,Talks and panels,,rl4rl2022.txt
+1,2022,panel,Panel RL Implementation,Xiaolin Ge; Alborz Geramifard; Kence Anderson; Craig Buhr; Robert Nishihara; Yuandong Tian,Talks and panels,,rl4rl2022.txt
+1,2022,panel,Panel RL Benchmarks,MINMIN CHEN; Pablo Samuel Castro; Caglar Gulcehre; Tony Jebara; Peter Stone,Talks and panels,,rl4rl2022.txt
+1,2022,panel,Panel RL Theory-Practice Gap,Peter Stone; Matej Balog; Jonas Buchli; Jason Gauci; Dhruv Madeka,Talks and panels,,rl4rl2022.txt
+1,2022,session,Organizers,,,,rl4rl2022.txt
+1,2022,talk,Organizing committee,Yuxi Li (organizer); Emma Brunskill (organizer); MINMIN CHEN (organizer); Omer Gottesman (organizer); Lihong Li (organizer); Yao Liu (organizer); Zhiwei Tony Qin (organizer); Matthew Taylor (organizer),Organizers,,rl4rl2022.txt

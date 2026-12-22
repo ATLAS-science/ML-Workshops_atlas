@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-trischler-dblpbhhxjbdh, dblp: "177/9137"}
+  - {id: name:alessandro-sordoni-dblpfhxhgec, dblp: "57/7642"}
+  - {id: name:angela-fan-dblpbjcxbihc, dblp: "192/1872"}
+  - {id: name:angeliki-lazaridou-dblphjxjgfg, dblp: "79/9656"}
+  - {id: name:dafna-shahaf-dblpacxcghc, dblp: "02/2672"}
+  - {id: name:daniel-ricks-dblpbjixbfcd, dblp: "198/1523"}
+  - {id: name:faeze-brahman-dblpchgxgaaf, dblp: "276/6005"}
+  - {id: name:hal-daume-iii-dblphhxcifg, dblp: "77/2856"}
+  - {id: name:jason-weston-dblpcjxgjhh, dblp: "29/6977"}
+  - {id: name:karthik-narasimhan-dblpbehxadcc, dblp: "147/0322"}
+  - {id: name:layla-el-asri-dblpbcaxciih, dblp: "120/2887"}
+  - {id: name:marc-alexandre-cote-dblpbbixjgdg, dblp: "118/9636"}
+  - {id: name:mark-o-riedl-dblprxmarkoriedl, dblp: "r/MarkORiedl"}
+  - {id: name:matthew-hausknecht-dblpeaixibgg, dblp: "408/8166"}
+  - {id: name:nanyun-peng-dblpbbhxeadg, dblp: "117/4036"}
+  - {id: name:nate-kushman-dblpjixgggb, dblp: "98/6661"}
+  - {id: name:prithviraj-ammanabrolu-dblpcacxcdfb, dblp: "202/2351"}
+  - {id: name:ronen-tamari-dblpbiixfhhb, dblp: "188/5771"}
+  - {id: name:ruo-yu-tao-dblpcdcxbjfd, dblp: "232/1953"}
+  - {id: name:tom-zahavy-dblpbejxabec, dblp: "149/0142"}
+  - {id: name:wendy-tay-dblpccexcacc, dblp: "224/2022"}
+  - {id: name:xingdi-yuan-dblpeaxbabeh, dblp: "40/10147"}
+  - {id: name:yonatan-bisk-dblpdixjcic, dblp: "38/9282"}

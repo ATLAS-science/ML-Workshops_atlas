@@ -1,0 +1,74 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Partial Channel Dependence with Channel Masks for Time Series Foundation Model,Seunghan Lee; Taeyoung Park; Kibok Lee,,,tsalm2024.txt
+1,2024,paper,Time Series under Temporal Label Noise,Sujay Nagaraj; Walter Gerych; Sana Tonekaboni; Anna Goldenberg; Berk Ustun; Tom Hartvigsen,,,tsalm2024.txt
+1,2024,paper,PaPaGei: Open Foundation Models for Optical Physiological Signals,Arvind Pillai; Dimitrios Spathis; Fahim Kawsar; Mohammad Malekzadeh,,,tsalm2024.txt
+1,2024,paper,TimeSeriesExam: A Time Series Understanding Exam,Yifu Cai; Arjun Choudhry; Mononito Goswami; Artur Dubrawski,,,tsalm2024.txt
+1,2024,paper,TimePFN: Effective Multivariate Time Series Forecasting with Synthetic Data,Ege Onur Taga; Muhammed Emrullah Ildiz; Samet Oymak,,,tsalm2024.txt
+1,2024,paper,Towards Time-Series Reasoning with LLMs,Winnie Chow; Lauren Gardiner; Haraldur Hallgrimsson; Maxwell Xu; Shirley Ren,,,tsalm2024.txt
+1,2024,paper,Benchmarking out-of-the-box forecasters of varying scales in biology,Anthony Culos; Mohammed AlQuraishi,,,tsalm2024.txt
+1,2024,paper,Scaling-laws for Large Time-series Models,JUSTIN ALSING; Thomas Edwards; Benjamin Wandelt; James Alvey; Nam Nguyen,,,tsalm2024.txt
+1,2024,paper,Towards Resolution-Aware Retrieval Augmented Zero-Shot Forecasting,Iman Deznabi; Peeyush Kumar; Madalina Fiterau,,,tsalm2024.txt
+1,2024,paper,Maven: A Multimodal Foundation Model for Supernova Science,Gemma Zhang; Thomas Helfer; Alex Gagliano; Siddharth Mishra-Sharma; V Villar,,,tsalm2024.txt
+1,2024,paper,Mamba4Cast: Efficient Zero-Shot Time Series Forecasting with State Space Models,Sathya Kamesh Bhethanabhotla; Omar Swelam; Julien Siems; David Salinas; Frank Hutter,,,tsalm2024.txt
+1,2024,paper,Masking the Gaps: An Imputation-Free Approach to Time Series Modeling with Missing Data,Abhilash Neog; Arka Daw; Sepideh Fatemi Khorasgani; Anuj Karpatne,,,tsalm2024.txt
+1,2024,paper,MEDS-torch: An ML Pipleine for Inductive Experiments for EHR Medical Foundation Models,Nassim Oufattole; Teya Bergamaschi; Pawel Renc; Aleksia Kolo; Matthew McDermott; Collin Stultz,,,tsalm2024.txt
+1,2024,paper,Generalized Prompt Tuning: How to Use a Frozen Pre-Trained Univariate Time Series Foundation Model for Multivariate Time Series Prediction,Mingzhu Liu; Angela Chen; George H Chen,,,tsalm2024.txt
+1,2024,paper,Efficient Time Series Processing for Transformers and State-Space Models through Token Merging,Leon Götz; Marcel Kollovieh; Stephan Günnemann; Leo Schwinn,,,tsalm2024.txt
+1,2024,paper,Towards Large-scale Clinical Multi-variate Time-series Datasets,Manuel Burger; Fedor Sergeev; Malte Londschien; Daphné Chopard; Hugo Yèche; Eike Gerdes; Polina Leshetkina; Alexander Morgenroth; Zeynep Babür; Jasmina Bogojeska; Martin Faltys; Rita Kuznetsova; Gunnar Rätsch,,,tsalm2024.txt
+1,2024,paper,Scaling to Billion Parameters for Time Series Foundation Models with Mixture of Experts,Xiaoming Shi; Shiyu Wang; Yuqi Nie; Dianqi Li; Zhou Ye; Qingsong Wen; Ming Jin,,,tsalm2024.txt
+1,2024,paper,Optimizing Time Series Forecasting Architectures: A Hierarchical Neural Architecture Search Approach,Difan Deng; Marius Lindauer,,,tsalm2024.txt
+1,2024,paper,LETS-C: Leveraging Text Embedding for Time Series Classification,Rachneet Kaur; Zhen Zeng; Tucker Balch; Manuela Veloso,,,tsalm2024.txt
+1,2024,paper,Unveiling and Manipulating Concepts in Time Series Foundation Models,Michal Wilinski; Mononito Goswami; Nina Żukowska; Willa Potosnak; Artur Dubrawski,,,tsalm2024.txt
+1,2024,paper,From RNNs to Foundation Models: An Empirical Study on Commercial Building Energy Consumption,Shourya Bose; Yijiang Li; Amy Van Sant; Yu Zhang; Kibaek Kim,,,tsalm2024.txt
+1,2024,paper,♠ SPADE ♠ Split Peak Attention DEcomposition,Malcolm Wolff; Kin Gutierrez; Boris Oreshkin; Sunny Ruan; Sitan Yang; Abhinav Katoch; Shankar Ramasubramanian; Youxin Zhang; Michael Mahoney; Dmitry Efimov; Vincent Quenneville-Belair,,,tsalm2024.txt
+1,2024,paper,TrajGPT: Healthcare Time-Series Representation Learning for Trajectory Prediction,Ziyang Song; Qincheng Lu; Mike He Zhu; David Buckeridge; Yue Li,,,tsalm2024.txt
+1,2024,paper,Test-Time Learning For Time Series Forecasting,Panayiotis Christou; Shichu Chen; Xupeng Chen; Parijat Dube,,,tsalm2024.txt
+1,2024,paper,Unveiling the Potential of Text in High-Dimensional Time Series Forecasting,Xin Zhou; Weiqing Wang; SHILIN QU; Zhiqiang Zhang; Christoph Bergmeir,,,tsalm2024.txt
+1,2024,paper,LiMTR: Time Series Motion Prediction for Diverse Road Users through Multimodal Feature Integration,Camiel Oerlemans; Bram Grooten; Michiel Braat; Alaa Alassi; Emilia Silvas; Decebal Constantin Mocanu,,,tsalm2024.txt
+1,2024,paper,Measuring Pre-training Data Quality without Labels for Time Series Foundation Models,Songkang Wen; Vasilii Feofanov; Jianfeng Zhang,,,tsalm2024.txt
+1,2024,paper,Domain-adapted Lag-Llama for Time Series Forecasting in the African Retail Sector,Kelian Massa; Dario Fanucchi,,,tsalm2024.txt
+1,2024,paper,Effectively Leveraging Exogenous Information across Neural Forecasters,Andres Potapczynski; Kin Gutierrez; Malcolm Wolff; Andrew Wilson; Dmitry Efimov; Vincent Quenneville-Belair,,,tsalm2024.txt
+1,2024,paper,Transformer-based Time-Series Biomarker Discovery for COPD Diagnosis,Soham Gadgil; Joshua Galanter; Mohammadreza Negahdar,,,tsalm2024.txt
+1,2024,paper,The Tabular Foundation Model TabPFN Outperforms Specialized Time Series Forecasting Models Based on Simple Features,Shi Bin Hoo; Samuel Müller; David Salinas; Frank Hutter,,,tsalm2024.txt
+1,2024,paper,Probabilistic Forecasting for Building Energy Systems: Are Time-Series Foundation Models the Answer?,Young-Jin Park; François Germain; Jing Liu; Ye Wang; Gordon Wichern; Toshiaki Koike-Akino; Navid Azizan; Christopher Laughman; Ankush Chakrabarty,,,tsalm2024.txt
+1,2024,paper,Fine-Tuning a Time Series Foundation Model with Wasserstein Loss,Andrei Chernov,,,tsalm2024.txt
+1,2024,paper,Reimagining Time Series Foundation Models: Metadata and State-Space Model Perspectives,Pengrui Quan; Ozan Mulayim; Liying Han; Dezhi Hong; Mario Berges; Mani Srivastava,,,tsalm2024.txt
+1,2024,paper,When Larger Isn’t Better: Lightweight CNNs Outperform Large Time-Series Models in Classification of Oil and Gas Drilling Data,abdallah benzine; J.S. Buiting; Soumyadipta Sengupta; Badal Gupta; Youssef Tamaazousti,,,tsalm2024.txt
+1,2024,paper,Do we really need Foundation Models for multi-step-ahead Epidemic Forecasting?,Mrinmoy Dey; Aprameyo Chakrabartty; Dhruv Sarkar; Tanujit Chakraborty,,,tsalm2024.txt
+1,2024,paper,A Language Model-Guided Framework for Mining Time Series with Distributional Shifts,Haibei Zhu; Yousef El-Laham; Elizabeth Fons; Svitlana Vyetrenko,,,tsalm2024.txt
+1,2024,paper,GIFT-Eval: A Benchmark for General Time Series Forecasting Model Evaluation,Ibrahim Taha Aksu; Gerald Woo; Juncheng Liu; Xu Liu; Chenghao Liu; Silvio Savarese; Caiming Xiong; Doyen Sahoo,,,tsalm2024.txt
+1,2024,paper,Enhancing Multivariate Time Series Forecasting via Multi-Task Learning and Random Matrix Theory,Romain Ilbert; Malik Tiomoko; Cosme Louart; Vasilii Feofanov; Themis Palpanas; Ievgen Redko,,,tsalm2024.txt
+1,2024,paper,Beyond LoRA: Exploring Efficient Fine-Tuning Techniques for Time Series Foundational Models,Divij Gupta; Anubhav Bhatti; Surajsinh Parmar,,,tsalm2024.txt
+1,2024,paper,Incorporating Metabolic Information into LLMs for Anomaly Detection in Clinical Time-Series,Maxx Richard Rahman; Ruoxuan Liu; Wolfgang Maass,,,tsalm2024.txt
+1,2024,paper,Zero shot time series forecasting using Kolgomorov Arnold Networks,Abhiroop Bhattacharya; Nandinee Haq,,,tsalm2024.txt
+1,2024,paper,Critical Evaluation of Time Series Foundation Models in Demand Forecasting,Santosh Puvvada; Satyajit Chaudhuri,,,tsalm2024.txt
+1,2024,paper,Context is Key: A Benchmark for Forecasting with Essential Textual Information,Arjun Ashok; Andrew Williams; Étienne Marcotte; Valentina Zantedeschi; Jithendaraa Subramanian; Roland Riachi; James Requeima; Alexandre Lacoste; Irina Rish; Nicolas Chapados; Alexandre Drouin,,,tsalm2024.txt
+1,2024,paper,Revisiting Masked Auto-Encoders for ECG-Language Representation Learning,HUNG MANH PHAM; Aaqib Saeed; Dong Ma,,,tsalm2024.txt
+1,2024,paper,Weakly-supervised Multi-sensor Anomaly Detection with Time-series Foundation Models,Zelin He; Matthew Reimherr; Sarah Alnegheimish; Akash Chandrayan,,,tsalm2024.txt
+1,2024,paper,UniTST: Effectively Modeling Inter-Series and Intra-Series Dependencies for Multivariate Time Series Forecasting,Juncheng Liu; Chenghao Liu; Gerald Woo; Yiwei Wang; Bryan Hooi; Caiming Xiong; Doyen Sahoo,,,tsalm2024.txt
+1,2024,paper,KAN4Drift: Are KAN Effective for Identifying and Tracking Concept Drift in Time Series?,Kunpeng Xu; Lifei Chen; Shengrui Wang,,,tsalm2024.txt
+1,2024,paper,Text2Freq: Learning Series Patterns from Text via Frequency Domain,Ming-Chih Lo; Ching Chang; Wen-Chih Peng,,,tsalm2024.txt
+1,2024,paper,In-context Quantile Regression for Multi-product Inventory Management using Time-series Transformers,Magnus Josef Maichle; Sohom Mukherjee; Kai Michael Günder; Ivane Antonov; Nikolai Stein; Richard Pibernik,,,tsalm2024.txt
+1,2024,paper,Implicit Reasoning in Deep Time Series Forecasting,Willa Potosnak; Cristian Challu; Mononito Goswami; Michal Wilinski; Nina Żukowska; Artur Dubrawski,,,tsalm2024.txt
+1,2024,paper,Preventing Conflicting Gradients in Neural Temporal Point Process Models for Irregular Time Series Data,Tanguy Bosser; Souhaib Ben Taieb,,,tsalm2024.txt
+1,2024,paper,Enhance Time Series Modeling by Integrating LLM,Can (Sam) Chen; Gabriel Oliveira; Hossein Sharifi-Noghabi; Tristan Sylvain,,,tsalm2024.txt
+1,2024,paper,General-Purpose Brain Foundation Models for Time-Series Neuroimaging Data,Mohammad Javad Darvishi Bayazi; Hena Ghonia; Roland Riachi; Bruno Aristimunha; Arian Khorasani; Md Rifat Arefin; Amin Darabi; Guillaume Dumas; Irina Rish,,,tsalm2024.txt
+1,2024,paper,Towards Long-Context Time Series Foundation Models,Nina Żukowska; Mononito Goswami; Michal Wilinski; Willa Potosnak; Artur Dubrawski,,,tsalm2024.txt
+1,2024,paper,Joint Embedding go Temporal,Sofiane ENNADIR; Siavash Golkar; Leopoldo Sarra,,,tsalm2024.txt
+1,2024,paper,Towards Unbiased Evaluation of Time-series Anomaly Detector,Debarpan Bhattacharya; Sumanta Mukherjee; Chandramouli Kamanchi; Vijay Ekambaram; Arindam Jati; Pankaj Dayama,,,tsalm2024.txt
+1,2024,paper,Leveraging Periodicity for Robustness with Multi-modal Mood Pattern Models,Jaya Narain; Qinhua Sun; Oussama Elachqar; Haraldur Hallgrimsson; Feng Zhu; Shirley Ren,,,tsalm2024.txt
+1,2024,paper,Sequential Order-Robust Mamba for Time Series Forecasting,Seunghan Lee; Juri Hong; Kibok Lee; Taeyoung Park,,,tsalm2024.txt
+1,2024,paper,Align and Fine-Tune: Enhancing LLMs for Time-Series Forecasting,Ching Chang; Wei-Yao Wang; Wen-Chih Peng; Tien-Fu Chen; Sagar Samtani,,,tsalm2024.txt
+1,2024,paper,LLMForecaster: Improving Seasonal Event Forecasts with Unstructured Textual Data,Hanyu Zhang; Chuck Arvin; Dmitry Efimov; Michael Mahoney; Dominique Perrault-Joncas; Shankar Ramasubramanian; Andrew Wilson; Malcolm Wolff,,,tsalm2024.txt
+1,2024,paper,Mixture of Experts for Time Series Foundation Models,Xu Liu; Juncheng Liu; Gerald Woo; Ibrahim Taha Aksu; Chenghao Liu; Silvio Savarese; Caiming Xiong; Doyen Sahoo,,,tsalm2024.txt
+1,2024,paper,Deep Temporal Deaggregation: Large-Scale Spatio-Temporal Generative Models,David Bergström; Mattias Tiger; Fredrik Heintz,,,tsalm2024.txt
+1,2024,paper,Hierarchical Time Series Forecasting Via Latent Mean Encoding,Alessandro Salatiello; Stefan Birr; Manuel Kunz,,,tsalm2024.txt
+1,2024,paper,PRIMUS: Pretraining IMU Encoders with Multimodal and Self-Supervised Learning,Arnav Das; Chi Ian Tang; Fahim Kawsar; Mohammad Malekzadeh,,,tsalm2024.txt
+1,2024,paper,Stochastic Sparse Sampling: A Framework for Local Explainability in Variable-Length Medical Time Series,Xavier Mootoo; ALAN DIAZ-MONTIEL; Milad Lankarany; Hina Tabassum,,,tsalm2024.txt
+1,2024,paper,Adaptive Information Routing for Multi Modal Time Series Forecasting,Jun Seo; Hyeokjun Choe; Seohui Bae; Soyeon Park; Jinseok Yang; Dongwan Kang; Woohyung Lim,,,tsalm2024.txt
+1,2024,paper,Catching the Spikes: Heteroscedastic Uncertainty Quantification for Enhanced Malaria Prediction,Feng Chen; Qi Qi; Jiayu Qiu; Kemeng Zhang; Xiang Li,,,tsalm2024.txt
+1,2024,paper,Electrocardiogram Report Generation and Question Answering via Retrieval-Augmented Self-Supervised Modeling,jialu tang; Tong Xia; Yuan Lu; Cecilia Mascolo; Aaqib Saeed,,,tsalm2024.txt
+1,2024,session,Talks and panels,,,,tsalm2024.txt
+1,2024,invited,Forecasting for Decision Making: What Are We Missing?,Valentina Zantedeschi,Talks and panels,,tsalm2024.txt
+1,2024,session,Organizers,,,,tsalm2024.txt
+1,2024,talk,Organizing committee,Arjun Ashok (organizer); Imry Kissos (organizer); Kashif Rasul (organizer); Abdul Fatir Ansari (organizer); Moshe Unger (organizer); Pedro Mercado (organizer); Laurent Callot (organizer); Stephan Johannes (organizer),Organizers,,tsalm2024.txt
