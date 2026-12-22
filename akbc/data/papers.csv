@@ -1,0 +1,27 @@
+edition,year,kind,title,people,session,track,programme
+1,2014,session,Organizers,,,,akbc2014.txt
+1,2014,talk,Organizing committee,Sameer Singh (organizer); Fabian M Suchanek (organizer); Sebastian Riedel (organizer); Partha P. Talukdar (organizer); Kevin Murphy (organizer); Christopher Ré (organizer); William Cohen (organizer); Tom Mitchell (organizer); Andrew McCallum (organizer); Jason E Weston (organizer); Ramanathan Guha (organizer); Boyan Onyshkevych (organizer); Hoifung Poon (organizer); Oren Etzioni (organizer); Ari Kobren (organizer); Arvind Neelakantan (organizer); Peter Clark (organizer),Organizers,,akbc2014.txt
+2,2017,paper,Commonsense LocatedNear Relation Extraction,Frank F. Xu; Bill Y. Lin; Kenny Q. Zhu,,,akbc2017.txt
+2,2017,paper,Enforcing Output Constraints via SGD: A Step Towards Neural Lagrangian Relaxation,Jay Yoon Lee; Michael L. Wick; Jean-Baptiste Tristan; Jaime G. Carbonell,,,akbc2017.txt
+2,2017,paper,Fast Linear Model for Knowledge Graph Embeddings,Armand Joulin; Edouard Grave; Piotr Bojanowski; Maximilian Nickel; Tomás Mikolov,,,akbc2017.txt
+2,2017,paper,Using Noisy Extractions to Discover Causal Knowledge,Dhanya Sridhar; Jay Pujara; Lise Getoor,,,akbc2017.txt
+2,2017,paper,Multi-graph Affinity Embeddings for Multilingual Knowledge Graphs,Muhao Chen; Tao Zhou; Pei Zhou; Carlo Zaniolo,,,akbc2017.txt
+2,2017,paper,Learning Abduction under Partial Observability,Zongyi Li; Brendan Juba; Evan Miller,,,akbc2017.txt
+2,2017,paper,Contextual Pattern Embeddings for One-shot Relation Extraction,Abiola Obamuyide; Andreas Vlachos,,,akbc2017.txt
+2,2017,paper,Go for a Walk and Arrive at the Answer: Reasoning Over Knowledge Bases with Reinforcement Learning,Rajarshi Das; Shehzaad Dhuliawala; Manzil Zaheer; Luke Vilnis; Ishan Durugkar; Akshay Krishnamurthy; Alex Smola; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,Learning String Alignments for Entity Aliases,Aaron Traylor; Nicholas Monath; Rajarshi Das; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,False Positive and Cross-relation Signals in Distant Supervision Data,Anca Dumitrache; Lora Aroyo; Chris Welty,,,akbc2017.txt
+2,2017,paper,Improving Distantly Supervised Relation Extraction using Word and Entity Based Attention,Sharmistha Jat; Siddhesh Khandelwal; Partha P. Talukdar,,,akbc2017.txt
+2,2017,paper,Couch potato or gym addict? Semantic lifestyle profiling with wearables and knowledge graphs,Natalia Díaz Rodríguez; Aki Härmä; Ignacio Huitzil; Fernando Bobillo; Umberto Straccia; Rim Helaoui,,,akbc2017.txt
+2,2017,paper,Entity-centric Attribute Feedback for Interactive Knowledge Bases,Ari Kobren; Nicholas Monath; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,Revisiting Simple Neural Networks for Learning Representations of Knowledge Graphs,Srinivas Ravishankar; Chandrahas Dewangan; Partha P. Talukdar,,,akbc2017.txt
+2,2017,paper,Multimodal Attribute Extraction,Robert L. Logan IV; Samuel Humeau; Sameer Singh,,,akbc2017.txt
+2,2017,paper,Learning to Organize Knowledge with N-Gram Machines,Fan Yang; William W. Cohen; Jiazhong Nie; Ni Lao,,,akbc2017.txt
+2,2017,paper,Extending Knowledge Bases Using Images,Vincent P. A. Lonij; Ambrish Rawat; Maria-Irina Nicolae,,,akbc2017.txt
+2,2017,paper,Attending to All Mention Pairs for Full Abstract Biological Relation Extraction,Patrick Verga; Emma Strubell; Ofer Shai; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,Finer Grained Entity Typing with TypeNet,Shikhar Murty; Patrick Verga; Luke Vilnis; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,RelNet: End-to-end Modeling of Entities & Relations,Trapit Bansal; Arvind Neelakantan; Andrew McCallum,,,akbc2017.txt
+2,2017,paper,A Study of Automatically Acquiring Explanatory Inference Patterns from Corpora of Explanations: Lessons from Elementary Science Exams,Peter Jansen,,,akbc2017.txt
+2,2017,paper,Embedding Multimodal Relational Data,Pouya Pezeshkpour; Liyan Chen; Sameer Singh,,,akbc2017.txt
+2,2017,session,Organizers,,,,akbc2017.txt
+2,2017,talk,Organizing committee,Jay Pujara (organizer); Dor Arad (organizer); Bhavana Dalvi Mishra (organizer); Tim Rocktäschel (organizer),Organizers,,akbc2017.txt

@@ -1,0 +1,59 @@
+# ICBINB 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49960 (read 2026-12-22)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+Exploring the Long-Term Generalization of Counting Behavior in RNNs | Nadine El-Naggar {Nadine El-Naggar Dblpddcxecii}; Pranava Madhyastha {Pranava Madhyastha Dblpbfbxifab}; Tillman Weyde {Tillman Weyde Dblpcfxggae}
+Scaling Laws Beyond Backpropagation | Matthew Filipovich {Matthew Filipovich Dblpdagxajjc}; Alessandro Cappelli {Alessandro Cappelli Dblphixgfig}; Daniel Hesslow {Daniel Hesslow Dblpciexjaje}; Julien Launay {Julien Launay Dblpcecxjcje}
+Dynamic Statistical Learning with Engineered Features Outperforms Deep Neural Networks for Smart Building Cooling Load Predictions | Yiren Liu {Yiren Liu Dblpcdcxdcaa}; S. Joe Qin; Xiangyu Zhao; Yixiao HUANG {Yixiao HUANG Dblpbdaxgicaye}; Shenglong Yao {Shenglong Yao Dblpddbxfjig}; Guo Han {Guo Han Dblpdeixjfih}
+Spread Love Not Hate: Undermining the Importance of Hateful Pre-training for Hate Speech Detection | Omkar Gokhale {Omkar Gokhale Dblpdbixjead}; Aditya Kane {Aditya Kane Dblpdbhxaidi}; Shantanu Patankar {Shantanu Patankar Dblpdbhxbbdb}; Tanmay Chavan {Tanmay Chavan Dblpbjaxeccd}; Raviraj Joshi {Raviraj Joshi Dblpccjxhcgj}
+On Equivalences between Weight and Function-Space Langevin Dynamics | Ziyu Wang; Yuhao Zhou; Ruqi Zhang {Ruqi Zhang Dblpbhcxejfc}; Jun Zhu
+Pitfalls of conditional computation for multi-modal learning | Ivaxi Sheth {Ivaxi Sheth Dblpcjbxcjbc}; Mohammad Havaei {Mohammad Havaei Dblpbbhxjbbg}; Samira Ebrahimi Kahou {Samira Ebrahimi Kahou Dblpcaxbbagj}
+The Effect of Data Dimensionality on Neural Network Prunability | Zachary Ankner {Zachary Ankner Dblpddexhicf}; Alex Renda {Alex Renda Dblpcagxgfgi}; Gintare Karolina Dziugaite {Gintare Karolina Dziugaite Dblpbgdxbhhe}; Jonathan Frankle {Jonathan Frankle Dblpbgjxjhhg}; Tian Jin {Tian Jin Dblpjixdedf}
+Spike-and-Slab Probabilistic Backpropagation: When Smarter Approximations Make No Difference | Evan Ott; Sinead Williamson {Sinead Williamson Dblpihxddid}
+Can We Forecast And Detect Earthquakes From Heterogeneous Multivariate Time Series Data? | Asadullah Hill Galib {Asadullah Hill Galib Dblpcedxbgbg}; Luke Cullen {Luke Cullen Dblpddaxabbg}; Andy Smith {Andy Smith Dblpchxegjc}; Debvrat Varshney {Debvrat Varshney Dblpcfdxgaie}; Edward Brown {Edward Brown Dblpigxfbhg}; Peter Chi; Xiangning Chu {Xiangning Chu Dblpeddxdejb}; Filip Svoboda {Filip Svoboda Dblpcdhxcfdb}
+Surgical Fine-Tuning Improves Adaptation to Distribution Shifts | Yoonho Lee {Yoonho Lee Dblpcbdxiaig}; Annie Chen {Annie Chen Dblpchhxbfch}; Fahim Tajwar {Fahim Tajwar Dblpcjcxbfae}; Ananya Kumar {Ananya Kumar Dblpbjcxaehe}; Huaxiu Yao {Huaxiu Yao Dblpbjhxbgdf}; Percy Liang {Percy Liang Dblpaexbhab}; Chelsea Finn {Chelsea Finn Dblpbdbxbhid}
+Models with Conditional Computation Learn Suboptimal Solutions | Mohammed Muqeeth {Mohammed Muqeeth Dblpdcaxeedh}; Haokun Liu {Haokun Liu Dblpbgjxaega}; Colin Raffel {Colin Raffel Dblpbejxaaic}
+On The Diversity of ASR Hypotheses In Spoken Language Understanding | Surya Kant Sahu {Surya Kant Sahu Dblpciexjabc}; Swaraj Dalmia {Swaraj Dalmia Dblpddgxhfbi}
+Lessons from Developing Multimodal Models with Code and Developer Interactions | Nicholas Botzer {Nicholas Botzer Dblpchfxifah}; Yasanka Horawalavithana {Yasanka Horawalavithana Dblpbhexeiej}; Tim Weninger {Tim Weninger Dblphdxcabf}; Svitlana Volkova {Svitlana Volkova Dblpbjxigaj}
+An Empirical Analysis of the Advantages of Finite v.s. Infinite Width Bayesian Neural Networks | Jiayu Yao {Jiayu Yao Dblpeaxhhae}; Yaniv Yacoby {Yaniv Yacoby Dblpcfcxejgi}; Beau Coker {Beau Coker Dblpcbixgheg}; Weiwei Pan {Weiwei Pan Dblpgaxjgbb}; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+Are Neurons Actually Collapsed? On the Fine-Grained Structure in Neural Representations | Yongyi Yang {Yongyi Yang Dblpafxdgfd}; Jacob Steinhardt {Jacob Steinhardt Dblpdfxbagcf}; Wei Hu {Wei Hu Dblpfcxbhd}
+Model Stitching: Looking For Functional Similarity Between Representations | Adriano Hernandez {Adriano Hernandez Dblpdecxjehb}; Rumen Dangovski {Rumen Dangovski Dblpcahxifeg}; Peter Y. Lu {Peter Y. Lu Dblpceexjjdh}
+On the Sparsity of Image Super-resolution Network | Chenyu Dong {Chenyu Dong Dblpcfhxdgac}; Hailong Ma {Hailong Ma Dblpfcxhedg}; Jinjin Gu {Jinjin Gu Dblpcajxfhaj}; Ruofan Zhang {Ruofan Zhang Dblpbhjxfaej}; Jieming Li {Jieming Li Dblpbgjxfeee}; Chun Yuan {Chun Yuan Dblpaaxefhcyd}
+The curse of (non)convexity: The case of an Optimization-Inspired Data Pruning algorithm | Fadhel Ayed {Fadhel Ayed Dblpcdgxfjbc}; Soufiane Hayou {Soufiane Hayou Dblpccaxfgbh}
+An Empirical Study on Clustering Pretrained Embeddings: Is Deep Strictly Better? | Tyler Scott {Tyler Scott Dblpccaxeded}; Ting Liu; Michael Mozer {Michael Mozer Dblpmxmichaelcmozer}; Andrew Gallagher {Andrew Gallagher Dblpdcxhigi}
+When Are Graph Neural Networks Better Than Structure-Agnostic Methods? | Diana Gomes {Diana Gomes Dblpcecxfcga}; Fred RL; Kyriakos Efthymiadis {Kyriakos Efthymiadis Dblpbdbxfdea}; Ann Nowe {Ann Nowe Dblpjfxcdc}; Peter Vrancx {Peter Vrancx Dblpifxfgc}
+The (Un)Scalability of Heuristic Approximators for NP-Hard Search Problems | Sumedh Dattaguru Pendurkar {Sumedh Dattaguru Pendurkar Dblpceixeaja}; Taoan Huang {Taoan Huang Dblpcebxhgja}; Sven Koenig {Sven Koenig Dblpkxsvenkoenig}; Guni Sharon {Guni Sharon Dblphdxjifd}
+DARTFormer: Finding The Best Type Of Attention | Jason Brown; Yiren Zhao {Yiren Zhao Dblpcaaxchfe}; I Shumailov; Robert Mullins {Robert Mullins Dblpdbxhij}
+Exploring the Sharpened Cosine Similarity | Skyler Wu {Skyler Wu Dblpdfdxaefc}; Fred Lu {Fred Lu Dblpcbfxjffh}; Edward Raff {Edward Raff Dblpcaexddgj}; James Holt {James Holt Dblpjdxbcei}
+Are you using test log-likelihood correctly? | Sameer Deshpande {Sameer Deshpande Dblpcgixgihd}; Soumya Ghosh {Soumya Ghosh Dblpfixfbdi}; Tin Nguyen {Tin Nguyen Dblpcdbxhgjd}; Tamara Broderick {Tamara Broderick Dblpeaxhebc}
+On the performance of Direct Loss Minimization for Bayesian Neural Networks | Yadi Wei {Yadi Wei Dblpcgcxdchd}; Roni Khardon {Roni Khardon Dblpgcxbhij}
+How many trained neural networks are needed for influence estimation in modern deep learning? | Sasha (Alexandre) Doubov {Sasha (Alexandre) Doubov Dblpcibxjiei}; Tianshi Cao {Tianshi Cao Dblpcchxcfhe}; David Acuna {David Acuna Dblpcbhxcjag}; Sanja Fidler {Sanja Fidler Dblpaixggah}
+Much Easier Said Than Done: Falsifying the Causal Relevance of Decoding Methods | Lucas Hayne {Lucas Hayne Dblpchfxihbg}; Abhijit Suresh {Abhijit Suresh Dblpbifxjhfh}; Hunar Jain {Hunar Jain Dblpddcxgdjd}; Rahul Kumar Mohan Kumar; R. McKell Carter
+Evaluating Robust Perceptual Losses for Image Reconstruction | Tobias Uelwer {Tobias Uelwer Dblpcecxjaid}; Felix Michels {Felix Michels Dblpcecxijei}; Oliver De Candido {Oliver De Candido Dblpbhdxhafa}
+The Best Deep Ensembles Sacrifice Predictive Diversity | Taiga Abe {Taiga Abe Dblpfexbbcdj}; Estefany Kelly Buchanan {Estefany Kelly Buchanan Dblpciaxbbji}; Geoff Pleiss {Geoff Pleiss Dblpbjjxbgjd}; John Cunningham
+Certified defences hurt generalisation | Piersilvio De Bartolomeis {Piersilvio De Bartolomeis Dblpdbdxccdf}; Jacob Clarysse {Jacob Clarysse Dblpdbfxaaib}; Fanny Yang {Fanny Yang Dblpbcgxeifc}; Amartya Sanyal {Amartya Sanyal Dblpcadxiiah}
+Continuous Soft Pseudo-Labeling in ASR | Tatiana Likhomanenko {Tatiana Likhomanenko Dblpcacxcaje}; Ronan Collobert {Ronan Collobert Dblpadxeadc}; Navdeep Jaitly {Navdeep Jaitly Dblpaexgbdh}; Samy Bengio {Samy Bengio Dblpbxsamybengio}
+When Does Re-initialization Work? | Sheheryar Zaidi {Sheheryar Zaidi Dblpcghxfgfg}; Tudor Berariu {Tudor Berariu Dblpbdexbaea}; Hyunjik Kim {Hyunjik Kim Dblpbiaxfdij}; Jörg Bornschein {Jörg Bornschein Dblpbdxifba}; Claudia Clopath {Claudia Clopath Dblpdhxgdii}; Yee Whye Teh {Yee Whye Teh Dblpiixceid}; Razvan Pascanu {Razvan Pascanu Dblpgfxidgi}
+On the Maximum Hessian Eigenvalue and Generalization | Simran Kaur {Simran Kaur Dblpcbbxdegfyb}; Jeremy Cohen {Jeremy Cohen Dblpcfxdfdiyb}; Zachary Chase Lipton {Zachary Chase Lipton Dblpbecxcidj}
+Volume-based Performance not Guaranteed by Promising Patch-based Results in Medical Imaging | Abhishek Moturu {Abhishek Moturu Dblpcggxjgfh}; Sayali Joshi {Sayali Joshi Dblpcijxbjhj}; Andrea S. Doria {Andrea S. Doria Dblpcacxehaiyb}; Anna Goldenberg {Anna Goldenberg Dblpagxdfed}
+Denoising Deep Generative Models | Gabriel Loaiza-Ganem {Gabriel Loaiza-Ganem Dblpcdixbgbh}; Brendan Leigh Ross {Brendan Leigh Ross Dblpcjfxaaji}; Luhuan Wu {Luhuan Wu Dblpcefxfabg}; John P. Cunningham {John P. Cunningham Dblpfbxeahh}; Jesse C. Cresswell {Jesse C. Cresswell Dblpchjxghge}; Anthony L. Caterini {Anthony L. Caterini Dblpbghxedid}
+Lempel-Ziv Networks | Rebecca Saul {Rebecca Saul Dblpddexechi}; Mohammad Mahmudul Alam {Mohammad Mahmudul Alam Dblpcghxhaah}; John Hurwitz {John Hurwitz Dblpddexechc}; Edward Raff {Edward Raff Dblpcaexddgj}; Tim Oates {Tim Oates Dblpdexdice}; James Holt {James Holt Dblpjdxbcei}
+Adversarial Attacks are a Surprisingly Strong Baseline for Poisoning Few-Shot Meta-Learners | Elre T. Oldewage {Elre Oldewage Dblpcbexahga}; John Bronskill {John Bronskill Dblpccaxfdba}; Richard E. Turner {Richard E. Turner Dblpeaxfdfc}
+@session Talks and panels |
+@talk Researchers Comparing DNNs to Brains Need to Adopt Standard Methods of Science | Jeffrey Bowers {Jeffrey Bowers Dblpffxihac}
+@talk Researchers Comparing DNNs to Brains Need to Adopt Standard Methods of Science | Jeffrey Bowers {Jeffrey Bowers Dblpffxihac}
+@talk On the Elements of Theory in Neuroscience | Lawrence Udeigwe
+@talk On the Elements of Theory in Neuroscience | Lawrence Udeigwe
+@talk Elre Talea Oldewage: Adversarial Attacks are a Surprisingly Strong Baseline for Poisoning Few-Shot Meta-Learners | Elre Oldewage {Elre Oldewage Dblpcbexahga}
+@talk On the Limitations of Bayesian Uncertainty in Adversarial Settings | Kathrin Grosse {Kathrin Grosse Dblpbcaxbifg}
+@talk On the Limitations on Bayesian Uncertainty in Adversarial Settings | Kathrin Grosse {Kathrin Grosse Dblpbcaxbifg}
+@talk When Bayesian Orthodoxy Can Go Wrong: Model Selection and Out-of-Distribution Generalization | Andrew Gordon Wilson {Andrew Gordon Wilson Dblpgfxbaefd}
+@talk When Bayesian Orthodoxy Can Go Wrong: Model Selection and Out-of-Distribution Generalization | Andrew Gordon Wilson {Andrew Gordon Wilson Dblpgfxbaefd}
+@talk Causal Principles Meet Deep Learning: Successes and Challenges | Kun Zhang {Kun Zhang Dblpjgxdbbfyb}
+@talk Causal Principles Meet Deep Learning: Successes and Challenges | Kun Zhang {Kun Zhang Dblpjgxdbbfyb}
+@talk Surprising failures of standard practices in ML when the sample size is small | Fanny Yang {Fanny Yang Dblpbcgxeifc}
+@talk Surprising failures of standard practices in ML when the sample size is small | Fanny Yang {Fanny Yang Dblpbcgxeifc}
+@talk Paradigmatic Revolutions in Computer Vision | Andreas Kriegler {Andreas Kriegler Dblpdahxibhb}
+@talk Identifying the Context Shift between Test Benchmarks and Production Data | Matt Groh
+@talk Analysing the Relations of Misclassified Inputs Between Models | Hadar Shavit {Hadar Shavit Dblpddgxddfh}
+@session Organizers |
+@talk Organizing committee | Arno Blaas {Arno Blaas Dblpccgxigbe} [organizer]; Sahra Ghalebikesabi {Sahra Ghalebikesabi Dblpcihxfaji} [organizer]; Javier Antorán {Javier Antorán Dblpcdexiibi} [organizer]; Fan Feng {Fan Feng Dblpbdxhhgd} [organizer]; Melanie F. Pradier {Melanie F. Pradier Dblpbjdxhaae} [organizer]; Ian Mason {Ian Mason Dblpbefxfhjh} [organizer]; David Rohde {David Rohde Dblpbaxejid} [organizer]

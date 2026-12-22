@@ -1,0 +1,52 @@
+# The workshops, one a line: id, short name, full name, what it is about.
+# id	short	name	about
+robotlearn	Robot Learning	Robot Learning Workshop	robots that learn from data and from their own tries
+ai4earth	AI for Earth Sciences	AI for Earth Sciences Workshop	learning from data about the Earth: weather, water, rocks
+afc	AFC (AFCI, AFCP, AFCR, AFT, AFME)	Algorithmic Fairness through the Lens of Causality, Robustness, Privacy, Time and Metrics	fair decisions by programs: how to define, measure and reach them
+lmrl	LMRL	Learning Meaningful Representations of Life	models that describe cells, genes and proteins
+flfm	FL@FM (SpicyFL)	International Workshop on Federated Learning (Data Privacy and Confidentiality; Scalability, Privacy, and Security; Federated Foundation Models)	training one model on many devices without collecting their data
+icbinb	ICBINB	I Can't Believe It's Not Better!	good ideas that did not work, and why
+ml4ad	ML4AD (MLITS)	Machine Learning for Autonomous Driving (Machine Learning for Intelligent Transportation Systems)	cars that drive themselves
+mlforsys	ML for Systems	Machine Learning for Systems	learning that makes computers, compilers and data centres faster
+ccai	Climate Change AI	Tackling Climate Change with Machine Learning	learning from data against climate change
+wordplay	Wordplay	Wordplay: When Language Meets Games	learning language in text games
+queer	Queer in AI	Queer in AI Workshop	community of queer scientists in artificial intelligence
+newinml	New in ML	New in Machine Learning	help for people who start research
+bai	Black in AI	Black in AI Workshop	community of Black scientists in artificial intelligence
+lxai	LatinX in AI	LatinX in AI (LXAI) Research Workshop	community of Latin American scientists in artificial intelligence
+wiml	WiML	Women in Machine Learning Workshop	community of women in machine learning
+muslims	Muslims in ML	Muslims in Machine Learning Workshop	community of Muslim scientists in machine learning
+gsai	Global South in AI	Global South in AI Workshop	community of scientists of the Global South
+ai4sci	AI4Science	AI for Science Workshop	artificial intelligence as a tool of every science
+hill	HiLL	Human in the Loop Learning Workshop	learning with a person who helps
+dmml	DMML	Challenges in Deploying and Monitoring Machine Learning Systems	models in daily service
+trl	TRL	Table Representation Learning Workshop	learning from tables
+tgl	TGL	Temporal Graph Learning Workshop	networks of links that change with time
+hoo	HOO	Order Up! The Benefits of Higher-Order Optimization in Machine Learning	faster learning with second derivatives
+ai4mat	AI4Mat	AI for Accelerated Materials Design	finding new materials faster
+rl4rl	RL4RealLife	Reinforcement Learning for Real Life Workshop	learning by reward in everyday systems
+mathai	MATH-AI	Workshop on Mathematical Reasoning and AI	machines that solve problems of mathematics
+ts4h	TS4H	Learning from Time Series for Health	heartbeats and other records over time
+want	WANT	Workshop on Advancing Neural Network Training: Computational Efficiency, Scalability, and Resource Optimization	training big networks with fewer computers
+realml	ReALML	Adaptive Experimental Design and Active Learning in the Real World	choosing the next experiment wisely
+genbio	GenBio	Generative AI and Biology	models that write new genes and proteins
+ml4audio	ML for Audio	Machine Learning for Audio (Signal Processing)	learning from sound: speech, music, noise
+amhn	AMHN	Associative Memory and Hopfield Networks	memories that are completed from a part
+aloe	ALOE	Agent Learning in Open-Endedness Workshop	worlds without a last level, where learning never ends
+genplan	GenPlan	Generalization in Planning	plans that also work for new tasks
+advml	AdvML-Frontiers	Workshop on New Frontiers in Adversarial Machine Learning	attacks on models and the defence
+tsalm	TSALM	Time Series in the Age of Large Models	big models that predict the future of a curve
+fm4science	FM4Science	Foundation Models for Science: Progress, Opportunities, and Challenges	big general models for scientists
+plural	Pluralistic Alignment	Pluralistic Alignment Workshop	models for people with different values
+sciforDL	SciForDL	Scientific Methods for Understanding Neural Networks	experiments that explain networks
+complearn	Compositional Learning	Compositional Learning: Perspectives, Methods, and Paths Forward	new wholes out of known parts
+llm4life	FM4LS	Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences	big models for biology
+arlet	ARLET	Workshop on Aligning Reinforcement Learning Experimentalists and Theorists	theory and practice of learning by reward
+dl4c	DL4C	Deep Learning for Code in the Agentic Era	machines that write programs
+spigm	SPIGM	Structured Probabilistic Inference and Generative Modeling	probability for complex objects
+fpi	FPI	Frontiers in Probabilistic Inference: Learning Meets Sampling	drawing samples with learned helpers
+ai4nextg	AI4NextG	AI and ML for Next-Generation Wireless Communications and Networking	learning for the next mobile networks
+tsw	Time Series	Time Series Workshop	predicting the future of a curve
+emc2	EMC2	Workshop on Energy Efficient Machine Learning and Cognitive Computing	learning that needs less electricity
+vigil	ViGIL	Visually Grounded Interaction and Language	words that point to what is seen
+akbc	AKBC	Workshop on Automated Knowledge Base Construction	collecting facts from texts by machine

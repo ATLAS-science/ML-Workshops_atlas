@@ -1,0 +1,96 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,"Think Locally, Act Globally: Federated Learning with Local and Global Representations",Paul Pu Liang; Terrance Liu; Liu Ziyin; Ruslan Salakhutdinov; Louis-Philippe Morency,,,flfm2019.txt
+1,2019,paper,FedMD: Heterogenous Federated Learning via Model Distillation,Daliang Li; Junpu Wang,,,flfm2019.txt
+1,2019,paper,Private Federated Learning with Domain Adaptation,Daniel W. Peterson; Pallika Kanani; Virendra J. Marathe,,,flfm2019.txt
+1,2019,paper,Improving Federated Learning Personalization via Model Agnostic Meta Learning,Yihan Jiang; Jakub Konecný; Keith Rush; Sreeram Kannan,,,flfm2019.txt
+1,2019,paper,MATCHA: Speeding Up Decentralized SGD via Matching Decomposition Sampling,Jianyu Wang; Anit Kumar Sahu; Zhouyi Yang; Gauri Joshi; Soummya Kar,,,flfm2019.txt
+1,2019,paper,A Communication Efficient Vertical Federated Learning Framework,Yang Liu; Yan Kang; Xinwei Zhang; Liping Li; Yong Cheng; Tianjian Chen; Mingyi Hong; Qiang Yang,,,flfm2019.txt
+1,2019,paper,Better Communication Complexity for Local SGD,Ahmed Khaled; Konstantin Mishchenko; Peter Richtarik,,,flfm2019.txt
+1,2019,paper,Federated Learning with Unbiased Gradient Aggregation and Controllable Meta Updating,Xin Yao; Tianchi Huang; Rui-Xiao Zhang; Ruiyu Li; Lifeng Sun,,,flfm2019.txt
+1,2019,paper,Exploring Private Federated Learning with Laplacian Smoothing,Zhicong Liang; Bao Wang; Quanquan Gu; Stanley J. Osher; Yuan Yao,,,flfm2019.txt
+1,2019,paper,Federated Learning with Bayesian Differential Privacy,Aleksei Triastcyn; Boi Faltings,,,flfm2019.txt
+1,2019,session,Organizers,,,,flfm2019.txt
+1,2019,talk,Organizing committee,Lixin Fan (organizer); Jakub Konecný (organizer); Yang Liu (organizer); Brendan McMahan (organizer); Virginia Smith (organizer); Han Yu (organizer),Organizers,,flfm2019.txt
+2,2020,session,Organizers,,,,flfm2020.txt
+2,2020,talk,Organizing committee,Xiaolin Andy Li (organizer); Dejing Dou (organizer); Ameet Talwalkar (organizer); Hongyu Li (organizer); Jianzong Wang (organizer); Yanzhi Wang (organizer),Organizers,,flfm2020.txt
+3,2023,paper,Text-driven Prompt Generation for Vision-Language Models in Federated Learning,Chen Qiu; Xingyu Li; Chaithanya Kumar Mummadi; Madan Ganesh; Zhenzhen Li; Lu Peng; Wan-Yi Lin,,,flfm2023.txt
+3,2023,paper,HePCo: Data-Free Heterogeneous Prompt Consolidation for Continual Federated Learning,Shaunak Halbe; James S Smith; Junjiao Tian; Zsolt Kira,,,flfm2023.txt
+3,2023,paper,Beyond Gradient and Priors in Privacy Attacks: Leveraging Pooler Layer Inputs of Language Models in Federated Learning,Jianwei Li; Sheng Liu; Qi Lei,,,flfm2023.txt
+3,2023,paper,FOCUS: Fairness via Agent-Awareness for Federated Learning on Heterogeneous Data,Wenda Chu; Chulin Xie; Boxin Wang; Linyi Li; Lang Yin; Arash Nourian; Han Zhao; Bo Li,,,flfm2023.txt
+3,2023,paper,FedSoL: Bridging Global Alignment and Local Generality in Federated Learning,Gihun Lee; Minchan Jeong; SangMook Kim; Jaehoon Oh; Se-Young Yun,,,flfm2023.txt
+3,2023,paper,One-shot Empirical Privacy Estimation for Federated Learning,Galen Andrew; Peter Kairouz; Sewoong Oh; Alina Oprea; Brendan McMahan; Vinith Suriyakumar,,,flfm2023.txt
+3,2023,paper,Profit: Benchmarking Personalization and Robustness Trade-off in Federated Prompt Tuning,Liam Collins; Shanshan Wu; Sewoong Oh; Khe Sim,,,flfm2023.txt
+3,2023,paper,SLoRA: Federated Parameter Efficient Fine-Tuning of Language Models,Sara Babakniya; Ahmed Elkordy; Yahya Ezzeldin; Qingfeng Liu; Kee-Bong Song; Mostafa El-Khamy; Salman Avestimehr,,,flfm2023.txt
+3,2023,paper,The Fair Value of Data Under Heterogeneous Privacy Constraints in Federated Learning,Justin Kang; Kannan Ramchandran; Ramtin Pedarsani,,,flfm2023.txt
+3,2023,paper,Towards Building the FederatedGPT: Federated Instruction Tuning,Jianyi Zhang; Saeed Vahidian; Martin Kuo; Chunyuan Li; Ruiyi Zhang; Tong Yu; Guoyin Wang; Yiran Chen,,,flfm2023.txt
+3,2023,paper,Federated Learning for Speech Recognition: Revisiting Current Trends Towards Large-Scale ASR,Shams Azam; Martin Pelikan; Vitaly Feldman; Kunal Talwar; Jan Silovsky; Tatiana Likhomanenko,,,flfm2023.txt
+3,2023,paper,LASER: Linear Compression in Wireless Distributed Optimization,Ashok Vardhan Makkuva; Marco Bondaschi; Thijs Vogels; Martin Jaggi; Hyeji Kim; Michael Gastpar,,,flfm2023.txt
+3,2023,paper,Beyond Parameter Averaging in Model Aggregation,Pol Garcia Recasens; Jordi Torres; Josep Lluís Berral; Søren Hauberg; Pablo Moreno-Muñoz,,,flfm2023.txt
+3,2023,paper,DPZero: Dimension-Independent and Differentially Private Zeroth-Order Optimization,Liang Zhang; Kiran Thekumparampil; Sewoong Oh; Niao He,,,flfm2023.txt
+3,2023,paper,An Empirical Evaluation of Federated Contextual Bandit Algorithms,Alekh Agarwal; Brendan McMahan; Zheng Xu,,,flfm2023.txt
+3,2023,paper,parameter averaging laws for multitask language models,Woojin Chung; Hyowon Cho; James Thorne; Se-Young Yun,,,flfm2023.txt
+3,2023,paper,Consensus Optimization at Representation: Improving Personalized Federated Learning via Data-Centric Regularization,Heng Zhu; Arya Mazumdar,,,flfm2023.txt
+3,2023,paper,Augmenting Federated Learning with Pretrained Transformers,Xuechen Zhang; Mingchen Li; Xiangyu Chang; Jiasi Chen; Amit Roy-Chowdhury; Ananda Theertha Suresh; Samet Oymak,,,flfm2023.txt
+3,2023,paper,Exploring User-level Gradient Inversion with a Diffusion Prior,Zhuohang Li; Andrew Lowy; Jing Liu; Toshiaki Koike-Akino; Bradley Malin; Kieran Parsons; Ye Wang,,,flfm2023.txt
+3,2023,paper,Making Batch Normalization Great in Federated Deep Learning,Jike Zhong; Hong-You Chen; Wei-Lun (Harry) Chao,,,flfm2023.txt
+3,2023,paper,Leveraging Foundation Models to Improve Lightweight Clients in Federated Learning,Xidong Wu; Wan-Yi Lin; Devin Willmott; Filipe Condessa; Yufei Huang; Zhenzhen Li; Madan Ganesh,,,flfm2023.txt
+3,2023,paper,MARINA Meets Matrix Stepsizes: Variance Reduced Distributed Non-Convex Optimization,Hanmin Li; Avetik Karagulyan; Peter Richtarik,,,flfm2023.txt
+3,2023,paper,Private and Personalized Histogram Estimation in a Federated Setting,Amrith Setlur; Vitaly Feldman; Kunal Talwar,,,flfm2023.txt
+3,2023,paper,"TAMUNA: Doubly Accelerated Federated Learning with Local Training, Compression, and Partial Participation",Laurent Condat; Ivan Agarský; Grigory Malinovsky; Peter Richtarik,,,flfm2023.txt
+3,2023,paper,FedML-HE: An Efficient Homomorphic-Encryption-Based Privacy-Preserving Federated Learning System,Weizhao Jin; Yuhang Yao; Shanshan Han; Carlee Joe-Wong; Srivatsan Ravi; Salman Avestimehr; Chaoyang He,,,flfm2023.txt
+3,2023,paper,MOFL/D: A Federated Multi-objective Learning Framework with Decomposition,Maria Hartmann; Grégoire Danoy; Mohammed Alswaitti; Pascal Bouvry,,,flfm2023.txt
+3,2023,paper,Absolute Variation Distance: an Inversion Attack Evaluation Metric for Federated Learning,Georgios Papadopoulos; Yash Satsangi; Shaltiel Eloul; Marco Pistoia,,,flfm2023.txt
+3,2023,paper,Fed3R: Recursive Ridge Regression for Federated Learning with strong pre-trained models,Eros Fanì; Raffaello Camoriano; Barbara Caputo; Marco Ciccone,,,flfm2023.txt
+3,2023,paper,Breaking Physical and Linguistic Borders: Multilingual Federated Prompt Tuning for Low-Resource Languages,Wanru Zhao; Yihong Chen; Royson Lee; Xinchi Qiu; Yan Gao; Hongxiang Fan; Nicholas Lane,,,flfm2023.txt
+3,2023,paper,Learning Optimizers for Local SGD,Charles-Étienne Joseph; Benjamin Thérien; Abhinav Moudgil; Boris Knyazev; Eugene Belilovsky,,,flfm2023.txt
+3,2023,paper,RealFM: A Realistic Mechanism to Incentivize Data Contribution and Device Participation,Marco Bornstein; Amrit Bedi; Anit Kumar Sahu; Furqan Khan; Furong Huang,,,flfm2023.txt
+3,2023,paper,Heterogeneous LoRA for Federated Fine-tuning of On-device Foundation Models,Yae Jee Cho; Luyang Liu; Zheng Xu; Aldi Fahrezi; Matt Barnes; Gauri Joshi,,,flfm2023.txt
+3,2023,paper,FDAPT: Federated Domain-adaptive Pre-training for Language Models,Lekang Jiang; Filip Svoboda; Nicholas Lane,,,flfm2023.txt
+3,2023,paper,Backdoor Threats from Compromised Foundation Models to Federated Learning,Xi Li; Songhe Wang; Chen Wu; Hao Zhou; Jiaqi Wang,,,flfm2023.txt
+3,2023,paper,Correlated Noise Provably Beats Independent Noise for Differentially Private Learning,Christopher A. Choquette-Choo; Krishnamurthy Dvijotham; Krishna Pillutla; Arun Ganesh; Thomas Steinke; Abhradeep Guha Thakurta,,,flfm2023.txt
+3,2023,paper,User Inference Attacks on Large Language Models,Nikhil Kandpal; Krishna Pillutla; Alina Oprea; Peter Kairouz; Christopher A. Choquette-Choo; Zheng Xu,,,flfm2023.txt
+3,2023,paper,FedFN: Feature Normalization for Alleviating Data Heterogeneity Problem in Federated Learning,SeongYoon Kim; Gihun Lee; Jaehoon Oh; Se-Young Yun,,,flfm2023.txt
+3,2023,paper,FedLDA: Personalized Federated Learning Through Collaborative Linear Discriminant Analysis,Connor Mclaughlin; Lili Su,,,flfm2023.txt
+3,2023,session,Talks and panels,,,,flfm2023.txt
+3,2023,invited,Federated Learning by Dataset Distillation,Cho-Jui Hsieh,Talks and panels,,flfm2023.txt
+3,2023,invited,"Federated Learning with Public and Private Data: From Small Models to Large, and Back",Zheng Xu,Talks and panels,,flfm2023.txt
+3,2023,invited,"When Foundation Model Meets Federated Learning: Motivations, Challenges, and Future Directions",Lingjuan Lyu,Talks and panels,,flfm2023.txt
+3,2023,invited,Federated Learning in Medical Imaging,Jayashree Kalpathy-Cramer,Talks and panels,,flfm2023.txt
+3,2023,invited,Decentralized LLM Agent Cloud Platform,Chaoyang He,Talks and panels,,flfm2023.txt
+3,2023,invited,On the 5th Generation of Local Training Methods in Federated Learning,Peter Richtarik,Talks and panels,,flfm2023.txt
+3,2023,panel,Panel Discussion,Sai Praneeth Karimireddy,Talks and panels,,flfm2023.txt
+3,2023,session,Organizers,,,,flfm2023.txt
+3,2023,talk,Organizing committee,Jinghui Chen (organizer); Lixin Fan (organizer); Gauri Joshi (organizer); Sai Praneeth Karimireddy (organizer); Stacy Patterson (organizer); Shiqiang Wang (organizer); Han Yu (organizer),Organizers,,flfm2023.txt
+4,2024,paper,ZOOPFL: Exploring Black-box Foundation Models for Personalized Federated Learning,Wang Lu; Hao Yu; Jindong Wang; Damien Teney; Haohan Wang; Yao Zhu; Yiqiang Chen; Qiang Yang; Xing Xie; Xiangyang Ji,,,flfm2024.txt
+4,2024,paper,Improving Group Connectivity for Generalization of Federated Deep Learning,Zexi Li; Jie Lin; Zhiqi Li; Didi Zhu; Rui Ye; Tao Shen; Tao Lin; Chao Wu,,,flfm2024.txt
+4,2024,paper,FedStein: Enhancing Multi-Domain Federated Learning Through James-Stein Estimator,Sunny Kumar Gupta; Amit Sethi,,,flfm2024.txt
+4,2024,paper,OPA: One-shot Private Aggregation with Single Client Interaction and its Applications to Federated Learning,Harish Karthikeyan; Antigoni Polychroniadou,,,flfm2024.txt
+4,2024,paper,Leveraging Unstructured Text Data for Federated Instruction Tuning of Large Language Models,Rui Ye; Rui Ge; Fengting Yuchi; Jingyi Chai; Yanfeng Wang; Siheng Chen,,,flfm2024.txt
+4,2024,paper,Momentum Approximation in Asynchronous Private Federated Learning,Tao Yu; Congzheng Song; Jianyu Wang; Mona Chitnis,,,flfm2024.txt
+4,2024,paper,Collaborative Learning with Shared Linear Representations: Statistical Rates and Optimal Algorithms,Xiaochun Niu; Lili Su; Jiaming Xu; Pengkun Yang,,,flfm2024.txt
+4,2024,paper,The Future of Large Language Model Pre-training is Federated,Lorenzo Sani; Alexandru-Andrei Iacob; Zeyu Cao; Bill Marino; Yan Gao; Tomas Paulik; Wanru Zhao; William Shen; Preslav Aleksandrov; Xinchi Qiu; Nicholas Lane,,,flfm2024.txt
+4,2024,paper,Federated Learning with Generative Content,Rui Ye; Xinyu Zhu; Jingyi Chai; Lingjuan Lyu; Chen Xie; Yanfeng Wang; Siheng Chen,,,flfm2024.txt
+4,2024,paper,Worldwide Federated Training of Language Models,Alexandru-Andrei Iacob; Lorenzo Sani; Bill Marino; Preslav Aleksandrov; William Shen; Nicholas Lane,,,flfm2024.txt
+4,2024,paper,DeComFL: Federated Learning with Dimension-Free Communication,Zhe Li; Bicheng Ying; Zidong Liu; Chaosheng Dong; Haibo Yang,,,flfm2024.txt
+4,2024,paper,Benchmarking Data Heterogeneity Evaluation Approaches for Personalized Federated Learning,Zhilong Li; Xiaohu Wu; Xiaoli Tang; Tiantian He; Yew Soon Ong; Mengmeng Chen; QIQI LIU; Qicheng Lao; Han Yu,,,flfm2024.txt
+4,2024,paper,Ferret: Federated Full-Parameter Tuning at Scale for Large Language Models,Yao Shu; Wenyang Hu; See-Kiong Ng; Bryan Kian Hsiang Low; Fei Yu,,,flfm2024.txt
+4,2024,paper,The SynapticCity Phenomenon: When All Foundation Models Marry Federated Learning and Blockchain,Sergio Zaera Mata; Roberto Gómez-Espinosa Martín,,,flfm2024.txt
+4,2024,paper,Adaptive Hybrid Model Pruning in Federated Learning through Loss Exploration,Christian Internò; Elena Raponi; Niki van Stein; Thomas Bäck; Markus Olhofer; Yaochu Jin; Barbara Hammer,,,flfm2024.txt
+4,2024,paper,Federated Dynamical Low-Rank Training with Global Loss Convergence Guarantees,Steffen Schotthöfer; M. Laiu,,,flfm2024.txt
+4,2024,paper,MAP: Model Merging with Amortized Pareto Front Using Limited Computation,Lu Li; Tianyu Zhang; Zhiqi Bu; Suyuchen Wang; Huan He; Jie Fu; Yonghui Wu; Jiang Bian; Yong Chen; Yoshua Bengio,,,flfm2024.txt
+4,2024,paper,Enhancing Causal Discovery in Federated Settings with Limited Local Samples,Xianjie Guo; Liping Yi; Xiaohu Wu; Kui Yu; Gang Wang,,,flfm2024.txt
+4,2024,paper,DMM: Distributed Matrix Mechanism for Differentially-Private Federated Learning using Packed Secret Sharing,Alexander Bienstock; Antigoni Polychroniadou; Ujjwal Kumar,,,flfm2024.txt
+4,2024,paper,Hot Pluggable Federated Learning,Lei SHEN; Zhenheng Tang; Lijun Wu; Yonggang Zhang; Xiaowen Chu; Tao Qin; Bo Han,,,flfm2024.txt
+4,2024,paper,On the Convergence Rates of Federated Q-Learning across Heterogeneous Environments,Muxing Wang; Pengkun Yang; Lili Su,,,flfm2024.txt
+4,2024,paper,Cohort Squeeze: Beyond a Single Communication Round per Cohort in Cross-Device Federated Learning,Kai Yi; Timur Kharisov; Igor Sokolov; Peter Richtarik,,,flfm2024.txt
+4,2024,paper,EncCluster: Bringing Functional Encryption in Federated Foundational Models,Vasileios Tsouvalas; Samaneh Mohammadi; Ali Balador; Tanir Özçelebi; Francesco Flammini; Nirvana Meratnia,,,flfm2024.txt
+4,2024,paper,$\texttt{pfl-research}$: simulation framework for accelerating research in Private Federated Learning,Filip Granqvist; Congzheng Song; Áine Cahill; Rogier van Dalen; Martin Pelikan; Yi Sheng Chan; Xiaojun Feng; Natarajan Krishnaswami; Vojta Jina; Mona Chitnis,,,flfm2024.txt
+4,2024,paper,Defection-Free Collaboration between Competitors in a Learning System,Mariel Werner; Sai Praneeth Karimireddy; Michael Jordan,,,flfm2024.txt
+4,2024,paper,Emerging Safety Attack and Defense in Federated Instruction Tuning of Large Language Models,Rui Ye; Jingyi Chai; Xiangrui Liu; Yaodong Yang; Yanfeng Wang; Siheng Chen,,,flfm2024.txt
+4,2024,session,Talks and panels,,,,flfm2024.txt
+4,2024,talk,Federated Large Language Models and Their Applications,Qiang Yang,Talks and panels,,flfm2024.txt
+4,2024,talk,The first AGI will be Federated,Nicholas Lane,Talks and panels,,flfm2024.txt
+4,2024,talk,Federated Optimization Beyond Standard Empirical Risk Minimization,Gauri Joshi,Talks and panels,,flfm2024.txt
+4,2024,talk,Machine Learning from Imbalanced Data Sources,Shiqiang Wang,Talks and panels,,flfm2024.txt
+4,2024,session,Organizers,,,,flfm2024.txt
+4,2024,talk,Organizing committee,Sai Praneeth Karimireddy (organizer); Xiaoxiao Li (organizer); Songtao Lu (organizer); Stacy Patterson (organizer); Pascal Poupart (organizer); Han Yu (organizer),Organizers,,flfm2024.txt

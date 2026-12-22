@@ -1,0 +1,179 @@
+# New in ML 2026, held with NeurIPS 2026
+# source: https://neurips.cc/virtual/2026/workshop/137782 (read 2026-12-22)
+LLM-in-the-Loop Feedback-Driven ETL: Toward Trustworthy Data Pipelines | Dhiaa Mejdi; Adel M Alimi {Adel M Alimi Dblpaxadelmalimi}
+Interpolation Is Not Invariance: Pair Count Is Not Coverage in Transformation Audits | Mohammed AHNOUCH {Mohammed AHNOUCH Dblpdgaxfbed}; Elaachak lotfi
+Is SwiGLU’s Open Positive Tail Necessary? Evidence from Closed-Tail Gating with MemGLU | Yuting Ge {Yuting Ge Dblpdhbxjdjf}; Yang Pengju; Mingkai Nie {Mingkai Nie Dblpeeexhbcj}
+Adaptive Hierarchical Robust Model Selection: The Cost of Certification under Grouped Evaluation | Denali Archer; Frederik Kelbel {Frederik Kelbel Dblpdiaxaaig}
+SIMPATIX: Transformer-Based Depression Prediction from Social Media Posts | Bhavya Thakur {Bhavya Thakur Dblpebhxiibb}; Raghavendra Thakur {Raghavendra Thakur Dblpebhxjajb}; Madhavendra Thakur {Madhavendra Thakur Dblpdjexhdch}
+Metric-as-Feature Leakage: A Feature-Side Failure Mode in Retriever Routing | Soumy Sawant; Chirag Joshi {Chirag Joshi Dblpceaxeidg}
+Retrieval-Guided Fine-Tuning as Noisy Estimation: Risk bounds and Architectural Analysis | Bhargav Lad {Bhargav Lad Dblpeehxaihb}; Yifan Hao {Yifan Hao Dblpbbixddbg}
+Sign compression for Muon: SignMuon, MuonSign, and the Limits of Error Feedback | Maria Smirnova {Maria Smirnova Dblpdexffih}; Alexey Kravatskiy {Alexey Kravatskiy Dblpecfxcedf}
+Verify-or-Abstain Evidence Pipelines: When Cryptographic Custody Is Necessary but Not Sufficient | Byron Lee {Byron Lee Dblpdiaxchgi}; Yassine Chouikh; Elvis Han; Shannon Li {Shannon Li Dblpdibxbicb}
+ROCOCO: Robust Outline Completion of Occluded Curvilinear Objects | Ken Zheng {Ken Zheng Dblpdcfxfbha}; Jaimyn Drake {Jaimyn Drake Dblpdgaxeihj}
+System-Prompt Personalization for Open-Weight Models in Multi-Turn RAG | Erin MacNeil; Scott Bateman {Scott Bateman Dblpahxehbi}; Mahtab Sarvmaili {Mahtab Sarvmaili Dblpcgbxdbbd}
+SPIRE: Learning Shared–Private Neural Structure for Perturbation Analysis | Rahil Soroushmojdehi {Rahil Soroushmojdehi Dblpchexjcfc}; Sina Javadzadeh {Sina Javadzadeh Dblpecaxcfhj}; Mehrnaz Asadi {Mehrnaz Asadi Dblpecaxdafj}; Terence Sanger {Terence Sanger Dblpehxggci}
+AstroThink: Can Large Language Models Reason Their Way Through Astrophysics Olympiad Problems? | Ayan Bin Rafaih; Taner Shakir
+Profile-Based Auditing of Domestic Violence Survey Selection Across South Asia | Mohammad Abu Obaida Mullick {Mohammad Abu Obaida Mullick Dblpechxgijc}; Rezaur Rahman Ratul {Rezaur Rahman Ratul Dblpedixdgfd}; Mymuna Nourin; Motaharul Islam {Motaharul Islam Dblpbdxhhgf}
+NetFlow-JEPA: Temporal Self Supervised Graph Based Network Intrusion Detection | Naman Batra {Naman Batra Dblpecbxfafb}; Raj Raman; Chirag Miglani; Vimanyu singh; AARTI JAIN {AARTI JAIN Dblpbfgxajeh}
+Should Register Foundation Models Be Part of Pandemic Preparedness? | Thomas A Eriksson; Adam Altmejd; Anders Björkelund {Anders Björkelund Dblpcexjcic}; Dominik Dietler {Dominik Dietler Dblpcfhxieih}; Maxim Kan {Maxim Kan Dblpcgixgghh}; Anna M Ekström; Fredrik Kahn; Mattias Ohlsson {Mattias Ohlsson Dblpoxmattiasohlsson}; Jonas Björk {Jonas Björk Dblpebxecfc}
+Conformal Prediction Under Physical Constraints for Scientific Surrogates | Vijay Chopra; Prajesh Mishra; Ajay Aravanan; Vasilisa Baginskaya; Kiran Nijjer {Kiran Nijjer Dblpebixcjdc}
+Cheap Online Monitoring Helps: Case Study on nanochat | Maksym Khavil; Ryan Y Xu; Martin Schmid {Martin Schmid Dblpjgxdgfeyd}
+Estimating Active Dimension of Training Dynamics from One Scalar Log, with an Application to Grokking | Nickolay Karlov; Alexey Kravatskiy {Alexey Kravatskiy Dblpecfxcedf}
+Predictive but Not Steerable Until Scale: A Three-Axis Dissociation of Affect and Chain-of-Thought Faithfulness | Srikar Karri; Satyanarayana R Karri
+Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines | Mariame Diabate; Ifeoluwa Jayeola; Oudoum Ali Houmed; Eyiara Oladipo {Eyiara Oladipo Dblpdiexchff}; Elena Ajayi {Elena Ajayi Dblpeeaxdahd}; Anagha Late; Lawrence T Wagner
+Attention Capture Is Not Detection: A Two-Stage Account of How Humans Miss Localized AI Image Edits | Chiao-Chieh Deng {Chiao-Chieh Deng Dblpeefxbffh}
+Three Domains, One Direction: Reasoning-Calibration Steering Transfers Across Domains | Yung-Hsuan Yang {Yung-Hsuan Yang Dblpeaxieic}; Wenyu Wang {Wenyu Wang Dblpiaxgcde}; Justin Tandon; Akhilesh Bitla; Madhur Panwar {Madhur Panwar Dblpciaxaahc}; Kevin Zhu {Kevin Zhu Dblpchxghbg}; Anusha Mujumdar {Anusha Mujumdar Dblpbfbxibeh}
+When Does Monitoring Long-Horizon Agents Lead to Better Performance? | Yiming Xiong {Yiming Xiong Dblpcehxdgac}; Srikar Kovvuri
+PDF: Path-Dependent Client Selection for Federated Unlearning | Thanh Linh Nguyen {Thanh Linh Nguyen Dblpeabxiica}; Quoc-Viet Pham {Quoc-Viet Pham Dblpbhaxeaia}
+Preserve Before You Align: Order-Preserving Local-to-Global Speaker Assignment for Modular Speaker-Attributed ASR | Yuanbin Huang; Yifeng Bao
+Is the Circuit in the Model or in the Method? Spectral Identifiability for Mechanistic Evaluation | Ashim Dhor {Ashim Dhor Dblpdfgxdgea}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}
+2D Gum-Net: Unsupervised Dense Elastic Image Registration via Symmetric Correlation and Spectral Pooling | Aarya Bhave; Anushka A Bhave
+A Policy-Driven Privacy Router for Clinical Text | Ronald Deng {Ronald Deng Dblpedgxajej}; Ananya Joshi
+When Tools Get in the Way: The Effect of Unnecessary Tool Availability on LLM Answering | Saanvi Paturi {Saanvi Paturi Dblpeehxbbac}; Arsen Kenzhebayev {Arsen Kenzhebayev Dblpeehxbedg}; Arham Sethi {Arham Sethi Dblpeehxbcji}; Vyas Raina {Vyas Raina Dblpchhxdfib}; Ivaxi Sheth {Ivaxi Sheth Dblpcjbxcjbc}; Vatsal Raina {Vatsal Raina Dblpcgixbief}
+Foreground-Seeded Patch Sampling for 3D Multi-Organelle Segmentation in Volume EM | Muhammad Saleem; Samia Mohinta {Samia Mohinta Dblpdccxeadh}
+Two Kinds of Nothing: Training Composition Decides Which Absence a Language Model Reads | Samridh Aggarwal; Leon Janauschek
+Adaptive Physics-Informed Neural Networks with Learnable Seasonal Weights for Long-Horizon Building Temperature Prediction | Rohan Saha {Rohan Saha Dblpcidxedff}; Shambhavi Srivastava {Shambhavi Srivastava Dblpbgixaddd}
+Ontoscope: Ontology-Guided Retrieval Scoping for Efficient Retrieval-Augmented Generation | Dhananjay Khulbe; Siddarth Tumu; Siddharth Mahesh {Siddharth Mahesh Dblpceixffef}; Jonathan Wang {Jonathan Wang Dblpigxihjf}
+Replacing Iterative Constrained Likelihood in Hybrid Structural Models with a Spectrally Initialized One-Step Estimator | Alain Luong; Laurent Le Brusquet {Laurent Le Brusquet Dblpcbxhice}; Arthur Tenenhaus {Arthur Tenenhaus Dblphjxdjgd}
+Text Barely Beats Timing: Predicting YouTube Replay Peaks from Transcripts | Eshan Arora {Eshan Arora Dblpdffxfeie}; Ashna Arora
+From Scaling Tests to Production: Dense LLM Pretraining on Leonardo | Emilia Cozzolino; Domitilla Brandoni {Domitilla Brandoni Dblpcjixbabg}; Filippo Festa; Davide Gentile {Davide Gentile Dblpdfaxcbcf}; Riccardo Scheda {Riccardo Scheda Dblpcigxiedg}; Michele Visciarelli {Michele Visciarelli Dblpbijxidaa}
+Jacobian-Regularized Causal Neural ODE for Counterfactual Time-Series Forecasting | Eric Wang {Eric Wang Dblpacxfiih}; Jiang Li
+Fabrication After Tool Failure: Tool-Augmented Agents Assert Values Their Tools Did Not Return | Arham Sethi {Arham Sethi Dblpeehxbcji}; Arsen Kenzhebayev {Arsen Kenzhebayev Dblpeehxbedg}; Saanvi Paturi {Saanvi Paturi Dblpeehxbbac}; Vatsal Raina {Vatsal Raina Dblpcgixbief}; Vyas Raina {Vyas Raina Dblpchhxdfib}; Ivaxi Sheth {Ivaxi Sheth Dblpcjbxcjbc}
+CareQueue: Reinforcement Learning Methods for Intelligent Patient Prioritization | Ayush Jain; Julia Kryłowicz; Beloslava Malakova; Anusha Asthana
+When Does Frequency Decomposition Benefit Physics-Informed Neural Networks? A Preliminary Ablation Study | Shubham Rai {Shubham Rai Dblpcbixbbbj}
+CONE: A Benchmark for Verifying Counting Reliability in Open-Weight LLMs | Ishaan Verma {Ishaan Verma Dblpdfbxfgcf}; Arsheya Yadav; Tanvi Bajpai {Tanvi Bajpai Dblpcdcxbjgg}; Shubh Maheshwari {Shubh Maheshwari Dblpcbaxfcgb}; Lakshay Verma
+The Statistical Illusion of Rejection Sampling in LLMs: Bridging the Gap Between Heuristic Truncation and True Alignment | Shihao Ji {Shihao Ji Dblpdfxebdh}; YiZhou Huang {YiZhou Huang Dblpjgxjhbd}; Junshan Mu {Junshan Mu Dblpbefxgdai}
+Beyond Marginals: What Test-Time Feature Alignment Can and Cannot Recover | Atharva Airen; Anirban Pal {Anirban Pal Dblpbdjxefaj}
+Environment-Grounded Verification of Humanoid Hazard-Avoidance Improvements | Nihar Mudigonda; Karn Kaura {Karn Kaura Dblpdjbxccag}
+Coherence Measures for Dense Retrieval Are Not Comparable Across Encoders | Abdul Ahmed {Abdul Ahmed Dblpcffxiadb}; Madhukar Dwivedi {Madhukar Dwivedi Dblpebjxifge}
+Verbalizable Representations Emerge before Workspace Functions in Language Models | Arjun Dabir; Ailun Shen {Ailun Shen Dblpeaixihcf}; Michael Chan; Bangzishu Huang; Shanduojiao Jiang {Shanduojiao Jiang Dblpcgbxcidc}; Mohammed Mahfoud {Mohammed Mahfoud Dblpdeexdfii}
+Systematic Literature Review for Computational Detection of Anthropomorphic Language | Shumaim liaquat; Rabeea Jaffari {Rabeea Jaffari Dblpcgcxfhid}; Areej F Meghji; Faiz Nadeem
+How Differently Do Memory Faults Affect Quantized Lightweight Neural Networks? | Reem Shehayib {Reem Shehayib Dblpebfxjahd}; Peter Kogge
+Comparing Direct GPT-Audio and Feature-Based GPT-4o-Mini Prediction of Human Emotion Ratings from Transformed Infant Vocalizations | Kael Kameoka; Takashi Yamauchi {Takashi Yamauchi Dblphcxdfhb}
+When Verifiers Disagree: Measuring Specification Sensitivity in Jailbreak Evaluation | Saleena Angeline Sartawita; Amy Xie; Arjun Addaypally; Shobhnik Kriplani {Shobhnik Kriplani Dblpeccxgacc}
+Still Citing the Old Law? Statutory Knowledge and Temporal Anchoring in Thai Legal Question Answering | Suphachat Sriharan; Chotika Wangbenjasukee
+Delta Attention Residuals for Cross-Layer Information Flow in Indic Models | Vaibhav Verma {Vaibhav Verma Dblpbebxafij}; Sanyam Jain {Sanyam Jain Dblpbbhxedfi}; Chintakrindi K Kartik
+Measuring impact of evaluation format on LLM-as-a-Judge for Long-Form Audio Reasoning | Abijah Sanjeev; AnaLuz Ferrer; Sarayu Badam; Aydin Feroz; Arjun Bahuguna {Arjun Bahuguna Dblpeecxfaef}
+Symmetry Alignment Across Depth in Transformer Merging | Krish Malik; Tasmayu Swain; Krishna Mudgal
+Adversarial Attacks Expose Path-Dependent Failures in Discrete Medical Image Tokenizers | Ahmed Loughzali {Ahmed Loughzali Dblpeejxgdbh}; Akash Yallamati; Aadiv Reki; Aslan Vaida; Jeyashree Krishnan {Jeyashree Krishnan Dblpcbfxdidg}
+High Scores, Narrow Vocabularies: Measuring Cross-Trial Diversity in Large Language Models | Alec Verdoorn; Denis Paperno {Denis Paperno Dblpbeixijei}
+Architectures and KV Replay for Depth-Recurrent Language Models | Lucia Licakova; Lukas Hauzenberger {Lukas Hauzenberger Dblpdcbxdijg}; Niklas Schmidinger {Niklas Schmidinger Dblpcgdxiadc}; Sebastian Böck {Sebastian Böck Dblpbfxjjfc}; Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter}
+Evaluating Navigation Policies Under Controlled Variations in Perpendicular Stream Crossing | RIchard Liu {RIchard Liu Dblpeexfdfj}; Roy Lu
+Evaluating The Reliability of Feature-Attribution for Adversarial Evaluation of Phishing Detectors | Iacopo Schianchi; Chris Brown
+Prism Transformer: Progressive Head Schedules for Hierarchical Attention Processing | Shubham Aggarwal {Shubham Aggarwal Dblpccbxgfcd}
+Difference-in-Differences on a Censored Rating Scale Can Manufacture an Effect: Evidence from a Pre-Registered LLM-Judge Audit | Shuyi Fan {Shuyi Fan Dblpccaxaddg}; Boyuan Deng {Boyuan Deng Dblpcabxhdcf}; Mengyu Xu {Mengyu Xu Dblpbiixacijyb}; Xinhong Xie {Xinhong Xie Dblpdjbxfhca}; Chenyang Li {Chenyang Li Dblpbfxbfcd}; Hongyang Zhang {Hongyang Zhang Dblpcdxbafdh}
+Measuring Provenance Sensitivity in Tool-Using LLM Agents Reveals Channel-Dependent Safety Behavior | Raghav R Jayanthi; Mahima Sachan; Bhagyesh Rathi {Bhagyesh Rathi Dblpeehxjfgf}; Mukul D Chhangani; Ajay M Rangarajan
+Bounds for Universal Representation with Spiking Neural Networks | Aston Wan; Evan Zhao {Evan Zhao Dblpcgdxdgji}; Nathan Yan {Nathan Yan Dblpeeaxedbc}; Cooper Sigrist {Cooper Sigrist Dblpceixhjgc}
+Known by Construction: Calibrating Model-State Instruments Against Models Whose State Was Installed, Hidden, or Never Present | Manan Wadhwa; Shivam Dubey {Shivam Dubey Dblpcjfxhjgf}
+POSTURE: A Multimodal Movie Clip Dataset for Contrastive Pose Embedding | Yuchen Wei {Yuchen Wei Dblpcedxbjei}; Aaron Ely; Henry Wei {Henry Wei Dblpbeixfjda}; Cooper Sigrist {Cooper Sigrist Dblpceixhjgc}
+Search Pathology Diagnosis for Automated Discovery | Alistair Liang Chuen Cheong; Zerui Chen {Zerui Chen Dblpcfexibbg}; Soham Raychaudhuri; Seungone Kim {Seungone Kim Dblpdcexcage}; Young-Jun Lee {Young-Jun Lee Dblpfcxfghb}; Dongyeop Kang {Dongyeop Kang Dblpgjxjafg}
+Semantic-Aware Logit Adjustment for Long-Tailed Recognition | Brainard P Jagati; Jitendra Tembhurne {Jitendra Tembhurne Dblpdjaxcfhe}; Ananya K Patel; Animesh R Tripathi; Harsh Goud {Harsh Goud Dblpdagxiahc}
+Conflict-Preserving Canonical Memory for Heterogeneous Agent Systems | Sergey Volkov {Sergey Volkov Dblpbdxbgd}; Yang Li; Ye Luo
+AdaPrecise: A Task-Agnostic Dynamic Precision Routing Framework via Gumbel-Softmax for Edge Inference | Shihao Ji {Shihao Ji Dblpdfxebdh}; Yeung Y Thomas; Junshan Mu {Junshan Mu Dblpbefxgdai}; YiZhou Huang {YiZhou Huang Dblpjgxjhbd}
+Replay-Augmented Dynamic Data Pruning for Image Classification | Lisa Rumplmayr; Eva Gubler; Huiting Tang; Arsen Yermukan {Arsen Yermukan Dblpebdxedja}
+From Admission to Retention: Predicting Durable Offspring in Quality-Diversity Search | Corrado Calamita; Matteo Mendicini; Riccardo Bertamini; Luca Ferrari
+Reconstructing High-Resolution Hyperparameter Loss Landscapes via Active Surrogate Modeling | Shihao Ji {Shihao Ji Dblpdfxebdh}; Junshan Mu {Junshan Mu Dblpbefxgdai}; YiZhou Huang {YiZhou Huang Dblpjgxjhbd}; Yeung Y Thomas
+South African Consumer Price Index Prediction using Stacked Ensemble Learning: A Comparative Model Evaluation | Thato Angelo Serage; Tumisho Mokgonyane
+Multi-View Decompilation for LLM-Based Malware Classification | Bercan Turkmen {Bercan Turkmen Dblpeeaxcjii}; Vyas Raina {Vyas Raina Dblpchhxdfib}
+Latent Algorithmic Structure Precedes Grokking: A Mechanistic Study of ReLU MLPs on Modular Arithmetic | Anand Swaroop {Anand Swaroop Dblpchxdfcg}
+UnitScope: Limits and Conditions for Bit-Exact Unit Transport in Stateful Safe RL | Mayank Sharma {Mayank Sharma Dblpiixcbf}; Abhinav Kamboj
+What Does Language Alter Medical Vision-Language Model Decisions Across Domains? A Seven-Language Chest X-Ray Study | Ayoub Louaye Bouaziz {Ayoub Louaye Bouaziz Dblpedfxjadg}; Douaa M Yagoub; Iliam Souami; zein miled; Ilyes sais; Nadjiba Rahal; Basma Halil; Chemam soundous; REZZOUG AICHA; Lokmane Chebouba {Lokmane Chebouba Dblpcbgxcfae}
+XpertGPT: Efficient Language Modeling via Multi-Scale Sparse Expert Routing | Soham Jain; Harsh Singh {Harsh Singh Dblpdexifba}; Divija Dewan; Atul Dev {Atul Dev Dblpeeexfaea}
+The Effects of Incremental Instruction Delivery on Language-Model Creative Writing | Anshuman Singh {Anshuman Singh Dblphbxedha}; Abrar Eyasir {Abrar Eyasir Dblpedcxacch}
+Evaluating Context-Window Harnesses for CBRNE Safety | Nathan Nguyen {Nathan Nguyen Dblpddfxeeid}; Nicholas Kim; Abhitha Vegi; Arko Samad; Suvajit Majumder {Suvajit Majumder Dblpchhxjibi}
+Beyond Provenance: Evidence Attribution as a Framework for Synthetic Media Verification | Mahveen Raza {Mahveen Raza Dblpebhxbbdi}; Syed Raza Bashir {Syed Raza Bashir Dblpdagxbbhd}
+Knowing When Not to Answer: Pseudo-Ensembles for Abstention in Music Audio-Language Models | Aanya Maheshwari {Aanya Maheshwari Dblpeegxidef}; Vatsal Raina {Vatsal Raina Dblpcgixbief}
+Feature Selective Model Collapse in Stable Diffusion: Total Replacement versus Fixed-Budget Training | Hanna Malet {Hanna Malet Dblpeejxgcib}; Gabriel TURINICI {Gabriel TURINICI Dblpdgxehhf}
+Deconstructing Gradient Reuse: A Prospective Target-Permutation Diagnostic for Online Learning | Atharva Airen; Anirban Pal {Anirban Pal Dblpbdjxefaj}
+Performance Incentivization for Multi-armed Bandits with Stochastically Strategic Agents | Edward Han; Alexander Wang {Alexander Wang Dblpeaxdcib}; Fatemeh Ghaffari {Fatemeh Ghaffari Dblpdbexdbfg}
+MetaKV: Adaptive KV Cache Compression for Constrained LLM Inference | Michael Wang {Michael Wang Dblpaixbgic}; Keith Li {Keith Li Dblpeegxhcea}; Roozbeh Bostandoost {Roozbeh Bostandoost Dblpddhxjgjc}
+PeerConf: Self-Calibrating Early Stopping for Efficient Parallel LLM Reasoning | Mofe Atanda; Yani Baguenane; Tyler Yi; Deniz Filiz; Mohammed Mahfoud {Mohammed Mahfoud Dblpdeexdfii}; Anusha Mujumdar {Anusha Mujumdar Dblpbfbxibeh}
+Q-JEPA: Joint-Embedding Predictive Adaptation for Quantized Large Language Models | Chaitanya Kakade {Chaitanya Kakade Dblpdigxaibd}; Dhiraj Salunkhe; Gaurang Kakade
+Country Is Not Enough: Recognition - Action Gaps in Cultural Answerability | Aditya Channa; Madhav Kapoor; Jastej Singh
+My Graph Doesn’t Help! Analyzing Causal Graph Construction, Representation, and Utility in LLMs | Aman Syed; Benjamin Li {Benjamin Li Dblpbeaxfije}
+Multi-modal Latent Predictive Architectures for Heterogeneous Clinical Data | Daniyal Selani {Daniyal Selani Dblpdahxahcc}; Erik B van den Akker; Marcel Reinders
+Not All Attention Is Created Equal: Robustness of In-Context Learning Across Attention Mechanisms | Ken Zheng {Ken Zheng Dblpdcfxfbha}; Joshua Lu {Joshua Lu Dblpdfixchch}; Lenci Ni; Tiger Zhang; William Li {William Li Dblpigxffii}
+Slot Attention and K-means | Vasudev Joy {Vasudev Joy Dblpeejxgfca}; Rajat Rasal {Rajat Rasal Dblpdchxdgdg}; Anthea Monod {Anthea Monod Dblpcegxcjch}; Ben Glocker {Ben Glocker Dblpigxcija}; Avinash Kori {Avinash Kori Dblpcbfxdhgd}
+Necessary but Not Sufficient: Causal Dissociation and Cross-Model Variability in a Chess Transformer's Checkmate Circuit | Suriya D Saravanakumar; Om Lala; Pranav Ramesh {Pranav Ramesh Dblpchaxghjh}; Laksh Patel {Laksh Patel Dblpebaxegfe}
+SegmentWeave: Post-Processing framework for Enhanced Dense Video Captioning | Seunghwan Seo {Seunghwan Seo Dblpccjxhggg}; Junhyuk Kwon {Junhyuk Kwon Dblpdhfxhdha}; Hongjoo Kim; Kang Daemin; Nayoung Park {Nayoung Park Dblpeagxhgbf}; Hanseong Lee {Hanseong Lee Dblpcggxghgj}; Kyle Min {Kyle Min Dblpecaxbdig}
+Comparing General and Failure-Mode Targeted Synthetic Datasets for Bounding-Box Object Detection | Jonathan Wang {Jonathan Wang Dblpigxihjf}; Siddharth Mahesh {Siddharth Mahesh Dblpceixffef}; Siddarth Tumu; Dhananjay Khulbe
+Marginals by Flows, Dependence by Energy: Learning Multimodal Joint Distributions | Sebastien Grand {Sebastien Grand Dblpebgxdidd}; Aurelie Montarnal {Aurelie Montarnal Dblpbfbxhacd}; Guillaume Pouget {Guillaume Pouget Dblpdcfxbijb}; Piffault Charles; Bruno Mériaux {Bruno Mériaux Dblpcbgxebad}; Frederick Benaben {Frederick Benaben Dblphixfef}
+WAHM: Measuring Hallucination Drift Across Arabic Varieties | Mujtaba farhan {Mujtaba farhan Dblpedjxhhfb}; Muhammad Kamran J Khan {Muhammad Kamran J Khan Dblpecaxbjge}
+Subliminal Traits Persist Through Distillation | Abass Oguntade {Abass Oguntade Dblpedcxiidh}; Shivam Arora {Shivam Arora Dblpcbbxbejh}
+Predicting Protection Strength for Diffusion-Based Image Editing Without the Attacker's Model | Saarthak Gupta {Saarthak Gupta Dblpeaaxfgcd}; Vasu Mahajan; Arjun K Tomar; Vedant K Shanker
+Discriminative Span as a Predictor of Synthetic Data Utility via Classifier Reconstruction | Radhika Amar Desai {Radhika Amar Desai Dblpedhxbjch}; Modigari Narendra {Modigari Narendra Dblpbffxiicd}
+Towards Unconstrained Pedestrian Attribute Recognition: Evaluating Domain Shift and Open-World Constraints | Dattaraj Salunkhe; Vaibhav Rathore {Vaibhav Rathore Dblpeacxbbci}; Biplab Banerjee {Biplab Banerjee Dblpihxjfhb}
+Pretraining and Self-Supervised Learning for Detecting Nurse Stress from Wearables | Elvis Han; Eric Guan {Eric Guan Dblpddcxcdci}
+Tables as Graphs: A Unified GNN-Transformer Framework for In-Context Tabular Prediction | Sebastian Geimer; Fabian Jogl {Fabian Jogl Dblpcjcxhaad}; Mojtaba Nayyeri {Mojtaba Nayyeri Dblpcadxgggg}
+Beyond Action Repeat: Characterizing the Precision-Horizon Tradeoff and Internalizing Temporal Resolution in Skill Discover | Nathan Li {Nathan Li Dblpedfxiijh}; Daniel Yang {Daniel Yang Dblpacxbbbhi}; Charles Y Zhang {Charles Y Zhang Dblpdeexajec}
+A Formal Kinetic Theory for Zeroth-Order Newton Dynamics: Stein-Corrected Hessian Estimation and Curvature–Variance Trade-offs | Shihao Ji {Shihao Ji Dblpdfxebdh}; Junshan Mu {Junshan Mu Dblpbefxgdai}
+Any Promoter Will Do: Auditing a Sequence-to-Expression Model on Patient-Derived Data | Suphachat Sriharan; Chotika Wangbenjasukee
+BehaviorFL-MT: Federated Multi-Task Learning under Unequal Vehicle Sensors and Partial Supervision | Vatsal Jha {Vatsal Jha Dblpdhjxgeed}; Ashok Bragadeshwaran
+MDM-OC: Orthogonal Delta Merging for Scalable and Reversible Model Composition | Haris Khan {Haris Khan Dblpcbexacdg}; Sadia Asif {Sadia Asif Dblpebdxggih}; Shumaila Asif {Shumaila Asif Dblpebcxiiea}; Muhammad Zeeshan Karamat {Muhammad Zeeshan Karamat Dblpcejxdacg}; Rajesh Upadhayaya {Rajesh Upadhayaya Dblpedjxgicg}
+Evaluating LALM Judges on Freeform Audio Reasoning | Jordan Zhang {Jordan Zhang Dblpbicxegbe}; Rohith Reddy Mandala {Rohith Reddy Mandala Dblpefbxbefh}; Hardev Ranglani; Arjun Bahuguna {Arjun Bahuguna Dblpeecxfaef}
+Close enough?'' An investigation into multiplication errors in LLMs | William Bolton {William Bolton Dblpifxjejj}; Bezawit Lake Tilaye {Bezawit Lake Tilaye Dblpefaxiaej}; Huw Day {Huw Day Dblpdcfxdcad}
+@session Talks and panels |
+@talk A Two-Agent Triage Framework for Flagging Uncertain Predictions in Child Welfare Case Prioritization | Aishwaryaa Kannan
+@talk Not All Feasibility Repairs Are Equal: Non-Expansive Retractions for Warm-Started Solvers | Dan Anghel
+@talk Geometry-Aware Oracle-Preserving Flows on Spherical Latent Spaces | Arina Kostina {Arina Kostina Dblpdjhxhgci}
+@talk Prefix Stability for Prompt Caching in LLM Agents: When It Helps and When It Backfires | Prashant Kumar
+@talk DEGIS: Disentangled Palette Control for Brand-Coherent Image Generation | Ahmed Sherif Akl
+@talk Transformer MLP Transplants Depend on the Receiving State | Muhammed Nehan
+@talk Dose Blindness and Motivated Confabulation: A Multi-Layer Behavioral Audit of LLM Health-Impact Recommendations | Cyrus Hui
+@talk Residual Orthogonality as an Online Monitor of Structural Change: Detection, Localization, and a Delay Law | Yash Pandey {Yash Pandey Dblpdgaxecdf}
+@talk Are Correct Causal Answers Decodable Even When Model Behavior Is Weak? | Mina Mikhael {Mina Mikhael Dblpbfjxhdhg}
+@talk SAFE-Agent: An Internal-Market View of Neuro-Symbolic Trading Agents — Capital Allocation, Concentration, and Ecosystem-Level Feedback | Tianyi Gao
+@talk Deep Learning under Continuous Distribution Shift: The Non-Stationary NTK and Spectral Tracking SDE for Quantitative Finance | Shihao Ji {Shihao Ji Dblpdfxebdh}
+@talk Safety Refusal Is Upstream of Knowledge Abstention | Linen Yu
+@talk Testing by betting when the bets are real: an e-value audit of 84 pre-registered hypotheses about a deployed forecaster | Prigodskii Roman
+@talk Reference, Retrieve, Resolve: How Small a Language Model Can Read a Reference in Context | Alex Kwon {Alex Kwon Dblpedixbcfj}
+@talk The Value Collision Problem in Neural Cellular Automata | Janmejay Khandelwal
+@talk The Lagrangian Structure of Cost-Penalised Active Feature Acquisition | Joseph Bingham {Joseph Bingham Dblpdddxjfgi}
+@talk Injected gender cues remain recoverable from name- and pronoun-sanitized LLM résumé assessments | Alexander Favvas
+@talk MAGIC: Multi-Affinity Gaussian Iterative Clustering | Prashant Kumar
+@talk Parameter Regrouping: Discovering Symmetries Within the Data | Bar Amir
+@talk One Block to Segment Them All: Unified Spatial-Channel Attention for 3D Medical Images | Md Abu Sufian
+@talk Peer-Isolated Recommendation: When Content-Only Personalization Beats Collaborative Signal, and When It Doesn't | Bidit Das
+@talk When Should Vision-Language Models Abstain? Evaluating Self-Reported Uncertainty Under Visual Degradation in Industrial Inspection | Devkarthik Suresh
+@talk Same Reasoning, Different Words: Testing Linguistic Invariance in Chain-of-Thought Monitoring | Joe Smith {Joe Smith Dblpgcxdai}
+@talk What Survives Verification: Steering an Occupation-Gender Stereotype Feature in Two Small Language Models | Shivam Verma {Shivam Verma Dblpbhdxafgc}
+@talk Learn in 2048 Dimensions, Certify Along One: PAC–Bayes Bounds for Few-Shot Prompt Tuning | Keisuke Yokota {Keisuke Yokota Dblpbjhxjfab}
+@talk Compressed Whitening and Cheap Projection Heads for Barlow Twins | Kevin Cao {Kevin Cao Dblpddbxbace}
+@talk Consistent, Confident, and Wrong | Alexandr Sokol
+@talk Does the Deep-Layer Alignment Collapse Predict Anything? Representation vs. Behavior in Low-Rank and Full Fine-Tuning | RICHARD ADUSEI
+@talk Same Information, More Chances: Representation Multiplicity in Column-Subsampled Tree Ensembles | Om Lala
+@talk Why Classifier-Free Guidance Is Fragile Under Quantization: A Mechanistic Study | Ahmad Imran
+@talk Exploring steering: Encoding of Refusal in Qwen3-0.6B | Nicholas A Tiveron
+@talk The Benchmark Blind Spot: Lag Profiles of Distributional Model Collapse and a Low-Cost Calibration-Gap Signal | Cyrus Hui
+@talk Quantizing the Judge: Verdict Drift Under LLM.int8 and NF4 | Mann Patira
+@talk Forecast Error Is Not a Certificate: Fixed-Point Quantization Destroys Chaotic Climate Before It Degrades Accuracy | Kushagra Kishore
+@talk When Marginal Risk Hides Routing Failure: Path-Aware Selective Prediction in Multimodal Neurodegenerative Assessment | Ghaith Khlifi {Ghaith Khlifi Dblpddbxdjfi}
+@talk Confidentiality Violations in LLMs during Compositional Task Interference | Troy H Tian
+@talk Surface Form or Shared Belief? A Behavioral Test of Whether LLM Judge Agreement Is Diversifiable | Shayan Amir {Shayan Amir Dblpefaxfgib}
+@talk Volume or Coupling? A Scale-Dependent Dissociation in Constraint Recovery of Language-Model Loops | Simin Yuan {Simin Yuan Dblpccbxbffg}
+@talk Certified Twenty Questions: Separating Agent Failure from Task Infeasibility Across Five Domains | Avinash Goutham Aluguvelly {Avinash Goutham Aluguvelly Dblpedfxgggi}
+@talk Demonstration Diversity Is Not Free at a Fifty-Episode Adaptation Budget | Andres Garcia
+@talk What Should Titans Forget? Disentangling Magnitude, Distribution, and Assignment in Test-Time Memory | Beloslava Malakova
+@talk When More Search Can Worsen Deployment: Best-of-N Selection on an Incomplete Proxy | Dev D Goyal
+@talk Do Brain MRI Foundation Models Encode Epilepsy-Relevant Concepts? A Confound-Aware Linear Probing Study of Focal Cortical Dysplasia | Jade Satyko Hatanaka Marques
+@talk Force sketching in MD: Can we replace multi-head committees with screening methods for faster force uncertainty compute? | Ian Poon
+@talk When Rewriting Feeds on Itself: Prompt Constraints Reshape Multi-Round LLM Drift | Shiming Xie {Shiming Xie Dblpceaxddjg}
+@talk ESPL: Efficient Block Sparse Plus Low-Rank Attention | Mahdi Heidari {Mahdi Heidari Dblpedxcich}
+@talk Tracking Scientific Information Loss in LLM-Assisted Biomanufacturing Process Development | Sebastián A. Cruz Romero
+@talk An Evaluation of Synchronization and Adaptive Routing Performance in LLM Multi-Agent Systems for Clinical Diagnosis | Drona Thoka
+@talk Asymptotic Dictionary Correction Discovery: A Deterministic, Identifiability-Aware Framework for Recovering Physical Corrections from Observational Data | Muhammad Afif Erdita
+@talk Identity-Corrected Embedding Deltas for Lung-Nodule Progression: A Longitudinal CT Foundation-Embedding Biomarker | Varuni H K {Varuni H K Dblpedhxhafc}
+@talk GradeTrap: Visual Authority Cues Shift Free-Form Multimodal Judgements | Deep Dessai {Deep Dessai Dblpeegxidib}
+@talk Where Does the Alignment Lie? What Language Models and Reading Brains Actually Share | Maria K Tzevelekou
+@talk Where SAE Interpretations Fail: Readout Fragility Under Object Scale | Krishna Balsara
+@talk When Does Test-Time Adaptation Help Precipitation Nowcasting? | Shiva S Bagri
+@talk Do Adaptive Image Tokenizers Spend Tokens Where Vision Needs Them | Rishit Dutta
+@talk SPECTRA: A Privacy-Preserving Graph Architecture for Real-Time On-Device Deepfake Audio Detection | Avirag Hosakote
+@talk Kinetic Sunyaev Zel’dovich Velocity Reconstruction Using Vision Transformers | Sophie Coulombe
+@talk PMEAPI: Probabilistic Multi-Evidence Adversarial Patch Inference | Madhadi Koushik Reddy
+@talk Report What Your Audit Cannot Rule Out: Operating Characteristics of Secret-Loyalty Detection, Demonstrated on a Real Model | Aayush Gandhi
+@talk Muon Moves the Boundary of Transformer Trainability | Srinivas R C
+@talk SemBench: Exhaustive Semantic Stress Testing for AI Reasoning | Taoer Guo
+@talk Same Label, Different Feature: Explainer Dependence and the Interventional Limits of SAE Explanations | Daniel H Zhang {Daniel H Zhang Dblpbjexhhdj}
+@session Organizers |
+@talk Organizing committee | Ariankh [organizer]

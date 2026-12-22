@@ -1,0 +1,13 @@
+edition,year,kind,title,people,session,track,programme
+1,2015,session,Organizers,,,,tsw2015.txt
+1,2015,talk,Organizing committee,Oren Anava (organizer); Azadeh Khaleghi (organizer); Vitaly Kuznetsov (organizer); Alexander Rakhlin (organizer),Organizers,,tsw2015.txt
+2,2016,paper,A central limit theorem with application to inference in \(\alpha\)-stable regression models,Marina Riabiz; Tohid Ardeshiri; Simon J. Godsill,,,tsw2016.txt
+2,2016,paper,Trading Bitcoin and Online Time Series Prediction,Muhammad J. Amjad; Devavrat Shah,,,tsw2016.txt
+2,2016,paper,Sparse and Smooth Adjustments for Coherent Forecasts in Temporal Aggregation of Time Series,Souhaib Ben Taieb,,,tsw2016.txt
+2,2016,paper,Influential Node Detection in Implicit Social Networks using Multi-task Gaussian Copula Models,Qunwei Li; Bhavya Kailkhura; Jayaraman J. Thiagarajan; Zhenliang Zhang; Pramod K. Varshney,,,tsw2016.txt
+2,2016,paper,"SSH (Sketch, Shingle, & Hash) for Indexing Massive-Scale Time Series",Chen Luo; Anshumali Shrivastava,,,tsw2016.txt
+2,2016,paper,"Exploring and measuring non-linear correlations: Copulas, Lightspeed Transportation and Clustering",Gautier Marti; Sébastien Andler; Frank Nielsen; Philippe Donnat,,,tsw2016.txt
+2,2016,session,Organizers,,,,tsw2016.txt
+2,2016,talk,Organizing committee,Oren Anava (organizer); Marco Cuturi (organizer); Azadeh Khaleghi (organizer); Vitaly Kuznetsov (organizer); Alexander Rakhlin (organizer),Organizers,,tsw2016.txt
+3,2017,session,Organizers,,,,tsw2017.txt
+3,2017,talk,Organizing committee,Vitaly Kuznetsov (organizer); Oren Anava (organizer); Scott Yang (organizer); Azadeh Khaleghi (organizer),Organizers,,tsw2017.txt

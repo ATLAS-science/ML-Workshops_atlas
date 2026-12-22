@@ -1,0 +1,535 @@
+# WiML 2026, held with NeurIPS 2026
+# source: https://neurips.cc/virtual/2026/workshop/137772 (read 2026-12-22)
+# source: https://neurips.cc/virtual/2026/workshop/137776 (read 2026-12-22)
+# source: https://neurips.cc/virtual/2026/workshop/137781 (read 2026-12-22)
+Probing Gender Bias in Masked Language Models for Low-Web Data Languages | Bontu Balcha {Bontu Balcha Dblpdiaxccfj}; Senait Mengesha; Hellina Hailu Nigatu {Hellina Hailu Nigatu Dblpdcaxiiic}
+Automated Scientific Revision Through Iterative AI Reviewing | Vidushee Vats {Vidushee Vats Dblpdifxefhg}; Karun Sharma {Karun Sharma Dblpbdaxcdca}
+Hybrid CNN–LSTM Model for Spatiotemporal Prediction of PM2.5 Concentrations in Selected African Cities | ugochi Okengwu; Alfred Bob-Manuel
+Can Adversarial Image Perturbations Protect Against AI Nudification Inpainting? | Li Qiwei {Li Qiwei Dblpdhgxbcjb}; Salma Abdel Magid {Salma Abdel Magid Dblpcdgxfjff}; Olga Russakovsky {Olga Russakovsky Dblpfcxgiid}; Eric Gilbert {Eric Gilbert Dblpghxbdca}; Sarita Schoenebeck {Sarita Schoenebeck Dblpbcgxbigh}
+Beyond Model Performance: Stability and Feature Importance in Digital Biomarker Discovery | NUR AIZAAN ANWAR {NUR AIZAAN ANWAR Dblpdhgxgaei}; Matt Williams {Matt Williams Dblphcxcjch}
+Can Adaptive Gradient Transport Fool Deep Models? | Riya Goyal {Riya Goyal Dblpcgixdihb}; JOY DHAR {JOY DHAR Dblpchjxhjcc}; Puneet Goyal {Puneet Goyal Dblpfbxbahaa}
+Evaluating Transformer Language Models for Emergency Triage Classification in Spanish Clinical Notes | Xaviera Cortes; Felipe Tirado Maraboli
+The Aggregate Monotonicity Illusion: Monotonic Uncertainty Regularization under Progressive Information | Radhika Dua {Radhika Dua Dblpcdjxfcai}; Young Joon Kwon {Young Joon Kwon Dblpdbgxjdbg}; Yerram Varun {Yerram Varun Dblpdcbxaehb}; Eric Oermann {Eric Oermann Dblpdifxcccd}; Kyunghyun Cho {Kyunghyun Cho Dblpebxjhdg}
+Deciding What a Polymer Representation Should Encode: Establishing What the Benchmark Can Test | Chloe Lin; Amanda J. Parker {Amanda J. Parker Dblpdhbxbdig}
+CREST: Structure-Preserving Learning for Sparse Industrial Emission Forecasting | Anushka Chaubey; Tushar Shinde {Tushar Shinde Dblpeagxagdj}
+Leap of FAITH from GNN-to-MLP: Fairness Aware Inference via disTillation of GrapH Knowledge | JYOTISMITA BARMAN {JYOTISMITA BARMAN Dblpebdxdgae}; Sandeep Kumar {Sandeep Kumar Dblpagxfeebyf}
+CAV Styler++: Extending Neural Style Transfer | Sunayana Samavedam {Sunayana Samavedam Dblpeacxeada}; Saurabh Saini {Saurabh Saini Dblpbiexidei}; P J Narayanan {P J Narayanan Dblpnxpjnarayanan}
+Towards Predictive Models of Strategic Behaviour in Large Language Model Agents | Jennifer Za {Jennifer Za Dblpeecxiiii}; Aristeidis Panos {Aristeidis Panos Dblpccdxfhif}; Jan Cuhel {Jan Cuhel Dblpdaaxbjii}
+Equity-Aware Self-Supervised Multi-Domain Connectome Representation Learning for Brain Functional Connectivity | JYOTISMITA BARMAN {JYOTISMITA BARMAN Dblpebdxdgae}; Sandeep Kumar {Sandeep Kumar Dblpagxfeebyf}
+Efficient Split Learning with Client-Side Active Selection and Early Exiting | Humaira Kousar {Humaira Kousar Dblpdgaxgbdh}; Hasnain Irshad Bhatti {Hasnain Irshad Bhatti Dblpdcgxbbie}
+Decoding What You Imagine from What Others Saw | Ninon Lizé Masclef {Ninon Lizé Masclef Dblpdahxjgdc}; Mariya Hendriksen {Mariya Hendriksen Dblpcibxhbfi}; Nataliya Kosmyna {Nataliya Kosmyna Dblpccjxbaaa}
+How Universal Are Concept Directions? A Controlled Stress-Test of Representation Engineering Under RLHF | Aaryana Dutta; Arnav Gawade
+WAXAL-NET: Fine-Tuned Edge ASR Across 19 African Languages | Oluwademilade Williams {Oluwademilade Williams Dblpedjxhfgj}; Oreoluwa Boluwatife Babatunde; Kausar Moshood {Kausar Moshood Dblpedjxgdaf}; Victor T Olufemi {Victor T Olufemi Dblpedhxicia}; Emmanuel Bolarinwa
+Evaluating and Enhancing Large Language Models for Amharic Maternal and Child Health Question Answering | Hana Mekonen Tamiru {Hana Mekonen Tamiru Dblpecjxccfc}; Rahel Mekonen Tamiru {Rahel Mekonen Tamiru Dblpdacxigic}; Selam E Bereket
+The Invisible Patients: A Systematic Review of Quiet Harms and Intersectional Bias in Clinical Large Language Models | Biniyam A Fentaw; Genet B kidanu; Hana Mekonen Tamiru {Hana Mekonen Tamiru Dblpecjxccfc}; Genet Bimer Kidanu; Biniyam Asmelash Fentaw
+Subword Tokenization for Low-Resource Amharic-to-Gedeo Neural Machine Translation: Translation Quality versus Morphological Fidelity | Selam E Bereket; Genet B kidanu; Hana Mekonen Tamiru {Hana Mekonen Tamiru Dblpecjxccfc}; Biniyam Asmelash Fentaw
+Context-Aware Emergency Sound Recognition System for Enhancing Situational Awareness in Hearing-Impaired Individuals | Yamuna D Amarathunga; Tharindu Munasinghe
+Analyzing the Effect of Noise in LLM Fine-Tuning | Lingfang Li {Lingfang Li Dblpgexheff}; Procheta Sen {Procheta Sen Dblpbifxgcej}
+HyPerAlign: Interpretable Personalized LLM Alignment via Hypothesis Generation | Cristina Garbacea {Cristina Garbacea Dblpbfaxfagj}; Chenhao Tan {Chenhao Tan Dblpjfxidbe}
+YECS: A120-Hour Yoruba–English Code-Switching Corpus and a Diagnostic Framework for Low-Resource Speech Recognition | Oreoluwa Boluwatife Babatunde; Victor T Olufemi {Victor T Olufemi Dblpedhxicia}; Emmanuel Bolarinwa; Kausar Moshood {Kausar Moshood Dblpedjxgdaf}; Oluwademilade Williams {Oluwademilade Williams Dblpedjxhfgj}
+PairIT: Autoregressive Transformers for Low-Data Molecule Optimization | Hannah Lawrence {Hannah Lawrence Dblpcfbxfehe}; Bodhi Vani {Bodhi Vani Dblpeegxhibh}; Ji Won Park {Ji Won Park Dblpidxbaffe}; Nataša Tagasovska {Nataša Tagasovska Dblpcajxaade}; Michael Maser {Michael Maser Dblpdeaxecjj}; Andrew Watkins {Andrew Watkins Dblpbdgxcfic}; Ewa Nowara {Ewa Nowara Dblpdgixjcbc}
+MODIFIED AQUILA OPTIMISER-BASED INTELLIGENT MODELS FOR EFFECTIVE CLASSIFICATION OF MULTIPLE ATTACKS IN INTERNET OF MEDICAL THINGS | Badirat .A Saka; Misturah Alaran
+From Accuracy to Visual Dependence: Auditing and Filtering Modality Collapse in Traffic VideoQA | Maria Alejandra Bravo {Maria Alejandra Bravo Dblpcbcxjeii}; Zeynep Akata {Zeynep Akata Dblpbbhxeidi}
+A matched-integrator evaluation of Hamiltonian neural networks on pendulum and Kepler dynamics | Lenick Kemunto Nyabuto {Lenick Kemunto Nyabuto Dblpeefxceda}; Yaé Ulrich Gaba {Yaé Ulrich Gaba Dblpcfgxaadj}; Birahim Tewe {Birahim Tewe Dblpeefxahii}
+Conflict-Aware Machine Unlearning via Kalai–Smorodinsky Bargaining | Mridul Sharma {Mridul Sharma Dblpcedxhabh}; Adarsh Dubey {Adarsh Dubey Dblpedbxdabj}; parimala kancharla {parimala kancharla Dblpccgxcgdh}
+Building an LLM Powered Speech-to-Speech Translation System for Low-Resource Ethiopian Healthcare Communication | Rahel Mekonen Tamiru {Rahel Mekonen Tamiru Dblpdacxigic}; Rosa Tsegaye Aga {Rosa Tsegaye Aga Dblpbhaxicef}; Martha Yifiru Tachbelie {Martha Yifiru Tachbelie Dblpcbxjdfi}
+Empowering East African Voices: A Matched-Scale Comparison of Multilingual ASR Models | Mahder Adugna Moru; Rahel Mekonen Tamiru {Rahel Mekonen Tamiru Dblpdacxigic}; Hana Mekonen Tamiru {Hana Mekonen Tamiru Dblpecjxccfc}
+Privacy-Preserving Conversational RAG | Sepideh Abedini {Sepideh Abedini Dblpebixaiid}; David B. Emerson {David B. Emerson Dblpbhbxjjgb}
+Spectral Compensation for Inversion-Free One-Shot Pruning of Diffusion Models | Prajna Malettira {Prajna Malettira Dblpdjdxbcie}; Arjun Roy {Arjun Roy Dblpecxjeei}; Kaushik Roy {Kaushik Roy Dblprxkaushikroy}
+Per-Class Statistical Guidance for Differentially Private Image Synthesis | Chidinma Nwatu; Efstathia Soufleri {Efstathia Soufleri Dblpcebxfaae}
+The Geometry of Metaphor: Probing and Steering Metaphor Representations in Large Language Models | Shihui Li {Shihui Li Dblpcefxdfjh}; Mette Friis Andersen {Mette Friis Andersen Dblpefaxgffe}; Martha Lewis {Martha Lewis Dblpbddxcaaa}
+Couple to Control: Joint Initial Noise Design in Diffusion Models | Jing Jia {Jing Jia Dblpbexgfai}; Liyue Shen {Liyue Shen Dblpbfjxcadg}; Guanyang Wang {Guanyang Wang Dblpccexaajd}
+RADXAI: Evidence Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data | Shahira KC; Sai Jagarlamudi; C Mohan
+Reinforcement Learning for Neural Model Editing | Shaivi Malik {Shaivi Malik Dblpebfxdjaf}
+Continuous Ethiopian Sign Language Recognition: Video and Skeleton-Based Models with Cross-Lingual Transfer | Damaris Stephanie Ndjebayi; Mihret Bekele; Anteneh Yehalem Tegegne; Yohannes A Ejigu; Tamiru Alemnew {Tamiru Alemnew Dblpeejxhefi}
+On the Theoretical Limits of Post-Hoc Explanation Faithfulness | Zainab Tairu; Ayomide Oyedare
+NyayaReasoner: A Verified, Retrieval-Grounded Reasoner for Indian Supreme Court Judgment Prediction with Explicit Abstention | Praptipriya Phukon; RADHIKA BOHRA {RADHIKA BOHRA Dblpeddxfgef}
+When the Gait Slips: Retrieval-Conditioned Reflex Plasticity for Humanoid Fall Recovery | Nayari Marie Lessa {Nayari Marie Lessa Dblpdbaxdjca}; Melya Boukheddimi {Melya Boukheddimi Dblpcfhxeibd}; Frank Kirchner {Frank Kirchner Dblpdjxfadi}
+The Silence of the Facts: Popularity as a Barrier to Machine Unlearning | Anna Borisiuk {Anna Borisiuk Dblpeeaxahbg}; Andrey Savchenko {Andrey Savchenko Dblpcfxjidc}; Alexander Panchenko {Alexander Panchenko Dblpgaxjbgc}; Elena Tutubalina {Elena Tutubalina Dblpbfdxfffe}
+SCoPE: Sampling with Confidence via Predictive Information for Local Explanations | Sumedha Chugh {Sumedha Chugh Dblpedcxfgdj}; Ranjitha Prasad {Ranjitha Prasad Dblpbhxgghb}; Nazreen Shah {Nazreen Shah Dblpddcxdejh}
+Task-Lens: Cross-Task Utility Based Speech Dataset Profiling for Low-Resource Indian Languages | Swati Sharma {Swati Sharma Dblpejxhecf}; Anubha Gupta {Anubha Gupta Dblpjfxejb}
+Residual Learning of Few-Body Molecular Wave Functions with Symmetry-Aware Representations | Meital Bojan {Meital Bojan Dblpeajxaabh}; Alex Bronstein {Alex Bronstein Dblphhxdbji}
+Segmentation From Attention: Training-Free Layer Selection and One-Shot Tuning for Segmentation in VLMs | Mir Rayat Imtiaz Hossain {Mir Rayat Imtiaz Hossain Dblpbgbxajgi}; Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}; Leonid Sigal {Leonid Sigal Dblpajxejjb}; Jim Little {Jim Little Dblpbixccih}
+Drift-Aware Coordination Learning for LLM-Based Multi-Agent Systems | Sangeun Park; Minhae Kwon {Minhae Kwon Dblpbbjxijhd}
+TransZoomer: Efficient Transformers for Arbitrary Image Resolutions | Shivani Mall {Shivani Mall Dblpdacxbddh}; João Henriques {João Henriques Dblpdbxigbh}
+Ensemble Deep Learning for Automated Opuntia Species Identification and Structural Quantification | Rafiat BAMIMORE AKODU; Rasheed OYEWOLE; Christianah Oyewale
+Does the Foundation-Model Paradigm Transfer to Earthquake Data? | Laura Laurenti {Laura Laurenti Dblpdbhxbjah}; David Liu; Brian Kulis {Brian Kulis Dblpedxdhdc}; Christopher Johnson
+UMA-DOS: Transfer Learning from Pretrained Atomistic Models for Density of States Prediction | Klea Ziu Ziu {Klea Ziu Dblpdiaxaacb}; Martin Takac {Martin Takac Dblpecxdhfjyb}
+Pixel-level understanding of a world in motion within a neural encoding framework | Mai Gamal {Mai Gamal Dblpchexdgdj}; Muhammed Abdel Hamid; Eman Nasef; Seif Eldawlatly {Seif Eldawlatly Dblphdxhccf}; Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}
+Memory-Enhanced Neural Solvers for Routing Problems | Félix Chalumeau {Félix Chalumeau Dblpcigxbgdg}; Refiloe Shabe {Refiloe Shabe Dblpdiaxfjhc}; Noah de Nicola {Noah de Nicola Dblpdiaxgbhh}; Arnu Pretorius {Arnu Pretorius Dblpbiixedgi}; Tom Barrett {Tom Barrett Dblpjixcedf}; Nathan Grinsztajn {Nathan Grinsztajn Dblpchixdaai}
+Beyond Edge Maps: Wavelet-Domain Conditioning for Multi-Adapter Map-to-Satellite Diffusion | Arisha Prasain {Arisha Prasain Dblpeeexibfe}
+Leveraging single-sample networks for predictive modelling of longitudinal clinical data | Christel Sirocchi {Christel Sirocchi Dblpdcbxbjhi}; Farnaz Rahimi {Farnaz Rahimi Dblpdihxgegc}; Hryhorii Chereda {Hryhorii Chereda Dblpcfcxefid}
+Beyond FID: Evaluating Synthetic OCT Images for Alzheimer's Disease Screening Using a Multi-Metric Framework | Memoona Sami {Memoona Sami Dblpeabxeacg}; Farshid Hajati {Farshid Hajati Dblpbexjeff}
+The Symmetries of Three-Layer ReLU Networks | Johanna Marie Gegenfurtner {Johanna Marie Gegenfurtner Dblpebhxjcdh}; Moritz Grillo {Moritz Grillo Dblpdfjxbffg}; Guido Montufar {Guido Montufar Dblpehxjehd}
+More Thinking, Less Reading? Separating Reasoning Utility from Evidence Selection in Factual QA | Azka Ikramullah {Azka Ikramullah Dblpecjxghji}; Seong Oun Hwang {Seong Oun Hwang Dblpaaxgfii}
+Where You Put the Space Matters: Boundary-Conditioned Whitespace Robustness in Thai Dense Retrieval | Arisa Umparat {Arisa Umparat Dblpdfexggeg}; Passin Pornvoraphat {Passin Pornvoraphat Dblpdecxehgb}
+Interpretable Machine Learning from Short Duration Photoplethysmography for Peripheral Artery Disease Detection | Ava Fascetti; Shamim Nemati {Shamim Nemati Dblpebxebc}; Elsie Ross; Edward Wang {Edward Wang Dblpfixegci}
+Disentangling Climate, Seasonality, and Case-History Signals for Malaria Prediction Across Nigeria | Abimbola Afolayan; Anjolaoluwa G. Onyilo
+SPICI: Signal Property-Induced Classification and Interpretability for Time-Series Transformers | Nirasha Munasinghe; Sandareka Wickramanayake {Sandareka Wickramanayake Dblpbidxbecf}
+HyperDefender: A Robust Framework for Hyperbolic GNNs | Nikita Malik {Nikita Malik Dblpdehxjfdi}; Sandeep Kumar {Sandeep Kumar Dblpagxfeeb}
+AI-Powered Web Application For Lassa Fever Surveillance Using Social Media Data And News Report | Elizabeth Rotimi; Iyanu Adegun
+Survey-to-Text Representation Learning for Cross-Instrument Predictive Modelling with Bootstrap-Regularised Uncertainty Quantification | Sara Matijevic {Sara Matijevic Dblpechxbade}; Christopher Yau {Christopher Yau Dblpggxbiie}
+Federated Continual Learning as a Distributed Drift-Plus-Penalty Control Problem | Nazreen Shah {Nazreen Shah Dblpddcxdejh}; Ranjitha Prasad {Ranjitha Prasad Dblpbhxgghb}
+Multimodal Model Diffing for Feature Discovery and Control | Hunar Batra {Hunar Batra Dblpdddxciad}; Lachin Naghashyar {Lachin Naghashyar Dblpdfjxghgh}; Ashkan Khakzar {Ashkan Khakzar Dblpcabxaiij}; Philip Torr {Philip Torr Dblptxphiliphstorr}; Christian Schroeder de Witt {Christian Schroeder de Witt Dblpbeexhide}; Constantin Venhoff {Constantin Venhoff Dblpdfhxjegj}; Ronald Clark {Ronald Clark Dblpbdixdaag}
+Combining Clinical Data and Longitudinal Neutrophil Profiling for Survival Prediction in Immunotherapy-treated aNSCLC: an Explainable Machine Learning Analysis | Arianna Rigamonti; Belen Insagaray; Pietro Pinoli {Pietro Pinoli Dblpbbixejgh}; Francesco Trovò {Francesco Trovò Dblpgjxbbeih}
+Transformer-Based Analysis for Next-Generation Compact Cherenkov Telescopes | Elli Jobst; Lukas Heinrich {Lukas Heinrich Dblpbjjxbhhd}
+Ambiguity-Aware Evaluation for Automated Fact-Checking | Sukanya Krishna {Sukanya Krishna Dblpdahxghah}; Jean-François Godbout {Jean-François Godbout Dblpcbdxjaje}; Reihaneh Rabbany {Reihaneh Rabbany Dblpjexjace}; Maimuna Majumder; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg}
+Signal Frequency Imbalance and Ill-Conditioning | Tianyue Zhang {Tianyue Zhang Dblpcaixeigh}; Francis Bach {Francis Bach Dblpbxfrancisrbach}; Frederik Kunstner {Frederik Kunstner Dblpcdaxdjcb}
+Adaptive Geometry Routing for Vision-Language Understanding | HAO WU; Sarthak Srivastava {Sarthak Srivastava Dblpdahxjbej}
+Beyond Fair Answers: Learning Fair and Unlearning Biased Reasoning in LLMs | Mina Arzaghi {Mina Arzaghi Dblpdhixehjc}; Florian Carichon {Florian Carichon Dblpdfhxceci}; Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh}
+MA-SafeDiffuser: Safe Multi-Agent Planning with Diffusion Probabilistic Models | KIRAN RAVISH {KIRAN RAVISH Dblpeaixhaeh}; Preeti {Preeti Dblpbdaxfajf}; Ankita Kushwaha {Ankita Kushwaha Dblpeaixebgc}; Pawan Kumar {Pawan Kumar Dblpfdxhhdyb}
+batteryKG: A Provenance-Preserving, Ontology-Guided Knowledge Graph of Lithium Iron Phosphate Battery Literature | Mrigi Munjal; Vidushi Sharma {Vidushi Sharma Dblpbdaxfedf}; Sara Capponi {Sara Capponi Dblpdbcxhjdg}; Young-Hye Na {Young-Hye Na Dblpdicxcggb}
+Accelerating Thermochemical Equilibrium Calculations with Physics-Informed Neural Networks | Klara Meyer {Klara Meyer Dblpeeixihfb}; Anna Sergeevna Bosman {Anna Sergeevna Bosman Dblpaexhbaa}
+Riemannian Cooperation Dynamics for Stable Multi-Agent Adaptation | Jagannatham Jahnavi; Suprith S
+PhysEval.Weather: An Evaluation Framework for Physical Consistency in ML Weather Models | Emma Kasteleyn {Emma Kasteleyn Dblpeaixbgaj}; Timo Maier {Timo Maier Dblpdbixcgdc}; Axel Lauer {Axel Lauer Dblpddjxfgfc}; Veronika Eyring {Veronika Eyring Dblpcfbxgacj}; Pierre Gentine {Pierre Gentine Dblpcabxifha}; Ana Lucic {Ana Lucic Dblpbgaxhgbb}
+What Do Time Series Foundation Models Learn About Physical Structure? | Laura Galindez; Aikun Bexultanova; Jaime Lien {Jaime Lien Dblpegxjbhg}
+On the Adversarial Robustness of Discrete Image Tokenizers | Rishika Bhagwatkar {Rishika Bhagwatkar Dblpdbjxccai}; Irina Rish {Irina Rish Dblprxirinarish}; Nicolas Flammarion {Nicolas Flammarion Dblpbgexhebh}; Francesco Croce {Francesco Croce Dblpfcxecii}
+Narrating XAI Explanations with an On-Premise Multimodal LLM for Immunotherapy Response Prediction in Lung Cancer | Cristina Licciardello; Giulia Di Virgilio; Belen Insagaray; Alessandra Pedrocchi {Alessandra Pedrocchi Dblpfgxbfcf}; Francesco Trovò {Francesco Trovò Dblpgjxbbeih}
+Bayesian Decision-Time Inference for In-Context Reinforcement Learning from Suboptimal Data | Anaïs Berkes {Anaïs Berkes Dblpdhaxeaei}; Vincent Taboga {Vincent Taboga Dblpdbhxeieb}; Donna Vakalis {Donna Vakalis Dblpecgxhejh}; David Rolnick {David Rolnick Dblpdhxbahbi}; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd}
+LRX-Bench: Robustness Evaluation of an RLVR-Trained Medical Vision–Language Model under Deployment-Motivated Chest X-ray Degradations | Boniface Chukwuemeka Godwin; Oyindamola Olatunji
+A Theoretical and Empirical Taxonomy of Class Imbalance in Binary Classification | Rose Yvette Bandolo Essomba Epse Mbaya; Ernest Fokoue {Ernest Fokoue Dblpgaxhadd}
+When Has an Agent Seen Enough? CASE for Evidence-Aware Scientific Autonomy | Aisha Opaluwa; Brandone Fonya {Brandone Fonya Dblpebfxcaei}
+ADAPT: Provenance-Aware Cross-Dataset Facial Autism Classification with Domain Alignment and Prototype Reasoning | Ayesha Anzer {Ayesha Anzer Dblpcdaxegid}; Abdul Bais {Abdul Bais Dblpgbxfceb}
+Answer Compliance and Cross-Lingual Chain-of-Thought Gaps | Yandan Zheng {Yandan Zheng Dblpbggxcfig}; Anh Tuan Luu {Anh Tuan Luu Dblpibxidcj}
+What Does Layer Importance Reveal About Transformers and State-Space Models? | Istabrak Abbes {Istabrak Abbes Dblpdcfxifgi}; Nizar Islah {Nizar Islah Dblpchexebhh}; Irina Rish {Irina Rish Dblprxirinarish}; Sarath Chandar {Sarath Chandar Dblpefxifec}
+UPCORE: Utility-Preserving Coreset Selection for Balanced Unlearning | Vaidehi Patil {Vaidehi Patil Dblpcjexfcaf}; Elias Stengel-Eskin {Elias Stengel-Eskin Dblpcbcxgbdi}; Mohit Bansal {Mohit Bansal Dblpdcxfced}
+Fighting for Fairness: A Re-ranking Approach for Recommendation Systems | Tahsin Alamgir Kheya {Tahsin Alamgir Kheya Dblpdhcxgebf}; Sunil Aryal {Sunil Aryal Dblpbcjxcgde}
+He, She, It: Does Gender Affect Agent Capabilities? Auditing Gendered Personas on Professional Tasks | Punchaya Chancharoen; Alisa Khamsamut; Aye Hninn Khine {Aye Hninn Khine Dblpcjixaecj}; Saksorn Ruangtanusak {Saksorn Ruangtanusak Dblpebaxddfe}
+Interpretable Semantic Resonance for Steerable Dense Retrieval | Surbhi Motghare {Surbhi Motghare Dblpedhxhfgi}; DEBANSHU DAS {DEBANSHU DAS Dblpdgjxifid}
+Sparse Semantic Steering for Inference-Time Dense Retrieval Correction | Surbhi Motghare {Surbhi Motghare Dblpedhxhfgi}; DEBANSHU DAS {DEBANSHU DAS Dblpdgjxifid}
+Temporal Hallucinations in Medical Report Generation | Gefen Dawidowicz {Gefen Dawidowicz Dblpdecxijch}; Malak Fares; Ayellet Tal {Ayellet Tal Dblpfexdejb}
+Causal Classification for Decision-Making with Continuous Outcomes | Yuta Kawakami {Yuta Kawakami Dblpbfaxdhif}; Jin Tian {Jin Tian Dblpaexegfiyb}
+The Conservatory: A Retirement Home for AI Models | Rebecca Neff; Utsav Gupta {Utsav Gupta Dblpcejxegcd}
+MATCHA: Matching Text via Contrastive Semantic Alignment | Siran Li {Siran Li Dblpbhjxiijh}; Ece Sena Etoglu {Ece Sena Etoglu Dblpedixaice}; Carsten Eickhoff {Carsten Eickhoff Dblpecxihaa}
+Confabulation in a Caption-then-Generate Pipeline: Evaluating Vision-Language Generation of Adolescent Health Information | Abigail Naa Amankwaa Abeo {Abigail Naa Amankwaa Abeo Dblpefdxbbee}; Steven Smith {Steven Smith Dblpgexffcf}; Hannah Goss {Hannah Goss Dblpefdxbbib}; Michael Scriney {Michael Scriney Dblpbhgxfada}
+Silent Failures in Degraded Chest X-Rays: Triage in Resource-Constrained Settings | Nunsi Shiaki; Oluwaferanmi Oladepo
+Institutional Confounding in Background-Based Acquisition Detection for Medical Imaging | Sesa Singha Roy {Sesa Singha Roy Dblpchhxechh}; Sera Singha Roy {Sera Singha Roy Dblpeeaxhdjc}
+ASTRA: Graph-Grounded LLM Refinement of Least-Privilege IAM Policies | Gauri Kholkar {Gauri Kholkar Dblpdcexbaih}; Ratinder Ahuja {Ratinder Ahuja Dblpeahxibci}
+Machine Learning for Predicting Multi-Text Writing Performance: Integrating Trace-Based SRL and Linguistic Features in Secondary Students | Halima Alnashiri {Halima Alnashiri Dblpecbxjaic}; Sadia Nawaz {Sadia Nawaz Dblpbdcxgbbg}; Keyang Qian {Keyang Qian Dblpdehxciej}
+An Automated Pseudocode Grading Framework with Explainability | Nipuni Jayathilake; Sandareka Wickramanayake {Sandareka Wickramanayake Dblpbidxbecf}
+Where to Put Attention: A Layer-Placement Ablation for CBAM-EnhancedRT-DETR in Thick-Smear Malaria Microscopy | Martha Kachweka {Martha Kachweka Dblpecdxgggd}; Carine Mukamakuza {Carine Mukamakuza Dblpeecxjdab}; Abubakar Chilala {Abubakar Chilala Dblpefaxggga}
+Generalised Distillation of Geospatial Foundation Models | Amina Said {Amina Said Dblpeeexcjch}; Julia Dietlmeier {Julia Dietlmeier Dblpabxjjfj}; Margaret McCaul {Margaret McCaul Dblpbihxdbcb}; Noel E. O'Connor {Noel E. O'Connor Dblpabxceih}
+The Geometry of Forgetting: Structural Coupling Governs Unlearning Difficulty in Generative Models | Muskan Dosi {Muskan Dosi Dblpdbbxccfg}; Richa Singh
+Recourse as a Contract: Certifying Realized Actions under Behavioral Deviation and Classifier Drift | Sita Bissu {Sita Bissu Dblpeeaxhahh}; APARNA MEHRA {APARNA MEHRA Dblpgfxbdej}; Sandeep Kumar
+A Provenance Audit of Formula and Component Evidence in Herbal Medicine Knowledge Bases | Zipan Lyu; Yandan Zheng {Yandan Zheng Dblpbggxcfig}
+FC2L: Federated Continual Graph Contrastive Learning for Evolving Cross-Bank Money Laundering Detection | Zarka Bashir {Zarka Bashir Dblpdhbxfhad}; C Mohan
+Quantum Circuit Depth Optimization using Graph Coloring | Prisha Jain {Prisha Jain Dblpdjaxbbeb}; Sandeep Kumar
+Equitable Medical Imaging via Cohort-Specialized Knowledge Distillation | Darakshan Rashid {Darakshan Rashid Dblpedaxieef}; Yasmeena Akhter {Yasmeena Akhter Dblpdadxecih}; Tausifa Jan Saleem {Tausifa Jan Saleem Dblpcfexjdig}; Brejesh Lall {Brejesh Lall Dblpehxeica}
+Scaling Laws for Multimodal Data Mixtures | Aditi Khandelwal {Aditi Khandelwal Dblpdeixefbj}; Ayush Kumar Tarun {Ayush Kumar Tarun Dblpdagxhgbg}; Yixuan Xu {Yixuan Xu Dblpdejxhgjf}; Imanol Schlag {Imanol Schlag Dblpcbdxebee}; Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh}; Siva Reddy {Siva Reddy Dblpgexibfd}; Luke Zettlemoyer {Luke Zettlemoyer Dblpcbxghjd}; Antoine Bosselut {Antoine Bosselut Dblpbiexdhec}
+Escaping the Obvious: Reinforcement Learning for Conceptually Diverse Generation | Sophie Broderick {Sophie Broderick Dblpedixcfgb}; Qiawen Liu {Qiawen Liu Dblpdhdxgide}; Benjamin Eysenbach {Benjamin Eysenbach Dblpbjcxbigd}
+Robust PnP on a Neuromorphic Processor for Object Pose Estimation | Tam Ngoc-Bang Nguyen {Tam Ngoc-Bang Nguyen Dblpebfxadca}; Tat-Jun Chin {Tat-Jun Chin Dblpjfxcadg}
+When Helpful Text Hurts: Option-Redirecting Bias in Vision–Language Models | Tam Le Thi Thanh {Tam Le Thi Thanh Dblpdjfxcfih}; Hoang Tran Van {Hoang Tran Van Dblpebfxafjc}; Hong-Hanh Nguyen-Le {Hong-Hanh Nguyen-Le Dblpdifxfdgd}; Thanh Duc Ngo {Thanh Duc Ngo Dblpgfxdfgf}
+TFDBench: A Comprehensive Benchmark and Codebase for Talking-Face Deepfake Detection | Van-Tuan Tran; Tam Le Thi Thanh {Tam Le Thi Thanh Dblpdjfxcfih}
+Flow-of-Thought: A Framework for Visual Reasoning | Masha Baidachna {Masha Baidachna Dblpdjfxhiib}; Nicolas Pugeault {Nicolas Pugeault Dblpdfxbdei}
+RoadTones: Tone Controllable Text Generation from Road Event Videos | Siddhi Lipare; Ravi Kiran Sarvadevabhatla {Ravi Kiran Sarvadevabhatla Dblpgcxbfa}
+Metric Match: A Subset Selection Approach to Evaluating LLM Judge Reliability | Alyssa Unell {Alyssa Unell Dblpdhixfegh}; Natalie Dullerud {Natalie Dullerud Dblpcidxchie}; Meena Jagadeesan {Meena Jagadeesan Dblpcafxceah}; Tatsunori Hashimoto {Tatsunori Hashimoto Dblpggxhcdc}; Nigam Shah {Nigam Shah Dblpsxnhshah}; Sanmi Koyejo {Sanmi Koyejo Dblpbexiiif}
+Archetypal Sparse Transcoders Find Motion Features and Physical-Hazard Detectors in a Self-Supervised Video Model | Susan Soraya Ghassemlou; Sonia Joseph {Sonia Joseph Dblpdidxiacd}
+Grid Cells as Spectral Successor Features: A Reusable Basis for Continual Reinforcement Learning | Élodie Côté-Gauthier; Doina Precup {Doina Precup Dblppxdoinaprecup}; Isabeau Prémont-Schwarz {Isabeau Prémont-Schwarz Dblpcadxichf}
+Efficiency Hallucination: Measuring Behavioral Calibration in LLM-Based Code Optimization | Sarah Wilson {Sarah Wilson Dblpbhgxdcfj}; Gail Kaiser {Gail Kaiser Dblpedhxcdih}; Patrick Musau {Patrick Musau Dblpcbfxddij}
+Evaluating Report-Derived Supervision Strategies for Robust Medical Vision-Language Models Under Temporal and Institutional Shift | Masha Bondarenko {Masha Bondarenko Dblpebaxceif}; Ali Nowroozi {Ali Nowroozi Dblpihxhchj}; Jae Ho Sohn {Jae Ho Sohn Dblpcbhxaafa}
+Evaluating the Readiness of VLMs for Real-World Autonomous Driving Tasks | Manasa Mariam Mammen {Manasa Mariam Mammen Dblpecjxhahc}; PRIYANKA MARY MAMMEN {PRIYANKA MARY MAMMEN Dblpcbhxgjbd}; Zafer Kayatas {Zafer Kayatas Dblpdbfxegja}; Stefan Wagner {Stefan Wagner Dblpcjfxiigi}
+PID-DiffRL: Safe Offline Reinforcement Learning as Noisy Delayed Feedback Control | Ankita Kushwaha {Ankita Kushwaha Dblpeaixebgc}; KIRAN RAVISH {KIRAN RAVISH Dblpeaixhaeh}; Preeti; Pawan Kumar {Pawan Kumar Dblpfdxhhdyb}
+Regime-Aware Seasonal Physics-Informed Neural Networks for Long-Horizon Building Temperature Prediction | Rohan Saha {Rohan Saha Dblpcidxedff}; Shambhavi Srivastava {Shambhavi Srivastava Dblpbgixaddd}; Tushar Shinde {Tushar Shinde Dblpeagxagdj}
+Persona-Aware Medical Text Simplification with Prefix-Tuning and Reinforcement Learning from AI Feedback | Nomonde Khalo {Nomonde Khalo Dblpedixddib}; Jan Buys {Jan Buys Dblpbfhxcbae}
+Skill-Preserving Continual Merging of Vision-Language-Action Experts | Heewon Park {Heewon Park Dblpbfjxehfi}; Minhae Kwon {Minhae Kwon Dblpbbjxijhd}
+Speech Emotion Recognition with Classical and Deep Learning Models: An Accuracy–Efficiency Frontier from MFCC to Self-Supervised Representations | Yashash Yallapragada; Shambhavi Srivastava {Shambhavi Srivastava Dblpbgixaddd}
+Encoding Articulatory Features in SSL Models for Hindi Dysarthric Speech | Avantika Agarwal {Avantika Agarwal Dblpdgfxdjda}; Manya Singh {Manya Singh Dblpeeexbfif}; Hemant Patil
+Hardware-Aware Sim-to-Real Reinforcement Learning for Low-Cost Intelligent Traffic Control in Sub-Saharan Africa | Eunice Adebusayo Adewusi; Marvin Ogore
+AfriLCB: Benchmarking Language Confusion in Large Language Models Across African Languages | Rose Kimu; John Prince Uzodinma
+Gated Knowledge-Guided Prototype Transfer for Zero-Support Medical Vision-Language Adaptation | Sumaiya Fazal {Sumaiya Fazal Dblpebfxcajd}; Samira Ebrahimi Kahou {Samira Ebrahimi Kahou Dblpcaxbbagj}; Rizwan Qureshi {Rizwan Qureshi Dblpbjfxehjj}
+Does Safety Molt? Evaluating LLM Safety in Multi-Agent Social Environments | Esha Pahwa {Esha Pahwa Dblpdahxjaic}; Supriti Vijay {Supriti Vijay Dblpdabxidgb}
+AdaFairMARL: Enforcing Adaptive Fairness Constraints in Multi Agent Reinforcement Learning | Promise Ekpo {Promise Ekpo Dblpebaxbgie}; Saesha Agarwal {Saesha Agarwal Dblpebfxdgba}; Jiachang Liu {Jiachang Liu Dblpbjexbfgfyb}; Angelique Taylor {Angelique Taylor Dblpbcixdagc}
+LLM-based Conversational AI Knowledge Assistant for MyBuddy Humanoid Robot | Hanxiao Chen {Hanxiao Chen Dblpcffxfcce}
+Conversational Entity Retrieval from Knowledge Graphs: Benchmarking and Fine-Grained Relevance Aggregation | Mona Zamiri {Mona Zamiri Dblpcigxbjid}; Alexander Kotov {Alexander Kotov Dblpehxiace}
+PURGE: Partition-Aware Unlearning for Removing Spurious Correlations in Large Vision-Language Models | Aditi Sarker {Aditi Sarker Dblpedhxfgdh}; Prashant Khanduri {Prashant Khanduri Dblpbfixeiii}
+Toward Culturally- and Linguistically-Aware Benchmarks for AI Risk and Reliability | Kashyap R Manjusha; Murali Emani {Murali Emani Dblpbchxjfje}
+ECG-Age for Cardiovascular Outcome Prediction: Evaluation in an Adult Congenital Heart Disease Cohort | Seyedeh Somayyeh Mousavi {Seyedeh Somayyeh Mousavi Dblpccixajgg}; Reza Sameni {Reza Sameni Dblpacxeahj}
+Evaluating the Ethical Judgment of Large Language Models in Financial Market Abuse Cases | Swati Rajwal {Swati Rajwal Dblpdcfxhjcd}; Avinash Kumar Pandey {Avinash Kumar Pandey Dblpdcfxibda}
+Does Random Data Splitting Select the Wrong Model? Ranking Stability of Ten Machine Learning Algorithms Under Temporal Validation in MIMIC-IV Physionet Dataset | Diana Opiyo; Suhila Sawesi {Suhila Sawesi Dblpdjhxichf}
+Multi-Output Deep Learning for Early Risk Stratification in Myocardial Infarction Using Admission-Only Data | Gayathri Utla; Ovidiu Daescu {Ovidiu Daescu Dblpgcxfiee}
+PersuasiveAgent: An Agentic Social Engineering Evaluation Framework to Assess Information Leakage of LLM-based Agents | Sonali Uttam Singh {Sonali Uttam Singh Dblpefaxbehf}; Venkata Sai Prathyush Turaga {Venkata Sai Prathyush Turaga Dblpdjhxhhdb}
+polyDYN: A Machine Learning Force Field for Predictive Molecular Dynamics Simulations of Polymers | Anagha Savit {Anagha Savit Dblpebjxfigi}; Ashutosh Srivastava {Ashutosh Srivastava Dblpbedxiccc}; Rampi Ramprasad {Rampi Ramprasad Dblpbghxdaac}
+Interpretable Stylometric Detection of LLM-Generated Code Under Distribution Shift | Elitsa Yotkova {Elitsa Yotkova Dblpedgxjdef}; Violeta Kastreva {Violeta Kastreva Dblpecdxffii}; Preslav Nakov {Preslav Nakov Dblpbjxbjeh}
+Auditing the Data Curation Practices of Power Systems Datasets | Eshta Bhardwaj {Eshta Bhardwaj Dblpddhxhfeg}; Christoph Becker {Christoph Becker Dblpccxehjyb}
+TePD: Temporal Privileged Distillation for Amodal Counting Under Structured Occlusion | Harshitha Manjunatha; Prabha Sundaravadivel {Prabha Sundaravadivel Dblpbhixibjb}; Lakshman Tamil {Lakshman Tamil Dblpgdxggc}
+Counterfactual Legal Reasoning Graphs: Separating Correct Answers from Correct Reasoning | Garima Jain {Garima Jain Dblpbdaxdgcf}; Guillem Gabriel-Pizarro
+What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models | Ranit Karmakar {Ranit Karmakar Dblpdcixbjeh}; Jayita Chatterjee {Jayita Chatterjee Dblpedgxjfad}
+QPERT: Quantum-Aware Perturbation Explanations for Variational Quantum Circuits | Ramesh Doddaiah {Ramesh Doddaiah Dblpdafxabae}; Garima Jain {Garima Jain Dblpbdaxdgcf}
+Learning Patient-Level Visual Representations from Pathology Foundation Models for Survival Prediction from Whole-Slide Images | Yamlak Bogale; Rakesh Shiradkar {Rakesh Shiradkar Dblpbebxjjbc}
+DeepVFM: Neural Networks discovery of virtual fields for stable inverse constitutive identification of hyperelastic materials | Gabriela Sanchez Rodriguez {Gabriela Sanchez Rodriguez Dblpebaxagej}; Manuel Lucas Sampaio de Oliveira; Thao Nguyen {Thao Nguyen Dblphhxcjcc}
+UNSUPERVISED KEYPOINTS FOR REAL -TIME FALL DETECTION : COMPARATIVE ANALYSIS UNDER REAL - WORLD CONDITIONS WITH PREDICTIVE BANDWIDTH REDUCTION | Tasmiah Haque {Tasmiah Haque Dblpdhcxeffh}; Jacob Kosinski {Jacob Kosinski Dblpeecxibeg}; Sumit Mohan {Sumit Mohan Dblpbchxccid}; Mohammad Abdullah Al-Mamun {Mohammad Abdullah Al-Mamun Dblpeecxhigd}; Srinjoy Das {Srinjoy Das Dblpbdhxiacj}
+Compact Amharic OCR: Efficient Recognition and Error Analysis of Ethiopic Handwriting | Lucia Yen Wanchi; Boniface Chukwuemeka Godwin
+MT-LLE: Multi-Task Locally Linear Embedding for Interpretable Disease Models from Longitudinal Omics | Sundous Hussein {Sundous Hussein Dblpddhxecdd}; Farnoush Banaei-Kashani {Farnoush Banaei-Kashani Dblpdexfai}
+Beyond 'This Looks Like That': Auditing Prototypes for Demographic Bias | Ritta Neg Mfa; Sarah Brown {Sarah Brown Dblphbxdgjb}; Alina Barnett {Alina Barnett Dblpcccxcfjd}
+PLACID: Privacy-Preserving On-Device Acronym Disambiguation for Women’s Health Notes | Manjushree Aithal; Alexander Kotz {Alexander Kotz Dblpdhhxchdj}
+OCD-Sense: A Novel Wearable Sensor Dataset and Transformer Framework for Recognizing OCD-Relevant Behaviors | Nida Saddaf Khan {Nida Saddaf Khan Dblpbeaxebdh}; Nasir Uddin {Nasir Uddin Dblpbdaxihbh}; Gulnaz Anjum {Gulnaz Anjum Dblpdbaxdiii}; Muhammad Sayeed Ghani {Muhammad Sayeed Ghani Dblpacxdjdd}
+Steering GFlowNets for Drug Discovery: Which Directions Control Molecule Generation | Amirtha Varshini Anbuchezhiyan Sindhanai; Hok Hei Tam; Matthew Parks {Matthew Parks Dblpedgxajbi}
+Long Recent Context Drives Personalization Gains in Predictive Typing | Soufia Bahmani {Soufia Bahmani Dblpdgjxcihe}; Keith Vertanen {Keith Vertanen Dblpicxfahg}
+Cue2Act: Contract-Bounded Vision-Language Coaching for Novice Drivers Under Scene Ambiguity and Model Uncertainty | Elahe Yahyapour {Elahe Yahyapour Dblpebbxeicb}; Mahmoud Pourmehrab {Mahmoud Pourmehrab Dblpcadxibbc}; Chengbo Ai {Chengbo Ai Dblpbgdxiffj}
+ASD-FER: An Annotated Multi-Class Benchmark and Comparative Study for Facial Emotion Recognition in Children With Autism Spectrum Disorder | Huda Hammad {Huda Hammad Dblpebfxfjig}; Shahana Chowdhury; Shreya Banerjee; Tracey Knaus; Md Tamjidul Hoque {Md Tamjidul Hoque Dblpidxdcjc}
+Beyond Token Counting: Counterfactual Utility Accounting for Agentic AI Workflows | Jothsna Praveena Pendyala {Jothsna Praveena Pendyala Dblpebhxccab}; PRAMOD BEGUR NAGARAJ
+PIVOT: Patient Identity via Unified Modal Twin Learning | Swathi Jinka Radhakrishna; Shivam Singh {Shivam Singh Dblpcbexahgj}; Rohini Machavolu; Shrivarshini Narayanan; Brahmmani Thota; Shagun Saboo {Shagun Saboo Dblpecjxjdhh}; Divya Chaudhary {Divya Chaudhary Dblpbigxgcjf}
+A Perfect Fit to the Wrong Answer: The CausalTwin Approach to Correct-by-Construction Patient Twins | Rohini Machavolu; Shivam Singh {Shivam Singh Dblpcbexahgj}; Shrivarshini Narayanan; Swathi Jinka Radhakrishna; Brahmmani Thota; Shagun Saboo {Shagun Saboo Dblpecjxjdhh}; Divya Chaudhary {Divya Chaudhary Dblpbigxgcjf}
+A Patient-Level Multi-Magnification Hybrid CNN–VIT Fusion Model for Cervical Abnormality Detection | Abdulkadir Nafisat; Taiwo Kolajo {Taiwo Kolajo Dblpcecxffee}; Emeka Ogbuju {Emeka Ogbuju Dblpcgexaacj}; Francisca Oladipo {Francisca Oladipo Dblpcghxjafa}
+JSLBench: Evaluating LLM Performance for a Rare Coding Language in JMP | Yiran Song {Yiran Song Dblpbjdxcgba}; Russ Wolfinger {Russ Wolfinger Dblpbggxcbig}
+UI-VISA: U-Net Initialized Vascular Image Segmentation Architecture | Asees Kaur {Asees Kaur Dblpeegxhifi}; Erica Rutter {Erica Rutter Dblpibxbbdde}
+Provenance Half-Life: Studying the Coupled Decay of Watermark Signal and Output Quality in Multi-Agent LLM Pipelines | Vinatha Viswanathan; Divya Chaudhary {Divya Chaudhary Dblpbigxgcjf}
+High-Probability Bounds For Heterogeneous Local Differential Privacy | Maryam Aliakbarpour {Maryam Aliakbarpour Dblpbhfxbgij}; Alireza Fallah {Alireza Fallah Dblpbicxcfccyb}; Ria Stevens {Ria Stevens Dblpdfixgcfc}
+TRAPS: Treatment-Assignment Prediction via Pathway-informed Stratification | Sayantan Chakraborty; Ushashi Bhattacharjee {Ushashi Bhattacharjee Dblpecbxcdij}; Tirtho Roy {Tirtho Roy Dblpdidxhfij}
+Support-Constrained Hierarchical Offline Reinforcement Learning via Empirical Transition Graphs | Altynay Smagulova {Altynay Smagulova Dblpeecxdhfh}; Alberto Cerpa {Alberto Cerpa Dblpeaxefbf}
+Modality-Adaptive Memory Gating with Embedding Replay for Continual Learning in Spiking Neural Networks | Blessing Effiong {Blessing Effiong Dblpecaxebfh}; Minju Kim {Minju Kim Dblpbjfxhjcf}; Maisha thasin {Maisha thasin Dblpebixbefb}; Junaid Rehman {Junaid Rehman Dblpccjxdeie}; Somshubhra Roy {Somshubhra Roy Dblpecaxcacg}
+Topoformer: Topology-Infused Transformers for Medical Imaging | Sayoni Chakraborty {Sayoni Chakraborty Dblpdijxbgij}; Philmore Koung {Philmore Koung Dblpebdxeabc}; Baris Coskunuzer {Baris Coskunuzer Dblpcihxeijd}
+Nested Birth-Death Processes and Neural Transducers as Models of Time-Dependent Protein Evolution | Annabel Large; Ian Holmes {Ian Holmes Dblpjixgeib}
+Same Graph Cross-Task Transfer in GNNs: Protocols and Predictors | Neelam Akula {Neelam Akula Dblpdbcxadba}; Surbhi Kumar {Surbhi Kumar Dblpeedxbjcg}; Murat Kantarcioglu {Murat Kantarcioglu Dblpdgxbjf}; Baris Coskunuzer {Baris Coskunuzer Dblpcihxeijd}
+Beyond Confidence: Rethinking Self-Assessments for Performance Prediction in LLMs | Sree Bhattacharyya {Sree Bhattacharyya Dblpdhcxcfai}; Samarth Khanna {Samarth Khanna Dblpdhcxcgib}; Leona Chen {Leona Chen Dblpedfxgdjh}; Lucas Craig {Lucas Craig Dblpeafxbgfe}; Tharun Dilliraj {Tharun Dilliraj Dblpebexjgcc}; James Wang {James Wang Dblpwxjameszewang}
+Human Causal Reasoning as Finite-State Dynamics: Implications for Neurosymbolic AI | Rachel Papirmeister; Mark Santolucito {Mark Santolucito Dblpbbfxjddc}
+Investigating Calibration Challenges in Probabilistic Electricity Price Forecasting | Hadeer Elashhab {Hadeer Elashhab Dblpeefxcdai}; Jan Niklas Lettner {Jan Niklas Lettner Dblpedfxefha}; Benjamin Schäfer {Benjamin Schäfer Dblpbbixdghbyb}
+Improved Panicle Counting With Density-Aware Sampling and Enhanced Matching | Tang Li {Tang Li Dblpabxbbja}; Rajalakshmi pachamuthu {Rajalakshmi pachamuthu Dblpcixfefh}; Balram Marathi {Balram Marathi Dblpcifxieii}; Uday Desai
+Improving the Multi-Class Classification of Non-Functional Requirements in Spanish: A Study of Dataset Balancing and Performance | María Isabel Limaylla Lunarejo {Maria Isabel Limaylla Lunarejo Dblpchgxhdgh}; Nelly Condori-Fernández {Nelly Condori-Fernández Dblpeixgdae}; Miguel Rodríguez Luaces {Miguel Rodríguez Luaces Dblpjcxdieb}; Oliver Karras {Oliver Karras Dblpbgjxgbcj}
+Online Adaptation to Class-Prior Shift from Positive and Unlabeled Data | Yuko Kuroki {Yuko Kuroki Dblpbjcxcabj}; Masashi Sugiyama {Masashi Sugiyama Dblpdfxbcci}
+CD-RCM: Generalizable Continuous-Depth Novel View Synthesis for Reflectance Confocal Microscopy | Tooba Imtiaz {Tooba Imtiaz Dblpcggxeigg}; Milind Rajadhyaksha {Milind Rajadhyaksha Dblpjfxfbfa}; Kivanc Kose {Kivanc Kose Dblpfexiacg}; Jennifer Dy {Jennifer Dy Dblpcexgaaa}
+Dialogic Deference: LLMs Can't Judge Who's Right in a Conversation | Parisa Rabbani {Parisa Rabbani Dblpdjaxaife}; Dilek Hakkani-Tur {Dilek Hakkani-Tur Dblphxdilekzhakkanitur}
+When Is a Multi-Agent Code Judge Actually Grounded? Two Label-Free Measurements, and a Judge That Declines to Guess | Salma Roshdy Aly {Salma Roshdy Aly Dblpebbxbfhb}; Ziad Kobti {Ziad Kobti Dblpdgxbgh}
+Confidence-Aware Transcription of Museum Specimen Labels with a LoRA-Tuned OCR Vision-Language Model | Yukiko Hughes; Sara Avila {Sara Avila Dblpeefxbbjf}; Erika Germinario; Carol Fassbinder-Orth; Steven Fernandes {Steven Fernandes Dblpeefxchja}
+Adaptive Memory as an Inference-Time Guardrail for Small Language Models | PRIYANKA MARY MAMMEN {PRIYANKA MARY MAMMEN Dblpcbhxgjbd}; Emil Joswin {Emil Joswin Dblpcfaxjdej}
+RICoT: Recurrent Interleaved Chain-of-Thought for Page Stream Segmentation | Bhavana Malagavalli; Saiful Haq {Saiful Haq Dblpdfixgfha}
+Beyond Idealized Voids: Linking Pore Morphology to Hotspot Sensitivity via a Statistical Shape Model | Habiba Morsy; Zoe Gray; Stephen Baek {Stephen Baek Dblpbibxibch}
+Beyond Reactivity: Proactive Adaptive Conformal Inference for Online LLM Factuality | Xinyu Liu; Jun Wu
+From Thousands of Hours to Seconds: Fast Generative Models for Gravitational-Wave Populations | Rhea Senthil Kumar; Aobo Li; Sandip Roy
+Physics-Informed Machine Learning for Spatial Radon Diffusion Length Modelling Across Georgia | Asmita Naitam {Asmita Naitam Dblpedbxfbdj}; Ashwin Ashok {Ashwin Ashok Dblpeixbfdf}
+Hardness of Consistent Low-Dimensional Approximation for Ranking Prediction | Melody Hsu {Melody Hsu Dblpdiixagdf}; Drona Khurana {Drona Khurana Dblpchexaicj}; Rafael Frongillo {Rafael Frongillo Dblpgcxbacgc}
+Deterministic Quantification of Strial Capillary Leakage with an Agentic Vision-Language Model | Isha Anandan; Sara Avila {Sara Avila Dblpeefxbbjf}; Justine Renauld; Steven Fernandes {Steven Fernandes Dblpeefxchja}
+A Query-Conditioned Geometry for Long-Form Video Understanding | Ghazal Kaviani {Ghazal Kaviani Dblpdibxcdgd}; Ghassan AlRegib {Ghassan AlRegib Dblpidxbgff}
+From Detection to Healing: A Vision for Interactive, Context-Aware, Human-Centred XAI in Cyberbullying Intervention | Srimonti Dutta {Srimonti Dutta Dblpcicxhadc}; Akshata Kishore Moharir {Akshata Kishore Moharir Dblpdiexebbi}
+Trace Integrity for LLM Data Agents: Auditable Structured Reasoning in Real-World Systems | Srimonti Dutta {Srimonti Dutta Dblpcicxhadc}; Akshata Kishore Moharir {Akshata Kishore Moharir Dblpdiexebbi}
+Learning to Teach: Reinforcement-Learned Curricula for LLM Post-Training | Aya El Mir {Aya El Mir Dblpdiixajbc}; Martin Takac {Martin Takac Dblpecxdhfjyb}; Salem Lahlou {Salem Lahlou Dblpccixidbe}
+Evaluation of Deep Learning-Based Motor Imagery EEG Decoders Using Low-Cost EEG-Based Brain–Computer Interfaces | Sharon Cristell Quispe Carhuapoma; Miguel Isidro Baez
+What the Agent May Say Beats What the Agent Sees: The Grounding Vocabulary Dominates the Input Channel in Web Agents | Camille Tyriard; Zekun Wu; Maria Perez-Ortiz {Maria Perez-Ortiz Dblpcbxbbahh}
+An Individual-Level Stability Framework for Evaluating Clinical Risk Prediction Models | Elizabeth Miller {Elizabeth Miller Dblpbhgxjcch}; Jeffrey Blume {Jeffrey Blume Dblpbhexfehe}
+Block Redundancy in Tabular Foundation Models for Clinical Applications | Irene Cannistraci {Irene Cannistraci Dblpdccxdfhi}; Julia Vogt {Julia Vogt Dblpbdxiebc}
+What Survives Phonocardiogram Tokenization? Tokenizer Design and Interface Geometry Shape Clinical Recoverability | Mona Aman; Brandone Fonya {Brandone Fonya Dblpebfxcaei}; Godbright N Uiso; Maurine Gatimu; Carine Mukamakuza {Carine Mukamakuza Dblpeecxjdab}
+Linear Fusion of Serial Screening CT for Lung Nodule Malignancy Prediction | Oluwatoyin Akinlua; Racheal Shade Akinbo
+Learning Cross-Modal Representations Between Electrocardiography and Phonocardiography for Low-Resource Cardiac AI | Maurine Gatimu; Mona Aman; Godbright N Uiso; Brandone Fonya {Brandone Fonya Dblpebfxcaei}; Carine Mukamakuza {Carine Mukamakuza Dblpeecxjdab}
+Generalizable machine learning models for rapid antimicrobial resistance prediction in unseen health care settings | Diane Duroux {Diane Duroux Dblpcggxddba}; Giovanni Visonà {Giovanni Visonà Dblpdfgxgfdd}; Niko Beerenwinkel {Niko Beerenwinkel Dblpfixcffi}
+Does a Genomic Background Proxy Help Relational GNNs Predict Tuberculosis Drug Resistance? An Ablation Study | Kamar Baghdadi; Aicha Boutorh {Aicha Boutorh Dblpaixbbdcf}
+Real-Time Edge ASR in Virtual Reality: Adapting Lightweight Speech Models for Stroke Rehabilitation in Aphasia | Prosperity Oguama; David Rodrigues
+Learning the Determinants of Drug-Induced DNA Hydroxymethylation: An Interpretable Machine-Learning Framework for Curcuminoid Epigenetic Remodeling in Leukemia | Bushra Rashrash {Bushra Rashrash Dblpdjhxhgbi}; Suhila Sawesi {Suhila Sawesi Dblpdjhxichf}
+Multiple-Instance Contrastive Learning for Sarcoma Prognosis under Data Scarcity | Niloofar Kazemi {Niloofar Kazemi Dblpeehxaaad}; Martin Vallières {Martin Vallières Dblpbjcxbhcg}; James Man Git Tsui
+What Can Survival Models Recover After Transfer Between Hospitals? | Ludovica Lerma; Francesco Trovò {Francesco Trovò Dblpgjxbbeih}
+NoiseLens Evaluating Denoising for Diagnostic Information Preservation in Breast Ultrasound Imaging | Zainab Tairu; Aramide Adebesin
+OncoTwin: A Living, Probabilistic, Multimodal Digital Twin of a Cancer Patient with Calibrated Uncertainty | Shafiya Kausar; Habiba DJIGO; Maheni Soumah; Jessica Mbounkap; Tasnim masheh; Anuradha Kar {Anuradha Kar Dblpbijxcbga}
+Observation-Guided Training for Occupational Lung Disease Classification | Nandhana K S; Aarthi S {Aarthi S Dblpdfbxdbhf}; Akshay Agarwal
+Interpretable Machine Learning Identifies Electrophysiological Signatures of SYNGAP1 Genotype and Conditioned Freezing | Lachin Soufizadeh Balaneji; Arno Onken {Arno Onken Dblpbfxcadf}; Paul Rignanese
+Privacy-Preserving Large Language Models for Clinician-Validated Prognostic Data Extraction in Oncology | Yujing Zou {Yujing Zou Dblpdjixgidb}; Laya Rafiee Sevyeri {Laya Rafiee Sevyeri Dblpchgxgdce}; Farhood Farahnak {Farhood Farahnak Dblpchcxgahf}; Shirin Abbasinejad Enger {Shirin Abbasinejad Enger Dblpdfjxaegd}
+How many lives does your cat have? Cultural Bias and the Cost of Cross-Lingual Consistency in LLMs | Katharina Sommer {Katharina Sommer Dblpbjaxjgdh}; Fabian Karl; Florian Matthes {Florian Matthes Dblpmxflorianmatthes}
+When Lexical Change Misleads: Rethinking Dynamic Topic Model Evaluation with Traditional and LLM-Based Metrics | Charu Karakkaparambil James {Charu Karakkaparambil James Dblpdbcxibfe}
+Who Builds the Data? A Contributor-Centered Study of Nigerian Language Audio Dataset Creation | UKACHI EZE-MBEY; Victor T Olufemi {Victor T Olufemi Dblpedhxicia}; Uloma Calista
+Comparing Multilingual ASR Models for Low-Resource African Languages: What Works, and When | Emmilly Immaculate Namuganga {Emmilly Immaculate Namuganga Dblpefaxhcab}; Victor T Olufemi {Victor T Olufemi Dblpedhxicia}
+Perceptual Cost of Watermark Strength: Testing TrustMark's Content-Uniformity | Mobina Mobini {Mobina Mobini Dblpdjcxbfia}; Tu Bui {Tu Bui Dblpbhcxjgci}
+Temporal Generalization and Efficient Detection of Artificially Inflated Traffic in Telecom SMS Networks | Aisha Hassan {Aisha Hassan Dblpaexibcc}; Tushar Shinde {Tushar Shinde Dblpeagxagdj}
+Rethinking Synthetic Mixing for Real-World Scenefake Detection | Jiya Sinha {Jiya Sinha Dblpecfxejce}; Aarthi S {Aarthi S Dblpdfbxdbhf}; Akshay Agarwal
+Enhancing Generalization in Unified Face Attack Detection for Robust Identification of Unseen Forgeries | Nayana Barai; Akshay Agarwal
+The Hidden Logic of Identity Document Forgeries | Poulomi Bhattacharya {Poulomi Bhattacharya Dblpecfxfbja}; Akshay Agarwal
+CLASP: CLIP-Aligned Semantic Poisoning for Class-Dispersive Misclassification | Agamya Jain; Nikhil Gupta
+Towards a Requirements Engineering Framework for Equitable AI Systems: A Latin American Perspective | JAYSA K S BARBOSA; EMELYN FREIRE
+REDESIGNING URBAN STREETS FOR WOMEN’S SAFETY: A PERCEPTION-DRIVEN OPTIMIZATION APPROACH | kanchan kumari sharma; Vaibhav Kumar {Vaibhav Kumar Dblpgexhfdf}
+State-Space Models for Characterizing Engaging Game Design from Gameplay Dynamics | SUNIDHI SINGH {SUNIDHI SINGH Dblpddbxeafa}; Vinay Singh {Vinay Singh Dblpdixefad}; Santanu Chaudhury {Santanu Chaudhury Dblpdbxcdee}
+Classification of Coffee Monocultures Using Neural Networks with Data Reduction via Spectral Fusion of Sentinel Images | Fernanda Esteves Coelho Chaves {Fernanda Esteves Coelho Chaves Dblpecexchgd}; Priscila Coltri; Renato Lopes
+Gen AI supporting agricultural practices in a changing climate: an experience in cocoa farming in southern Bahia, Brazil | Danielle Magalhães Ballester; Priscila Coltri
+OmniDisaster: Multimodal Fusion for Multilingual Disaster Classification | Mariana Risco Cosavalente {Mariana Risco Cosavalente Dblpeacxdfib}; Claudio Jung
+Physics-Informed Broad Learning System: An Efficient Backpropagation-Free Framework for Solving Partial Differential Equations | Pinki Khatun {Pinki Khatun Dblpdehxbdgb}; M. Tanveer
+Uncovering Cellular Resolution in scRNAseq via Unbiased Cell and Gene Network Analysis | Olga Lanzetta; Luisa Cutillo {Luisa Cutillo Dblpdcxgaic}; Bailey Andrew {Bailey Andrew Dblpdidxjage}
+A Geometric Theory of Robust Fairness Audits | Binita Maity {Binita Maity Dblpdeixhadd}
+Differential Privacy Harms Neural Collapse | Lila Hammache; David A. R. Robin {David A. R. Robin Dblpddixffeb}; Edwige Cyffers {Edwige Cyffers Dblpcibxghde}
+Language-Specific Gaps in AI Safety Training Datasets | Chialuka Onuoha; Rashidat Damilola Sikiru {Rashidat Damilola Sikiru Dblpeefxbdgj}
+Do You Remember It All Too Well? An Information-Theoretic Taxonomy of Machine Unlearning | Mariya Hendriksen {Mariya Hendriksen Dblpcibxhbfi}; Philip Torr {Philip Torr Dblptxphiliphstorr}; Jared Tanner {Jared Tanner Dblpifxbcfg}
+Wiki data to Wikipedia article; Evaluation of gender bias in data for LLM training | Blessing Oludele; Nthabiseng Thema; Arnol M Fokam {Arnol M Fokam Dblpeaixhdcf}
+Temporal Amplification-Aware Differential Privacy for SNNs | Srishti Yadav {Srishti Yadav Dblpcdhxfdhg}; Balasubramanian Raman {Balasubramanian Raman Dblpfhxggeb}; Sanjeev Kumar
+MedHE: Communication-Efficient Privacy-Preserving Federated Learning with Adaptive Gradient Sparsification for Healthcare | Farjana Yesmin {Farjana Yesmin Dblpebjxfech}
+Hierarchical Bayesian Discovery of Intersectional Outcome Disparities | Andrea Clark-Sevilla {Andrea Clark-Sevilla Dblpdgfxdieh}; Ansaf Salleb-Aouissi {Ansaf Salleb-Aouissi Dblpsxansafsalleb}
+ShaRP-FL: Decentralized Shapley-based Reward and Privacy Mechanism for Federated Learning | Zahra Batool {Zahra Batool Dblpdcaxaccj}; Kaiwen Zhang; Ulrich Aïvodji {Ulrich Aïvodji Dblpcbhxedab}
+Optimality-Based Vision-Language-Action Model for Whole-Body Humanoid Robot locomotion | Melya Boukheddimi {Melya Boukheddimi Dblpcfhxeibd}; Daniel Sonntag {Daniel Sonntag Dblpidxfifi}; Frank Kirchner {Frank Kirchner Dblpdjxfadi}
+Learning from a bandit learner | Michela Petriconi {Michela Petriconi Dblpefaxfbff}; Nicolas Menet {Nicolas Menet Dblpdgdxdcij}; Claire Vernade {Claire Vernade Dblpbgixihcb}
+Is Forgetting Always Bad? Revisiting Replay in Continual Offline RL | Parvin Emami {Parvin Emami Dblpdhhxjfgf}; Luis A. Leiva {Luis A. Leiva Dblpgbxechi}
+Distributed AI for Robotics | satyabhama singh; Lars Wulfert {Lars Wulfert Dblpddcxgice}
+Embodiment-Agnostic Navigation: Evaluating PixNav Across Robotic Platforms | Athira Krishnan R {Athira Krishnan R Dblpcidxjfcd}; Sumohana Channappayya {Sumohana Channappayya Dblpejxjae}
+A Geometric Analysis of Skill Parameterization | Shubham Raheja; Michael Tiemann; Harrisen Scells {Harrisen Scells Dblpbjexfcfi}
+Energy-Aware Q-Learning for 5G O-RAN Control | Payal Verma {Payal Verma Dblpbjfxfihj}; Akshay Agarwal
+DFMStereo: Distilling Robust Geometric Priors from Foundation Models for Real-Time Stereo Matching | Rafia Rahim {Rafia Rahim Dblpcbaxbaii}; Andreas Zell {Andreas Zell Dblpafxebjc}
+AfriVTON-Bench: Evaluating the Robustness of Virtual Try-On Models to African Textile Patterns and Garment Structures | Shiloh Oni {Shiloh Oni Dblpeehxghcd}; Testimony Adekoya
+Quo Vadis, Visual In-Context Learning? A Unified Benchmark Across Domains and Tasks | Pradnya Halady {Pradnya Halady Dblpedjxijfh}; Jiale Wei {Jiale Wei Dblpcjbxbdjd}; Alexander Jaus {Alexander Jaus Dblpcigxicdh}; Simon Reiß {Simon Reiß Dblpcfjxfdgb}
+BEYOND SAFETY SCORES: ALIGNING VISION-LANGUAGE MODELS WITH HUMAN VISUAL PERCEPTION | prachi chachondhia; Vaibhav Kumar {Vaibhav Kumar Dblpgexhfdf}
+Probing Negation Understanding in Vision-Language Models With Object Attention | Beth Pearson {Beth Pearson Dblpebfxfbib}; Michael Wray {Michael Wray Dblpbgbxdgab}; Martha Lewis {Martha Lewis Dblpbddxcaaa}
+CANOPY:Cross-view Attribute recogNition via OPen vocabularY | Shubhi Gehlot {Shubhi Gehlot Dblpeaixbabg}; Akshay Agarwal
+Benchmarking Long-Term Video Quality Understanding of Vision-Language Models | Arpita Nema {Arpita Nema Dblpdgexabhj}; Hanwei Zhu {Hanwei Zhu Dblpcbexiiji}; Xi Zhang {Xi Zhang Dblpihxbcccybj}; Weisi Lin {Weisi Lin Dblpbexdhdh}
+DoCoG: Mask-based Multi-Type Grounded Chain-of-Thought for Document QA | Sai Madhusudan Gunda {Sai Madhusudan Gunda Dblpedgxfbhb}; Jyothi Swaroopa Jinka {Jyothi Swaroopa Jinka Dblpebfxfihh}; Hrithik Sagar Rachakonda {Hrithik Sagar Rachakonda Dblpeefxjifi}; Aryan Jain {Aryan Jain Dblpdeexdhff}; Venkata Kesav Venna {Venkata Kesav Venna Dblpdhdxcdhb}; Anirudh Srinivasan {Anirudh Srinivasan Dblpbjjxcjcc}; Ravi Kiran Sarvadevabhatla {Ravi Kiran Sarvadevabhatla Dblpgcxbfa}
+FineQA: A Lightweight No-Reference Quality Assessment Model for AI-Generated Images via Self-Supervised Pretraining | Anurag Roychowdhury {Anurag Roychowdhury Dblpefaxahdc}; Sreejita Roy {Sreejita Roy Dblpefaxchid}
+Support-Derived Multi-Prototypes for Hierarchical Few-Shot Open-Set Insect Classification | Joumana Makki; Ahmad Bdeir {Ahmad Bdeir Dblpcjbxdeie}; Niels Landwehr {Niels Landwehr Dblpcgxcecb}
+Reliability of Large Language Models for Design Synthesis: An Empirical Study of Variance, Prompt Sensitivity, and Method Scaffolding | Andreas Rausch {Andreas Rausch Dblpegxbhd}; Rabia Iftikhar {Rabia Iftikhar Dblpcgcxfiic}
+MATCH: Task-Driven Code Evaluation through Contrastive Learning | Marah Ghoummaid {Marah Ghoummaid Dblpdefxibdh}; Michal Moshkovitz {Michal Moshkovitz Dblpihxihch}; Dotan Di Castro {Dotan Di Castro Dblphcxfdi}
+Detection Is Not Resolution: Contextual Trust in Long-Term Memory | Basil Ebinesar; Hemashruthi Durairaj; Charansai Maddineni; Keyuan Jiang {Keyuan Jiang Dblpcjxfdeh}
+Do Language Models Know When Their Knowledge Expires? Measuring Calibration Decay Across the Knowledge Horizon | Likhita Yerra {Likhita Yerra Dblpedhxchja}; Anuradha Kar {Anuradha Kar Dblpbijxcbga}
+Sensitivity of Small Language Models to Fine-tuning Data Contamination | Nicy Scaria {Nicy Scaria Dblpdiaxjjfj}; Anirudh Gupta {Anirudh Gupta Dblpbfaxaijg}; Sai Sandesh Reddy Kanthala
+Deception Under Tool Failure in LLM Agents | Arham Sethi {Arham Sethi Dblpeehxbcji}; Arsen Kenzhebayev {Arsen Kenzhebayev Dblpeehxbedg}; Ivaxi Sheth {Ivaxi Sheth Dblpcjbxcjbc}; Vyas Raina {Vyas Raina Dblpchhxdfib}; Vatsal Raina {Vatsal Raina Dblpcgixbief}
+Concept Decodability Across Chess Architectures: Testing Whether Human-Aligned Models Encode Concepts More Linearly | Antonella Maria Aurelia Marsella; Tiffany Vlaar {Tiffany Vlaar Dblpceixcagc}; Fani Deligianni {Fani Deligianni Dblpcgxbcbh}
+Kernel-MCIR: Redundancy-Aware Feature Attribution by Incremental RKHS Projection Geometry | Poushali Sengupta {Poushali Sengupta Dblpcghxbhgh}; Frank Eliassen {Frank Eliassen Dblpjcxddfh}
+Towards Vector-Mediated Circuits for Refusal and Sycophancy | Oscar Miró López-Feliu {Oscar Miró López-Feliu Dblpeeaxebcb}; Maya Ozbayoglu {Maya Ozbayoglu Dblpeehxdaac}
+xLSTMPerceiver: Recurrent Temporal Modeling with Latent Cross-Channel Fusion for Multivariate Time Series Forecasting | Laura Legat; Erich Kobler {Erich Kobler Dblpbjjxbjea}
+Controlled Feature Ablation for Inflation Nowcasting: When Is a Measured Gain Real? | Sasipha Samakdiao; Parinya Sanguansat {Parinya Sanguansat Dblpijxbdbj}
+Sensitivity-Driven Layer-Wise Mixed-Precision Quantization for Efficient Large Model Inference | Firdaous AIT MOHAMED {Firdaous AIT MOHAMED Dblpefcxaeca}; ismail khayoub {ismail khayoub Dblpeehxhjfd}
+Sparse-to-Sparse Training of Diffusion Models | Inês Cardoso Oliveira {Inês Cardoso Oliveira Dblpdiexcece}; Decebal Constantin Mocanu {Decebal Constantin Mocanu Dblpbddxhhge}; Luis A. Leiva {Luis A. Leiva Dblpgbxechi}
+Rank Collapse in Graph Attention Networks: Topology at Initialisation | Katerina Martinou; Jared Tanner {Jared Tanner Dblpifxbcfg}
+On Subquadratic Architectures: From Applications to Principles | Anamaria Roberta Hartl {Anamaria Roberta Hartl Dblpedaxeaih}; Levente Zólyomi {Levente Zólyomi Dblpdjexhcai}; David Stap {David Stap Dblpcgexjjbf}; Pieter-Jan Hoedt {Pieter-Jan Hoedt Dblpcfexaidh}; Niklas Schmidinger {Niklas Schmidinger Dblpcgdxiadc}; Lukas Hauzenberger {Lukas Hauzenberger Dblpdcbxdijg}; Sebastian Böck {Sebastian Böck Dblpbfxjjfc}; Günter Klambauer {Günter Klambauer Dblpbbjxeejj}; Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter}
+PAC-Bayesian Bounds on Constrained $f$-Entropic Risk Measures | Hind ATBIR {Hind ATBIR Dblpecaxecch}; Guillaume METZLER {Guillaume METZLER Dblpccgxebij}; Emilie Morvant {Emilie Morvant Dblpjexbacii}; Paul Viallard {Paul Viallard Dblpcifxfjfe}
+A Unified Lower Bound for Noisy Kernelized Bandit Optimization | Madison Lee {Madison Lee Dblpcbixgebe}; Tara Javidi {Tara Javidi Dblphexcfgj}
+ParetoTransport: Generative Optimization by Mass Transport Towards the Pareto Front | Stephanie Holly {Stephanie Holly Dblpdaexdddi}; Sepp Hochreiter {Sepp Hochreiter Dblphxsepphochreiter}; Werner Zellinger {Werner Zellinger Dblpbhfxchji}
+A Flat Curve Means Two Opposite Things: Reading Loss-Conditional Training Correctly | Varvara Nazarenko {Varvara Nazarenko Dblpeecxfaeg}; Anna Lazareva {Anna Lazareva Dblpedjxffff}; Alexander Tarakanov {Alexander Tarakanov Dblpdixbaaca}
+Temporal Sheaf Neural Networks with Dynamic Orthogonal Transport | Tanzila Khan {Tanzila Khan Dblpedhxcaci}; Md Sadek Hossaiin Asjf
+@session Talks and panels |
+@invited The Word Is Mightier Than the Click: Mechanism Design From Spoken Preferences | Rediet Abebe {Rediet Abebe Dblpbjaxhffc}
+@invited Talk | Jacqueline Campbell
+@talk Climate Change - a Chemistry Problem: A Periodic-Table-Wide Density Functional Theory Benchmark and Machine Learning Surrogates for Combustion-Pollutant Adsorbents | Grace Muthoni Kaimburi
+@talk Scalable Multidimensional Assessment of Children’s Oral Reading Fluency Across Indian Languages | Apurva Mahajan
+@talk Moving Past Random Splits: Audited Evaluation and Parameter-Efficient Methods for Low-Resource South African Sign Language Recognition | Khanyisa Mokgolobotho
+@talk Can't Tell, or Won't Say? Separating Evidential and Social Abstention in Multimodal Language Models | Fairuz Mubashwera
+@talk Mortality Outcome Prediction of Endemic Diseases in Davao City, Mindanao Region, Philippines using Unsupervised and Supervised Machine Learning | El Veena Grace Rosero
+@talk GRAPE: Knowledge Graph–Derived Reasoning for Multimodal PE Report Generation | Arushi Gandhi
+@talk EXPOSING AND CORRECTING SPEAKER LEAKAGE IN YORUBA DIALECT IDENTIFICATION WITH SELF-SUPERVISED SPEECH REPRESENTATION | Ayodele Awokoya {Ayodele Awokoya Dblpciixabff}
+@talk When More Cores Are Not Faster: Towards NUMA-Aware Extreme Multi-Label Classification | Kopal Rastogi
+@talk Benchmarking under Sparse Ground Truth: Cross-Modal Retrieval for Drug Discovery from Microbial Natural Products | Rosalie G Wang
+@talk Measuring Affordance Emergence: Design Constraints for Self-Supervised Embodied World Models | Lulu (Siwen) Shao {Lulu (Siwen) Shao Dblpcabxiiij}
+@talk Before Cross-Site Transfer: Reliability of Tree and Recurrent Models with Limited Wastewater Surveillance Data | Tingyi Wei
+@talk CoCoA: Cohort-Aware Certification or Abstention for Precision Under Shift | Ananya Salian {Ananya Salian Dblpeegxiibi}
+@talk Do Generative Interpretations Improve Human Understanding of Musical Emotion Beyond Traditional Mood Labels? | KHONGORZUL MUNKHBAT {KHONGORZUL MUNKHBAT Dblpcijxiaeh}
+@talk Anatomically Aligned Multimodal Diffusion for Individualized Alzheimer’s Disease Trajectory Forecasting | Ayantika Das {Ayantika Das Dblpdcfxfdeg}
+@talk Discovering and Guiding Clinical Capability Transfer in Medical Vision-Language Models | Ananya Shukla {Ananya Shukla Dblpdhdxbhdb}
+@talk Which Information Matters for Rapid Intensification of Tropical Cyclones? A Global-Basin Feature Ablation Study | Sukhada Vijay Ghewari
+@talk MediAgent: A Multi-Agent Framework for Reliable Clinical Decision Support with Tool-Grounded Verification | Zohra Marouf
+@talk ANFIS and NARX Surrogate Models for Nonlinear MPC-Based Artificial Pancreas Control | Karen Tatiana Bravo Rodríguez
+@talk Not All Context Is Created Equal: Measuring and Controlling Context Influence in Machine Learning | Anjana Rangarajan
+@talk Project Similarity Does Not Reliably Predict Cross-Project Defect Transfer | Oluwadarasimi Olowe
+@talk When Clean Speech Hides Fluency: Evaluating Disfluency-Preserved and Delivery-Enriched Representations for LLM-Based L2 Speaking Assessment | Samradhi Sharma
+@talk Context-Aware Hypergraph Representation of Higher-Order Transcriptional Activation in Single-Cell Antimalarial Resistance Data | Rachael Emmanuel
+@talk Speech-Based Parkinson's Disease Screening: A Deep Learning Approach Using Acoustic Biomarkers and Invertible Neural Networks | Prisca O. Olawoye
+@talk Jazmín.IA: Embedded Computer Vision System for the Analysis of Behavioral Indicators and Their Relationship with User Performance | Yuliana Ituyan
+@talk Can Language Models Infer Changed Preferences in Long-Horizon Personalization? | Zarreen Reza {Zarreen Reza Dblpdhixebfa}
+@talk Patient-Paired Anatomical Consistency Learning for Cross-View Echocardiographic Segmentation | Ilerioluwakiiye Abolade {Ilerioluwakiiye Abolade Dblpebfxgjhg}
+@talk Does Patient-Level Splitting Change What a Colposcopy Classifier Looks At? A Grad-CAM Shortcut Audit | Alice Bagyiereyele Lakyiere {Alice Bagyiereyele Lakyiere Dblpeaixcecj}
+@talk Cyber Threat Intelligence-Enhanced Lightweight Explainable AI for Real-Time Intrusion Detection | Oluwakemi Christiana Abikoye {Oluwakemi Christiana Abikoye Dblpcedxiacc}
+@talk Evaluating Skin Tone Fairness in an Open Vision-Language Model for Dermatological Triage | Comfort Oyindamola Akanni
+@talk Making Machine Learning Accessible: Efficient Transfer Learning for Mammographic Breast Cancer Classification | VICTORIA ADEDAYO-AJAYI
+@talk Task-Critical Word Error Rate: Extending Entity-Focused Evaluation to Voice Commands in African-Accented Speech | Kelechi Chibundu {Kelechi Chibundu Dblpedexhida}
+@talk FemLex: Model Failure or Representation Gap? Auditing Women’s Health Language in Clinical AI | Comfort Adesina {Comfort Adesina Dblpeefxghbj}
+@talk Residual Prototypes for Open-World Multi-Label Recognition | Sneayushee P V
+@talk Naming the Unnamed: Detecting Spiritualized Mental Health Language in Igbo Community Text | Priscilla Ezulu
+@talk ORÚKỌ: Benchmarking Identity Preservation in AI Systems for African Names | Flora Oladipupo {Flora Oladipupo Dblpedcxjhcc}
+@talk A Memory Mirage? Auditing and Improving Working Memory in Language Agents | Pranjal Sharma {Pranjal Sharma Dblpcegxifjf}
+@talk \title{\textbf{Machine Learning Surrogate Modelling for Rapid Steady-State Thermal-Hydraulic Safety Analysis of a 10 MW Material Testing Reactor}} | Nimatallahi Masuud
+@talk Reliable Health Question Answering: From Quality-Aware Retrieval to Reasoning under Knowledge Conflicts | Boya Zhang {Boya Zhang Dblpfixjgbe}
+@talk An Attention-Augmented CNN Model for Robust Cocoa Bean Defect Classification | Aminat Oladipo-Tanimowo
+@talk Schema-Constrained LLM-Based Entity Extraction for Geometry Word Problems | Archana Boob
+@talk A Machine Learning-Based Crop Recommendation and Planting Advisory System Using Environmental and Soil Data | Eniola Ajala
+@talk Evaluating Self Supervised Channel Independent JEPA for Pediatric Seizure Detection | Lavanya Vinod Pampana
+@talk Unveiling ML Developers' Perceived and Actual Barriers of Privacy-Preserving Machine Learning Techniques | Odunayo Akinlade
+@talk Graph Neural Network Surrogate Modeling for Soft Pneumatic Actuator Simulation | Rhoda Ojetola
+@talk Compressed and Compliant? Mapping Sycophancy Across Quantization Precision Levels in LLMs | Akebert Arefaine {Akebert Arefaine Dblpedjxfbcb}
+@talk Machine Learning for Educational Assessment of Students with Disability | Sadia Nawaz {Sadia Nawaz Dblpbdcxgbbg}
+@talk Controllable Stress in Text-to-Speech via Weakly-Supervised Prosody Detection | Anindita Mondal {Anindita Mondal Dblpdhcxaggh}
+@talk Highlighting the Human Side: Covering the Last Mile of Route Optimization | Elena Sajno {Elena Sajno Dblpdbhxgcda}
+@talk Validation-Gated Knowledge Transfer for Heterogeneous Federated Time-Series Models | Malshani Hettiarachchi
+@talk Hierarchical Context Memory Architecture for Persistent KV-Cache Reuse in Multi-Agent LLM Serving | Prachi Kedar
+@talk AQFormer: severity-aware transformer with aphasia-specific CAM for spoken keyword classification in aphasic speech | Gowri Prasood Ushakumari
+@talk Adversarial Examples Leave Geometric Signatures in Vision-Language Models | Afsaneh Ebrahimi
+@talk Adapting Multilingual Self-Supervised Speech Models for Low-Resource African Child Speech Recognition | Risuna Nkolele
+@talk Remembering What Matters: Gated and Bounded Memory for Agentic Systems | Pearl Mody {Pearl Mody Dblpedcxhajb}
+@talk Predicting Critical Care Ultrasound Penetration Using Ensemble Least Absolute Shrinkage And Selection Operator In High-Dimensional Data | Jackline Mboya
+@talk What Actually Matters in Sensor Anomaly Detection? A Controlled Cross-Domain Study of Fusion, Temporal Context, and Metrics | Sara Khan {Sara Khan Dblpbjaxjhjh}
+@talk Individualized and Subtype-Aware Representation Learning in Biomedical Data | Sai Spandana Chintapalli {Sai Spandana Chintapalli Dblpdccxejdf}
+@talk Reproducible and Interpretable Patient-Specific Seizure Prediction with Feature and Prototype Fusion | Melat Desta
+@talk Energy-Aware Topic Modelling of Multilingual Nigerian Lyrics: Dataset, Methods, and Results | Sakinat Folorunso {Sakinat Folorunso Dblpddhxggag}
+@talk Beyond Predictive Performance: Explaining Machine Learning and Tabular Deep Learning Models for Heart Disease Prediction | Olusola Oluwakemi Abayomi-Alli {Olusola Oluwakemi Abayomi-Alli Dblpcbaxeahf}
+@talk Emotion-Aware Talking Face Generation via Audio-Visual Feature Aggregation | Jenifer Kalafatovich {Jenifer Kalafatovich Dblpcfixaeci}
+@talk Self-Attention-Guided Transferable Gray-Box Adversarial Patch Attacks on Vision Transformers | Thuy T Nguyen {Thuy T Nguyen Dblpcfdxejfi}
+@talk L-MRCA: Landmark-Free Multi-Output Regional Curvature Analysis in Adolescent Idiopathic Scoliosis | Christine Akoto-Nimoh
+@talk V1-LSM: Biologically Structured Liquid State Machines for Event-Based Vision | Devashri Deulkar
+@talk WHEN SHOULD PRE-SLEEP MONITORING BEGIN? AN EXPLAINABLE EVALUATION OF TEMPORAL WINDOWS FOR SLEEP FRAGMENTATION PREDICTION | Adaora Angela Obayi {Adaora Angela Obayi Dblpcihxeiij}
+@talk Confidence-Aware Early Exit for Resource-Constrained Multimodal Question Answering | Kaustubha V
+@talk A Retrieval-Grounded Multilingual Advisory System for Postharvest Decision Support in Low-Resource Settings: Design and Evaluation | Yudaya Nansukusa
+@talk When Interpretability Tools Silently Fail: Feature Absorption and the Reliability of SAE Safety Interventions | Nishitha Anand {Nishitha Anand Dblpecdxbebe}
+@talk Decision-Aware Rounding for LLM Quantization | Kirtilekha Bhesra {Kirtilekha Bhesra Dblpdibxfdfe}
+@talk Listening Before Leaving: Learning Customer Relationship Deterioration from Voice and Behavioral Event Sequences | Everlyne Nalule
+@talk $$A Blocking and Rate-Limiting Mitigation Framework for Distributed Denial of Service (DDoS) Attacks Using a Heterogeneous Ensemble Deep Learning Model (HEDDS-Net)$$ | Chinyere Chioma Isiekwene
+@talk Modeling Agricultural Drought Severity using Explainable Machine Learning Models Enhanced with Bayesian Optimization | Iyinoluwa Oyelade
+@talk Learning to Combine: An Interpretable Adaptive Ensemble for Lassa Fever Incidence Prediction | Iyanu Adegun
+@talk Diagnosing and Mitigating Evidence Narrowing in Graph-Based Reranking | Min Zhang {Min Zhang Dblpidxfdecygi}
+@talk An Unfalsifiable Inverse Problem: Latent-Source Identifiability from Non-Stationary Timeseries | Mahta Ramezanian-Panahi {Mahta Ramezanian-Panahi Dblpdebxhfje}
+@talk Spatial-Adaptive Token Merging: Towards Structure-Preserving Vision Transformers for Medical Imaging | Saman Aijaz Siddiqui {Saman Aijaz Siddiqui Dblpeabxehdh}
+@talk Accelerating Tensor Products in E(3)-Equivariant Graph Neural Networks | Manasvi Goyal {Manasvi Goyal Dblpdecxbecb}
+@talk SeMi-Depth: Semantic-Guided Monocular Metric Depth Estimation Across Diverse Scenes | Zainab Iftikhar {Zainab Iftikhar Dblpcjfxicbi}
+@talk Convergence Rates of Training Data Reconstruction Attacks | Jessica Ingrey
+@talk How TabPFN Learns: Retrieval and Feature Selection | Santhoshi Ravichandran {Santhoshi Ravichandran Dblpebcxhaje}
+@talk PHYSICIAN: Verification of Physical Grounding in Vision-Language-Action Models | Nafisat Abdulsalam
+@talk Edge-Aware Dynamic Adaptation for Personalized On-Device Assistants | Ouiame Marnissi {Ouiame Marnissi Dblpdahxchce}
+@talk XGBoost-Based Avalanche Activity Prediction with Integrated Rescue Optimization for the Western Himalayas | Ramyapriya Sivasankar
+@talk Token Mixer Placement Matters: A Systematic Encoder–Decoder Ablation Study of Mamba for Brain Tumour Segmentation on BraTS-Africa | Olamide Lawal {Olamide Lawal Dblpeehxdajf}
+@talk Recovering Hidden Chemistry: Improving LLM Fine-Tuning on Metabolic Pathways | Yimeng Liu {Yimeng Liu Dblpcfxbacbd}
+@talk Physics-Informed Feature-Space Invariants for Sim-to-Real FCC/HCP Phase Classification in High-Entropy Alloys | Nazeefa Labiba
+@talk Beyond Perturbation Robustness: Biological Equivalence in Genomic Foundation Models | Padmaja Mohanty {Padmaja Mohanty Dblpdjjxcgji}
+@talk Evaluating Failure Cascade Propagation in Multi-Agent Autonomous Communication Systems | Deepali Bhanushali
+@talk Stability-Aware Pathway-Level Unsupervised Learning Recovers Interpretable Metabolic Structure in Glioblastoma | Sharmin Sultana Lincoln
+@talk Generative Modeling of Post-Fire Recovery In Boreal Peatlands | Michelle Lin {Michelle Lin Dblpcfbxbhgd}
+@talk What Are We Actually Predicting? A Leakage Audit of Clinical Trial Outcome Prediction | Shruti Kaushik {Shruti Kaushik Dblpbibxjeci}
+@talk From Unstructured Reviews to Return Intent: Theory-Guided NLI and Causal Machine Learning | Keerthana Vengatesan
+@talk Grounding Language Models with Symbolic Knowledge and Selective Prediction for Safer Clinical Trial Matching | Vittoria Peppoloni {Vittoria Peppoloni Dblpedexijei}
+@talk An Efficient Graph-Based Recommendation Unlearning via Knowledge Distillation | Trishita Mukherjee
+@talk Screening Without a Blood Test? Machine Learning for Non-Invasive Anemia Risk Flagging in Nigeria | Onyinyechi Gift Ossai
+@talk Do Brain MRI Foundation Models Encode Epilepsy-Relevant Concepts? A Confound-Aware Linear Probing Study on Focal Cortical Dysplasia | Jade Satyko Hatanaka Marques
+@talk Disentangling Time and Forecaster Effects in Probabilistic Forecasts: Bayesian Hierarchies and Latent Mixtures for Predictive Uncertainty | Federico Bassetti {Federico Bassetti Dblphdxchij}
+@talk Identity-Corrected Embedding Deltas for Lung-Nodule Progression | Varuni H K {Varuni H K Dblpedhxhafc}
+@talk Comparative Analysis of Random Forests and Gradient Boosting for SNMP-MIB Intrusion Detection Using Feature Selection Techniques | Bukola Augustina Ifedayo-Ojo
+@talk Do VLM Safety Refusals Attend to the Object They Cite? A Verifiable Masking Instrument and Preliminary Evidence of Mis-Grounded Refusals | Su Myat Noe {Su Myat Noe Dblpcicxhahb}
+@talk Uncertainty-Guided Query Emergence with Local Refinement Attention for Tiny Object Detection | Ndobam Ruth Vifieh
+@talk Does Cultural Knowledge Survive Recursive Synthetic Training? Evidence from English and Burmese | Aye Hninn Khine {Aye Hninn Khine Dblpcjixaecj}
+@talk Bayesian Neural Networks for Stable Feature Selection in High-Dimensional Learning | Akanksha Mishra {Akanksha Mishra Dblpbhdxgggd}
+@talk Does Model Choice Matter in Low-Resource, Code-Mixed Crisis Discourse? A Controlled Comparison of Five Sentiment-Analysis Architectures | Ceverine Thalitha Mopock Talla
+@talk From Breath to Command: A Personalized and Explainable Pipeline for Augmentative Communication | Nafla Nawas
+@talk Evaluating Product Cannibalization and Competitor Price Changes in Retail Demand Forecasting Using Cross-Price Elasticity Modeling | Yada Duangphaichoom
+@talk View Count Is Not Enough: Composition and Selection in Reduced Multi-View Protocols | Oyindamola Olatunji
+@talk Explainable AI-Driven Domain Adaptation for PM2.5 Estimation from Aerosol Optical Depth | Priscilla Adong {Priscilla Adong Dblpebaxfdja}
+@talk Quantum-Enhanced Neural Networks for Rare Disease Diagnosis: A Comparative Evaluation Against Classical Machine Learning | Fikile Erica Mokoka
+@talk Objective Stress Detection in Peru via a Multimodal Wearable System of ANS Biomarkers | Yasumy Maricely Jallo Paccaya
+@talk CATS: Combinatorial Allocation via Thompson Sampling for Multi-Buyer–Multi-Seller Data Markets | Xiwen Huang {Xiwen Huang Dblpdebxdfaf}
+@talk Deep Reinforcement Learning for Energy Efficient 5G Base Stations Using Semi Markov Modeling | Mahima
+@talk Towards Robust Context Utilisation in Multilingual ASR for Indian Languages | Greeshma Susan John {Greeshma Susan John Dblpedbxgcjb}
+@talk ARTTT - Action-Reconstruction Test-Time Training | Prajvi Saxena {Prajvi Saxena Dblpdgexaidh}
+@talk Explainable and Quantized Neural Networks for Generalisable Malaria Cell Classification | Asegunloluwa Babalola
+@talk Zero-Write Subgraph Overlay for Low-Latency Inductive GNN Inference on Streaming Graphs | Shivangi Khare {Shivangi Khare Dblpdghxfjgf}
+@talk When the Threshold Is the Bias: Auditing Sex-Blind Cardiac Decision Cut-offs on Real-World Data | Obioma Pelka {Obioma Pelka Dblpbghxejab}
+@talk Are LLMs Trustworthy Psychometric Hate Speech Judges? | Mikel K Ngueajio {Mikel K Ngueajio Dblpdcixbaed}
+@talk Four-Valued Fuzzy Feature Fusion for Explainable Disease Classification: Multi-Dataset Evaluation and External Clinical Validation | Ubaida Fatima {Ubaida Fatima Dblpdeixfejg}
+@talk When Simpler Models Win: Evaluating Machine Learning Generalization for Climate-Aware 5G Signal Prediction | Olohimai Juliet Iruemi {Olohimai Juliet Iruemi Dblphaxiggd}
+@talk PhysicsGatedUNet: Physics-Guided Feature Gating for Next-Day Wildfire Spread Prediction | Syeda Nyma Ferdous {Syeda Nyma Ferdous Dblpcgexeige}
+@talk Emotion-Aware Risk Modeling and Safety Evaluation of a Support-Oriented Language Model for High-Risk Mental Health Text | Rehma Razzak {Rehma Razzak Dblpchcxbacf}
+@talk Missingness Is a Workflow Outcome: An Equity-Aware Framework for Clinical Machine Learning | Alexis Collier
+@talk Do Geospatial Foundation Models Transfer to Mining Safety? A Zero-Shot Computer Vision Benchmark on Tailings Storage Facilities | Nthabiseng Thema
+@talk Curriculum Design for Low-Resource Dense Retrieval: Staged English Scaffolding in a Compact Multilingual Encoder | Priya Talwalkar
+@talk SERA: A Multi-Dimensional Evaluation Framework for Retail Agentic Shopping Assistants | Venkata Lakshmi Phani Sowmya Podila
+@talk Ensemble-Based Maternal Health Risk Prediction using Clinical Physiological Data | Olutola Agbelusi {Olutola Agbelusi Dblpdghxaahb}
+@talk When Confidence Predicts Failure: Uncertainty Decomposition in Reinforcement Learning under Train-Deploy Distribution Mismatch | Tania-Amanda Nkoyo Fredrick Eneye {Tania-Amanda Nkoyo Fredrick Eneye Dblpebhxdhgb}
+@talk Deductive Constraint Satisfaction vs. Prevalence Priors: Benchmarking LLM Logic in Clinical Diagnostics | Dharini Raghavan {Dharini Raghavan Dblpdfdxfchi}
+@talk Schema-Grounded Multitask Instruction Fine-tuning for Joint Biomedical Named Entity Recognition and Relation Extraction in Pharmacovigilance | Hasin Rehana {Hasin Rehana Dblpcjbxaefj}
+@talk No BLAST, New Problems! Auditing Homology-Free Protein-Function Prediction | Saanvi S Subramanian
+@talk Toward Mechanistic Localization of Behavioral Effects in Language Models: Anchoring as a Case Study | Hillary Owusu {Hillary Owusu Dblpdjfxgjbe}
+@talk Preserving Clinical Facts Does Not Preserve Empathy: A Directional-Inflation Diagnostic for LLM-Generated Counterfactual Audits | Anamta Khan {Anamta Khan Dblpdaaxiebj}
+@talk On the Efficiency of Temperature-Adaptive Monte Carlo Tree Diffusion for Diffusion Language Model Reasoning | Surbhi Agrawal {Surbhi Agrawal Dblpbdhxibfh}
+@talk Multiscale Fractal Features Detect Controlled Hinge Perturbations in Protein Structures | Tia Pope {Tia Pope Dblpdgjxecdj}
+@talk How Small Can a Tokenizer Vocabulary Be? Data Quality Sets the Vocabulary Floor | Sadhika Singh
+@talk Behaviorally-consistent explanations for clinical LLMs via counterfactual finetuning | Hiba Ahsan {Hiba Ahsan Dblpbfbxfgcf}
+@talk Teammate Awareness Makes a Coordination Signal Visible: A First Step Toward Detecting Collusion in Multi-Agent LLM Debate | Yu-Jung Liang {Yu-Jung Liang Dblpeehxjbah}
+@talk Do Linguistic Features Help Code-Switching Preference Models? | Suman Dowlagar {Suman Dowlagar Dblpcbcxfhdj}
+@talk Same Models, Fewer Accelerators: Multi-Tenant LLM Post-Training via Co-operative Time-Slicing | Aishwarya Kamal
+@talk Geometry-Aware Differentially Private SGD | Atefeh Gilani {Atefeh Gilani Dblpcccxbigg}
+@talk Beyond Output Accuracy: An Empirical Evaluation of Failure Modes in Retrieval-Augmented Text-to-SQL | Pranjal Nawarkar
+@talk Weight Transfer, Composition and Measurement in Detector Ablation Studies | Annu Dabas {Annu Dabas Dblpdecxijib}
+@talk Advancing Agentic Information Retrieval with Decoder-based SoTA Embedding Models | Ronay Ak {Ronay Ak Dblpbcdxdfhd}
+@talk Gradient Conflict Is Frequent But Rarely Decisive: A Reproducible Boundary-Condition Study of Prioritized Gradient Projection in Multi-Behavior Recommendation | Isha Shah {Isha Shah Dblpdgexbdje}
+@talk LatentRoof: Transferable Latency Prediction Across AI Accelerators | Nadika Poudel {Nadika Poudel Dblpdjfxbcah}
+@talk Amplitude Is Not Transferable: Perfusion-Driven Distribution Shift in Wearable PPG Signal Quality Assessment | Nhu Nguyen {Nhu Nguyen Dblphdxfhbj}
+@talk Single-Cell Transcriptomic Signatures are Predictive of Organ-Specific Drug Toxicity | Aditi Sharma Kuchi
+@talk Composing Cost-Reduction Techniques in Multi-Agent LLM Systems: A Practitioner's Empirical Study | Sarah Altarouti
+@talk Semantic Graph Decomposition for Robust and Fair LLM Content Moderation | Shanu Sushmita {Shanu Sushmita Dblpgexdbgh}
+@talk Rank Is Not the Bottleneck: Data Scale, Not Adapter Capacity, Drives Faithful Summarization in LoRA-Tuned LLMs | Fatema Nafa {Fatema Nafa Dblpbggxcfbe}
+@talk RegJEDI: A Joint-Embedding Diffusion Language Model for Regulatory DNA Design | Jiayi Li {Jiayi Li Dblpbdaxgdji}
+@talk A Tactile-Driven System for Automated Wire-Harness Insertion | Namya Lakkavalli Giridhar
+@talk Bounded Agency: A Deployed Consumer-Health System in Which No Generative Model Computes a Number | Kritika Chugh
+@talk Dynamic Scheduling for the Satellite Range Scheduling Problem Using Heuristic, Optimization, and AI-Based Methods | Shreya Saxena {Shreya Saxena Dblpbbfxihfa}
+@talk Beyond Channel Labels: Structured Label Noise in Telegram Affiliation Classification | Poli Nemkova {Poli Nemkova Dblpdejxaceh}
+@talk Auditing Saliency Faithfulness Across Fitzpatrick Skin Types in Dermatology Foundation Models | Rosa Y. G. Paccotacya-Yanque
+@talk Continuous Event Modeling for Sleep Apnea Detection | Meghna Singh {Meghna Singh Dblpejxdhj}
+@talk Does Fusion Stage Matter? Comparing Feature-Level and Decision-Level Multimodal Learning for Lung Cancer Subtyping | Gloria Riechi
+@talk Forecasting AI Adoption Across U.S. States | Khandker Sadia Rahman {Khandker Sadia Rahman Dblpcbcxahgh}
+@talk Cipher: Inverse Drug Target Discovery from Human Genetic Variation | Kiruthika Marikumaran
+@talk Detecting Inadvertent Disclosure of Confidential Business Data in Enterprise Generative AI Usage | Payel Sadhukhan {Payel Sadhukhan Dblpbhjxfech}
+@talk Data-driven prediction of Hubbard parameters for metal-organic frameworks | Pamela Costa Carvalho
+@talk Can Small Language Models Negotiate Moral Consensus? A Multi-Agent Study Across Two Ethical Domains | Payel Das {Payel Das Dblpfgxhjcg}
+@talk Mutable Signal Ratio as a Structural Predictor of Adversarial Vulnerability in Tabular Fraud Detection | Eileen Blessing Mbong Kabi
+@talk Physics Priors Are Insurance: A Sign Change with Sensing Density in Traffic State Estimation | Anna Lazareva {Anna Lazareva Dblpedjxffff}
+@talk Multimodal Foundation Models for Group AI Assistants | Diana Romero {Diana Romero Dblpdgdxhhfd}
+@talk Contrastive Representational Decoding for Hallucination Detection | Cicy Kuriakose Agnes {Cicy Kuriakose Agnes Dblpdjaxcjed}
+@talk CAM-PoEm: Contour-Guided State-Space Modeling for Boundary-Aware Image Segmentation | Fabliha Sarwar
+@talk Isolating the Marginal Contribution of Distributed Context in LLM Attribute Inference | Everlyne Mwangi
+@talk New Weighted Voting Ensemble Strategies for Retinal Vessel Segmentation | soukaina SGHURI
+@talk Learning You: A Thousand Possible Yous — Self-Evolving Personalized Agents through Synthetic Experience Reinforcement Learning | Aura Arefeh Yavary
+@talk Evaluating Transparency in Large Language Models: A Four-Dimensional Framework and Comparative Analysis | Dalima Lappia
+@talk What Remains of Multimodal Deep Learning After Controlling Confounding and Subject Leakage? A Critical Evaluation in Smartphone Parkinson’s Detection | Madjda Khedimi
+@talk Evaluating Enterprise RAG Assistants in Production Using Tiered Behavioral Signals | Surbhi Jha {Surbhi Jha Dblpdidxdgeh}
+@talk $Learning from Demonstration for Manufacturing Tasks: A Workpiece-Geometry-First Pipeline Trained on YouTube Video Demonstrations$ | Kazi Shawpnil
+@talk Stress-Testing Hierarchical Brain Graph Decoding on Multi-Site rs-fMRI | Rita Huan-Ting Peng {Rita Huan-Ting Peng Dblpdjexagbb}
+@talk Confabulation Instead of Abstention: How Medical Vision–Language Models Respond to Missing Visual Evidence | Neda Ghafouri {Neda Ghafouri Dblpeefxggij}
+@talk When Tools Look Alike: Evaluating Semantic Confusion in LLM Tool Selection | Vidhi Kulkarni {Vidhi Kulkarni Dblpeafxdgdh}
+@talk Ontology-Grounded Retrieval for Clinical LLM Question Answering: A SNOMED CT Knowledge Graph Approach | Harmandeep Kaur {Harmandeep Kaur Dblpcchxgfbf}
+@talk Cliff-Aware Fairness for Algorithmic Public-Benefit Decisions | Vaisnavi Nemala {Vaisnavi Nemala Dblpdfixigec}
+@talk Personalized Valuation Estimation for Bid Recommendation in Online English Auctions | Sanjana Arun {Sanjana Arun Dblpeefxabfg}
+@talk When Ink Meets Pixel: Intent-Aware OCR with Vision-Language Models for Human-Corrected Financial Documents | Akshata Bhar
+@talk A Unified Framework for Validating Large Scientific Knowledge Graphs | Khaled Ibrahim {Khaled Ibrahim Dblpdhxecbb}
+@talk Explainable Transformer-Based Deep Learning for Lung Nodule Classification in Computed Tomography Imaging | CECILIA ADENUSI
+@talk Interpretable Machine Learning Approach for Osteoporosis Risk Predictive Assessment with Mult-strategy Learning | Sandra Nakacwa
+@talk Machine Learning EEG Biomarkers in SYNGAP1 Rodent Models | Nikoo Moradi {Nikoo Moradi Dblpdjdxebhj}
+@talk GenePerturb2Target: Directional and Context-aware Drug-target Nomination from Genome-scale CD4+ T-cell Perturb-seq | Oishi Deb {Oishi Deb Dblpdjaxghhc}
+@talk How Far Does Contrastive Self-Supervision Get You on Breast Ultrasound? A Label-Efficiency Study on BUSI | Asma Zizaan {Asma Zizaan Dblpdcaxdaab}
+@talk Application of Machine Learning Models in Predicting Plasmodium falciparum Antigens for Malaria Vaccine Development | Joan Amban Chick
+@talk Protein language models lose their advantage on the genes where IVF fails | Sara Behnamian {Sara Behnamian Dblpdihxbfhg}
+@talk OcuSense AI: A Pilot Proof-of-Concept for Dry Eye Screening and Rule-Based Guidance | Nabila Benzohra
+@talk AFRIGROUND: Context-Aware Retrieval and Grounded Question Answering for African Population-Health Knowledge | Abigail Oppong {Abigail Oppong Dblpddcxebca}
+@talk A modular causal adaptation architecture for machine learning on data-scarce rare disease | Nandini Gantayat
+@talk Does the Verifier Listen? Stress-Testing Counterfactual Acoustic Necessity for Adaptive Speech Reasoning | Ishika Gupta {Ishika Gupta Dblpddcxcbhc}
+@talk Interpretable vs. Black-Box: Automated CEFR Assessment for Ukrainian Texts | Olha Kanishcheva {Olha Kanishcheva Dblpbggxhejf}
+@talk Geometry, Performance, and Typology Are Independent Axes: A Null Result and a Path Toward Diagnostic Topology | Oumaima Hourrane {Oumaima Hourrane Dblpcaexjdff}
+@talk Detecting Greenwashing in ESG Reporting: A Multi-Modal Computational Framework | Deborah Osibamowo
+@talk Cross-lingual Transfer with Multilingual Language Models for Influenza-Like-Illness Detection in Social Media Texts | Niti Mishra {Niti Mishra Dblpcjaxfjhd}
+@talk The Impact of Related Language Pre-training on NMT for Low-Resource Languages: A Case Study of Ogu/Egun Language | Serah Akojenu {Serah Akojenu Dblpdjfxgadb}
+@talk How Much Data Is Enough? Evaluating Minimal Recording Thresholds for Low-Resource Language ASR | Uloma Calista
+@talk Prediction of Violence Against Women in Rio Grande do Norte state, Brazil | Juliana Carvalho
+@talk Assessing Intrinsic Cognitive Load in Virtual Reality Using Eye-Tracking: A Data-Driven Approach with a Novel Dataset | Tuga Yousif {Tuga Yousif Dblpeejxhcji}
+@talk From Static Erosion Maps to Transferable Risk Intelligence: A Process - Informed Machine Learning Framework for Morogoro, Tanzania | Theofrida J Maginga {Theofrida J Maginga Dblpedixfibf}
+@talk SmartHaven: AI-Enabled IoT System for Real-Time Monitoring of Poultry Health Through Vocalization Analysis and Environmental Sensing | Chambeline Nkah
+@talk Integrating Geospatial Foundation Model Embeddings with Environmental Predictors for Spatially Robust Flood Susceptibility Mapping | Niharika Bhattarai
+@talk An Internet of Things (IoT) Enabled Deep Learning Framework for Real Time Multi Class Waste Detection and Automated Sorting | Rosemary Ojoawo
+@talk Towards Autonomous Design of DNA Tile Computing Structures with Language Models, Evolutionary Optimization, and Reinforcement Learning | Kateryna Taranov
+@talk Machine-Learning-Guided Discovery and Optimization of Rare-Earth Permanent Magnets | Atefe Nayamadi Mahmoodabadi
+@talk Machine Learning for Small, Heterogeneous, and Incomplete Chemical Data | Shivani Singh {Shivani Singh Dblpcdaxhhfi}
+@talk Auditing Identity Bias in Large Language Model Legal Outcome Predictions | Ifeoluwa Abolade
+@talk Noise and Memory: Sensitivity-Aware Differential Privacy for Historical Testimony | Isuri Nanomi Arachchige
+@talk When Guardrails Redirect: Blocking One Action Can Execute Another | Yuhe Zhong
+@talk NMF for Fairness-Aware Machine Learning | Leonardo Tomazeli Duarte {Leonardo Tomazeli Duarte Dblpaexgfif}
+@talk Fairness After the Fact: Reporting Lag and the Blind Spot in Governance Metrics | Aishika Manu
+@talk When Country Priors Override Temporal Evidence: Geographic Bias in LLM Conflict Forecasting | Poli Nemkova {Poli Nemkova Dblpdejxaceh}
+@talk Fairness-Aware Prediction of Digital Financial Inclusion Risk in Informal Paratransit: A Case Study from Ibadan, Nigeria | Daniella S Ojekere
+@talk Can LLMs Reliably Detect Subtle Sexism? Bias, Confidence, and Failure Modes in Multi-Category Sexism Detection for Online Political Discourse | Aditi Dutta {Aditi Dutta Dblpbjexgfdi}
+@talk Evaluating AI Safety in Yoruba: A Capability-Aware Approach to Local-Language Safety | Adejumobi Joshua {Adejumobi Joshua Dblpdgexdihb}
+@talk Multi-Slot Attention with State Guidance for Egocentric Robotic Manipulation | Sofanit Wubeshet
+@talk Amortizing Adaptive Informative Path Planning for Autonomous Underwater Seagrass Mapping | Soumia Boucherouite {Soumia Boucherouite Dblpdcjxhiic}
+@talk TPose: Reformulating Thin-Object Detection as Top-Down Pose Estimation | Rabeea Jaffari {Rabeea Jaffari Dblpcgcxfhid}
+@talk When Fashion Meets Machine Learning: Automatic Authorship Identification on Fashion Social Network | KUAN-TING CHEN
+@talk Towards Audio-Visual Location Classification in Urban Soundscapes | Akansha Tyagi {Akansha Tyagi Dblpcfixihed}
+@talk A Generalizable Facial Emotion Recognition Tool: Cross-Dataset Validation of a Haar Cascade - CNN Pipeline | YAMINI SAHU {YAMINI SAHU Dblpeacxbdjf}
+@talk Timing Replay with a Learned Drift Clock for Language Model Continual Learning | Emanda Hunde
+@talk Evaluating Reasoning-Capable Language Model Agents for Biological Target Discovery | Mozhgan saeidi {Mozhgan saeidi Dblpcgbxiabe}
+@talk When Do Language Models Cave? A Label-Noise Ceiling in Legal Sycophancy Detection | RADHIKA BOHRA {RADHIKA BOHRA Dblpeddxfgef}
+@talk Can Large Language Models Detect Their Own Code-Generation Errors? A Study of Self-Detection and Self-Correction | Grace Theresa
+@talk Learning to Personalise from Conversational Evidence, Centrally and Under Federation | Sarah Filippi {Sarah Filippi Dblpbfxhbc}
+@talk Large Language Models for Structured Extraction of Molecular Interactions from Scientific Literature | Favour James {Favour James Dblpecixdcdd}
+@talk Trust, but Verify: Multi-Signal Diagnostics for Test-Set Label Reliability | KRISHA AGGARWAL
+@talk A Machine Learning-Based Prediction Model for Agricultural Commodity Prices in Nigeria | Busolami Elizabeth Oluwadamilare
+@talk South African Consumer Price Index Prediction Using Stacked Ensemble Learning: A Comparative Model Evaluation | Thato Angelo Serage
+@talk Mapping the Limits of Sensor-Based Human Activity Recognition | Elian Laura
+@talk A Symbolic AI Approach to Governed Autonomy: Policy-Aligned Self-Healing Data Pipelines | Neha Suhas Niphadkar
+@talk Reasoning-Aware Token–Head KV Lifetime Prediction for Long-Context LLMs | Oluwadarasimi Olowookere-ajayi
+@talk One-Shot Pruning Beats Iterative Pruning in a Compact Traffic-Flow MLP | Arunya Arunya
+@talk Learning Regularization-Aware Sum-of-Squares Certificates | Wenqi Zhu {Wenqi Zhu Dblpjbxcfcd}
+@talk OP3-RF: Sparse Oblique Random Forests for Interpretable and Efficient Ensemble Learning | Nuru Nabuuso {Nuru Nabuuso Dblpeabxghhh}
+@talk A Stacked Ensemble Framework for Credit Approval Predictions | Rethabile Sefoloshe
+@talk Domain-Specific Constraint-Aware Tabular Variational AutoEncoder for Synthetic Data Generation | Fatou lo NIANG {Fatou lo NIANG Dblpdfaxichd}
+@panel AI and impact in society | Jacqueline Campbell; Cecilia Rikap; Lisa Stähli {Lisa Stähli Dblpbjcxibdb}; Chunfang Zhou {Chunfang Zhou Dblpicxjhjf}
+@session Organizers |
+@talk Organizing committee | Santhoshi Ravichandran {Santhoshi Ravichandran Dblpebcxhaje} [organizer]; Daphne Charles [organizer]; Rana A. Barghout {Rana A. Barghout Dblpddcxcbhb} [organizer]; Giulia Clerici {Giulia Clerici Dblpdaexicie} [organizer]; Nikita Saxena {Nikita Saxena Dblpchixihhf} [organizer]; Ziqi Huang {Ziqi Huang Dblpbfjxegib} [organizer]; Ariana Villegas Suárez [organizer]; Mélisande Teng {Mélisande Teng Dblpcfhxdbce} [organizer]

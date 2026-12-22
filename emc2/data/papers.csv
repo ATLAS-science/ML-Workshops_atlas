@@ -1,0 +1,19 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,Algorithm-hardware Co-design for Deformable Convolution,Qijing Huang; Dequan Wang; Yizhao Gao; Yaohui Cai; Zhen Dong; Bichen Wu; Kurt Keutzer; John Wawrzynek,,,emc22019.txt
+1,2019,paper,YOLO Nano: a Highly Compact You Only Look Once Convolutional Neural Network for Object Detection,Alexander Wong; Mahmoud Famouri; Mohammad Javad Shafiee; Francis Li; Brendan Chwyl; Jonathan Chung,,,emc22019.txt
+1,2019,paper,Progressive Stochastic Binarization of Deep Networks,David Hartmann; Michael Wand,,,emc22019.txt
+1,2019,paper,Bit Efficient Quantization for Deep Neural Networks,Prateeth Nayak; David Zhang; Sek Chai,,,emc22019.txt
+1,2019,paper,Q8BERT: Quantized 8Bit BERT,Ofir Zafrir; Guy Boudoukh; Peter Izsak; Moshe Wasserblat,,,emc22019.txt
+1,2019,paper,Pushing the limits of RNN Compression,Urmish Thakker; Igor Fedorov; Jesse G. Beu; Dibakar Gope; Chu Zhou; Ganesh Dasika; Matthew Mattina,,,emc22019.txt
+1,2019,paper,On Hardware-Aware Probabilistic Frameworks for Resource Constrained Embedded Applications,Laura Isabel Galindez Olascoaga; Wannes Meert; Nimish Shah; Guy Van den Broeck; Marian Verhelst,,,emc22019.txt
+1,2019,paper,Neural Networks Weights Quantization: Target None-retraining Ternary (TNT),Tianyu Zhang; Lei Zhu; Qian Zhao; Kilho Shin,,,emc22019.txt
+1,2019,paper,Towards Co-designing Neural Network Function Approximators with In-SRAM Computing,Shamma Nasrin; Diaa Badawi; Ahmet Enis Çetin; Wilfred Gomes; Amit Ranjan Trivedi,,,emc22019.txt
+1,2019,paper,Spoken Language Understanding on the Edge,Alaa Saade; Joseph Dureau; David Leroy; Francesco Caltagirone; Alice Coucke; Adrien Ball; Clément Doumouro; Thibaut Lavril; Alexandre Caulier; Théodore Bluche; Thibault Gisselbrecht; Maël Primet,,,emc22019.txt
+1,2019,paper,Discovering Low-Precision Networks Close to Full-Precision Networks for Efficient Inference,Jeffrey L. McKinstry; Steven K. Esser; Rathinakumar Appuswamy; Deepika Bablani; John V. Arthur; Izzet B. Yildiz; Dharmendra S. Modha,,,emc22019.txt
+1,2019,paper,Exploring Bit-Slice Sparsity in Deep Neural Networks for Efficient ReRAM-Based Deployment,Jingyang Zhang; Huanrui Yang; Fan Chen; Yitu Wang; Hai Li,,,emc22019.txt
+1,2019,paper,Training Compact Models for Low Resource Entity Tagging using Pre-trained Language Models,Peter Izsak; Shira Guskin; Moshe Wasserblat,,,emc22019.txt
+1,2019,paper,QPyTorch: A Low-Precision Arithmetic Simulation Framework,Tianyi Zhang; Zhiqiu Lin; Guandao Yang; Christopher De Sa,,,emc22019.txt
+1,2019,paper,Instant Quantization of Neural Networks using Monte Carlo Methods,Gonçalo Mordido; Matthijs Van Keirsbilck; Alexander Keller,,,emc22019.txt
+1,2019,paper,Trained Rank Pruning for Efficient Deep Neural Networks,Yuhui Xu; Yuxi Li; Shuai Zhang; Wei Wen; Botao Wang; Wenrui Dai; Yingyong Qi; Yiran Chen; Weiyao Lin; Hongkai Xiong,,,emc22019.txt
+1,2019,session,Organizers,,,,emc22019.txt
+1,2019,talk,Organizing committee,Raj Parihar (organizer); Michael Goldfarb (organizer); Satyam Srivastava (organizer); TAO SHENG (organizer); Debajyoti Pal (organizer),Organizers,,emc22019.txt

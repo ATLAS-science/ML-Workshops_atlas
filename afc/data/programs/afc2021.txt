@@ -1,0 +1,27 @@
+# AFC 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21850 (read 2026-12-22)
+Algorithmic Bias and Data Bias: Understanding the Relation between Distributionally Robust Optimization and Data Curation | Agnieszka Słowik {Agnieszka Słowik Dblpcdaxefhb}; Leon Bottou {Leon Bottou Dblpdaxbaeg}
+On the Impossibility of Fairness-Aware Learning from Corrupted Data | Nikola Konstantinov {Nikola Konstantinov Dblpcbhxbjge}; Christoph Lampert {Christoph Lampert Dblpghxcbdg}
+Achieving Counterfactual Fairness for Causal Bandit | Wen Huang {Wen Huang Dblpaexdaaeyd}; Lu Zhang {Lu Zhang Dblphbxciedycb}; Xintao Wu {Xintao Wu Dblpwxxintaowu}
+Fairness for Robust Learning to Rank | Omid Memarrast {Omid Memarrast Dblpcdhxjhgg}; Ashkan Rezaei {Ashkan Rezaei Dblpbexcggi}; Rizal Fathony {Rizal Fathony Dblpbjbxgheb}; Brian Ziebart {Brian Ziebart Dblpdjxbaeib}
+Cooperative Multi-Agent Fairness and Equivariant Policies | Niko Grupen {Niko Grupen Dblpeabxgedc}; Bart Selman {Bart Selman Dblpsxbartselman}; Daniel Lee {Daniel Lee Dblpghxdcag}
+Fair SA: Sensitivity Analysis for Fairness in Face Recognition | Aparna Joshi {Aparna Joshi Dblpcbcxafbh}; Xavier Suau Cuadros {Xavier Suau Cuadros Dblpcbxibag}; Nivedha Sivakumar {Nivedha Sivakumar Dblpcbixfejj}; Luca Zappella {Luca Zappella Dblpdixcfca}; Nicholas Apostoloff {Nicholas Apostoloff Dblpjcxdhjd}
+Measure Twice, Cut Once: Quantifying Bias and Fairness in Deep Networks | Ziliang Zong {Ziliang Zong Dblpcjxdjaf}; Cody Blakeney {Cody Blakeney Dblpcegxihch}; Gentry Atkinson {Gentry Atkinson Dblpbgixbeag}; Nathaniel Huish {Nathaniel Huish Dblpcjfxijga}; Vangelis Metsis {Vangelis Metsis Dblpiaxgcac}
+Bounded Fairness Transferability subject to Distribution Shift | Reilly Raab {Reilly Raab Dblpdafxdhfd}; Yatong Chen {Yatong Chen Dblpcacxiegg}; Yang Liu {Yang Liu Dblpfbxdhbaybi}
+Counterfactual Fairness in Mortgage Lending via Matching and Randomization | Sama Ghoba {Sama Ghoba Dblpdaixahag}; Nathan Colaner {Nathan Colaner Dblpdaixaggj}
+Structural Interventions on Automated Decision Making Systems | efren cruz; Sarah Rajtmajer {Sarah Rajtmajer Dblpecxihbh}; Debashis Ghosh {Debashis Ghosh Dblpifxfiba}
+Balancing Robustness and Fairness via Partial Invariance | Moulik Choraria {Moulik Choraria Dblpcfixaide}; Ibtihal Ferwana {Ibtihal Ferwana Dblpcccxifcd}; Ankur Mani {Ankur Mani Dblpgcxbehf}; Lav Varshney {Lav Varshney Dblpdgxeaci}
+Implications of Modeled Beliefs for Algorithmic Fairness in Machine Learning | Ruth Urner {Ruth Urner Dblpgixiafa}; Jeff Edmonds {Jeff Edmonds Dblpexjeffedmonds}; Karan Singh {Karan Singh Dblpaaxfaf}
+Fairness Degrading Adversarial Attacks Against Clustering Algorithms | Anshuman Chhabra {Anshuman Chhabra Dblpbjjxijea}; Adish Singla {Adish Singla Dblpfixgfh}; Prasant Mohapatra {Prasant Mohapatra Dblpmxprasantmohapatra}
+The Many Roles that Causal Reasoning Plays in Reasoning about Fairness in Machine Learning | Irene Y Chen {Irene Y Chen Dblpcejxjcjf}; Hal Daumé III {Hal Daumé III Dblphhxcifg}; Solon Barocas {Solon Barocas Dblpjixbaadg}
+Detecting Bias in the Presence of Spatial Autocorrelation | Subhabrata Majumdar {Subhabrata Majumdar Dblpbgdxjjhh}; Cheryl Flynn {Cheryl Flynn Dblpbjcxfbih}; Ritwik Mitra {Ritwik Mitra Dblpbegxajae}
+Fair Clustering Using Antidote Data | Anshuman Chhabra {Anshuman Chhabra Dblpbjjxijea}; Adish Singla {Adish Singla Dblpfixgfh}; Prasant Mohapatra {Prasant Mohapatra Dblpmxprasantmohapatra}
+@session Talks and panels |
+@invited Generalizability, robustness and fairness in machine learning risk prediction models | Rumi Chunara {Rumi Chunara Dblpbdaxaeha}
+@invited Path-specific effects and ML fairness | Silvia Chiappa {Silvia Chiappa Dblpegxhaaa}
+@invited Causality and fairness in ML: promises, challenges & open questions | Isabel Valera {Isabel Valera Dblpbcgxbhgi}
+@invited Causality and Fairness | Elias Bareinboim {Elias Bareinboim Dblpifxjaaf}
+@invited Towards Reliable and Robust Model Explanations | Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}
+@invited Lessons from robust machine learning | Aditi Raghunathan {Aditi Raghunathan Dblpbggxbeaj}
+@session Organizers |
+@talk Organizing committee | Jessica Schrouff {Jessica Schrouff Dblpjgxjeej} [organizer]; Awa Dieng {Awa Dieng Dblpcccxdbih} [organizer]; Golnoosh Farnadi {Golnoosh Farnadi Dblpbeixbdjh} [organizer]; Mark Kwegyir-Aggrey [organizer]; Miriam Rateike {Miriam Rateike Dblpdafxabhd} [organizer]

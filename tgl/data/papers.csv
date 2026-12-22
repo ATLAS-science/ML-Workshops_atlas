@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Time-Evolving Conditional Character-centric Graphs for Movie Understanding,Long Dang; Thao Le; Vuong Le; Tu Minh Phuong; Truyen Tran,,,tgl2022.txt
+1,2022,paper,Scalable Spatiotemporal Graph Neural Networks,Andrea Cini; Ivan Marisca; Filippo Maria Bianchi; Cesare Alippi,,,tgl2022.txt
+1,2022,paper,Imperceptible Adversarial Attacks on Discrete-Time Dynamic Graph Models,Kartik Sharma; Rakshit Trivedi; Rohit Sridhar; Srijan Kumar,,,tgl2022.txt
+1,2022,paper,Anomaly Detection in Multiplex Dynamic Networks: from Blockchain Security to Brain Disease Prediction,Ali Behrouz; Margo Seltzer,,,tgl2022.txt
+1,2022,paper,Approximate Bayesian Computation for Panel Data with Signature Maximum Mean Discrepancies,Joel Dyer; John Fitzgerald; Bastian Rieck; Sebastian Schmon,,,tgl2022.txt
+1,2022,paper,TTERGM: Social Theory-Driven network simula,Yifan Huang; Clayton Barham; Eric Page; Pamela K Douglas,,,tgl2022.txt
+1,2022,paper,Polarization identification on multiple timescale using representation learning on temporal graphs in Eulerian description,Victor Chomel; Nathanaël Cuvelle--Magar; Maziyar Panahi; David Chavalarias,,,tgl2022.txt
+1,2022,paper,On the Evaluation of Methods for Temporal Knowledge Graph Forecasting,Julia Gastinger; Timo Sztyler; Anett Schuelke; Lokesh Sharma,,,tgl2022.txt
+1,2022,paper,Learning Dynamic Graph Embeddings Using Random Walk With Temporal Backtracking,Chenghan Huang; Lili Wang; Xinyuan Cao; Weicheng Ma; Soroush Vosoughi,,,tgl2022.txt
+1,2022,paper,Influencer Detection with Dynamic Graph Neural Networks,Elena Tiukhova; Emiliano Penaloza; María Óskarsdóttir; Hernan Garcia; Alejandro Bahnsen; Bart Baesens; Monique Snoeck; Cristián Bravo,,,tgl2022.txt
+1,2022,paper,A Simple But Powerful Graph Encoder for Temporal Knowledge Graph Completion,Zifeng Ding; Yunpu Ma; Bailan He; Zhen Han; Volker Tresp,,,tgl2022.txt
+1,2022,session,Talks and panels,,,,tgl2022.txt
+1,2022,invited,KeyNote 1 by S. Mehran Kazemi : Learning and Reasoning with Temporal Knowledge Graphs,Seyed Mehran Kazemi,Talks and panels,,tgl2022.txt
+1,2022,invited,KeyNote 2 by Bryan Hooi : Temporal Graph Learning: Some Challenges and Recent Directions,Bryan Hooi,Talks and panels,,tgl2022.txt
+1,2022,invited,KeyNote 3 by Vikas Garg: Provably Powerful Temporal Graph Networks,Vikas Garg,Talks and panels,,tgl2022.txt
+1,2022,invited,KeyNote 4 by Srijan Kumar: Temporal GNNs for Web Safety and Integrity,Srijan Kumar,Talks and panels,,tgl2022.txt
+1,2022,invited,KeyNote 5 by Pan Li: Representation learning for predicting temporal network evolution,Pan Li,Talks and panels,,tgl2022.txt
+1,2022,panel,Panel discussion,Vikas Garg; Pan Li; Srijan Kumar; Emanuele Rossi; Shenyang Huang,Talks and panels,,tgl2022.txt
+1,2022,session,Organizers,,,,tgl2022.txt
+1,2022,talk,Organizing committee,Reihaneh Rabbany (organizer); Jian Tang (organizer); Michael Bronstein (organizer); Shenyang Huang (organizer); Meng Qu (organizer); Kellin Pelrine (organizer); Jianan Zhao (organizer); Farimah Poursafaei (organizer); Aarash Feizi (organizer),Organizers,,tgl2022.txt
+2,2023,paper,Effective Non-Dissipative Propagation for Continuous-Time Dynamic Graphs,Alessio Gravina; Giulio Lovisotto; Claudio Gallicchio; Davide Bacciu; Claas Grohnfeldt,,,tgl2023.txt
+2,2023,paper,Graph-based Time Series Clustering for End-to-End Hierarchical Forecasting,Andrea Cini; Danilo Mandic; Cesare Alippi,,,tgl2023.txt
+2,2023,paper,Predicting COVID-19 pandemic by spatio-temporal graph neural networks: A New Zealand's study,Bach Nguyen; Truong Son Hy; Long Tran-Thanh; Nhung Nghiem,,,tgl2023.txt
+2,2023,paper,DspGNN: Bringing Spectral Design to Discrete Time Dynamic Graph Neural Networks for Edge Regression,Leshanshui Yang; Clement Chatelain; Sébastien Adam,,,tgl2023.txt
+2,2023,paper,Continuous-time Graph Representation with Sequential Survival Process,Abdulkadir Celikkanat; Nikolaos Nakis; Morten Mørup,,,tgl2023.txt
+2,2023,paper,Using Causality-Aware Graph Neural Networks to Predict Temporal Centralities in Dynamic Graphs,Franziska Heeg; Ingo Scholtes,,,tgl2023.txt
+2,2023,paper,Fast Temporal Wavelet Graph Neural Networks,Duc Thien Nguyen; Tuan Nguyen; Truong Son Hy; Risi Kondor,,,tgl2023.txt
+2,2023,paper,Adaptive Message Passing Sign Algorithm,Changran Peng; Yi Yan; Ercan KURUOGLU,,,tgl2023.txt
+2,2023,paper,GenTKG: Generative Forecasting on Temporal Knowledge Graph,Ruotong Liao; Xu Jia; Yunpu Ma; Volker Tresp,,,tgl2023.txt
+2,2023,paper,Large-scale Graph Representation Learning of Dynamic Brain Connectome with Transformers,Byung-Hoon Kim; Jungwon Choi; EungGu Yun; Kyungsang Kim; Xiang Li; Juho Lee,,,tgl2023.txt
+2,2023,paper,SAUC: Sparsity-Aware Uncertainty Calibration for Spatiotemporal Prediction with Graph Neural Networks,Dingyi Zhuang; Yuheng Bu; Guang Wang; Shenhao Wang; Jinhua Zhao,,,tgl2023.txt
+2,2023,paper,Leveraging Temporal Graph Networks Using Module Decoupling,Or Feldman; Chaim Baskin,,,tgl2023.txt
+2,2023,paper,Exploring Graph Structure in Graph Neural Networks for Epidemic Forecasting,Sai Supriya Varugunda; ChingHao Fan; Lijing Wang,,,tgl2023.txt
+2,2023,paper,Gen-T: Reduce Distributed Tracing Operational Costs Using Generative Models,Saar Tochner; Giulia Fanti; Vyas Sekar,,,tgl2023.txt
+2,2023,paper,Do Temporal Knowledge Graph Embedding Models Learn or Memorize,Jiaxin Pan; Mojtaba Nayyeri; Yinan Li; Steffen Staab,,,tgl2023.txt
+2,2023,paper,Marked Neural Spatio-Temporal Point Process Involving a Dynamic Graph Neural Network,Silvia Beddar-Wiesing; Alice Moallemy-Oureh; Rüdiger Nather; Josephine Thomas,,,tgl2023.txt
+2,2023,paper,Temporal graph models fail to capture global temporal dynamics,Michal Daniluk; Jacek Dabrowski,,,tgl2023.txt
+2,2023,paper,Graph Kalman Filters,Daniele Zambon; Cesare Alippi,,,tgl2023.txt
+2,2023,paper,A Generative Self-Supervised Framework using Functional Connectivity in fMRI Data,Jungwon Choi; Seongho Keum; EungGu Yun; Byung-Hoon Kim; Juho Lee,,,tgl2023.txt
+2,2023,paper,Deep graph kernel point processes,Zheng Dong; Matthew Repasky; Xiuyuan Cheng; Yao Xie,,,tgl2023.txt
+2,2023,paper,Topological and Temporal Data Augmentation for Temporal Graph Networks,Haoran Liu; Jianling Wang; Kaize Ding; James Caverlee,,,tgl2023.txt
+2,2023,paper,Spatial-Temporal DAG Convolutional Networks for End-to-End Joint Effective Connectivity Learning and Resting-State fMRI Classification,Rui Yang; Wenrui Dai; Huajun She; Yiping Du; Dapeng Wu; Hongkai Xiong,,,tgl2023.txt
+2,2023,paper,Hierarchical Joint Graph Learning and Multivariate Time Series Forecasting,JuHyeon Kim; HyunGeun Lee; Seungwon Yu; Ung Hwang; Wooyul Jung; Miseon Park; Kijung Yoon,,,tgl2023.txt
+2,2023,paper,Exploring Time Granularity on Temporal Graphs for Dynamic Link Prediction in Real-world Networks,Xiangjian Jiang; Yanyi Pu,,,tgl2023.txt
+2,2023,paper,Inductive Link Prediction in Static and Temporal Graphs for Isolated Nodes,Ayan Chatterjee; Robin Walters; Giulia Menichetti; Tina Eliassi-Rad,,,tgl2023.txt
+2,2023,paper,TBoost: Gradient Boosting Temporal Graph Neural Networks,Pritam Kumar Nath; Govind Waghmare; Nancy Agrawal; Nitish Kumar; Siddhartha Asthana,,,tgl2023.txt
+2,2023,paper,Towards predicting future time intervals on Temporal Knowledge Graphs,Roxana Pop; Egor Kostylev,,,tgl2023.txt
+2,2023,paper,STGraph: A Framework for Temporal Graph Neural Networks,Nithin Manoj; Joel Mathew Cherian; Kevin Concessao; Unnikrishnan Cheramgalath,,,tgl2023.txt
+2,2023,paper,Anomaly Detection in Continuous-Time Temporal Provenance Graphs,Jakub Reha; Giulio Lovisotto; Michele Russo; Alessio Gravina; Claas Grohnfeldt,,,tgl2023.txt
+2,2023,paper,DURENDAL: Graph deep learning framework for temporal heterogeneous networks,Manuel Dileo; Matteo Zignani; Sabrina Gaito,,,tgl2023.txt
+2,2023,paper,Learning Temporal Higher-order Patterns to Detect Anomalous Brain Activity,Ali Behrouz; Farnoosh Hashemi,,,tgl2023.txt
+2,2023,paper,Mitigating Cold-start Problem using Cold Causal Demand Forecasting Model,Zahra Fatemi; Minh Huynh; Elena Zheleva; Zamir Syed; Xiaojun Di,,,tgl2023.txt
+2,2023,paper,Todyformer: Towards Holistic Dynamic Graph Transformers with Structure-Aware Tokenization,Mahdi Biparva; Raika Karimi; Faezeh Faez; Yingxueff Zhang,,,tgl2023.txt
+2,2023,session,Talks and panels,,,,tgl2023.txt
+2,2023,invited,Talk,Daniele Zambon,Talks and panels,,tgl2023.txt
+2,2023,invited,Talk,Ingo Scholtes,Talks and panels,,tgl2023.txt
+2,2023,invited,Talk,Rex Ying,Talks and panels,,tgl2023.txt
+2,2023,invited,Talk,Marinka Zitnik,Talks and panels,,tgl2023.txt
+2,2023,invited,Talk,Kelsey Allen,Talks and panels,,tgl2023.txt
+2,2023,talk,BitGraph: A Framework For Scaling Temporal Graph Queries on GPUs,Alexandria Barghi,Talks and panels,,tgl2023.txt
+2,2023,talk,An Information-Theoretic Analysis on Temporal Graph Evolution,Amirmohammad Farzaneh,Talks and panels,,tgl2023.txt
+2,2023,session,Organizers,,,,tgl2023.txt
+2,2023,talk,Organizing committee,Shenyang Huang (organizer); Farimah Poursafaei (organizer); Kellin Pelrine (organizer); Julia Gastinger (organizer); Emanuele Rossi (organizer); Michael Bronstein (organizer); Reihaneh Rabbany (organizer),Organizers,,tgl2023.txt

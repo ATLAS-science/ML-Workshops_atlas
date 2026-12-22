@@ -1,0 +1,34 @@
+# HOO 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50003 (read 2026-12-22)
+How Small Amount of Data Sharing Benefits Higher-Order Distributed Optimization and Learning | Mingxi Zhu {Mingxi Zhu Dblpceexcdja}; Yinyu Ye {Yinyu Ye Dblpecxbdhcyb}
+A Stochastic Conjugate Subgradient Algorithm for Kernelized Support Vector Machines: The Evidence | Di Zhang; Suvrajeet Sen {Suvrajeet Sen Dblpadxdcdb}
+Distributed Newton-Type Methods with Communication Compression and Bernoulli Aggregation | Rustem Islamov {Rustem Islamov Dblpcifxfbci}; Xun Qian {Xun Qian Dblpccaxaadbyc}; Slavomír Hanzely {Slavomír Hanzely Dblpcgexfcjh}; Mher Safaryan {Mher Safaryan Dblpcfjxbeee}; Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+Fully Stochastic Trust-Region Sequential Quadratic Programming for Equality-Constrained Optimization Problems | Yuchen Fang {Yuchen Fang Dblpbijxdfjj}; Sen Na {Sen Na Dblpbdaxgecc}; Mladen Kolar {Mladen Kolar Dblpaixhagi}
+Trust-Region Sequential Quadratic Programming for Stochastic Optimization with Random Models: First-Order Stationarity | Yuchen Fang {Yuchen Fang Dblpbijxdfjj}; Sen Na {Sen Na Dblpbdaxgecc}; Mladen Kolar {Mladen Kolar Dblpaixhagi}
+Black Box Lie Group Preconditioners for SGD | Xilin Li {Xilin Li Dblpbdxhdhe}
+Perseus: A Simple and Optimal High-Order Method for Variational Inequalities | Tianyi Lin {Tianyi Lin Dblpbedxjdhh}; Michael Jordan {Michael Jordan Dblpjxmichaelijordan}
+High-Order Optimization of Gradient Boosted Decision Trees | Jean Pachebat {Jean Pachebat Dblpddexbcjj}; Sergey IVANOV {Sergey IVANOV Dblpciexagcj}
+On the Global Convergence of the Regularized Generalized Gauss-Newton Algorithm | Vincent Roulet {Vincent Roulet Dblpbgexgbgf}; Maryam Fazel {Maryam Fazel Dblpbaxcdaj}; Siddhartha Srinivasa {Siddhartha Srinivasa Dblpigxgcg}; Zaid Harchaoui {Zaid Harchaoui Dblpdjxchjd}
+Disentangling the Mechanisms Behind Implicit Regularization in SGD | Zachary Novack {Zachary Novack Dblpddexhggc}; Simran Kaur {Simran Kaur Dblpcbbxdegfyb}; Tanya Marwah {Tanya Marwah Dblpbjaxheig}; Saurabh Garg {Saurabh Garg Dblpiaxcai}; Zachary Lipton {Zachary Lipton Dblpbecxcidj}
+Effects of momentum scaling for SGD | Dmitry A. Pasechnyuk {Dmitry A. Pasechnyuk Dblpcecxggfa}; Alexander Gasnikov {Alexander Gasnikov Dblpbfdxbjda}; Martin Takac {Martin Takac Dblpecxdhfjyb}
+Using quadratic equations for overparametrized models | Shuang Li; William Swartworth {William Swartworth Dblpcgfxedjc}; Martin Takac {Martin Takac Dblpecxdhfjyb}; Deanna Needell {Deanna Needell Dblpadxcgjb}; Robert Gower
+Alternating minimization for generalized rank one matrix sensing: Sharp predictions from a random initialization | MENGQI LOU {MENGQI LOU Dblpdfdxbccb}; Kabir Chandrasekher {Kabir Chandrasekher Dblpcaaxibde}; Ashwin Pananjady {Ashwin Pananjady Dblpbdcxjadh}
+Improving Levenberg-Marquardt Algorithm for Neural Networks | Omead Pooladzandi {Omead Pooladzandi Dblpdbjxjefd}; Yiming Zhou {Yiming Zhou Dblpcjxchbj}
+DRSOM: A Dimension Reduced Second-Order Method | Chuwen Zhang {Chuwen Zhang Dblpbhaxjhad}; Jiang Bo {Jiang Bo Dblpdhhxfahh}; Chang He; Yuntian Jiang {Yuntian Jiang Dblpeadxihag}; Dongdong Ge {Dongdong Ge Dblpebxdeee}; Yinyu Ye {Yinyu Ye Dblpecxbdhcyb}
+Random-subspace adaptive cubic regularisation method for nonconvex optimisation | Coralia Cartis {Coralia Cartis Dblphaxiadg}; Zhen Shao {Zhen Shao Dblpecxbgja}
+Quartic Polynomial Sub-problem Solutions in Tensor Methods for Nonconvex Optimization | Wenqi Zhu {Wenqi Zhu Dblpjbxcfcd}; Coralia Cartis {Coralia Cartis Dblphaxiadg}
+FLECS-CGD: A Federated Learning Second-Order Framework via Compression and Sketching with Compressed Gradient Differences | Artem Agafonov {Artem Agafonov Dblpcecxggfd}; Brahim Erraji {Brahim Erraji Dblpddbxffch}; Martin Takac {Martin Takac Dblpecxdhfjyb}
+Statistical and Computational Complexities of BFGS Quasi-Newton Method for Generalized Linear Models | Qiujiang Jin {Qiujiang Jin Dblpcgcxaefi}; Aryan Mokhtari {Aryan Mokhtari Dblpbeaxheah}; Nhat Ho {Nhat Ho Dblpcadxeehj}; Tongzheng Ren {Tongzheng Ren Dblpcbbxiaae}
+The Trade-offs of Incremental Linearization Algorithms for Nonsmooth Composite Problems | Krishna Pillutla {Krishna Pillutla Dblpcfjxdajj}; Vincent Roulet {Vincent Roulet Dblpbgexgbgf}; Sham Kakade {Sham Kakade Dblpsxsmkakade}; Zaid Harchaoui {Zaid Harchaoui Dblpdjxchjd}
+Cubic Regularized Quasi-Newton Methods | Dmitry Kamzolov {Dmitry Kamzolov Dblpchjxbged}; Klea Ziu {Klea Ziu Dblpdiaxaacb}; Artem Agafonov {Artem Agafonov Dblpcecxggfd}; Martin Takac {Martin Takac Dblpecxdhfjyb}
+ASDL: A Unified Interface for Gradient Preconditioning in PyTorch | Kazuki Osawa {Kazuki Osawa Dblpcagxaafe}; Satoki Ishikawa {Satoki Ishikawa Dblpdegxijbc}; Rio Yokota {Rio Yokota Dblpgbxhebd}; Shigang Li {Shigang Li Dblpcexgbhiyc}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}
+PSPS: Preconditioned Stochastic Polyak Step-size method for badly scaled data | Farshed Abdukhakimov {Farshed Abdukhakimov Dblpdcdxihcb}; Chulu Xiang {Chulu Xiang Dblpdfixgcfj}; Dmitry Kamzolov {Dmitry Kamzolov Dblpchjxbged}; Robert Gower; Martin Takac {Martin Takac Dblpecxdhfjyb}
+HesScale: Scalable Computation of Hessian Diagonals | Mohamed Elsayed {Mohamed Elsayed Dblpccexihdfyd}; Rupam Mahmood {Rupam Mahmood Dblpbcaxgjdf}
+@session Talks and panels |
+@talk Efficient Second-Order Stochastic Methods for Machine Learning | Donald Goldfarb {Donald Goldfarb Dblpjfxggic}
+@talk Tensor Methods for Nonconvex Optimization | Coralia Cartis {Coralia Cartis Dblphaxiadg}
+@talk Deterministically Constrained Stochastic Optimization | Frank E. Curtis {Frank E. Curtis Dblpgbxhgae}
+@talk Low Rank Approximation for Faster Convex Optimization | Madeleine Udell {Madeleine Udell Dblpbfdxcbgg}
+@talk A Fast, Fisher Based Pruning of Transformers without Retraining | Amir Gholami {Amir Gholami Dblpbfaxgdad}
+@session Organizers |
+@talk Organizing committee | Albert Berahas {Albert Berahas Dblpbfexbeje} [organizer]; Jelena Diakonikolas {Jelena Diakonikolas Dblpbehxfbhi} [organizer]; Jarad Forristal {Jarad Forristal Dblpdbixjaag} [organizer]; Brandon Reese {Brandon Reese Dblpeeixabef} [organizer]; Martin Takac {Martin Takac Dblpecxdhfjyb} [organizer]; Yan Xu {Yan Xu Dblpadxehac} [organizer]

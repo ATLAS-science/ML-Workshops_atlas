@@ -1,0 +1,49 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Rapid Learning without Catastrophic Forgetting in the Morris Water Maze,Raymond Wang; Jaedong Hwang; Akhilan Boopathy; Ila Fiete,,,amhn2023.txt
+1,2023,paper,Sequential Learning and Retrieval in a Sparse Distributed Memory: The K-winner Modern Hopfield Network,Shaunak Bhandarkar; James McClelland,,,amhn2023.txt
+1,2023,paper,In search of dispersed memories: Generative diffusion models are associative memory networks,Luca Ambrogioni,,,amhn2023.txt
+1,2023,paper,The Exponential Capacity of Dense Associative Memories,Carlo Lucibello; Marc Mézard,,,amhn2023.txt
+1,2023,paper,Hopfield Networks meet Software Engineering,Blaise Aguera y Arcas; Olawale Onabola; Bao Pham; Benjamin Hoover; Hendrik Strobelt,,,amhn2023.txt
+1,2023,paper,Hopfield Boosting for Out-of-Distribution Detection,Claus Hofmann; Simon Schmid; Bernhard Lehner; Daniel Klotz; Sepp Hochreiter,,,amhn2023.txt
+1,2023,paper,Associative Transformer Is A Sparse Representation Learner,Yuwei Sun; Hideya Ochiai; Zhirong Wu; Stephen Lin; Ryota Kanai,,,amhn2023.txt
+1,2023,paper,Retrieving $k$-Nearest Memories with Modern Hopfield Networks,Alexander Davydov; Sean Jaffe; Ambuj K Singh; Francesco Bullo,,,amhn2023.txt
+1,2023,paper,Sparse Modern Hopfield Networks,André Martins; Vlad Niculae; Daniel McNamee,,,amhn2023.txt
+1,2023,paper,Controlling the bifurcations of attractors in modern Hopfield networks,Maria Yampolskaya; Pankaj Mehta,,,amhn2023.txt
+1,2023,paper,Training a Hopfield Variational Autoencoder with Equilibrium Propagation,Tom Van Der Meersch; Johannes Deleu; Thomas Demeester,,,amhn2023.txt
+1,2023,paper,In-Context Exemplars as Clues to Retrieving from Large Associative Memory,Jiachen Zhao,,,amhn2023.txt
+1,2023,paper,Enhanced cue associated memory in temporally consistent recurrent neural networks,Udith Haputhanthri; Liam Storan; Adam Shai; Surya Ganguli; Mark Schnitzer; Hidenori Tanaka; Fatih Dinc,,,amhn2023.txt
+1,2023,paper,Learning Sequence Attractors in Recurrent Networks with Hidden Neurons,Yao Lu; Si Wu,,,amhn2023.txt
+1,2023,paper,Associative Memory Under the Probabilistic Lens: Improved Transformers & Dynamic Memory Creation,Rylan Schaeffer; Mikail Khona; Nika Zahedi; Ila Fiete; Andrey Gromov; Sanmi Koyejo,,,amhn2023.txt
+1,2023,paper,Memorization and consolidation in associative memory networks,Danil Tyulmankov; Kimberly Stachenfeld; Dmitry Krotov; L F Abbott,,,amhn2023.txt
+1,2023,paper,Modeling Recognition Memory with Predictive Coding and Hopfield Networks,Tianjin Li; Mufeng Tang; Rafal Bogacz,,,amhn2023.txt
+1,2023,paper,Associative Memories with Heavy-Tailed Data,Vivien Cabannes; Elvis Dohmatob; Alberto Bietti,,,amhn2023.txt
+1,2023,paper,Inverse distance weighting attention,Calvin McCarter,,,amhn2023.txt
+1,2023,paper,Modern Hopfield Networks as Memory for Iterative Learning on Tabular Data,Bernhard Schäfl; Lukas Gruber; Angela Bitto; Sepp Hochreiter,,,amhn2023.txt
+1,2023,paper,Random Feature Hopfield Networks generalize retrieval to previously unseen examples,Matteo Negri; Clarissa Lauditi; Gabriele Perugini; Carlo Lucibello; Enrico Malatesta,,,amhn2023.txt
+1,2023,paper,Variable Memory: Beyond the Fixed Memory Assumption in Memory Modeling,Arjun Karuvally; Hava Siegelmann,,,amhn2023.txt
+1,2023,paper,How Robust Are Energy-Based Models Trained With Equilibrium Propagation?,Siddharth Mansingh; Michal Kucer; Garrett Kenyon; Juston Moore; Michael Teti,,,amhn2023.txt
+1,2023,paper,Accelerating Hierarchical Associative Memory: A Deep Equilibrium Approach,Cédric Goemaere; Johannes Deleu; Thomas Demeester,,,amhn2023.txt
+1,2023,paper,Energy Transformer,Benjamin Hoover; Yuchen Liang; Bao Pham; Rameswar Panda; Hendrik Strobelt; Duen Horng Chau; Mohammed Zaki; Dmitry Krotov,,,amhn2023.txt
+1,2023,paper,Modulating interactions to control dynamics of neural networks,Lukas Herron; Pablo Sartori; BingKan Xue,,,amhn2023.txt
+1,2023,paper,Generalizable Relational Inference with Cognitive Maps in a Hippocampal Model and in Primates,Jaedong Hwang; Sujaya Neupane; Mehrdad Jazayeri; Ila Fiete,,,amhn2023.txt
+1,2023,paper,Modern Hopfield Network with Local Learning Rules for Class Generalization,Shruti Joshi; Giri Prashanth; Maksim Bazhenov,,,amhn2023.txt
+1,2023,paper,Multidimensional Hopfield Networks for clustering,Gergely Stomfai; Łukasz Sienkiewicz; Barbara Rychalska,,,amhn2023.txt
+1,2023,paper,Statistics-guided Associative Memories,Hongzhi Wang; Satyananda Kashyap; Niharika DSouza; Tanveer Syeda-Mahmood,,,amhn2023.txt
+1,2023,paper,Daydreaming Hopfield Networks and their surprising effectiveness on correlated data,Ludovica Serricchio; Claudio Chilin; Dario Bocchi; Raffaele Marino; Matteo Negri; Chiara Cammarota; Federico Ricci-Tersenghi,,,amhn2023.txt
+1,2023,paper,Saliency-Guided Hidden Associative Replay for Continual Learning,Guangji Bai; Qilong Zhao; Xiaoyang Jiang; Liang Zhao,,,amhn2023.txt
+1,2023,paper,Skip Connections Increase the Capacity of Associative Memories in Variable Binding Mechanisms,Yi Xie; Yichen Li; Akshay Rangamani,,,amhn2023.txt
+1,2023,paper,Minimum Description Length Hopfield Networks,Matan Abudy; Nur Lan; Emmanuel Chemla; Roni Katzir,,,amhn2023.txt
+1,2023,paper,Memory in Plain Sight: A Survey of the Uncanny Resemblances between Diffusion Models and Associative Memories,Benjamin Hoover; Hendrik Strobelt; Dmitry Krotov; Judy Hoffman; Zsolt Kira; Duen Horng Chau,,,amhn2023.txt
+1,2023,paper,Exploring the Temperature-Dependent Phase Transition in Modern Hopfield Networks,Felix Koulischer; Cédric Goemaere; Tom Van Der Meersch; Johannes Deleu; Thomas Demeester,,,amhn2023.txt
+1,2023,paper,Probabilistic Forecasting via Modern Hopfield Networks,Kashif Rasul; Pablo Vicente; Anderson Schneider; Alexander März,,,amhn2023.txt
+1,2023,paper,Error-correcting columnar networks: high-capacity memory under sparse connectivity,Haozhe Shan; Ludovica Bachschmid-Romano; Haim Sompolinsky,,,amhn2023.txt
+1,2023,paper,Hopfield-Enhanced Deep Neural Networks for Artifact-Resilient Brain State Decoding,Arnau Marin-Llobet; Arnau Manasanch; Mavi Sanchez-Vives,,,amhn2023.txt
+1,2023,session,Talks and panels,,,,amhn2023.txt
+1,2023,talk,Trading off pattern number and richness: A new associative memory model based on pre-structured low-dimensional manifolds that saturates the information bound regardless of number of memories,Ila Fiete,Talks and panels,,amhn2023.txt
+1,2023,talk,Dense Associative Memory for Novel Transformer Architectures,Dmitry Krotov,Talks and panels,,amhn2023.txt
+1,2023,talk,Memory Architectures for Deep Learning,Sepp Hochreiter,Talks and panels,,amhn2023.txt
+1,2023,talk,Transformers as the Associative Memory Machines,Krzysztof Choromanski,Talks and panels,,amhn2023.txt
+1,2023,talk,A Different Route to Exponential Storage Capacity,Elvis Dohmatob,Talks and panels,,amhn2023.txt
+1,2023,talk,Biologically-inspired adaptive learning in the Hopfield-network based self-optimization model,Aisha Belhadi,Talks and panels,,amhn2023.txt
+1,2023,session,Organizers,,,,amhn2023.txt
+1,2023,talk,Organizing committee,Parikshit Ram (organizer); Hilde Kuehne (organizer); Daniel Lee (organizer); Cengiz Pehlevan (organizer); Mohammed Zaki (organizer); Lenka Zdeborová (organizer),Organizers,,amhn2023.txt

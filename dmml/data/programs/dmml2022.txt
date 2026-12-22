@@ -1,0 +1,32 @@
+# DMML 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49982 (read 2026-12-22)
+Lessons from the deployment of data science during the COVID-19 response in Africa | Morine Amutorine {Morine Amutorine Dblpcibxhcdh}; Alessandra Tosi {Alessandra Tosi Dblpbcjxibjb}
+Taking federated analytics from theory to practice | Graham Cormode {Graham Cormode Dblpcxgrahamcormode}; Alessandra Tosi {Alessandra Tosi Dblpbcjxibjb}
+Deploying Imitation Learning using VR Hand Tracking in Robot Manipulation Tasks | Jinchul Choi {Jinchul Choi Dblpeaxijgi}; Chanwon Park {Chanwon Park Dblpcbixgihc}; JUN HEE PARK
+Tree DNN: A Deep Container Network | Brijraj Singh {Brijraj Singh Dblpcchxcgbb}; Swati Gupta {Swati Gupta Dblpcdxgeec}; Mayukh Das {Mayukh Das Dblpbigxbegj}; Praveen Doreswamy Naidu {Praveen Doreswamy Naidu Dblpdacxhfdc}; Sharan Allur {Sharan Allur Dblpbhcxiifd}
+A Case for Rejection in Low Resource ML Deployment | Jerome White {Jerome White Dblpicxgai}; Jigar Doshi {Jigar Doshi Dblphjxfeai}; Pulkit Madaan {Pulkit Madaan Dblpdcgxfdbd}; Nikhil Shenoy {Nikhil Shenoy Dblpcjexejac}; Apoorv Agnihotri {Apoorv Agnihotri Dblpcfgxibbj}; Makkunda Sharma {Makkunda Sharma Dblpcbbxiaih}
+Post-Training Neural Network Compression With Variational Bayesian Quantization | Zipei Tan; Robert Bamler {Robert Bamler Dblpbjfxgcai}
+Continual learning on deployment pipelines for Machine Learning Systems | Li Qiang {Li Qiang Dblpgjxfdgg}; Chongyu Zhang {Chongyu Zhang Dblpcicxagig}
+Desiderata for next generation of ML model serving | Sherif Akoush {Sherif Akoush Dblpijxbiec}; Andrei Paleyes {Andrei Paleyes Dblpcebxjife}; Arnaud Van Looveren {Arnaud Van Looveren Dblpceexcfjb}; Clive Cox {Clive Cox Dblpcixeicc}
+Gumbel-Softmax Selective Networks | Mahmoud Salem {Mahmoud Salem Dblpdgbxadac}; Fred Tung; Gabriel Oliveira {Gabriel Oliveira Dblpfjxhaje}
+A Preliminary Study of MLOps Practices in GitHub | Fabio Calefato {Fabio Calefato Dblpeixfggc}; Filippo Lanubile {Filippo Lanubile Dblpcjxegeg}; Luigi Quaranta {Luigi Quaranta Dblpcdixaabg}
+A Human-Centric Take on Model Monitoring | Murtuza Shergadwala {Murtuza Shergadwala Dblpcihxegad}; Himabindu Lakkaraju {Himabindu Lakkaraju Dblpgixjdhg}; Krishnaram Kenthapadi {Krishnaram Kenthapadi Dblpcjxehib}
+AutoSlicer: Scalable Automated Data Slicing for ML Model Analysis | Zifan Liu {Zifan Liu Dblpdaxchgb}; Evan Rosen {Evan Rosen Dblpbdfxbcdf}; Paul Suganthan {Paul Suganthan Dblpbdhxchai}
+Bandits for Online Calibration: An Application to Content Moderation on Social Media Platforms | Vashist Avadhanula {Vashist Avadhanula Dblpbecxdfed}; Omar Abdul Baki {Omar Abdul Baki Dblphhxjghf}; Hamsa Bastani {Hamsa Bastani Dblpbjjxbhhh}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}; Caner Gocmen {Caner Gocmen Dblpccdxdcdg}; Daniel Haimovich {Daniel Haimovich Dblpchexbhbe}; Darren Hwang {Darren Hwang Dblpdddxaffa}; Dmytro Karamshuk {Dmytro Karamshuk Dblpchexahge}; Thomas Leeper {Thomas Leeper Dblpcedxhfgh}; Jiayuan Ma {Jiayuan Ma Dblpbecxcjda}; Gregory macnamara {Gregory macnamara Dblpdbjxfcfi}; Jake Mullet; Christopher Palow {Christopher Palow Dblpbdaxadfd}; Sung Park {Sung Park Dblpbcxcdcf}; Varun S Rajagopal {Varun S Rajagopal Dblpdddxagch}; Kevin Schaeffer {Kevin Schaeffer Dblpdddxafch}; Parikshit Shah {Parikshit Shah Dblpaexbhie}; Deeksha Sinha {Deeksha Sinha Dblpbdcxgeib}; Nicolas Stier-Moses {Nicolas Stier-Moses Dblpmxnicolasestiermoses}; Ben Xu {Ben Xu Dblpiexfigyba}
+Just Following AI Orders: When Unbiased People Are Influenced By Biased AI | Hammaad Adam {Hammaad Adam Dblpdbjxjifj}; Aparna Balagopalan {Aparna Balagopalan Dblpccaxfeie}; Emily Alsentzer {Emily Alsentzer Dblpccixjdei}; Fotini Christia {Fotini Christia Dblpceixjfie}; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd}
+Characterizing Anomalies with Explainable Classifiers | Naveen Durvasula {Naveen Durvasula Dblpccaxdbef}; Valentine d Hauteville; Keegan Hines {Keegan Hines Dblpcedxfhea}; John Dickerson {John Dickerson Dblphfxiehj}
+SEIFER: Scalable Edge Inference for Deep Neural Networks | Arjun Parthasarathy {Arjun Parthasarathy Dblpdbbxfadb}; Bhaskar Krishnamachari {Bhaskar Krishnamachari Dblpihxccfa}
+Property-Driven Evaluation of RL-Controllers in Self-Driving Datacenters | Arnav Chakravarthy {Arnav Chakravarthy Dblpdbjxegfi}; Nina Narodytska {Nina Narodytska Dblpihxddgg}; Asmitha Rathis; Marius Vilcu {Marius Vilcu Dblpbdgxcebi}; Mahmood Sharif {Mahmood Sharif Dblpbdgxidjd}; Gagandeep Singh
+Practical differential privacy | Yu-Xiang Wang {Yu-Xiang Wang Dblpgcxbgdhyd}; Fariba Yousefi {Fariba Yousefi Dblpbehxdjed}
+@session Talks and panels |
+@talk MLOps: Open Challenges from Hardware and Software Perspective in TinyML Devices | Seong Oun Hwang {Seong Oun Hwang Dblpaaxgfii}
+@talk MLOps for Compositional AI | Debmalya Biswas {Debmalya Biswas Dblpjdxbfed}
+@talk Reinforcement learning in large-scale heterogeneous dynamic systems | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+@talk Reinforcement learning in large-scale heterogeneous dynamic systems | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}
+@talk Security in production machine learning systems | Alejandro Saucedo
+@talk Security in production machine learning systems | Alejandro Saucedo
+@talk MLOps for Compositional AI | Debmalya Biswas {Debmalya Biswas Dblpjdxbfed}
+@panel Panel on Open Problems in Machine Learning Systems | Ivana Dusparic {Ivana Dusparic Dblphhxhcd}; Stephen J Roberts {S Roberts Dblpgexbeif}; Morine Amutorine {Morine Amutorine Dblpcibxhcdh}; Jerome White {Jerome White Dblpicxgai}; Murtuza Shergadwala {Murtuza Shergadwala Dblpcihxegad}
+@panel Panel on Privacy and Security in Machine Learning Systems | Graham Cormode {Graham Cormode Dblpcxgrahamcormode}; Borja Balle {Borja Balle Dblpagxiecb}; Yu-Xiang Wang {Yu-Xiang Wang Dblpgcxbgdhyd}; Alejandro Saucedo; Neil Lawrence {Neil Lawrence Dblpcbixjhhh}
+@session Organizers |
+@talk Organizing committee | Alessandra Tosi {Alessandra Tosi Dblpbcjxibjb} [organizer]; Andrei Paleyes {Andrei Paleyes Dblpcebxjife} [organizer]; Christian Cabrera [organizer]; Fariba Yousefi {Fariba Yousefi Dblpbehxdjed} [organizer]; S Roberts {S Roberts Dblpgexbeif} [organizer]

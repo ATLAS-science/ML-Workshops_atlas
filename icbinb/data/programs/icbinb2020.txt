@@ -1,0 +1,47 @@
+# ICBINB 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16124 (read 2026-12-22)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-22)
+Oversampling Tabular Data with Deep Generative Models: Is it worth the effort? | Ramiro Daniel Camino {Ramiro Camino Dblpcbbxdjff}; Radu State {Radu State Dblpafxgcci}; Christian A. Hammerschmidt {Christian A. Hammerschmidt Dblpbjaxhbjf}
+Pitfalls in Machine Learning Research: Reexamining the Development Cycle | Stella Biderman {Stella Biderman Dblpcdjxfgeb}; Walter J. Scheirer {Walter J. Scheirer Dblpiaxejaa}
+Self-Tuning Stochastic Optimization with Curvature-Aware Gradient Filtering | Ricky T. Q. Chen {Ricky T. Q. Chen Dblpccixggji}; Dami Choi {Dami Choi Dblpcajxjgih}; Lukas Balles {Lukas Balles Dblpbjcxcahc}; David Duvenaud {David Duvenaud Dblpigxjdia}; Philipp Hennig {Philipp Hennig Dblpaixjahh}
+Graph Conditional Variational Models: Too Complex for Multiagent Trajectories? | Yannick Rudolph {Yannick Rudolph Dblpcddxjjfg}; Ulf Brefeld {Ulf Brefeld Dblpjjxbcc}; Uwe Dick {Uwe Dick Dblpbixbdgi}
+Understanding Generalization Through Visualizations | W. Ronny Huang {W. Ronny Huang Dblpcbixffeg}; Zeyad Emam {Zeyad Emam Dblpccaxbdfi}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; Liam Fowl {Liam Fowl Dblpcebxgjea}; J. K. Terry {J. K. Terry Dblpcecxijed}; Furong Huang {Furong Huang Dblphcxifbd}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Less can be more in contrastive learning | Jovana Mitrovic {Jovana Mitrovic Dblpbhgxfbbe}; Brian McWilliams {Brian McWilliams Dblpeexjaf}; Mélanie Rey {Mélanie Rey Dblpbcexijcb}
+Problems using deep generative models for probabilistic audio source separation | Maurice Frank {Maurice Frank Dblpchhxjchd}; Maximilian Ilse {Maximilian Ilse Dblpcbbxgjig}
+Decision-Aware Model Learning for Actor-Critic Methods: When Theory Does Not Meet Practice | Ângelo Gregório Lovatto {Ângelo Gregório Lovatto Dblpcffxjfdj}; Thiago Pereira Bueno {Thiago Pereira Bueno Dblpcfgxabch}; Denis Deratani Mauá {Denis Deratani Mauá Dblpfdxbacgd}; Leliane N. de Barros {Leliane N. de Barros Dblpfbxgchf}
+A case for new neural network smoothness constraints | Mihaela Rosca {Mihaela Rosca Dblpbiixfigg}; Theophane Weber {Theophane Weber Dblpbhxhccf}; Arthur Gretton {Arthur Gretton Dblpfgxcfhe}; Shakir Mohamed {Shakir Mohamed Dblpadxgagd}
+End-to-End Differentiable GANs for Text Generation | Sachin Kumar {Sachin Kumar Dblpdbxeeieyj}; Yulia Tsvetkov {Yulia Tsvetkov Dblphfxibfh}
+Further Analysis of Outlier Detection with Deep Generative Models | Ziyu Wang {Ziyu Wang Dblphdxegijyg}; Bin Dai {Bin Dai Dblphjxcjcyi}; David Wipf {David Wipf Dblpibxgecb}; Jun Zhu {Jun Zhu Dblpfaxcgeeyb}
+A study of quality and diversity in K+1 GANs | Ilya Kavalerov {Ilya Kavalerov Dblpcebxfecd}; Wojciech Czaja {Wojciech Czaja Dblpbixbadj}; Rama Chellappa {Rama Chellappa Dblpcxramachellappa}
+A Worrying Analysis of Probabilistic Time-series Models for Sales Forecasting | Seungjae Jung {Seungjae Jung Dblpbgexgfba}; Kyung-Min Kim {Kyung-Min Kim Dblpifxifhc}; Hanock Kwak {Hanock Kwak Dblpbidxggab}; Young-Jin Park {Young-Jin Park Dblpdbxcfcb}
+Uses and Abuses of the Cross-Entropy Loss: Case Studies in Modern Deep Learning | Elliott Gordon-Rodríguez {Elliott Gordon-Rodriguez Dblpcfjxdcaf}; Gabriel Loaiza-Ganem {Gabriel Loaiza-Ganem Dblpcdixbgbh}; Geoff Pleiss {Geoff Pleiss Dblpbjjxbgjd}; John P. Cunningham {John P. Cunningham Dblpfbxeahh}
+Inferential Induction: A Novel Framework for Bayesian Reinforcement Learning | Emilio Jorge {Emilio Jorge Dblpbjaxhcch}; Hannes Eriksson {Hannes Eriksson Dblpcedxdcci}; Christos Dimitrakakis {Christos Dimitrakakis Dblpbhxcfdf}; Debabrota Basu {Debabrota Basu Dblpbcgxccaj}; Divya Grover {Divya Grover Dblpcdgxefjj}
+The Curious Case of Stacking Boosted Relational Dependency Networks | Siwen Yan {Siwen Yan Dblpcfgxejgi}; Devendra Singh Dhami {Devendra Singh Dhami Dblpcabxcbda}; Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}
+@session Talks and panels |
+@invited The LIAR (Learning with Interval Arithmetic Regularization) is Dead | Max Welling {Max Welling Dblpbgxccig}
+@invited Machine Learning for Personalised Healthcare: Why is it not better? | Danielle Belgrave {Danielle Belgrave Dblpcbdxbgih}
+@invited Mike Hughes - The Case for Prediction Constrained Training | Michael Hughes {Michael Hughes Dblpfgxhdhb}
+@invited It Doesn’t Work, But The Alternative Is Even Worse: Living With Approximate Computation | Andrew Gelman {Andrew Gelman Dblpgaxcgei}
+@invited Why Isn’t Everyone Using Second-Order Optimization? | Roger Grosse {Roger Grosse Dblpcgxhafi}
+@invited What are Useful Uncertainties for Deep Learning and How Do We Get Them? | Weiwei Pan
+@talk A bumpy journey: exploring deep Gaussian mixture models | Margot Selosse {Margot Selosse Dblpcfixaiec}
+@talk Power posteriors do not reliably learn the number of components in a finite mixture | Diana Cai {Diana Cai Dblpbjbxggjd}
+@talk W Ronny Huang---Understanding Generalization through Visualizations | W. Ronny Huang {W. Ronny Huang Dblpcbixffeg}
+@talk It Doesn’t Get Better and Here’s Why: A Fundamental Drawback in Natural Extensions of UCB to Multi-agent Bandits | Udari Madhushani {Udari Madhushani Dblpcacxfgff}
+@talk Selective Classification Can Magnify Disparities Across Groups | Erik Jones {Erik Jones Dblpcgexfdae}
+@talk Graph Conditional Variational Models: Too Complex for Multiagent Trajectories? | Yannick Rudolph {Yannick Rudolph Dblpcddxjjfg}
+@talk Perfect density models cannot guarantee anomaly detection | Charline Le Lan {Charline Le Lan Dblpcdexjaab}
+@talk Variational (Gradient) Estimate of the Score Function in Energy-based Latent Variable Models | Fan Bao {Fan Bao Dblphbxdihh}
+@talk Inferential Induction: A Novel Framework for Bayesian Reinforcement Learning | Emilio Jorge {Emilio Jorge Dblpbjaxhcch}
+@talk Bayesian Neural Network Priors Revisited | Vincent Fortuin {Vincent Fortuin Dblpcbixheij}
+@talk Further Analysis of Outlier Detection with Deep Generative Models | Ziyu Wang {Ziyu Wang Dblphdxegijyg}
+@talk The Curious Case of Stacking Boosted Relational Dependency Networks | Siwen Yan {Siwen Yan Dblpcfgxejgi}
+@talk Problems using deep generative models for probabilistic audio source separation | Maurice Frank {Maurice Frank Dblpchhxjchd}
+@talk Oversampling Tabular Data with Deep Generative Models: Is it worth the effort? | Ramiro Camino {Ramiro Camino Dblpcbbxdjff}
+@talk Ângelo Gregório Lovatto---Decision-Aware Model Learning for Actor-Critic Methods: When Theory Does Not Meet Practice | Ângelo Lovatto {Ângelo Gregório Lovatto Dblpcffxjfdj}
+@talk Tin D. Nguyen---Independent versus truncated finite approximations for Bayesian nonparametric inference | Tin Nguyen
+@talk Ricky T. Q. Chen---Self-Tuning Stochastic Optimization with Curvature-Aware Gradient Filtering | Tian Qi Chen {Tian Qi Chen Dblpbjcxbghd}
+@talk Uses and Abuses of the Cross-Entropy Loss: Case Studies in Modern Deep Learning | Elliott Gordon-Rodriguez {Elliott Gordon-Rodriguez Dblpcfjxdcaf}
+@panel Panel & Closing | Tamara Broderick {Tamara Broderick Dblpeaxhebc}; Laurent Dinh {Laurent Dinh Dblpbdbxgibj}; Neil Lawrence {Neil Lawrence Dblpcbixjhhh}; Kristian Lum {Kristian Lum Dblpbchxhgdi}; Hanna Wallach {Hanna Wallach Dblpiexdjje}; Sinead Williamson {Sinead Williamson Dblpihxddid}
+@session Organizers |
+@talk Organizing committee | Jessica Forde {Jessica Forde Dblpcdjxiejg} [organizer]; Francisco Ruiz [organizer]; Melanie Fernandez Pradier {Melanie Fernandez Pradier Dblpeedxbicf} [organizer]; Aaron Schein {Aaron Schein Dblpbcgxihcc} [organizer]; Finale Doshi-Velez {Finale Doshi-Velez Dblpgexhafg} [organizer]; Isabel Valera {Isabel Valera Dblpbcgxbhgi} [organizer]; David Blei {David Blei Dblpigxbjba} [organizer]; Hanna Wallach {Hanna Wallach Dblpiexdjje} [organizer]

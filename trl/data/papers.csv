@@ -1,0 +1,151 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Analysis of the Attention in Tabular Language Models,Aneta Koleva; Martin Ringsquandl; Volker Tresp,,,trl2022.txt
+1,2022,paper,STable: Table Generation Framework for Encoder-Decoder Models,Michał Pietruszka; Michał Turski; Łukasz Borchmann; Tomasz Dwojak; Gabriela Pałka; Karolina Szyndler; Dawid Jurkiewicz; Łukasz Garncarek,,,trl2022.txt
+1,2022,paper,Transfer Learning with Deep Tabular Models,Roman Levin; Valeriia Cherepanova; Avi Schwarzschild; Arpit Bansal; C. Bayan Bruss; Tom Goldstein; Andrew Wilson; Micah Goldblum,,,trl2022.txt
+1,2022,paper,Towards Parameter-Efficient Automation of Data Wrangling Tasks with Prefix-Tuning,David Vos; Till Döhmen; Sebastian Schelter,,,trl2022.txt
+1,2022,paper,TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second,Noah Hollmann; Samuel Müller; Katharina Eggensperger; Frank Hutter,,,trl2022.txt
+1,2022,paper,The Need for Tabular Representation Learning: An Industry Perspective,Joyce Cahoon; Alexandra Savelieva; Andreas Mueller; Avrilia Floratou; Carlo Curino; Hiren Patel; Jordan Henkel; Markus Weimer; Roman Batoukov; Shaleen Deep; Venkatesh Emani; Richard Wydrowski; Nellie Gustafsson,,,trl2022.txt
+1,2022,paper,SAINT: Improved Neural Networks for Tabular Data via Row Attention and Contrastive Pre-Training,Gowthami Somepalli; Avi Schwarzschild; Micah Goldblum; C. Bayan Bruss; Tom Goldstein,,,trl2022.txt
+1,2022,paper,Generic Entity Resolution Models,Jiawei Tang; Yifei Zuo; Lei Cao; Samuel Madden,,,trl2022.txt
+1,2022,paper,RoTaR: Efficient Row-Based Table Representation Learning via Teacher-Student Training (Short Paper),Zui Chen; Lei Cao; Samuel Madden,,,trl2022.txt
+1,2022,paper,SiMa: Federating Data Silos using GNNs,Christos Koutras; Rihan Hai; Kyriakos Psarakis; Marios Fragkoulis; Asterios Katsifodimos,,,trl2022.txt
+1,2022,paper,STUNT: Few-shot Tabular Learning with Self-generated Tasks from Unlabeled Tables,Jaehyun Nam; Jihoon Tack; Kyungmin Lee; Hankook Lee; Jinwoo Shin,,,trl2022.txt
+1,2022,paper,Towards Foundation Models for Relational Databases [Vision Paper],Liane Vogel; Benjamin Hilprecht; Carsten Binnig,,,trl2022.txt
+1,2022,paper,RegCLR: A Self-Supervised Framework for Tabular Representation Learning in the Wild,Weiyao Wang; Byung-Hak Kim; Varun Ganapathi,,,trl2022.txt
+1,2022,paper,Diffusion models for missing value imputation in tabular data,Shuhan Zheng; Nontawat Charoenphakdee,,,trl2022.txt
+1,2022,paper,STab: Self-supervised Learning for Tabular Data,Ehsan Hajiramezanali; Max Shen; Gabriele Scalia; Nathaniel Diamant,,,trl2022.txt
+1,2022,paper,MapQA: A Dataset for Question Answering on Choropleth Maps,Shuaichen Chang; David Palzer; Jialin Li; Eric Fosler-Lussier; Ningchuan Xiao,,,trl2022.txt
+1,2022,paper,CASPR: Customer Activity Sequence based Prediction and Representation,Damian Kowalczyk; Pin-Jung Chen; Sahil Bhatnagar,,,trl2022.txt
+1,2022,paper,MET: Masked Encoding for Tabular Data,Kushal Majmundar; Sachin Goyal; Praneeth Netrapalli; Prateek Jain,,,trl2022.txt
+1,2022,paper,Conditional Contrastive Networks,Emily Mu; John Guttag,,,trl2022.txt
+1,2022,paper,Structural Embedding of Data Files with MAGRITTE,Gerardo Vitagliano; Mazhar Hameed; Felix Naumann,,,trl2022.txt
+1,2022,paper,Active Learning with Table Language Models,Martin Ringsquandl; Aneta Koleva,,,trl2022.txt
+1,2022,paper,Self-supervised Representation Learning Across Sequential and Tabular Features Using Transformers,Rajat Agarwal; Anand Muralidhar; Agniva Som; Hemant Kowshik,,,trl2022.txt
+1,2022,paper,Self Supervised Pre-training for Large Scale Tabular Data,Sharad Chitlangia; Anand Muralidhar; Rajat Agarwal,,,trl2022.txt
+1,2022,paper,Tabular Data Generation: Can We Fool XGBoost ?,EL Hacen Zein; Tanguy Urvoy,,,trl2022.txt
+1,2022,session,Talks and panels,,,,trl2022.txt
+1,2022,talk,Structured Data Inside and Out,Alon Halevy,Talks and panels,,trl2022.txt
+1,2022,talk,Self-supervised Pre-training on Tables,Huan Sun,Talks and panels,,trl2022.txt
+1,2022,talk,Pre-trained Models for Learned DBMS Components,Carsten Binnig,Talks and panels,,trl2022.txt
+1,2022,talk,Unsupervised Methods for Table and Schema Understanding,Graham Neubig,Talks and panels,,trl2022.txt
+1,2022,talk,Program Synthesis from Semi-Structured Context,Xinyun Chen,Talks and panels,,trl2022.txt
+1,2022,session,Organizers,,,,trl2022.txt
+1,2022,talk,Organizing committee,Madelon Hulsebos (organizer); Bojan Karlaš (organizer); Pengcheng Yin (organizer); haoyu dong (organizer),Organizers,,trl2022.txt
+2,2023,paper,High-Performance Transformers for Table Structure Recognition Need Early Convolutions,ShengYun Peng; Seongmin Lee; Xiaojing Wang; Rajarajeswari Balasubramaniyan; Duen Horng Chau,,,trl2023.txt
+2,2023,paper,Pool-Search-Demonstrate: Improving Data-wrangling LLMs via better in-context examples,Joon Suk Huh; Changho Shin; Elina Choi,,,trl2023.txt
+2,2023,paper,TabPFGen – Tabular Data Generation with TabPFN,Jeremy (Junwei) Ma; Apoorv Dankar; George Stein; Guangwei Yu; Anthony Caterini,,,trl2023.txt
+2,2023,paper,Data Ambiguity Strikes Back: How Documentation Improves GPT's Text-to-SQL,Zachary Huang; Pavan Kalyan Damalapati; Eugene Wu,,,trl2023.txt
+2,2023,paper,MultiTabQA: Generating Tabular Answers for Multi-Table Question Answering,Vaishali Pal; Andrew Yates; Evangelos Kanoulas; Maarten Rijke,,,trl2023.txt
+2,2023,paper,Self-supervised Representation Learning from Random Data Projectors,Yi Sui; Tongzi Wu; Jesse Cresswell; Ga Wu; George Stein; Xiao Shi Huang; Xiaochen Zhang; Maksims Volkovs,,,trl2023.txt
+2,2023,paper,GCondNet: A Novel Method for Improving Neural Networks on Small High-Dimensional Tabular Data,Andrei Margeloiu; Nikola Simidjievski; Pietro Lió; Mateja Jamnik,,,trl2023.txt
+2,2023,paper,HyperFast: Instant Classification for Tabular Data,David Bonet; Daniel Mas Montserrat; Xavier Giró-i-Nieto; Alexander Ioannidis,,,trl2023.txt
+2,2023,paper,Training-Free Generalization on Heterogeneous Tabular Data via Meta-Representation,Han-Jia Ye; Qile Zhou; De-Chuan Zhan,,,trl2023.txt
+2,2023,paper,"Tabular Representation, Noisy Operators, and Impacts on Table Structure Understanding Tasks in LLMs",Ananya Singha; José Cambronero; Sumit Gulwani; Vu Le; Chris Parnin,,,trl2023.txt
+2,2023,paper,"How to Prompt LLMs for Text-to-SQL: A Study in Zero-shot, Single-domain, and Cross-domain Settings",Shuaichen Chang; Eric Fosler-Lussier,,,trl2023.txt
+2,2023,paper,IngesTables: Scalable and Efficient Training of LLM-Enabled Tabular Foundation Models,Scott Yak; Yihe Dong; Javier Gonzalvo; Sercan Arik,,,trl2023.txt
+2,2023,paper,Generating Data Augmentation Queries Using Large Language Models,Christopher Buss; Jasmin Mousavi; Mikhail Tokarev; Arash Termehchy; David Maier; Stefan Lee,,,trl2023.txt
+2,2023,paper,ReConTab: Regularized Contrastive Representation Learning for Tabular Data,Suiyao Chen; Jing Wu; NAIRA HOVAKIMYAN; Handong Yao,,,trl2023.txt
+2,2023,paper,Unlocking the Transferability of Tokens in Deep Models for Tabular Data,Qile Zhou; Han-Jia Ye; Leye Wang; De-Chuan Zhan,,,trl2023.txt
+2,2023,paper,Augmentation for Context in Financial Numerical Reasoning over Textual and Tabular Data with Large-Scale Language Model,Yechan Hwang; Jinsu Lim; Young-Jun Lee; Ho-Jin Choi,,,trl2023.txt
+2,2023,paper,TabContrast: A Local-Global Level Method for Tabular Contrastive Learning,Hao Liu; Yixin Chen; Bradley A Fritz; Christopher King,,,trl2023.txt
+2,2023,paper,Explaining Explainers: Necessity and Sufficiency in Tabular Data,Prithwijit Chowdhury; Mohit Prabhushankar; Ghassan AlRegib,,,trl2023.txt
+2,2023,paper,Beyond Individual Input for Deep Anomaly Detection on Tabular Data,Hugo Thimonier; Fabrice Popineau; Arpad Rimmel; Bich-Liên DOAN,,,trl2023.txt
+2,2023,paper,GradTree: Learning Axis-Aligned Decision Trees with Gradient Descent,Sascha Marton; Stefan Lüdtke; Christian Bartelt; Heiner Stuckenschmidt,,,trl2023.txt
+2,2023,paper,Elephants Never Forget: Testing Language Models for Memorization of Tabular Data,Sebastian Bordt; Harsha Nori; Rich Caruana,,,trl2023.txt
+2,2023,paper,InterpreTabNet: Enhancing Interpretability of Tabular Data Using Deep Generative Models and Large Language Models,Jacob Yoke Hong Si; Rahul Krishnan; Michael Cooper; Wendy Yusi Cheng,,,trl2023.txt
+2,2023,paper,On Incorporating new Variables during Evaluation,Harsimran Bhasin; Soumyadeep Ghosh,,,trl2023.txt
+2,2023,paper,Unnormalized Density Estimation with Root Sobolev Norm Regularization,Mark Kozdoba; Binyamin Perets; Shie Mannor,,,trl2023.txt
+2,2023,paper,Tree-Regularized Tabular Embeddings,Xuan Li; Yun Wang; Bo Li,,,trl2023.txt
+2,2023,paper,Binning as a Pretext Task: Improving Self-Supervised Learning in Tabular Domains,Kyungeun Lee; Ye Seul Sim; Hyeseung Cho; Suhee Yoon; Sanghyu Yoon; Woohyung Lim,,,trl2023.txt
+2,2023,paper,A Deep Learning Blueprint for Relational Databases,Lukáš Zahradník; Jan Neumann; Gustav Šír,,,trl2023.txt
+2,2023,paper,Scaling TabPFN: Sketching and Feature Selection for Tabular Prior-Data Fitted Networks,Benjamin Feuer; Niv Cohen; Chinmay Hegde,,,trl2023.txt
+2,2023,paper,Modeling string entries for tabular data prediction: do we need big large language models?,Leo Grinsztajn; Myung Jun Kim; Edouard Oyallon; Gael Varoquaux,,,trl2023.txt
+2,2023,paper,Hopular: Modern Hopfield Networks for Tabular Data,Bernhard Schäfl; Lukas Gruber; Angela Bitto; Sepp Hochreiter,,,trl2023.txt
+2,2023,paper,"NeuroDB: Efficient, Privacy-Preserving and Robust Query Answering with Neural Networks",Sepanta Zeighami; Cyrus Shahabi,,,trl2023.txt
+2,2023,paper,A DB-First approach to query factual information in LLMs,Mohammed SAEED; Nicola De Cao; Paolo Papotti,,,trl2023.txt
+2,2023,paper,A Performance-Driven Benchmark for Feature Selection in Tabular Deep Learning,Valeriia Cherepanova; Roman Levin; Gowthami Somepalli; Jonas Geiping; C. Bayan Bruss; Andrew Wilson; Tom Goldstein; Micah Goldblum,,,trl2023.txt
+2,2023,paper,Incorporating LLM Priors into Tabular Learners,Max Zhu; Siniša Stanivuk; Andrija Petrovic; Mladen Nikolic; Pietro Lió,,,trl2023.txt
+2,2023,paper,CHORUS: Foundation Models for Unified Data Discovery and Exploration,Moe Kayali; Anton Lykov; Ilias Fountalis; Nikolaos Vasiloglou; Dan Olteanu; Dan Suciu,,,trl2023.txt
+2,2023,paper,Introducing the Observatory Library for End-to-End Table Embedding Inference,Tianji Cong; Zhenjie Sun; Paul Groth; H. V. Jagadish; Madelon Hulsebos,,,trl2023.txt
+2,2023,paper,Scaling Experiments in Self-Supervised Cross-Table Representation Learning,Maximilian Schambach; Dominique Paul; Johannes Otterbach,,,trl2023.txt
+2,2023,paper,Benchmarking Tabular Representation Models in Transfer Learning Settings,Qixuan Jin; Talip Ucar,,,trl2023.txt
+2,2023,paper,Exploring the Retrieval Mechanism for Tabular Deep Learning,Felix den Breejen; Sangmin Bae; Stephen Cha; Tae-Young Kim; Seoung Hyun Koh; Se-Young Yun,,,trl2023.txt
+2,2023,paper,In Defense of Zero Imputation for Tabular Deep Learning,John Van Ness; Madeleine Udell,,,trl2023.txt
+2,2023,paper,Multitask-Guided Self-Supervised Tabular Learning for Patient-Specific Survival Prediction,You Wu; Omid Bazgir; Yongju Lee; Tommaso Biancalani; James Lu; Ehsan Hajiramezanali,,,trl2023.txt
+2,2023,paper,Testing the Limits of Unified Sequence to Sequence LLM Pretraining on Diverse Table Data Tasks,Soumajyoti Sarkar; Leonard Lausen,,,trl2023.txt
+2,2023,session,Talks and panels,,,,trl2023.txt
+2,2023,invited,Co-Designing LLMs and LLM-Powered Data Management Tools,Simran Arora,Talks and panels,,trl2023.txt
+2,2023,invited,Advances in In-Context Learning for Tabular Datasets,Frank Hutter,Talks and panels,,trl2023.txt
+2,2023,invited,Next-Generation Data Management with Large Language Models,Immanuel Trummer,Talks and panels,,trl2023.txt
+2,2023,invited,Advancing Natural Language Interfaces to Data with Language Models as Agents,Tao Yu,Talks and panels,,trl2023.txt
+2,2023,invited,Enabling Large Language Models to Reason with Tables,Wenhu Chen,Talks and panels,,trl2023.txt
+2,2023,session,Organizers,,,,trl2023.txt
+2,2023,talk,Organizing committee,Madelon Hulsebos (organizer); Bojan Karlaš (organizer); Haoyu Dong (organizer); Gael Varoquaux (organizer); Laurel Orr (organizer); Pengcheng Yin (organizer),Organizers,,trl2023.txt
+3,2024,paper,MotherNet: Fast Training and Inference via Hyper-Network Transformers,Andreas Mueller; Carlo Curino; Raghu Ramakrishnan,,,trl2024.txt
+3,2024,paper,PyTorch Frame: A Modular Framework for Multi-Modal Tabular Learning,Weihua Hu; Yiwen Yuan; Zecheng Zhang; Akihiro Nitta; Kaidi Cao; Vid Kocijan; Jinu Sunil; Jure Leskovec; Matthias Fey,,,trl2024.txt
+3,2024,paper,Large Language Models Engineer Too Many Simple Features for Tabular Data,Jaris Küken; Lennart Purucker; Frank Hutter,,,trl2024.txt
+3,2024,paper,TART: An Open-Source Tool-Augmented Framework for Explainable Table-based Reasoning,Xinyuan Lu; Liangming Pan; Yubo Ma; Preslav Nakov; Min-Yen Kan,,,trl2024.txt
+3,2024,paper,TabDiff: a Unified Diffusion Model for Multi-Modal Tabular Data Generation,Juntong Shi; Minkai Xu; Harper Hua; Hengrui Zhang; Stefano Ermon; Jure Leskovec,,,trl2024.txt
+3,2024,paper,Expertise-Centric Prompting Framework for Financial Tabular Data Generation using Pre-trained Large Language Models,Subin Kim; Jungmin Son; Minyoung Jung; Youngjun Kwak,,,trl2024.txt
+3,2024,paper,TabSketchFM: Sketch-based Tabular Representation Learning for Data Discovery over Data Lakes,Aamod Khatiwada; Harsha Kokel; Ibrahim Abdelaziz; Subhajit Chaudhury; Julian T Dolby; Oktie Hassanzadeh; Zhenhan Huang; Tejaswini Pedapati; Horst Samulowitz; Kavitha Srinivas,,,trl2024.txt
+3,2024,paper,MSc-SQL: Multi-Sample Critiquing Small Language Models For Text-To-SQL Translation,Satya Krishna Gorti; Ilan Gofman; Zhaoyan Liu; Jiapeng Wu; Noël Vouitsis; Guangwei Yu; Jesse Cresswell; Rasa Hosseinzadeh,,,trl2024.txt
+3,2024,paper,The Death of Schema Linking? Text-to-SQL in the Age of Well-Reasoned Language Models,Karime Maamari; Fadhil Abubaker; Daniel Jaroslawicz; Amine Mhedhbi,,,trl2024.txt
+3,2024,paper,On Short Textual Value Column Representation Using Symbol Level Language Models,Ron Begleiter; Nathan Roll,,,trl2024.txt
+3,2024,paper,Lightweight Correlation-Aware Table Compression,Mihail Stoian; Alexander van Renen; Jan Kobiolka; Ping-Lin Kuo; Josif Grabocka; Andreas Kipf,,,trl2024.txt
+3,2024,paper,AdapTable: Test-Time Adaptation for Tabular Data via Shift-Aware Uncertainty Calibrator and Label Distribution Handler,Changhun Kim; Taewon Kim; Seungyeon Woo; June Yong Yang; Eunho Yang,,,trl2024.txt
+3,2024,paper,RACOON: An LLM-based Framework for Retrieval-Augmented Column Type Annotation with a Knowledge Graph,Lindsey Linxi Wei; Guorui Xiao; Magdalena Balazinska,,,trl2024.txt
+3,2024,paper,Drift-Resilient TabPFN: In-Context Learning Temporal Distribution Shifts on Tabular Data,David Schnurr; Kai Helli; Noah Hollmann; Samuel Müller; Frank Hutter,,,trl2024.txt
+3,2024,paper,UniTable: Towards a Unified Framework for Table Recognition via Self-Supervised Pretraining,ShengYun Peng; Aishwarya Chakravarthy; Seongmin Lee; Xiaojing Wang; Rajarajeswari Balasubramaniyan; Duen Horng Chau,,,trl2024.txt
+3,2024,paper,DynoClass: A Dynamic Table-Class Detection System Without the Need for Predefined Ontologies,Haonan Wang; Eugene Wu; Kechen Liu; Jiaxiang Liu,,,trl2024.txt
+3,2024,paper,ICE-T: Interactions-aware Cross-column Contrastive Embedding for Heterogeneous Tabular Datasets,Tomas Tokar; Scott Sanner,,,trl2024.txt
+3,2024,paper,Sparsely Connected Layers for Financial Tabular Data,Mohammed Abdulrahman; Yin Wang; Hui Chen,,,trl2024.txt
+3,2024,paper,Automating Enterprise Data Engineering with LLMs,Jan-Micha Bodensohn; Ulf Brackmann; Liane Vogel; Anupam Sanghi; Carsten Binnig,,,trl2024.txt
+3,2024,paper,Improving LLM Group Fairness on Tabular Data via In-Context Learning,Valeriia Cherepanova; Chia-Jung Lee; Nil-Jana Akpinar; Riccardo Fogliato; Martin Bertran; Michael Kearns; James Zou,,,trl2024.txt
+3,2024,paper,Tabular Data Generation using Binary Diffusion,Vitaliy Kinakh; Slava Voloshynovskiy,,,trl2024.txt
+3,2024,paper,AGATa: Attention-Guided Augmentation for Tabular Data in Contrastive Learning,Moonjung Eo; Kyungeun Lee; Min-Kook Suh; Hyeseung Cho; Ye Seul Sim; Woohyung Lim,,,trl2024.txt
+3,2024,paper,Synthetic SQL Column Descriptions and Their Impact on Text-to-SQL Performance,Niklas Wretblad; Oskar Holmström; Erik Larsson; Axel Wiksäter; Hjalmar Öhman; Oscar Söderlund; Ture Pontén; Martin Forsberg; Martin Sörme; Fredrik Heintz,,,trl2024.txt
+3,2024,paper,Enhancing Table Representations for Similar Table Recommendation with Synthetic Data Generation,Dayu Yang; Natawut Monaikul; Amanda Ding; Bozhao Tan; Kishore Mosaliganti; Giridharan Iyengar,,,trl2024.txt
+3,2024,paper,RES-RAG: Residual-aware RAG for Realistic Tabular Data Generation,Liancheng Fang; Aiwei Liu; Hengrui Zhang; Henry Zou; Weizhi Zhang; Philip S Yu,,,trl2024.txt
+3,2024,paper,Tabby: Tabular Adaptation for Language Models,Sonia Cromp; Satya Sai Srinath Namburi; Catherine Cao; Mohammed Alkhudhayri; Samuel Guo; Nicholas Roberts; Frederic Sala,,,trl2024.txt
+3,2024,paper,Recurrent Interpolants for Probabilistic Time Series Prediction,Yu Chen; Marin Biloš; Sarthak Mittal; Wei Deng; Kashif Rasul; Anderson Schneider,,,trl2024.txt
+3,2024,paper,TARGET: Benchmarking Table Retrieval for Generative Tasks,Xingyu Ji; Aditya Parameswaran; Madelon Hulsebos,,,trl2024.txt
+3,2024,paper,Data-Centric Text-to-SQL with Large Language Models,Zachary Huang; Shuo Zhang; Kechen Liu; Eugene Wu,,,trl2024.txt
+3,2024,paper,Relational Deep Learning: Graph Representation Learning on Relational Databases,Joshua Robinson; Rishabh Ranjan; Weihua Hu; Kexin Huang; Jiaqi Han; Alejandro Dobles; Matthias Fey; Jan Eric Lenssen; Yiwen Yuan; Zecheng Zhang; Xinwei He; Jure Leskovec,,,trl2024.txt
+3,2024,paper,TabFlex: Scaling Tabular Learning to Millions with Linear Attention,Yuchen Zeng; Wonjun Kang; Andreas Mueller,,,trl2024.txt
+3,2024,paper,"SynQL: Synthetic Data Generation for In-Domain, Low-Resource Text-to-SQL Parsing",Denver Baumgartner; Tomasz Kornuta,,,trl2024.txt
+3,2024,paper,Augmenting Small-size Tabular Data with Class-Specific Energy-Based Models,Andrei Margeloiu; Xiangjian Jiang; Nikola Simidjievski; Mateja Jamnik,,,trl2024.txt
+3,2024,paper,GAMformer: Exploring In-Context Learning for Generalized Additive Models,Andreas Mueller; Julien Siems; Harsha Nori; David Salinas; Arber Zela; Rich Caruana; Frank Hutter,,,trl2024.txt
+3,2024,paper,Towards Optimizing SQL Generation via LLM Routing,Mohammadhossein Malekpour; Nour Shaheen; Foutse Khomh; Amine Mhedhbi,,,trl2024.txt
+3,2024,paper,SALT: Sales Autocompletion Linked Business Tables Dataset,Tassilo Klein; Clemens Biehl; Margarida Costa; Andre Sres; Jonas Kolk; Johannes Hoffart,,,trl2024.txt
+3,2024,paper,Learnable Numerical Input Normalization for Tabular Representation Learning based on B-splines,Min-Kook Suh; Moonjung Eo; Ye Seul Sim; Woohyung Lim,,,trl2024.txt
+3,2024,paper,PORTAL: Scalable Tabular Foundation Models via Content-Specific Tokenization,Marco Spinaci; Marek Polewczyk; Johannes Hoffart; Markus Kohler; Sam Thelin; Tassilo Klein,,,trl2024.txt
+3,2024,paper,Multi-Stage QLoRA with Augmented Structured Dialogue Corpora: Efficient and Improved Conversational Healthcare AI,Dasun Wickrama Arachchi Athukoralage; Thushari Atapattu,,,trl2024.txt
+3,2024,paper,Enhancing Biomedical Schema Matching with LLM-based Training Data Generation,Yurong Liu; Aécio Santos; Eduardo Pena; Roque Lopez; Eden Wu; Juliana Freire,,,trl2024.txt
+3,2024,paper,Scalable Representation Learning for Multimodal Tabular Transactions,Natraj Raman; Sumitra Ganesh; Manuela Veloso,,,trl2024.txt
+3,2024,paper,Benchmarking table comprehension in the wild,Yikang Pan; Yi Zhu; Rand Xie; Yizhi Liu,,,trl2024.txt
+3,2024,paper,Towards Localization via Data Embedding for TabPFN,Mykhailo Koshil; Thomas Nagler; Matthias Feurer; Katharina Eggensperger,,,trl2024.txt
+3,2024,paper,Unmasking Trees for Tabular Data,Calvin McCarter,,,trl2024.txt
+3,2024,paper,Matchmaker: Self-Improving Compositional LLM Programs for Table Schema Matching,Nabeel Seedat; Mihaela van der Schaar,,,trl2024.txt
+3,2024,paper,Towards Agentic Schema Refinement,Agapi Rissaki; Ilias Fountalis; Nikolaos Vasiloglou; Wolfgang Gatterbauer,,,trl2024.txt
+3,2024,paper,Learning Metadata-Agnostic Representations for Text-to-SQL In-Context Example Selection,Chuhong Mai; Ro-ee Tal; Thahir Mohamed,,,trl2024.txt
+3,2024,paper,The Tabular Foundation Model TabPFN Outperforms Specialized Time Series Forecasting Models Based on Simple Features,Shi Bin Hoo; Samuel Müller; David Salinas; Frank Hutter,,,trl2024.txt
+3,2024,paper,Scaling Generative Tabular Learning for Large Language Models,Yiming Sun; Xumeng Wen; Shun Zheng; Xiaowei Jia; Jiang Bian,,,trl2024.txt
+3,2024,paper,TabDeco: A Comprehensive Contrastive Framework for Decoupled Representations in Tabular Data,Suiyao Chen; Jing Wu; Yunxiao Wang; Cheng Ji; Tianpei Xie; Daniel Cociorva; Michael Sharps; Cecile Levasseur; Hakan Brunzell,,,trl2024.txt
+3,2024,paper,LLM Embeddings Improve Test-time Adaptation to Tabular $Y/X$-Shifts,Yibo Zeng; Jiashuo Liu; Henry Lam; Hongseok Namkoong,,,trl2024.txt
+3,2024,paper,"Unlearning Tabular Data Without a ""Forget Set''",Aviraj Newatia; Michael Cooper; Rahul Krishnan,,,trl2024.txt
+3,2024,paper,From One to Zero: RAG-IM Adapts Language Models for Interpretable Zero-Shot Predictions on Clinical Tabular Data,Sazan Mahbub; Caleb Ellington; Sina Alinejad; Kevin Wen; Yingtao Luo; Ben Lengerich; Eric Xing,,,trl2024.txt
+3,2024,paper,Adaptivee: Adaptive Ensemble for Tabular Data,Dawid Płudowski; Katarzyna Woźnica,,,trl2024.txt
+3,2024,paper,Distributionally robust self-supervised learning for tabular data,Shantanu Ghosh; Tiankang Xie; Mikhail Kuznetsov,,,trl2024.txt
+3,2024,paper,Exploration of autoregressive models for in-context learning on tabular data,Stefan Baur; Sohyeong Kim,,,trl2024.txt
+3,2024,paper,TabGraphs: A Benchmark and Strong Baselines for Learning on Graphs with Tabular Node Features,Gleb Bazhenov; Oleg Platonov; Liudmila Prokhorenkova,,,trl2024.txt
+3,2024,paper,Adapting TabPFN for Zero-Inflated Metagenomic Data,Giulia Perciballi; Federica Granese; Ahmad Fall; Farida ZEHRAOUI; Edi Prifti; Jean-Daniel Zucker,,,trl2024.txt
+3,2024,paper,HySem: A context length optimized LLM pipeline for unstructured tabular extraction,Narayanan PP; Anantharaman Palacode Narayana Iyer,,,trl2024.txt
+3,2024,session,Talks and panels,,,,trl2024.txt
+3,2024,talk,"Gaël Varoquaux (Inria, Probabl): Tabular foundation models for analytics: challenges and progress",Gael Varoquaux,Talks and panels,,trl2024.txt
+3,2024,talk,Advancements in Structure-Aware Reasoning for Tabular Data,Yasemin Altun,Talks and panels,,trl2024.txt
+3,2024,talk,Lessons from building natural language query interfaces in Databricks AI/BI,Matei Zaharia,Talks and panels,,trl2024.txt
+3,2024,talk,"Toward Robust, Reliable, and Generalizable Tabular Data Models",Josh Gardner,Talks and panels,,trl2024.txt
+3,2024,talk,Relational Data Generation with Graph Neural Networks and Latent Diffusion Models,Valter Hudovernik,Talks and panels,,trl2024.txt
+3,2024,panel,Panel TRL in Industry [tbc],Xiao Ling; Shivam Singhal; Douwe Kiela; Maithra Raghu; Binyuan Hui,Talks and panels,,trl2024.txt
+3,2024,session,Organizers,,,,trl2024.txt
+3,2024,talk,Organizing committee,Madelon Hulsebos (organizer); Haoyu Dong (organizer); Laurel Orr (organizer); Qian Liu (organizer); Vadim Borisov (organizer),Organizers,,trl2024.txt

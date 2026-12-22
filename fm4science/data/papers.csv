@@ -1,0 +1,78 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Molphenix: A Multimodal Foundation Model for PhenoMolecular Retrieval,Philip Fradkin; Puria Azadi Moghadam; Karush Suri; Frederik Wenkel; Maciej Sypetkowski; Dominique Beaini,,,fm4science2024.txt
+1,2024,paper,ViTally Consistent: Scaling Biological Representation Learning for Cell Microscopy,Kian Kenyon-Dean; Jerry Wang; John Urbanik; Konstantin Donhauser; Jason Hartford; Saber Saberian; Nil Sahin; Ihab Bendidi; Safiye Celik; Marta Fay; Juan Rodriguez; Imran Haque; Oren Kraus,,,fm4science2024.txt
+1,2024,paper,GFlowNet Pretraining with Inexpensive Rewards,Mohit Pandey; Gopeshh Subbaraj; Emmanuel Bengio,,,fm4science2024.txt
+1,2024,paper,Towards Interpretable Scientific Foundation Models: Sparse Autoencoders for Disentangling Dense Embeddings of Scientific Concepts,Charles O& x27 Neill; Christine Ye; Kartheik Iyer; John Wu,,,fm4science2024.txt
+1,2024,paper,Extralonger: Toward a Unified Perspective of Spatial-Temporal Factors for Extra-Long-Term Traffic Forecasting,Zhiwei Zhang; Shaojun E; Fandong Meng; Jie Zhou; Wenjuan Han,,,fm4science2024.txt
+1,2024,paper,Learning temperature-aware representations from millions of annotated protein sequences,Mingchen Li; Liang Zhang; Zilan Wang; Bozitao Zhong; Pan Tan; Jiabei Cheng; Bingxin Zhou; Liang Hong; Huiqun Yu,,,fm4science2024.txt
+1,2024,paper,Provable in-context learning of linear systems and linear elliptic PDEs with transformers,Frank Cole; Yulong Lu; Tianhao Zhang; Riley O& x27 Neill,,,fm4science2024.txt
+1,2024,paper,Specialized Foundation Models Struggle to Beat Traditional Supervised Learning Baselines,Ritvik Gupta; Zongzhe Xu; Wenduo Cheng; Alexander Shen; Junhong Shen; Ameet Talwalkar; Misha Khodak,,,fm4science2024.txt
+1,2024,paper,Uncertainty and Generalizability in Foundation Models for Earth Observation,Raul Ramos-Pollán; Freddie Kalaitzis; Karthick Panner Selvam,,,fm4science2024.txt
+1,2024,paper,Self-supervised Multimodal Model for Astronomy,Mariia Rizhko; Joshua Bloom,,,fm4science2024.txt
+1,2024,paper,In-Context Learning for Function Approximation with DeepSet-ONet,Shao-Ting Chiu; Junyuan Hong; Ulisses M. Braga-Neto,,,fm4science2024.txt
+1,2024,paper,Vision foundation models: can they be applied to astrophysics data?,Erica Lastufka; Mariia Drozdova; Vitaliy Kinakh; Slava Voloshynovskiy,,,fm4science2024.txt
+1,2024,paper,A COMPARATIVE STUDY OF NEURAL ODE AND UNIVERSAL ODE MODELS IN SOLVING CHANDRASEKHAR’S WHITE DWARF EQUATION,Raymundo Vazquez Martinez; Raj Dandekar; Rajat Dandekar; Sreedath Panat,,,fm4science2024.txt
+1,2024,paper,Leveraging foundation models for data-limited ecological applications,Kyle Doherty; Max Gurinas; Erik Samsoe; Charles Casper; Beau Larkin; Philip Ramsey; Brandon Trabucco; Ruslan Salakhutdinov,,,fm4science2024.txt
+1,2024,paper,"Bio-xLSTM: Generative modeling, representation and in-context learning of biological and chemical sequences",Niklas Schmidinger; Lisa Schneckenreiter; Philipp Seidl; Johannes Schimunek; Sohvi Luukkonen; Pieter-Jan Hoedt; Johannes Brandstetter; Andreas Mayr; Sepp Hochreiter; Günter Klambauer,,,fm4science2024.txt
+1,2024,paper,Generating and Validating Agent and Environment Code for Simulating Realistic Personality Profiles with Large Language Models,Nathan Cloos; M Ganesh Kumar; Adam Manoogian; Christopher Cueva; Shawn Rhoads,,,fm4science2024.txt
+1,2024,paper,SciRIFF: A Resource to Enhance Language Model Instruction-Following over Scientific Literature,David Wadden; Kejian Shi; Jacob Morrison; Aakanksha Naik; Shruti Singh; Nitzan Barzilay; Kyle Lo; Tom Hope; Luca Soldaini; Zejiang Shen; Doug Downey; Hannaneh Hajishirzi; Arman Cohan,,,fm4science2024.txt
+1,2024,paper,VSMNO: Solving PDE by Utilizing Spectral Patterns of Different Neural Operators,Fengrui Jing; Hongzhen Ding; Taosong,,,fm4science2024.txt
+1,2024,paper,Scalable Universal T-Cell Receptor Embeddings from Adaptive Immune Repertoires,Paidamoyo Chapfuwa; Ilker Demirel; Lorenzo Pisani; Javier Zazo; Elon Portugaly; H. Zahid; Julia Greissl,,,fm4science2024.txt
+1,2024,paper,Enhancing Detail Recovery in ICF Radiographs: A Transformer-based Approach with ViXReg,Nga T Nguyen-Fotiadis; Bradley Wolfe; Zhehui Wang,,,fm4science2024.txt
+1,2024,paper,Small Molecule Optimization with Large Language Models,Menua Bedrosian; Philipp Guevorguian; Tigran Fahradyan; Gayane Chilingaryan; Hrant Khachatrian; Armen Aghajanyan,,,fm4science2024.txt
+1,2024,paper,Scientific Knowledge Graph and Ontology Generation using Open Large Language Models,Alexandru Oarga; Matthew Hart; Andres M Bran; Magdalena Lederbauer; Philippe Schwaller,,,fm4science2024.txt
+1,2024,paper,Metalic: Meta-Learning In-Context with Protein Language Models,Jacob Beck; Shikha Surana; Manus McAuliffe; Oliver Bent; Tom Barrett; Juan Jose Garau-Luis; Paul Duckworth,,,fm4science2024.txt
+1,2024,paper,SciLitLLM: How to Adapt LLMs for Scientific Literature Understanding,Sihang Li; Jin Huang; Jiaxi Zhuang; Yaorui Shi; Cai Xiaochen; Mingjun Xu; Xiang Wang; Linfeng Zhang; Guolin Ke; Hengxing Cai,,,fm4science2024.txt
+1,2024,paper,CLOUD: A Scalable Scientific Foundation Model for Crystal Representation Learning,Changwen Xu; Zhu; Venkatasubramanian Viswanathan,,,fm4science2024.txt
+1,2024,paper,A Mamba-Based Foundation Model for Chemistry,Emilio Vital Brazil; Eduardo Soares; Victor Yukio Shirasuna; Renato Cerqueira; Dmitry Zubarev; Kristin Schmidt,,,fm4science2024.txt
+1,2024,paper,MAMORX: Multi-agent Multi-Modal Scientific Review Generation with External Knowledge,Guanchao Wang; Pawin Taechoyotin; Tong Zeng; Bradley Sides; Daniel Acuna,,,fm4science2024.txt
+1,2024,paper,ChemDFM: A Large Language Foundation Model for Chemistry,Zihan Zhao; Da Ma; Lu Chen; Liangtai Sun; Zihao Li; Yi Xia; Hongshen Xu; Zichen Zhu; Su Zhu; Shuai Fan; Guodong Shen; Kai Yu; Xin Chen,,,fm4science2024.txt
+1,2024,paper,Bridging biomolecular modalities for knowledge transfer in bio-language models,Mangal Prakash; Artem Moskalev; Peter DiMaggio; Steven Combs; Tommaso Mansi; Justin Scheer; Rui Liao,,,fm4science2024.txt
+1,2024,paper,Improving generalisability of 3D binding affinity models in low data regimes,Julia Milena Buhmann; Ward Haddadin; Alan Bilsland; Lukáš Pravda; Hagen Triendl,,,fm4science2024.txt
+1,2024,paper,AtmosArena: Benchmarking Foundation Models for Atmospheric Sciences,Tung Nguyen; Prateik Sinha; Advit Deepak; Karen A McKinnon; Aditya Grover,,,fm4science2024.txt
+1,2024,paper,SysCaps: Language Interfaces for Simulation Surrogates of Complex Systems,Patrick Emami; Zhaonan Li; Saumya Sinha; Truc Nguyen,,,fm4science2024.txt
+1,2024,paper,SciDFM: A Large Language Model with Mixture-of-Experts for Science,Liangtai Sun; Danyu Luo; Da Ma; Zihan Zhao; BaocaiChen; Zhennan Shen; Su Zhu; Lu Chen; Xin Chen; Kai Yu,,,fm4science2024.txt
+1,2024,paper,Survey: Adaptive Physics-informed Neural Networks,Edgar Torres Rios; Mathias Niepert,,,fm4science2024.txt
+1,2024,paper,Contextualizing biological perturbation experiments through language,Menghua Wu; Russell Littman; Jacob Levine; Lin Qiu; Tommaso Biancalani; David Richmond; Jan-Christian Huetter,,,fm4science2024.txt
+1,2024,paper,Assessing interaction recovery of predicted protein-ligand poses,David Errington; Constantin Schneider; Cédric Bouysset; Frédéric Dreyer,,,fm4science2024.txt
+1,2024,paper,Generative Models in Protein Engineering: A Comprehensive Survey,Xinhui Chen; Yiwen Yuan; Joseph Liu; Chak Tou Leong; Xiaoye Zhu; Jiaqi Chen,,,fm4science2024.txt
+1,2024,paper,IgBlend: Unifying 3D Structure and Sequence for Antibody LLMs,Cédric Malherbe; Talip Ucar,,,fm4science2024.txt
+1,2024,paper,SeisLM: a Foundation Model for Seismic Waveforms,Tianlin Liu; Jannes Münchmeyer; Laura Laurenti; Chris Marone; Maarten V. de Hoop; Ivan Dokmanić,,,fm4science2024.txt
+1,2024,paper,Agnostic Causality-Driven Enhancement of Chemical Foundation Models on Downstream Tasks,Victor Yukio Shirasuna; Eduardo Soares; Emilio Vital Brazil; Karen Fiorella Gutierrez; Renato Cerqueira; Dmitry Zubarev; Kristin Schmidt,,,fm4science2024.txt
+1,2024,paper,Can we pre-train ICL-based SFMs for the zero-shot inference of the 1D CDR problem with noisy data?,Mingu Kang; Dongseok Lee; Woojin Cho; Kookjin Lee; Anthony Gruber; Nathaniel Trask; Youngjoon Hong; Noseong Park,,,fm4science2024.txt
+1,2024,paper,Maven: A Multimodal Foundation Model for Supernova Science,Gemma Zhang; Thomas Helfer; Alex Gagliano; Siddharth Mishra-Sharma; V Villar,,,fm4science2024.txt
+1,2024,paper,Understanding Protein-DNA Interactions by Paying Attention to Protein and Genomics Foundation Models,Dhruva Rajwade; Erica Wang; Aryan Satpathy; Alexander Brace; Hongyu Guo; Arvind Ramanathan; Shengchao Liu; Animashree Anandkumar,,,fm4science2024.txt
+1,2024,paper,"Multi-View Mixture-of-Experts for Predicting Molecular Properties Using SMILES, SELFIES, and Graph-Based Representations",Eduardo Soares; Indra Priyadarsini S; Emilio Vital Brazil; Victor Yukio Shirasuna; Seiji Takeda,,,fm4science2024.txt
+1,2024,paper,A Foundation Model for Metagenomic Sequences,Ollie Liu; sami jaghouar; Johannes Hagemann; Jeff Kaufman; Willie Neiswanger,,,fm4science2024.txt
+1,2024,paper,A Large Encoder-Decoder Polymer-Based Foundation Model,Eduardo Soares; Nathaniel Park; Emilio Vital Brazil; Victor Yukio Shirasuna,,,fm4science2024.txt
+1,2024,paper,OPI: An Open Instruction Dataset for Adapting Large Language Models to Protein-Related Tasks,Hongwang Xiao; wenjun lin; Hui Wang; Zheng Liu; Qiwei Ye,,,fm4science2024.txt
+1,2024,paper,BiRNA-BERT: Adaptive Tokenization for Efficient RNA Language Modeling,Toki Tahmid; Haz Sameen Shahgir; Sazan Mahbub; Yue Dong; Md. Shamsuzzoha Bayzid,,,fm4science2024.txt
+1,2024,paper,Solaris: A Foundation Model for the Sun,Harris Abdul Majid; Pietro Sittoni; Francesco Tudisco,,,fm4science2024.txt
+1,2024,paper,Is Tokenization Needed for Masked Particle Modelling?,Matthew Leigh; Samuel Klein; Francois Charton; Tobias Golling; Lukas Heinrich; Michael Kagan; Margarita Osadchy,,,fm4science2024.txt
+1,2024,paper,DiffBatt: A Diffusion Model for Battery Degradation Prediction and Synthesis,Hamidreza Eivazi Kourabbaslou; André Hebenbrock; Raphael Ginster; Steffen Blömeke; Stefan Wittek; Christoph Hermann; Thomas Spengler; Thomas Turek; Andreas Rausch,,,fm4science2024.txt
+1,2024,paper,ChatCite: LLM Agent with Human Workflow Guidance for Comparative Literature Summary,Yutong Li; Lu Chen; Aiwei Liu; Kai Yu; Lijie Wen,,,fm4science2024.txt
+1,2024,paper,Understanding Drought through Spatial-Temporal Learning,Xuwei Tan; Qian Zhao; Yanlan Liu; Xueru Zhang,,,fm4science2024.txt
+1,2024,paper,LLM Agent for Fire Dynamics Simulations,Leidong Xu; Danyal Mohaddes; Yi Wang,,,fm4science2024.txt
+1,2024,paper,Language Models for Text-guided Protein Evolution,Zhanghan Ni; Shengchao Liu; Animashree Anandkumar,,,fm4science2024.txt
+1,2024,paper,Cell ontology guided transcriptome foundation model,XINYU YUAN; Zhihao Zhan; Zuobai Zhang; Manqi Zhou; Jianan Zhao; Boyu Han; Yue Li; Jian Tang,,,fm4science2024.txt
+1,2024,paper,Developing a Foundation Model for Predicting Material Failure,Agnese Marcato; Javier E. Santos; Aleksandra Pachalieva; Kai Gao; Ryley Hill; Esteban Rougier; Qinjun Kang; Jeffrey Hyman; Abigail Hunter; Janel Chua; Earl Lawrence; Hari Viswanathan; Daniel O'Malley,,,fm4science2024.txt
+1,2024,paper,A Safety-aware Framework for Generative Enzyme Design with Foundation Models,Xiaoyi Fu; Tao Han; Yuan Yao; Song Guo,,,fm4science2024.txt
+1,2024,paper,Scale-consistent learning with neural operators,Zongyi Li; Samuel Lanthaler; Catherine Deng; Yixuan Wang; Kamyar Azizzadenesheli; Animashree Anandkumar,,,fm4science2024.txt
+1,2024,paper,Solving Out-of-Distribution Challenges in Optical Foundation Models using Self-Improving Data Augmentation,Mingqian Ma; Taigao Ma; L. Jay Guo,,,fm4science2024.txt
+1,2024,paper,Pulsar Candidate Classification with Multimodal Large Language Models,Fuyong Zhao; Yuyang Li; Yanhao Wang; Hui Li; Mei Chen; Panfeng Chen; Ningchen Sun; Cunshi Wang; Jifeng Liu,,,fm4science2024.txt
+1,2024,paper,PROSE-FD: A Multimodal PDE Foundation Model for Learning Multiple Operators for Forecasting Fluid Dynamics,Yuxuan Liu; Jingmin Sun; Xinjie He; Griffin Pinney; Zecheng Zhang; Hayden Schaeffer,,,fm4science2024.txt
+1,2024,paper,Stylish and Functional: Guided Interpolation Subject to Physical Constraints,Yan-Ying Chen; Nikos Arechiga; Chenyang Yuan; Matthew Hong; Matt Klenk; Charlene C. Wu,,,fm4science2024.txt
+1,2024,paper,BarcodeMamba: State Space Models for Biodiversity Analysis,Tiancheng Gao; Graham Taylor,,,fm4science2024.txt
+1,2024,paper,Weighted Diversified Sampling for Efficient Data-Driven Single-Cell Gene-Gene Interaction Discovery,Yifan Wu; Yuntao Yang; Zirui Liu; Zhao Li; Khushbu Pahwa; Rongbin Li; W. Jim Zheng; Xia Hu; Zhaozhuo Xu,,,fm4science2024.txt
+1,2024,paper,Adapting Segment Anything Model (SAM) to Experimental Datasets via Fine-Tuning on GAN-based Simulation: A Case Study in Additive Manufacturing,Anika Tabassum; Amir K Ziabari,,,fm4science2024.txt
+1,2024,paper,SpectraFM: Tuning into Stellar Foundation Models,Nolan Koblischke; Jo Bovy,,,fm4science2024.txt
+1,2024,session,Talks and panels,,,,fm4science2024.txt
+1,2024,invited,Talk,Paris Perdikaris,Talks and panels,,fm4science2024.txt
+1,2024,invited,Talk,Michael Mahoney,Talks and panels,,fm4science2024.txt
+1,2024,invited,Talk,Laure Zanna,Talks and panels,,fm4science2024.txt
+1,2024,invited,Talk,Shirley Ho,Talks and panels,,fm4science2024.txt
+1,2024,invited,Talk,Max Welling,Talks and panels,,fm4science2024.txt
+1,2024,invited,Talk,Danielle Maddix,Talks and panels,,fm4science2024.txt
+1,2024,talk,ProtDiff: Function-Conditioned Masked Diffusion Models for Robust Directed Protein Generation,Vishrut Thoutam,Talks and panels,,fm4science2024.txt
+1,2024,session,Organizers,,,,fm4science2024.txt
+1,2024,talk,Organizing committee,Wuyang Chen (organizer); Pu Ren (organizer); Elena Massara (organizer); Yongji Wang (organizer); N. Benjamin Erichson (organizer); Laurence Perreault-Levasseur (organizer); Bo Li (organizer); Swarat Chaudhuri (organizer),Organizers,,fm4science2024.txt

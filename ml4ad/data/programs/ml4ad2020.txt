@@ -1,0 +1,62 @@
+# ML4AD 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16130 (read 2026-12-22)
+Energy-Based Continuous Inverse Optimal Control | Yifei Xu {Yifei Xu Dblpbbxfae}; Jianwen Xie {Jianwen Xie Dblpjixhedg}; Chris Baker {Chris Baker Dblpdbexfheh}; Yibiao Zhao {Yibiao Zhao Dblphbxeidh}; Ying Nian Wu {Ying Nian Wu Dblpbixfgi}
+FisheyeYOLO: Object Detection on Fisheye Cameras for Autonomous Driving | Hazem Rashed {Hazem Rashed Dblpcdexihib}; Ahmad El Sallab {Ahmad El Sallab Dblpbjcxbegb}
+Real-time Semantic and Class-agnostic Instance Segmentation in Autonomous Driving | Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}; Hazem Rashed {Hazem Rashed Dblpcdexihib}; Ahmad El Sallab {Ahmad El Sallab Dblpbjcxbegb}
+EvolveGraph: Multi-Agent Trajectory Prediction with Dynamic Relational Reasoning | Jiachen Li {Jiachen Li Dblpbdhxidbgyb}; Fan Yang {Fan Yang Dblpcjxdaib}; Masayoshi Tomizuka {Masayoshi Tomizuka Dblpbaxeede}; Chiho Choi {Chiho Choi Dblpbhgxbfea}
+Stochastic-YOLO: Efficient Probabilistic Object Detection under Dataset Shifts | Tiago Azevedo; Matthew Mattina {Matthew Mattina Dblpifxbiei}; Partha Maji {Partha Maji Dblpcahxehbg}
+Certified Interpretability Robustness for Class Activation Mapping | Alex Gu {Alex Gu Dblpcifxehde}; Tsui-Wei Weng {Tsui-Wei Weng Dblpbhhxjbjh}; Pin-Yu Chen {Pin-Yu Chen Dblpdjxijgj}; Sijia Liu {Sijia Liu Dblpbcixgjhcyb}; Luca Daniel {Luca Daniel Dblpdfxfcac}
+Vehicle Trajectory Prediction by Transfer Learning of Semi-Supervised Models | Nick Lamm {Nick Lamm Dblpchaxcbia}; Iddo Drori {Iddo Drori Dblpigxcffh}
+PePScenes: A Novel Dataset and Baseline for Pedestrian Action Prediction in 3D | Amir Rasouli {Amir Rasouli Dblpbefxhgeh}; Mohsen Rohani {Mohsen Rohani Dblpbcdxhbbg}
+Driving Behavior Explanation with Multi-level Fusion | Matthieu Cord {Matthieu Cord Dblpgixdbbh}; Patrick Pérez {Patrick Pérez Dblphbxbbgh}
+Uncertainty-aware Vehicle Orientation Estimation for Joint Detection-Prediction Models | Carlos Vallespi {Carlos Vallespi Dblphcxcbjh}; Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}
+Multiagent Driving Policy for Congestion Reduction in a Large Scale Scenario | Jiaxun Cui {Jiaxun Cui Dblpcigxibce}; Peter Stone {Peter Stone Dblpsxpeterstone}
+YOLObile: Real-Time Object Detection on Mobile Devices via Compression-Compilation Co-Design | YUXUAN CAI {YUXUAN CAI Dblpcajxffbf}; Wei Niu {Wei Niu Dblpgixiciyc}; Yanzhi Wang {Yanzhi Wang Dblpefxhhdhyb}
+Haar Wavelet based Block Autoregressive Flows for Trajectories | Apratim Bhattacharyya {Apratim Bhattacharyya Dblpbiaxfjgi}; Christoph-Nikolas Straehle {Christoph-Nikolas Straehle Dblpbgxjhhf}; Mario Fritz {Mario Fritz Dblpahxfhab}; Bernt Schiele {Bernt Schiele Dblpsxberntschiele}
+Explainable Autonomous Driving with Grounded Relational Inference | Nishan Srishankar {Nishan Srishankar Dblpchexjffi}; Sujitha Martin {Sujitha Martin Dblpbcbxadaj}; Masayoshi Tomizuka {Masayoshi Tomizuka Dblpbaxeede}
+MODETR: Moving Object Detection with Transformers | Ahmad El Sallab {Ahmad El Sallab Dblpbjcxbegb}; Hazem Rashed {Hazem Rashed Dblpcdexihib}
+Risk Assessment for Machine Learning Models | Fabian Hueger; Peter Schlicht {Peter Schlicht Dblpccdxeega}
+Investigating the Effect of Sensor Modalities in Multi-Sensor Detection-Prediction Models | Abhishek Mohta {Abhishek Mohta Dblpcbixfdcd}; Fang-Chieh Chou {Fang-Chieh Chou Dblpbffxebga}; Brian C Becker {Brian C Becker Dblpgcxegac}; Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}; Carlos Vallespi {Carlos Vallespi Dblphcxcbjh}
+Multi-Task Network Pruning and Embedded Optimization for Real-time Deployment in ADAS | Flora Dellinger {Flora Dellinger Dblpbcbxiadh}; Diego Mendoza Barrenechea {Diego Mendoza Barrenechea Dblpcidxgcib}; Isabelle Leang {Isabelle Leang Dblpbgjxbbhf}
+Bézier Curve Based End-to-End Trajectory Synthesis for Agile Autonomous Driving | Trent Weiss {Trent Weiss Dblpcbbxhjag}; Madhur Behl {Madhur Behl Dblpbaxjggc}
+Real2sim: Automatic Generation of Open Street Map Towns For Autonomous Driving Benchmarks | Panagiotis Tigas {Panagiotis Tigas Dblpbfjxhcee}; Yarin Gal {Yarin Gal Dblpghxjahg}
+Temporally-Continuous Probabilistic Prediction using Polynomial Trajectory Parameterization | Zhaoen Su {Zhaoen Su Dblpcggxibdf}; Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}; Carlos Vallespi {Carlos Vallespi Dblphcxcbjh}; David Bradley {David Bradley Dblpggxbfch}
+CARLA Real Traffic Scenarios – novel training ground and benchmark for autonomous driving | Błażej Osiński {Błażej Osiński Dblpcbixffeh}; Piotr Miłoś {Piotr Miłoś Dblpcaixajij}; Adam Jakubowski {Adam Jakubowski Dblpaexffhf}; Krzysztof Galias {Krzysztof Galias Dblpecgxjafi}; Silviu Homoceanu {Silviu Homoceanu Dblpdfxjdca}
+A Comprehensive Study on the Application of Structured Pruning methods in Autonomous Vehicles | Ibrahim Sobh {Ibrahim Sobh Dblpcdexgbjh}; Ahmed Hamed
+Disagreement-Regularized Imitation of Complex Multi-Agent Interactions | Jiaming Song {Jiaming Song Dblpbhdxfbae}; Stefano Ermon {Stefano Ermon Dblpehxibdf}
+ULTRA: A reinforcement learning generalization benchmark for autonomous driving | Xiru Zhu {Xiru Zhu Dblpbjdxbehh}; Daniel Graves {Daniel Graves Dblpigxgieg}
+Diverse Sampling for Flow-Based Trajectory Forecasting | Jason Yecheng Ma {Jason Yecheng Ma Dblpchjxgedgyb}; Jeevana Priya Inala {Jeevana Priya Inala Dblpbggxbdec}; Dinesh Jayaraman {Dinesh Jayaraman Dblpbefxdiha}; Osbert Bastani {Osbert Bastani Dblpcbxbbchf}
+Multi-modal Agent Trajectory Prediction with Local Self-Attention Contexts | Manoj Bhat {Manoj Bhat Dblpbfcxdihd}; Jonathan Francis {Jonathan Francis Dblpdjxjjfc}
+Distributionally Robust Online Adaptation via Offline Population Synthesis | Aman Sinha {Aman Sinha Dblpccxdgagyb}; Matthew O'Kelly {Matthew O'Kelly Dblpbjixgiff}; Hongrui Zheng {Hongrui Zheng Dblpcadxefgg}
+A Distributed Delivery-Fleet Management Framework using Deep Reinforcement Learning and Dynamic Multi-Hop Routing | Vaneet Aggarwal {Vaneet Aggarwal Dblpjbxgfga}; Bharat Bhargava {Bharat Bhargava Dblpdejxejgh}
+Physically Feasible Vehicle Trajectory Prediction | Jerrick Hoang {Jerrick Hoang Dblpceexcdie}; Micol Marchetti-Bowick {Micol Marchetti-Bowick Dblpiaxbbece}
+IDE-Net: Extracting Interactive Driving Patterns from Human Data | Liting Sun {Liting Sun Dblpbegxjhcj}; Wei Zhan {Wei Zhan Dblpiaxggceyc}
+Vehicle speed data imputation based on parameter transferred LSTM | Jungmin Kwon {Jungmin Kwon Dblpcbfxdaci}; Hyunggon Park {Hyunggon Park Dblpjhxhfi}
+Predicting times of waiting on red signals using BERT | Paweł Gora {Paweł Gora Dblpghxggbg}; Witold Szejgis {Witold Szejgis Dblpcigxffeb}
+Instance-wise Depth and Motion Learning from Monocular Videos | Seokju Lee; Sunghoon Im {Sunghoon Im Dblpbhexbcciyb}; Stephen Lin {Stephen Lin Dblpffxehffyb}; In So Kweon {In So Kweon Dblphexejbh}
+Modeling Affect-based Intrinsic Rewards for Exploration and Learning | Daniel McDuff {Daniel McDuff Dblpgdxjgag}; Ashish Kapoor {Ashish Kapoor Dblpjdxbgb}
+@session Talks and panels |
+@invited Patrick Perez | Patrick Pérez {Patrick Pérez Dblphbxbbgh}
+@invited Talk | Angela Schoellig {Angela Schoellig Dblpaixbbfaf}
+@invited Talk | Jianxiong Xiao {Jianxiong Xiao Dblpfhxfcei}
+@invited Talk | Pin Wang {Pin Wang Dblpfjxiagb}
+@invited Talk | Ehud Sharlin {Ehud Sharlin Dblpgjxfjgf}
+@invited Talk | Byron Boots {Byron Boots Dblpchxbiad}
+@invited Talk | Brandyn White {Brandyn White Dblpgdxdahj}
+@invited Talk | Beipeng Mu {Beipeng Mu Dblpfixjiae}
+@talk CARLA Challenge | German Ros
+@talk Multimodal Trajectory Prediction for Autonomous Driving with Semantic Map and Dynamic Graph Attention Network | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}
+@talk DepthNet Nano: A Highly Compact Self-Normalizing Neural Network for Monocular Depth Estimation | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}
+@talk Conditional Imitation Learning Driving Considering Camera and LiDAR Fusion | Hesham Eraqi {Hesham Eraqi Dblpdgbxaedg}
+@talk Calibrating Self-supervised Monocular Depth Estimation | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}
+@talk RAMP-CNN: A Novel Neural Network for EnhancedAutomotive Radar Object Recognition | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}
+@talk 3D-LaneNet+: Anchor Free Lane Detection using a Semi-Local Representation | Shaul Oron {Shaul Oron Dblpbbhxehgj}
+@talk SAFENet: Self-Supervised Monocular Depth Estimation with Semantic-Aware Feature Extraction | Changick Kim {Changick Kim Dblpeaxfjjj}
+@talk Reinforcement Learning Based Approach for Multi-Vehicle Platooning Problem with Nonlinear Dynamic Behavior | Amr Ramadan
+@talk Extracting Traffic Smoothing Controllers Directly From Driving Data using Offline RL | Eugene Vinitsky {Eugene Vinitsky Dblpcahxhhhc}
+@talk DeepSeqSLAM: A Trainable CNN+RNN for Joint Global Description and Sequence-based Place Recognition in Large-Scale Changing Environments | Marvin Chancan {Marvin Chancan Dblpcfaxjcdj}
+@talk Single Shot Multitask Pedestrian Detection and Behavior Prediction | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}
+@talk Annotating Automotive Radar efficiently: Semantic Radar Labeling Framework (SeRaLF) | Simon Isele
+@talk Traffic Forecasting using Vehicle-to-Vehicle Communication and Recurrent Neural Networks | Rose Yu {Rose Yu Dblpbgexhdbe}
+@session Organizers |
+@talk Organizing committee | Rowan McAllister {Rowan McAllister Dblpbcdxgebg} [organizer]; Xinshuo Weng {Xinshuo Weng Dblpbjcxbjfc} [organizer]; Daniel Omeiza {Daniel Omeiza Dblpcdaxdehb} [organizer]; Nick Rhinehart {Nicholas Rhinehart Dblpbfdxcbjd} [organizer]; Fisher Yu {Fisher Yu Dblpbbhxgdbe} [organizer]; German Ros [organizer]; Vladlen Koltun {Vladlen Koltun Dblpggxfefi} [organizer]

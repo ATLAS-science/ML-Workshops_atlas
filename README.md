@@ -1,2 +1,46 @@
-# ML-Workshops_atlas
-Authors atlas: who wrote with whom
+# Machine Learning Workshops: Authors Atlases
+
+**Open the list: https://atlas-science.github.io/ML-Workshops_atlas/**
+
+Maps of the people of 50 workshops on machine learning that were held together with several conferences: NeurIPS, and
+also ICML, ICLR or others. Machine learning means that a computer learns from examples instead of following rules
+written by hand. Each workshop has its own organizers and programme committee, so each has a map of its own.
+
+- Every circle is a person who wrote a paper, gave a talk or was an organizer at the workshop.
+- A line joins two people who wrote a paper together. A thicker line means more joint papers.
+
+The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that were held only together with NeurIPS are in
+[NeurIPS_atlas](https://github.com/ATLAS-science/NeurIPS_atlas).
+
+## What is inside
+
+The editions held with NeurIPS from 2006 to 2026: papers, invited talks, panels and organizers. The editions held with
+other conferences are not here yet.
+
+## Where the data come from
+
+- The pages of the workshops on [neurips.cc](https://neurips.cc/), the site of the conference.
+- [dblp](https://dblp.org/), the computer science bibliography (licence CC0). It gives every author an id of their own,
+  so two people with the same name stay two circles. Where a workshop has a book of its own in dblp, its papers come from there.
+
+## What is missing
+
+- The editions held with other conferences than NeurIPS.
+- The people of the talks and papers before 2020: the pages of those years name only the titles and the organizers.
+  The papers of 2015-2019 whose title is in dblp are here.
+- Some names fit no single person in dblp and are written as printed.
+
+Do you know something that is missing or wrong? Press "Suggestions & corrections" on the page of the workshop, or open an
+[issue](https://github.com/ATLAS-science/ML-Workshops_atlas/issues).
+
+## Files
+
+| File | What it is |
+|---|---|
+| `docs/<workshop>/` | the page of one workshop |
+| `<workshop>/data/` | its data: papers, talks, organizers, dates, places |
+| `data/sources/` | the tables: the workshops and what was given there |
+| `tools/import_workshops.py` | writes the data of the workshops from the tables |
+| `tools/build_workshops.sh` | checks and builds all workshops |
+
+To rebuild: `pip install -r requirements.txt`, then `sh tools/build_workshops.sh`.

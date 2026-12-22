@@ -1,0 +1,165 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Oversampling Tabular Data with Deep Generative Models: Is it worth the effort?,Ramiro Daniel Camino; Radu State; Christian A. Hammerschmidt,,,icbinb2020.txt
+1,2020,paper,Pitfalls in Machine Learning Research: Reexamining the Development Cycle,Stella Biderman; Walter J. Scheirer,,,icbinb2020.txt
+1,2020,paper,Self-Tuning Stochastic Optimization with Curvature-Aware Gradient Filtering,Ricky T. Q. Chen; Dami Choi; Lukas Balles; David Duvenaud; Philipp Hennig,,,icbinb2020.txt
+1,2020,paper,Graph Conditional Variational Models: Too Complex for Multiagent Trajectories?,Yannick Rudolph; Ulf Brefeld; Uwe Dick,,,icbinb2020.txt
+1,2020,paper,Understanding Generalization Through Visualizations,W. Ronny Huang; Zeyad Emam; Micah Goldblum; Liam Fowl; J. K. Terry; Furong Huang; Tom Goldstein,,,icbinb2020.txt
+1,2020,paper,Less can be more in contrastive learning,Jovana Mitrovic; Brian McWilliams; Mélanie Rey,,,icbinb2020.txt
+1,2020,paper,Problems using deep generative models for probabilistic audio source separation,Maurice Frank; Maximilian Ilse,,,icbinb2020.txt
+1,2020,paper,Decision-Aware Model Learning for Actor-Critic Methods: When Theory Does Not Meet Practice,Ângelo Gregório Lovatto; Thiago Pereira Bueno; Denis Deratani Mauá; Leliane N. de Barros,,,icbinb2020.txt
+1,2020,paper,A case for new neural network smoothness constraints,Mihaela Rosca; Theophane Weber; Arthur Gretton; Shakir Mohamed,,,icbinb2020.txt
+1,2020,paper,End-to-End Differentiable GANs for Text Generation,Sachin Kumar; Yulia Tsvetkov,,,icbinb2020.txt
+1,2020,paper,Further Analysis of Outlier Detection with Deep Generative Models,Ziyu Wang; Bin Dai; David Wipf; Jun Zhu,,,icbinb2020.txt
+1,2020,paper,A study of quality and diversity in K+1 GANs,Ilya Kavalerov; Wojciech Czaja; Rama Chellappa,,,icbinb2020.txt
+1,2020,paper,A Worrying Analysis of Probabilistic Time-series Models for Sales Forecasting,Seungjae Jung; Kyung-Min Kim; Hanock Kwak; Young-Jin Park,,,icbinb2020.txt
+1,2020,paper,Uses and Abuses of the Cross-Entropy Loss: Case Studies in Modern Deep Learning,Elliott Gordon-Rodriguez; Gabriel Loaiza-Ganem; Geoff Pleiss; John P. Cunningham,,,icbinb2020.txt
+1,2020,paper,Inferential Induction: A Novel Framework for Bayesian Reinforcement Learning,Emilio Jorge; Hannes Eriksson; Christos Dimitrakakis; Debabrota Basu; Divya Grover,,,icbinb2020.txt
+1,2020,paper,The Curious Case of Stacking Boosted Relational Dependency Networks,Siwen Yan; Devendra Singh Dhami; Sriraam Natarajan,,,icbinb2020.txt
+1,2020,session,Talks and panels,,,,icbinb2020.txt
+1,2020,invited,The LIAR (Learning with Interval Arithmetic Regularization) is Dead,Max Welling,Talks and panels,,icbinb2020.txt
+1,2020,invited,Machine Learning for Personalised Healthcare: Why is it not better?,Danielle Belgrave,Talks and panels,,icbinb2020.txt
+1,2020,invited,Mike Hughes - The Case for Prediction Constrained Training,Michael Hughes,Talks and panels,,icbinb2020.txt
+1,2020,invited,"It Doesn’t Work, But The Alternative Is Even Worse: Living With Approximate Computation",Andrew Gelman,Talks and panels,,icbinb2020.txt
+1,2020,invited,Why Isn’t Everyone Using Second-Order Optimization?,Roger Grosse,Talks and panels,,icbinb2020.txt
+1,2020,invited,What are Useful Uncertainties for Deep Learning and How Do We Get Them?,Weiwei Pan,Talks and panels,,icbinb2020.txt
+1,2020,talk,A bumpy journey: exploring deep Gaussian mixture models,Margot Selosse,Talks and panels,,icbinb2020.txt
+1,2020,talk,Power posteriors do not reliably learn the number of components in a finite mixture,Diana Cai,Talks and panels,,icbinb2020.txt
+1,2020,talk,W Ronny Huang---Understanding Generalization through Visualizations,W. Ronny Huang,Talks and panels,,icbinb2020.txt
+1,2020,talk,It Doesn’t Get Better and Here’s Why: A Fundamental Drawback in Natural Extensions of UCB to Multi-agent Bandits,Udari Madhushani,Talks and panels,,icbinb2020.txt
+1,2020,talk,Selective Classification Can Magnify Disparities Across Groups,Erik Jones,Talks and panels,,icbinb2020.txt
+1,2020,talk,Graph Conditional Variational Models: Too Complex for Multiagent Trajectories?,Yannick Rudolph,Talks and panels,,icbinb2020.txt
+1,2020,talk,Perfect density models cannot guarantee anomaly detection,Charline Le Lan,Talks and panels,,icbinb2020.txt
+1,2020,talk,Variational (Gradient) Estimate of the Score Function in Energy-based Latent Variable Models,Fan Bao,Talks and panels,,icbinb2020.txt
+1,2020,talk,Inferential Induction: A Novel Framework for Bayesian Reinforcement Learning,Emilio Jorge,Talks and panels,,icbinb2020.txt
+1,2020,talk,Bayesian Neural Network Priors Revisited,Vincent Fortuin,Talks and panels,,icbinb2020.txt
+1,2020,talk,Further Analysis of Outlier Detection with Deep Generative Models,Ziyu Wang,Talks and panels,,icbinb2020.txt
+1,2020,talk,The Curious Case of Stacking Boosted Relational Dependency Networks,Siwen Yan,Talks and panels,,icbinb2020.txt
+1,2020,talk,Problems using deep generative models for probabilistic audio source separation,Maurice Frank,Talks and panels,,icbinb2020.txt
+1,2020,talk,Oversampling Tabular Data with Deep Generative Models: Is it worth the effort?,Ramiro Daniel Camino,Talks and panels,,icbinb2020.txt
+1,2020,talk,Ângelo Gregório Lovatto---Decision-Aware Model Learning for Actor-Critic Methods: When Theory Does Not Meet Practice,Ângelo Gregório Lovatto,Talks and panels,,icbinb2020.txt
+1,2020,talk,Tin D. Nguyen---Independent versus truncated finite approximations for Bayesian nonparametric inference,Tin Nguyen,Talks and panels,,icbinb2020.txt
+1,2020,talk,Ricky T. Q. Chen---Self-Tuning Stochastic Optimization with Curvature-Aware Gradient Filtering,Tian Qi Chen,Talks and panels,,icbinb2020.txt
+1,2020,talk,Uses and Abuses of the Cross-Entropy Loss: Case Studies in Modern Deep Learning,Elliott Gordon-Rodriguez,Talks and panels,,icbinb2020.txt
+1,2020,panel,Panel & Closing,Tamara Broderick; Laurent Dinh; Neil Lawrence; Kristian Lum; Hanna Wallach; Sinead Williamson,Talks and panels,,icbinb2020.txt
+1,2020,session,Organizers,,,,icbinb2020.txt
+1,2020,talk,Organizing committee,Jessica Forde (organizer); Francisco Ruiz (organizer); Melanie Fernandez Pradier (organizer); Aaron Schein (organizer); Finale Doshi-Velez (organizer); Isabel Valera (organizer); David Blei (organizer); Hanna Wallach (organizer),Organizers,,icbinb2020.txt
+2,2021,paper,Understanding Out-of-distribution: A Perspective of Data Dynamics,Dyah Adila; Dongyeop Kang,,,icbinb2021.txt
+2,2021,paper,Is the Number of Trainable Parameters All That Actually Matters?,Amélie Chatelain; Amine Djeghri; Daniel Hesslow; Julien Launay,,,icbinb2021.txt
+2,2021,paper,Addressing Bias in Active Learning with Depth Uncertainty Networks... or Not,Chelsea Murray; James Urquhart Allingham; Javier Antorán; José Miguel Hernández-Lobato,,,icbinb2021.txt
+2,2021,paper,Text Ranking and Classification using Data Compression,Nitya Kasturi; Igor L. Markov,,,icbinb2021.txt
+2,2021,paper,GOPHER: Categorical probabilistic forecasting with graph structure via local continuous-time dynamics,Ke Alexander Wang; Danielle C. Maddix; Yuyang Wang,,,icbinb2021.txt
+2,2021,paper,CDF Normalization for Controlling the Distribution of Hidden Nodes,Mike Van Ness; Madeleine Udell,,,icbinb2021.txt
+2,2021,paper,"Causal Inference, is just Inference: A beautifully simple idea that not everyone accepts",David Rohde,,,icbinb2021.txt
+2,2021,paper,Shape Defense,Ali Borji,,,icbinb2021.txt
+2,2021,paper,Challenges of Adversarial Image Augmentations,Arno Blaas; Xavier Suau; Jason Ramapuram; Nicholas Apostoloff; Luca Zappella,,,icbinb2021.txt
+2,2021,paper,Entropic Issues in Likelihood-Based OOD Detection,Anthony L. Caterini; Gabriel Loaiza-Ganem,,,icbinb2021.txt
+2,2021,paper,The Beauty Everywhere: How Aesthetic Criteria Contribute to the Development of AI,Paulo Pirozelli; João F. N. Cortese,,,icbinb2021.txt
+2,2021,paper,"Nonlinear Denoising, Linear Demixing",Rainer Kelz; Gerhard Widmer,,,icbinb2021.txt
+2,2021,paper,The Curse of Depth in Kernel Regime,Soufiane Hayou; Arnaud Doucet; Judith Rousseau,,,icbinb2021.txt
+2,2021,paper,Unit-level surprise in neural networks,Cian Eastwood; Ian Mason; Christopher K. I. Williams,,,icbinb2021.txt
+2,2021,session,Talks and panels,,,,icbinb2021.txt
+2,2021,panel,Panel discussion,Mohammad Emtiyaz Khan; Atoosa Kasirzadeh; Anna Rogers; Javier González; Suresh Venkatasubramanian; Robert Williamson,Talks and panels,,icbinb2021.txt
+2,2021,session,Organizers,,,,icbinb2021.txt
+2,2021,talk,Organizing committee,Aaron Schein (organizer); Melanie F. Pradier (organizer); Jessica Forde (organizer); Stephanie Hyland (organizer); Francisco Ruiz (organizer),Organizers,,icbinb2021.txt
+3,2022,paper,Exploring the Long-Term Generalization of Counting Behavior in RNNs,Nadine El-Naggar; Pranava Madhyastha; Tillman Weyde,,,icbinb2022.txt
+3,2022,paper,Scaling Laws Beyond Backpropagation,Matthew Filipovich; Alessandro Cappelli; Daniel Hesslow; Julien Launay,,,icbinb2022.txt
+3,2022,paper,Dynamic Statistical Learning with Engineered Features Outperforms Deep Neural Networks for Smart Building Cooling Load Predictions,Yiren Liu; S. Joe Qin; Xiangyu Zhao; Yixiao HUANG; Shenglong Yao; Guo Han,,,icbinb2022.txt
+3,2022,paper,Spread Love Not Hate: Undermining the Importance of Hateful Pre-training for Hate Speech Detection,Omkar Gokhale; Aditya Kane; Shantanu Patankar; Tanmay Chavan; Raviraj Joshi,,,icbinb2022.txt
+3,2022,paper,On Equivalences between Weight and Function-Space Langevin Dynamics,Ziyu Wang; Yuhao Zhou; Ruqi Zhang; Jun Zhu,,,icbinb2022.txt
+3,2022,paper,Pitfalls of conditional computation for multi-modal learning,Ivaxi Sheth; Mohammad Havaei; Samira Ebrahimi Kahou,,,icbinb2022.txt
+3,2022,paper,The Effect of Data Dimensionality on Neural Network Prunability,Zachary Ankner; Alex Renda; Gintare Karolina Dziugaite; Jonathan Frankle; Tian Jin,,,icbinb2022.txt
+3,2022,paper,Spike-and-Slab Probabilistic Backpropagation: When Smarter Approximations Make No Difference,Evan Ott; Sinead Williamson,,,icbinb2022.txt
+3,2022,paper,Can We Forecast And Detect Earthquakes From Heterogeneous Multivariate Time Series Data?,Asadullah Hill Galib; Luke Cullen; Andy Smith; Debvrat Varshney; Edward Brown; Peter Chi; Xiangning Chu; Filip Svoboda,,,icbinb2022.txt
+3,2022,paper,Surgical Fine-Tuning Improves Adaptation to Distribution Shifts,Yoonho Lee; Annie Chen; Fahim Tajwar; Ananya Kumar; Huaxiu Yao; Percy Liang; Chelsea Finn,,,icbinb2022.txt
+3,2022,paper,Models with Conditional Computation Learn Suboptimal Solutions,Mohammed Muqeeth; Haokun Liu; Colin Raffel,,,icbinb2022.txt
+3,2022,paper,On The Diversity of ASR Hypotheses In Spoken Language Understanding,Surya Kant Sahu; Swaraj Dalmia,,,icbinb2022.txt
+3,2022,paper,Lessons from Developing Multimodal Models with Code and Developer Interactions,Nicholas Botzer; Yasanka Horawalavithana; Tim Weninger; Svitlana Volkova,,,icbinb2022.txt
+3,2022,paper,An Empirical Analysis of the Advantages of Finite v.s. Infinite Width Bayesian Neural Networks,Jiayu Yao; Yaniv Yacoby; Beau Coker; Weiwei Pan; Finale Doshi-Velez,,,icbinb2022.txt
+3,2022,paper,Are Neurons Actually Collapsed? On the Fine-Grained Structure in Neural Representations,Yongyi Yang; Jacob Steinhardt; Wei Hu,,,icbinb2022.txt
+3,2022,paper,Model Stitching: Looking For Functional Similarity Between Representations,Adriano Hernandez; Rumen Dangovski; Peter Y. Lu,,,icbinb2022.txt
+3,2022,paper,On the Sparsity of Image Super-resolution Network,Chenyu Dong; Hailong Ma; Jinjin Gu; Ruofan Zhang; Jieming Li; Chun Yuan,,,icbinb2022.txt
+3,2022,paper,The curse of (non)convexity: The case of an Optimization-Inspired Data Pruning algorithm,Fadhel Ayed; Soufiane Hayou,,,icbinb2022.txt
+3,2022,paper,An Empirical Study on Clustering Pretrained Embeddings: Is Deep Strictly Better?,Tyler Scott; Ting Liu; Michael Mozer; Andrew Gallagher,,,icbinb2022.txt
+3,2022,paper,When Are Graph Neural Networks Better Than Structure-Agnostic Methods?,Diana Gomes; Fred RL; Kyriakos Efthymiadis; Ann Nowe; Peter Vrancx,,,icbinb2022.txt
+3,2022,paper,The (Un)Scalability of Heuristic Approximators for NP-Hard Search Problems,Sumedh Dattaguru Pendurkar; Taoan Huang; Sven Koenig; Guni Sharon,,,icbinb2022.txt
+3,2022,paper,DARTFormer: Finding The Best Type Of Attention,Jason Brown; Yiren Zhao; I Shumailov; Robert Mullins,,,icbinb2022.txt
+3,2022,paper,Exploring the Sharpened Cosine Similarity,Skyler Wu; Fred Lu; Edward Raff; James Holt,,,icbinb2022.txt
+3,2022,paper,Are you using test log-likelihood correctly?,Sameer Deshpande; Soumya Ghosh; Tin Nguyen; Tamara Broderick,,,icbinb2022.txt
+3,2022,paper,On the performance of Direct Loss Minimization for Bayesian Neural Networks,Yadi Wei; Roni Khardon,,,icbinb2022.txt
+3,2022,paper,How many trained neural networks are needed for influence estimation in modern deep learning?,Sasha (Alexandre) Doubov; Tianshi Cao; David Acuna; Sanja Fidler,,,icbinb2022.txt
+3,2022,paper,Much Easier Said Than Done: Falsifying the Causal Relevance of Decoding Methods,Lucas Hayne; Abhijit Suresh; Hunar Jain; Rahul Kumar Mohan Kumar; R. McKell Carter,,,icbinb2022.txt
+3,2022,paper,Evaluating Robust Perceptual Losses for Image Reconstruction,Tobias Uelwer; Felix Michels; Oliver De Candido,,,icbinb2022.txt
+3,2022,paper,The Best Deep Ensembles Sacrifice Predictive Diversity,Taiga Abe; Estefany Kelly Buchanan; Geoff Pleiss; John Cunningham,,,icbinb2022.txt
+3,2022,paper,Certified defences hurt generalisation,Piersilvio De Bartolomeis; Jacob Clarysse; Fanny Yang; Amartya Sanyal,,,icbinb2022.txt
+3,2022,paper,Continuous Soft Pseudo-Labeling in ASR,Tatiana Likhomanenko; Ronan Collobert; Navdeep Jaitly; Samy Bengio,,,icbinb2022.txt
+3,2022,paper,When Does Re-initialization Work?,Sheheryar Zaidi; Tudor Berariu; Hyunjik Kim; Jörg Bornschein; Claudia Clopath; Yee Whye Teh; Razvan Pascanu,,,icbinb2022.txt
+3,2022,paper,On the Maximum Hessian Eigenvalue and Generalization,Simran Kaur; Jeremy Cohen; Zachary Chase Lipton,,,icbinb2022.txt
+3,2022,paper,Volume-based Performance not Guaranteed by Promising Patch-based Results in Medical Imaging,Abhishek Moturu; Sayali Joshi; Andrea S. Doria; Anna Goldenberg,,,icbinb2022.txt
+3,2022,paper,Denoising Deep Generative Models,Gabriel Loaiza-Ganem; Brendan Leigh Ross; Luhuan Wu; John P. Cunningham; Jesse C. Cresswell; Anthony L. Caterini,,,icbinb2022.txt
+3,2022,paper,Lempel-Ziv Networks,Rebecca Saul; Mohammad Mahmudul Alam; John Hurwitz; Edward Raff; Tim Oates; James Holt,,,icbinb2022.txt
+3,2022,paper,Adversarial Attacks are a Surprisingly Strong Baseline for Poisoning Few-Shot Meta-Learners,Elre T. Oldewage; John Bronskill; Richard E. Turner,,,icbinb2022.txt
+3,2022,session,Talks and panels,,,,icbinb2022.txt
+3,2022,talk,Researchers Comparing DNNs to Brains Need to Adopt Standard Methods of Science,Jeffrey Bowers,Talks and panels,,icbinb2022.txt
+3,2022,talk,Researchers Comparing DNNs to Brains Need to Adopt Standard Methods of Science,Jeffrey Bowers,Talks and panels,,icbinb2022.txt
+3,2022,talk,On the Elements of Theory in Neuroscience,Lawrence Udeigwe,Talks and panels,,icbinb2022.txt
+3,2022,talk,On the Elements of Theory in Neuroscience,Lawrence Udeigwe,Talks and panels,,icbinb2022.txt
+3,2022,talk,Elre Talea Oldewage: Adversarial Attacks are a Surprisingly Strong Baseline for Poisoning Few-Shot Meta-Learners,Elre T. Oldewage,Talks and panels,,icbinb2022.txt
+3,2022,talk,On the Limitations of Bayesian Uncertainty in Adversarial Settings,Kathrin Grosse,Talks and panels,,icbinb2022.txt
+3,2022,talk,On the Limitations on Bayesian Uncertainty in Adversarial Settings,Kathrin Grosse,Talks and panels,,icbinb2022.txt
+3,2022,talk,When Bayesian Orthodoxy Can Go Wrong: Model Selection and Out-of-Distribution Generalization,Andrew Gordon Wilson,Talks and panels,,icbinb2022.txt
+3,2022,talk,When Bayesian Orthodoxy Can Go Wrong: Model Selection and Out-of-Distribution Generalization,Andrew Gordon Wilson,Talks and panels,,icbinb2022.txt
+3,2022,talk,Causal Principles Meet Deep Learning: Successes and Challenges,Kun Zhang,Talks and panels,,icbinb2022.txt
+3,2022,talk,Causal Principles Meet Deep Learning: Successes and Challenges,Kun Zhang,Talks and panels,,icbinb2022.txt
+3,2022,talk,Surprising failures of standard practices in ML when the sample size is small,Fanny Yang,Talks and panels,,icbinb2022.txt
+3,2022,talk,Surprising failures of standard practices in ML when the sample size is small,Fanny Yang,Talks and panels,,icbinb2022.txt
+3,2022,talk,Paradigmatic Revolutions in Computer Vision,Andreas Kriegler,Talks and panels,,icbinb2022.txt
+3,2022,talk,Identifying the Context Shift between Test Benchmarks and Production Data,Matt Groh,Talks and panels,,icbinb2022.txt
+3,2022,talk,Analysing the Relations of Misclassified Inputs Between Models,Hadar Shavit,Talks and panels,,icbinb2022.txt
+3,2022,session,Organizers,,,,icbinb2022.txt
+3,2022,talk,Organizing committee,Arno Blaas (organizer); Sahra Ghalebikesabi (organizer); Javier Antorán (organizer); Fan Feng (organizer); Melanie F. Pradier (organizer); Ian Mason (organizer); David Rohde (organizer),Organizers,,icbinb2022.txt
+4,2023,paper,Can LLM-Generated Misinformation Be Detected?,Canyu Chen; Kai Shu,,,icbinb2023.txt
+4,2023,paper,Do Language Models Know When They're Hallucinating References?,Ayush Agrawal; Mirac Suzgun; Lester Mackey; Adam Tauman Kalai,,,icbinb2023.txt
+4,2023,paper,From Failures to Factuality: A Study on ChatGPT in Open-Domain QA,Shen Zheng; Jie Huang; Kevin Chang,,,icbinb2023.txt
+4,2023,paper,On the performance of Multimodal Language Models,Utsav Garg; Erhan Bas,,,icbinb2023.txt
+4,2023,paper,Transformer-Based Large Language Models Are Not General Learners: A Universal Circuit Perspective,Yang Chen; Yitao Liang; Zhouchen Lin,,,icbinb2023.txt
+4,2023,paper,A Study on Improving Reasoning in Language Models,Yuqing Du; Alexander Havrilla; Sainbayar Sukhbaatar; Pieter Abbeel; Roberta Raileanu,,,icbinb2023.txt
+4,2023,paper,Interactive Model Correction with Natural Language,Yoonho Lee; Michelle Lam; Helena Vasconcelos; Michael Bernstein; Chelsea Finn,,,icbinb2023.txt
+4,2023,paper,Structure-Aware Path Inference for Neural Finite State Transducers,Weiting Tan; Chu-Cheng Lin; Jason Eisner,,,icbinb2023.txt
+4,2023,paper,Analyzing the factual knowledge of parameter efficient instruction tuned mid-size Large Language Models,Anmol Nayak; Hari prasad Timmapathini,,,icbinb2023.txt
+4,2023,paper,Beyond Erdos-Renyi: Generalization in Algorithmic Reasoning on Graphs,Dobrik Georgiev; Pietro Lió; Jakub Bachurski; Junhua Chen; Tunan Shi,,,icbinb2023.txt
+4,2023,paper,Exploring and Improving the Spatial Reasoning Abilities of Large Language Models,Manasi Sharma,,,icbinb2023.txt
+4,2023,paper,How Many Raters Do You Need? Power Analysis for Foundation Models,Christopher Homan; Shira Wein; Chris Welty; Lora Aroyo,,,icbinb2023.txt
+4,2023,paper,Exploring DINO: Emergent Properties and Limitations for Synthetic Aperture Radar Imagery,Joseph Alejandro Gallego Mejia; Anna Jungbluth; Laura Martínez-Ferrer; Francisco Dorr; Matthew Allen; Freddie Kalaitzis; Raul Ramos-Pollán,,,icbinb2023.txt
+4,2023,paper,"The Reversal Curse: LLMs trained on ""A is B"" fail to learn ""B is A",Lukas Berglund; Meg Tong; Maximilian Kaufmann; Mikita Balesni; Asa Cooper Stickland; Tomasz Korbak; Owain Evans,,,icbinb2023.txt
+4,2023,paper,Hallucination of Large Language Models in Finance: An Empirical Examination,Haoqiang Kang; Xiao-Yang Liu,,,icbinb2023.txt
+4,2023,paper,SentimentPulse: Temporal-Aware Custom Language Models vs. GPT-3.5 for Consumer Sentiment,Lixiang Li; Nagender Aneja; Alina Nesen; Bharat Bhargava,,,icbinb2023.txt
+4,2023,paper,Compositional Generalization in Vision-Language Models uses the Language Modality only,Chenwei Wu; Patrick Haffner; Erran Li Li; Stefano Ermon; Rong Ge,,,icbinb2023.txt
+4,2023,paper,A Negative Result on Gradient Matching for Selective Backprop,Lukas Balles; Cedric Archambeau; Giovanni Zappella,,,icbinb2023.txt
+4,2023,paper,Can Segment Anything Model Improve Semantic Segmentation?,Maryam Qamar; Chaoning Zhang; Donghoon Kim; Muhammad Salman Ali; Sung-Ho Bae,,,icbinb2023.txt
+4,2023,paper,When Do Prompting and Prefix-Tuning Work? A Theory of Capabilities and Limitations,Aleksandar Petrov; Philip Torr; Adel Bibi,,,icbinb2023.txt
+4,2023,paper,A Study on the Calibration of In-context Learning,Hanlin Zhang; yifan zhang; Yaodong Yu; Eric Xing; Himabindu Lakkaraju; Sham Kakade,,,icbinb2023.txt
+4,2023,paper,Segment Anything Model (SAM) Enhances Pseudo-Labels for Weakly Supervised Semantic Segmentation,Tianle Chen; Zheda Mai; Ruiwen Li; Wei-Lun (Harry) Chao,,,icbinb2023.txt
+4,2023,paper,An Examination of the Robustness of Reference-Free Image Captioning Evaluation Metrics,Saba Ahmadi; Aishwarya Agrawal,,,icbinb2023.txt
+4,2023,paper,Zero-shot capabilities of visual language models with prompt engineering for images of animals,Andrea Tejeda Ocampo; Eric C. Orenstein; Kakani Katija,,,icbinb2023.txt
+4,2023,paper,Surprising Deviations from Bayesian View in In-Context Learning,Madhur Panwar; Kabir Ahuja; Navin Goyal,,,icbinb2023.txt
+4,2023,paper,A Natural Experiment on LLM Data Contamination in Code Generation,Manley Roberts; Himanshu Thakur; Christine Herlihy; Colin White; Samuel Dooley,,,icbinb2023.txt
+4,2023,paper,Pre-trained Language Models Do Not Help Auto-regressive Text-to-Image Generation,Yuhui Zhang; Brandon McKinzie; Zhe Gan; Vaishaal Shankar; Alexander Toshev,,,icbinb2023.txt
+4,2023,paper,Adversarial Attacks and Defenses in Large Language Models: Old and New Threats,Leo Schwinn; David Dobre; Stephan Günnemann; Gauthier Gidel,,,icbinb2023.txt
+4,2023,paper,The Role of Linguistic Priors in Measuring Compositional Generalization of Vision-Language Models,Chenwei Wu; Li Erran Li; Stefano Ermon; Patrick Haffner; Rong Ge; Zaiwei Zhang,,,icbinb2023.txt
+4,2023,paper,Self-Evaluation Improves Selective Generation in Large Language Models,Jie Ren; Yao Zhao; Tu Vu; Peter J. Liu; Balaji Lakshminarayanan,,,icbinb2023.txt
+4,2023,paper,How (not) to ensemble LVLMs for VQA,Lisa Alazraki; Lluís Castrejón; Mostafa Dehghani; Fantine Huot; Jasper R. R. Uijlings; Thomas Mensink,,,icbinb2023.txt
+4,2023,paper,Are large language models good annotators?,Jay Mohta; Kenan E. Ak; Yan Xu; Mingwei Shen,,,icbinb2023.txt
+4,2023,paper,Can Visual Scratchpads With Diagrammatic Abstractions Augment LLM Reasoning?,Joy Hsu; Gabriel Poesia; Jiajun Wu; Noah D. Goodman,,,icbinb2023.txt
+4,2023,paper,Is Scaling Learned Optimizers Worth It? Evaluating The Value of VeLO's 4000 TPU Months,Fady Rezk; Antreas Antoniou; Henry Gouk; Timothy M. Hospedales,,,icbinb2023.txt
+4,2023,paper,Filter bubbles and affective polarization in user-personalized large language model outputs,Tomo Lazovich,,,icbinb2023.txt
+4,2023,paper,Exploring Social Bias in Downstream Applications of Text-to-Image Foundation Models,Adhithya Prakash Saravanan; Rafal Kocielnik; Roy Jiang; Pengrui Han; Anima Anandkumar,,,icbinb2023.txt
+4,2023,session,Talks and panels,,,,icbinb2023.txt
+4,2023,talk,Machine Learning and Morphology: Opportunities and Challenges,Wilfried Wöber,Talks and panels,,icbinb2023.txt
+4,2023,talk,Dissociating Language and Thought in Large Language Models,Anna Ivanova,Talks and panels,,icbinb2023.txt
+4,2023,talk,Limitations of Fine-Tuning for Aligning LLMs,David Krueger,Talks and panels,,icbinb2023.txt
+4,2023,talk,Measurement in the Age of LLMs: An Application to Political Ideology Scaling,Aaron Schein,Talks and panels,,icbinb2023.txt
+4,2023,talk,Towards Better Understanding of Domain Shift on Linear-Probed Visual Foundation Models,Eric Heim,Talks and panels,,icbinb2023.txt
+4,2023,session,Organizers,,,,icbinb2023.txt
+4,2023,talk,Organizing committee,Estefany Kelly Buchanan (organizer); Fan Feng (organizer); Andreas Kriegler (organizer); Ian Mason (organizer); Tobias Uelwer (organizer); Yubin Xie (organizer); Rui Yang (organizer),Organizers,,icbinb2023.txt
+5,2026,session,Organizers,,,,icbinb2026.txt
+5,2026,talk,Organizing committee,Peter Koo (organizer); Maria Brbic (organizer); Su-In Lee (organizer); Bianca Dumitrascu (organizer); Siba Smarak Panigrahi (organizer); Masayuki Nagai (organizer); Soham Gadgil (organizer); Ozgur Beker (organizer),Organizers,,icbinb2026.txt

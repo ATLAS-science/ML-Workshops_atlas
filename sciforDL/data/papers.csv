@@ -1,0 +1,88 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Christos Perivolaropoulos: Softmax is not enough (for sharp out-of-distribution),Petar Veličković; Christos Perivolaropoulos; Federico Barbero; Razvan Pascanu,,,sciforDL2024.txt
+1,2024,paper,David Krueger: Input Space Mode Connectivity in Deep Neural Networks,Jakub Vrabel; Ori Shem Ur; Yaron Oz; David Krueger,,,sciforDL2024.txt
+1,2024,paper,Structured Identity Mapping Learning As a Model for Compositional Generalization in Generative Models,Yongyi Yang; Core Francisco Park; Ekdeep S Lubana; Maya Okawa; Wei Hu; Hidenori Tanaka,,,sciforDL2024.txt
+1,2024,paper,Exploiting Interpretable Capabilities with Concept-Enhanced Diffusion and Prototype Networks,Alba Carballo Castro; Sonia Laguna; Moritz Vandenhirtz; Julia Vogt,,,sciforDL2024.txt
+1,2024,paper,Distributional Scaling Laws for Emergent Capabilities,Rosie Zhao; Naomi Saphra; Sham Kakade,,,sciforDL2024.txt
+1,2024,paper,Input Space Mode Connectivity in Deep Neural Networks,Jakub Vrabel; Ori Shem Ur; Yaron Oz; David Krueger,,,sciforDL2024.txt
+1,2024,paper,Learned Random Label Predictions as a Neural Network Complexity Metric,Marlon Becker; Benjamin Risse,,,sciforDL2024.txt
+1,2024,paper,Investigating Sensitive Directions in GPT-2: An Improved Baseline and Comparative Analysis of SAEs,Daniel Lee; Stefan Heimersheim,,,sciforDL2024.txt
+1,2024,paper,BatchTopK Sparse Autoencoders,Bart Bussmann; Patrick Leask; Neel Nanda,,,sciforDL2024.txt
+1,2024,paper,On the Collapse Errors Induced by the Deterministic Sampler for Diffusion Models,Zhang; Difan Zou,,,sciforDL2024.txt
+1,2024,paper,softmax is not enough (for sharp out-of-distribution),Petar Veličković; Christos Perivolaropoulos; Federico Barbero; Razvan Pascanu,,,sciforDL2024.txt
+1,2024,paper,Understanding Visual Concepts Across Models,Brandon Trabucco; Max Gurinas; Kyle Doherty; Ruslan Salakhutdinov,,,sciforDL2024.txt
+1,2024,paper,Eliminating Position Bias of Language Models: A Mechanistic Approach,Ziqi Wang; Hanlin Zhang; Xiner Li; Kuan-Hao Huang; Chi Han; Shuiwang Ji; Sham Kakade; Hao Peng; Heng Ji,,,sciforDL2024.txt
+1,2024,paper,Interpretability as Compression: Reconsidering SAE Explanations of Neural Activations,Kola Ayonrinde; Michael Pearce; Lee Sharkey,,,sciforDL2024.txt
+1,2024,paper,Sparse autoencoders for dense text embeddings reveal hierarchical feature sub-structure,Christine Ye; Charles O& x27 Neill; John Wu; Kartheik Iyer,,,sciforDL2024.txt
+1,2024,paper,Learnability in the Context of Neural Tangent Kernels,Progyan Das; Dwip Dalal,,,sciforDL2024.txt
+1,2024,paper,The Master Key Filters Hypothesis: Deep Filters Are General,Zahra Babaiee; Peyman M. Kiasari; Daniela Rus; Radu Grosu,,,sciforDL2024.txt
+1,2024,paper,The Unreasonable Ineffectiveness of the Deeper Layers,Andrey Gromov; Kushal Tirumala; Hassan Shapourian; Paolo Glorioso; Dan Roberts,,,sciforDL2024.txt
+1,2024,paper,Probing the Decision Boundaries of In-context Learning in Large Language Models Download PDF,Siyan Zhao; Tung Nguyen; Aditya Grover,,,sciforDL2024.txt
+1,2024,paper,The Pitfalls of Memorization: When Memorization Hinders Generalization,Reza Bayat; Mohammad Pezeshki; Elvis Dohmatob; David Lopez-Paz; Pascal Vincent,,,sciforDL2024.txt
+1,2024,paper,"Twin Studies"" of Factors in OOD Generalization",Victoria R. Li; Jenny Kaufmann; David Alvarez-Melis; Naomi Saphra,,,sciforDL2024.txt
+1,2024,paper,Hiding in a Plain Sight: Out-of-Distribution Data in the Logit Space Embeddings,Vangjush Komini; Sarunas Girdzijauskas,,,sciforDL2024.txt
+1,2024,paper,Is Saliency Really Captured By Gradient?,Nehal Yasin; Jonathon Hare; Antonia Marcu,,,sciforDL2024.txt
+1,2024,paper,A Continuous-Time Analysis of Adaptive Optimization and Normalization,Rhys Gould; Hidenori Tanaka,,,sciforDL2024.txt
+1,2024,paper,Logicbreaks: A Framework for Understanding Subversion of Rule-based Inference,Anton Xue; Avishree Khare; Rajeev Alur; Surbhi Goel; Eric Wong,,,sciforDL2024.txt
+1,2024,paper,Revealing the Learning Process in Reinforcement Learning Agents Through Attention-Oriented Metrics,Charlotte Beylier; Simon M. Hofmann; Nico Scherf,,,sciforDL2024.txt
+1,2024,paper,Training Neural Networks for Modularity aids Interpretability,Satvik Golechha; Dylan Cope; Nandi Schoots,,,sciforDL2024.txt
+1,2024,paper,Denoising for Manifold Extrapolation,Zeyu Yun; Galen Chuang; Derek Dong; Yubei Chen,,,sciforDL2024.txt
+1,2024,paper,A Method on Searching Better Activation Functions,Haoyuan Sun; Zihao Wu; Bo Xia; Pu Chang; Zibin Dong; Yifu Yuan; Yongzhe Chang; Xueqian Wang,,,sciforDL2024.txt
+1,2024,paper,Pre-processing and Compression: Understanding Hidden Representation Refinement Across Imaging Domains via Intrinsic Dimension,Nicholas Konz; Maciej Mazurowski,,,sciforDL2024.txt
+1,2024,paper,Model Recycling: Model component reuse to promote in-context learning,Lindsay Smith; Chase Goddard; Vudtiwat Ngampruetikorn; David Schwab,,,sciforDL2024.txt
+1,2024,paper,Emergence of Hierarchical Emotion Representations in Large Language Models,Bo Zhao; Maya Okawa; Eric Bigelow; Rose Yu; Tomer Ullman; Hidenori Tanaka,,,sciforDL2024.txt
+1,2024,paper,Towards Understanding In-Context Learning with Contrastive Demonstrations and Saliency Maps,Zongxia Li; Paiheng Xu; Fuxiao Liu; Hyemi Song,,,sciforDL2024.txt
+1,2024,paper,Amplified Early Stopping Bias: Overestimated Performance with Deep Learning,Nona Rajabi; Antonio Ribeiro; Miguel Vasco; Danica Kragic,,,sciforDL2024.txt
+1,2024,paper,The Evolution of Statistical Induction Heads: In-Context Learning Markov Chains,Ezra Edelman; Nikolaos Tsilivis; Surbhi Goel; Benjamin Edelman; Eran Malach,,,sciforDL2024.txt
+1,2024,paper,Transformers can reinforcement learn to approximate Gittins Index,Vladimir Petrov; Nikhil Vyas; Lucas Janson,,,sciforDL2024.txt
+1,2024,paper,Understanding the Limitations of B-Spline KANs: Convergence Dynamics and Computational Efficiency,Avik Pal; Dipankar Das,,,sciforDL2024.txt
+1,2024,paper,Structure Development in List Sorting Transformers,Einar Urdshals; Jasmina Urdshals,,,sciforDL2024.txt
+1,2024,paper,Robust Learning in Bayesian Parallel Branching Graph Neural Networks: The Narrow Width Limit,Zechen Zhang; Haim Sompolinsky,,,sciforDL2024.txt
+1,2024,paper,Testing knowledge distillation theories with dataset size,Giulia Lanzillotta; Felix Sarnthein; Gil Kur; Thomas Hofmann; Bobby He,,,sciforDL2024.txt
+1,2024,paper,Antonio Sclocchi: Unraveling the Latent Hierarchical Structure of Language and Images via Diffusion Models,Antonio Sclocchi; Noam Levi; Alessandro Favero; Matthieu Wyart,,,sciforDL2024.txt
+1,2024,paper,Bao Pham: Memorization to Generalization: The Emergence of Diffusion Models from Associative Memory,Bao Pham; Gabriel Raya; Matteo Negri; Mohammed Zaki; Luca Ambrogioni; Dmitry Krotov,,,sciforDL2024.txt
+1,2024,paper,"Yasaman Bahri, Andrew Gordon Wilson, Misha Belkin, Tom Goldstein, Eero Simoncelli",Yasaman Bahri; Andrew Wilson; Misha Belkin; Eero Simoncelli; Tom Goldstein; Surya Ganguli,,,sciforDL2024.txt
+1,2024,paper,Memorization to Generalization: The Emergence of Diffusion Models from Associative Memory,Bao Pham; Gabriel Raya; Matteo Negri; Mohammed Zaki; Luca Ambrogioni; Dmitry Krotov,,,sciforDL2024.txt
+1,2024,paper,Language model scaling laws and zero-sum learning,Andrei Mircea; Ekaterina Lobacheva; Supriyo Chakraborty; Nima Chitsazan; Irina Rish,,,sciforDL2024.txt
+1,2024,paper,Evaluating Loss Landscapes from a Topology Perspective,Tiankai Xie; Caleb Geniesse; Jiaqing Chen; Yaoqing Yang; Dmitriy Morozov; Michael Mahoney; Ross Maciejewski; Gunther Weber,,,sciforDL2024.txt
+1,2024,paper,Training Dynamics of Convolutional Neural Networks for Learning the Derivative Operator,Erik Wang; Yongji Wang; Ching-Yao Lai,,,sciforDL2024.txt
+1,2024,paper,Understanding the Transient Nature of In-Context Learning: The Window of Generalization,Core Francisco Park; Ekdeep S Lubana; Hidenori Tanaka,,,sciforDL2024.txt
+1,2024,paper,Learning Stochastic Rainbow Networks,Vivian White; Muawiz Chaudhary; Guy Wolf; Guillaume Lajoie; Kameron Decker Harris,,,sciforDL2024.txt
+1,2024,paper,SolidMark: How to Evaluate Memorization in Image Generative Models,Nicky Kriplani; Minh Pham; Malikka Rajshahi; Chinmay Hegde; Niv Cohen,,,sciforDL2024.txt
+1,2024,paper,Token-token correlations predict the scaling of the test loss with the number of input tokens,Francesco Cagnetta; Matthieu Wyart,,,sciforDL2024.txt
+1,2024,paper,"Explicit Regularisation, Sharpness and Calibration",Israel Mason-Williams; Fredrik Ekholm; Ferenc Huszar,,,sciforDL2024.txt
+1,2024,paper,Knowledge Distillation for Teaching Symmetry Invariances,Patrick Odagiu; Nicole Nobili; Fabian Dionys Schrag; Yves Bicker; Yuhui Ding,,,sciforDL2024.txt
+1,2024,paper,Generalization vs Specialization under Concept Shift,Alex Nguyen; David Schwab; Vudtiwat Ngampruetikorn,,,sciforDL2024.txt
+1,2024,paper,Unraveling the Latent Hierarchical Structure of Language and Images via Diffusion Models,Antonio Sclocchi; Noam Levi; Alessandro Favero; Matthieu Wyart,,,sciforDL2024.txt
+1,2024,paper,Stitching Sparse Autoencoders of Different Sizes,Patrick Leask; Bart Bussmann; Joseph Bloom; Curt Tigges; Noura Al Moubayed; Neel Nanda,,,sciforDL2024.txt
+1,2024,paper,Illusions as features: the generative side of recognition,Tahereh Toosi; Kenneth Miller,,,sciforDL2024.txt
+1,2024,paper,Exploring model depth and data complexity through the lens of cellular automata,Tianyu He; Darshil Doshi; Aritra Das; Andrey Gromov,,,sciforDL2024.txt
+1,2024,paper,We Need Far Fewer Unique Filters Than We Thought,Zahra Babaiee; Peyman M. Kiasari; Daniela Rus; Radu Grosu,,,sciforDL2024.txt
+1,2024,paper,How Learning Rates Shape Neural Network Focus: Insights from Example Ranking,Ekaterina Lobacheva; Keller Jordan; Aristide Baratin; Nicolas Le Roux,,,sciforDL2024.txt
+1,2024,paper,Alice in Wonderland: Simple Tasks Reveal Severe Generalization and Basic Reasoning Deficits in State-Of-the-Art Large Language Models,Marianna Nezhurina; Lucia Cipolina Kun; Mehdi Cherti; Jenia Jitsev,,,sciforDL2024.txt
+1,2024,paper,Causation Does Not Imply Correlation: A Study of Circuit Mechanisms and Model Behaviors,Jenny Kaufmann; Victoria R. Li; Martin Wattenberg; David Alvarez-Melis; Naomi Saphra,,,sciforDL2024.txt
+1,2024,paper,Boundaries of stable regions in activation space of LLMs become sharper with more compute,Jett Janiak; Jacek Karwowski; Chatrik Mangat; Giorgi Giglemiani; Nora Petrova; Stefan Heimersheim,,,sciforDL2024.txt
+1,2024,paper,"Measuring the Reliability of Causal Probing Methods: Tradeoffs, Limitations, and the Plight of Nullifying Interventions",Marc Canby; Adam Davies; Chirag Rastogi; Julia C Hockenmaier,,,sciforDL2024.txt
+1,2024,paper,Impact of Label Noise on Learning Complex Features,Rahul Vashisht; P Kumar; Harsha Vardhan Govind; Harish Guruprasad Ramaswamy,,,sciforDL2024.txt
+1,2024,paper,How rare events shape the learning curves of hierarchical data,Hyunmo Kang; Francesco Cagnetta; Matthieu Wyart,,,sciforDL2024.txt
+1,2024,paper,Specialization-generalization transition in in-context learning of linear functions,Chase Goddard; Lindsay Smith; Vudtiwat Ngampruetikorn; David Schwab,,,sciforDL2024.txt
+1,2024,paper,Knowledge Distillation: The Functional Perspective,Gabryel Mason-Williams; Israel Mason-Williams; Mark Sandler,,,sciforDL2024.txt
+1,2024,paper,Are Capsule Networks Texture or Shape Biased?,Riccardo Renzulli; Dominik Vranay; Marco Grangetto,,,sciforDL2024.txt
+1,2024,paper,Sometimes I am a Tree: Data Drives Fragile Hierarchical Generalization,Tian Qin; Naomi Saphra; David Alvarez-Melis,,,sciforDL2024.txt
+1,2024,paper,EmoCAM: Toward Understanding What Drives CNN-based Emotion Recognition,Youssef Doulfoukar; Laurent Mertens; Joost Vennekens,,,sciforDL2024.txt
+1,2024,paper,Improving Deep Learning Speed and Performance through Synaptic Neural Balance,Antonios Alexos; ian domingo; Pierre Baldi,,,sciforDL2024.txt
+1,2024,paper,Is Expressivity Essential for the Predictive Performance of Graph Neural Networks?,Fabian Jogl; Pascal Welke; Thomas Gärtner,,,sciforDL2024.txt
+1,2024,paper,Is network fragmentation a useful complexity measure?,Coenraad Mouton; Randle Rabe; Daniël Haasbroek; Marthinus Theunissen; Hermanus Potgieter; Marelie Davel,,,sciforDL2024.txt
+1,2024,paper,Comparing Apples and Oranges: is Stitching Similarity a Load of Spheres?,Damian Smith; Antonia Marcu,,,sciforDL2024.txt
+1,2024,paper,Emergent properties with repeated examples,Francois Charton; Julia Kempe,,,sciforDL2024.txt
+1,2024,paper,Rethinking Knowledge Transfer in Learning Using Privileged Information,Danil Provodin; Bram van den Akker; Christina Katsimerou; Maurits Clemens Kaptein; Mykola Pechenizkiy,,,sciforDL2024.txt
+1,2024,session,Talks and panels,,,,sciforDL2024.txt
+1,2024,talk,Can transformers solve harder problems than they were trained on? Scaling up test-time computation via recurrence,Tom Goldstein,Talks and panels,,sciforDL2024.txt
+1,2024,talk,An analytic theory of creativity in convolutional diffusion models,Surya Ganguli,Talks and panels,,sciforDL2024.txt
+1,2024,talk,Exploring and Improving Planning Capabilities of LLMs,Hanie Sedghi,Talks and panels,,sciforDL2024.txt
+1,2024,talk,Zico Kolter: Is this really science? A lukewarm defense of alchemy,J. Zico Kolter,Talks and panels,,sciforDL2024.txt
+1,2024,talk,Building on observations: some personal experience,Misha Belkin,Talks and panels,,sciforDL2024.txt
+1,2024,talk,Standard adversarial attacks only fool the final layer,Stanislav Fort,Talks and panels,,sciforDL2024.txt
+1,2024,talk,Effectiveness of Sparse Autoencoder for understanding and removing gender bias in LLMs,Praveen Hegde,Talks and panels,,sciforDL2024.txt
+1,2024,session,Organizers,,,,sciforDL2024.txt
+1,2024,talk,Organizing committee,Zahra Kadkhodaie (organizer); Florentin Guth (organizer); Sanae Lotfi (organizer); Davis Brown (organizer); Micah Goldblum (organizer); Valentin De Bortoli (organizer); Andrew Saxe (organizer),Organizers,,sciforDL2024.txt

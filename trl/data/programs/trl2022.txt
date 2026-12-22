@@ -1,0 +1,34 @@
+# TRL 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/49995 (read 2026-12-22)
+Analysis of the Attention in Tabular Language Models | Aneta Koleva {Aneta Koleva Dblpchexaejd}; Martin Ringsquandl {Martin Ringsquandl Dblpbdexdfbi}; Volker Tresp {Volker Tresp Dblptxvolkertresp}
+STable: Table Generation Framework for Encoder-Decoder Models | Michał Pietruszka {Michał Pietruszka Dblpcghxffjd}; Michał Turski {Michał Turski Dblpdabxddba}; Łukasz Borchmann {Łukasz Borchmann Dblpbiexighc}; Tomasz Dwojak {Tomasz Dwojak Dblpbiaxffga}; Gabriela Pałka {Gabriela Pałka Dblpcfexaibh}; Karolina Szyndler {Karolina Szyndler Dblpdbjxgjih}; Dawid Jurkiewicz {Dawid Jurkiewicz Dblpcfexaihc}; Łukasz Garncarek {Łukasz Garncarek Dblpcchxabfe}
+Transfer Learning with Deep Tabular Models | Roman Levin {Roman Levin Dblpchixdcab}; Valeriia Cherepanova {Valeriia Cherepanova Dblpcfjxbhai}; Avi Schwarzschild {Avi Schwarzschild Dblpcejxjdde}; Arpit Bansal {Arpit Bansal Dblpbjaxjbbe}; C. Bayan Bruss {C. Bayan Bruss Dblpceexccjd}; Tom Goldstein {Tom Goldstein Dblpcfxibie}; Andrew Wilson {Andrew Wilson Dblpgfxbaefd}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}
+Towards Parameter-Efficient Automation of Data Wrangling Tasks with Prefix-Tuning | David Vos {David Vos Dblpdexfifh}; Till Döhmen {Till Döhmen Dblpbgjxfcbi}; Sebastian Schelter {Sebastian Schelter Dblpbbixhccj}
+TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second | Noah Hollmann {Noah Hollmann Dblpcaexchff}; Samuel Müller {Samuel Müller Dblpciexjgff}; Katharina Eggensperger {Katharina Eggensperger Dblpbfcxgbfa}; Frank Hutter {Frank Hutter Dblpijxfdid}
+The Need for Tabular Representation Learning: An Industry Perspective | Joyce Cahoon {Joyce Cahoon Dblpcedxjcch}; Alexandra Savelieva {Alexandra Savelieva Dblphcxbadai}; Andreas Mueller; Avrilia Floratou {Avrilia Floratou Dblpaixhjjc}; Carlo Curino {Carlo Curino Dblpcxcarlocurino}; Hiren Patel {Hiren Patel Dblpcdxfbde}; Jordan Henkel {Jordan Henkel Dblpcbhxbjcc}; Markus Weimer {Markus Weimer Dblpijxgfac}; Roman Batoukov {Roman Batoukov Dblpcgjxcghf}; Shaleen Deep {Shaleen Deep Dblpbdjxjdfg}; Venkatesh Emani; Richard Wydrowski; Nellie Gustafsson
+SAINT: Improved Neural Networks for Tabular Data via Row Attention and Contrastive Pre-Training | Gowthami Somepalli {Gowthami Somepalli Dblpcigxfabc}; Avi Schwarzschild {Avi Schwarzschild Dblpcejxjdde}; Micah Goldblum {Micah Goldblum Dblpcebxhcdb}; C. Bayan Bruss {C. Bayan Bruss Dblpceexccjd}; Tom Goldstein {Tom Goldstein Dblpcfxibie}
+Generic Entity Resolution Models | Jiawei Tang {Jiawei Tang Dblpcbdxjigj}; Yifei Zuo {Yifei Zuo Dblpbghxhjcj}; Lei Cao; Samuel Madden {Samuel Madden Dblpmxsamuelmadden}
+RoTaR: Efficient Row-Based Table Representation Learning via Teacher-Student Training (Short Paper) | Zui Chen {Zui Chen Dblpccexdcae}; Lei Cao; Samuel Madden {Samuel Madden Dblpmxsamuelmadden}
+SiMa: Federating Data Silos using GNNs | Christos Koutras {Christos Koutras Dblpcabxbdjf}; Rihan Hai; Kyriakos Psarakis {Kyriakos Psarakis Dblpcfexcgfa}; Marios Fragkoulis {Marios Fragkoulis Dblpbegxhigb}; Asterios Katsifodimos {Asterios Katsifodimos Dblpgexhejh}
+STUNT: Few-shot Tabular Learning with Self-generated Tasks from Unlabeled Tables | Jaehyun Nam {Jaehyun Nam Dblpbgcxfcch}; Jihoon Tack {Jihoon Tack Dblpcghxfeih}; Kyungmin Lee {Kyungmin Lee Dblpfhxfbbi}; Hankook Lee {Hankook Lee Dblpccdxedjd}; Jinwoo Shin {Jinwoo Shin Dblpdbxhagc}
+Towards Foundation Models for Relational Databases [Vision Paper] | Liane Vogel {Liane Vogel Dblpdbixjbcf}; Benjamin Hilprecht {Benjamin Hilprecht Dblpcdaxecaj}; Carsten Binnig {Carsten Binnig Dblpefxbffj}
+RegCLR: A Self-Supervised Framework for Tabular Representation Learning in the Wild | Weiyao Wang {Weiyao Wang Dblpcagxgbidyc}; Byung-Hak Kim {Byung-Hak Kim Dblpfjxiadg}; Varun Ganapathi {Varun Ganapathi Dblphdxdjee}
+Diffusion models for missing value imputation in tabular data | Shuhan Zheng {Shuhan Zheng Dblpdbjxijdi}; Nontawat Charoenphakdee {Nontawat Charoenphakdee Dblpcchxdahe}
+STab: Self-supervised Learning for Tabular Data | Ehsan Hajiramezanali {Ehsan Hajiramezanali Dblpccfxdeig}; Max Shen {Max Shen Dblpcddxjjei}; Gabriele Scalia {Gabriele Scalia Dblpcabxjcfi}; Nathaniel Diamant {Nathaniel Diamant Dblpcjaxcahf}
+MapQA: A Dataset for Question Answering on Choropleth Maps | Shuaichen Chang {Shuaichen Chang Dblpcdaxefjg}; David Palzer {David Palzer Dblpbgjxahhj}; Jialin Li {Jialin Li Dblphfxejce}; Eric Fosler-Lussier {Eric Fosler-Lussier Dblpiaxgdcg}; Ningchuan Xiao {Ningchuan Xiao Dblpfjxchi}
+CASPR: Customer Activity Sequence based Prediction and Representation | Damian Kowalczyk {Damian Kowalczyk Dblpcjbxahaa}; Pin-Jung Chen {Pin-Jung Chen Dblpcagxgbbg}; Sahil Bhatnagar {Sahil Bhatnagar Dblpchdxhijf}
+MET: Masked Encoding for Tabular Data | Kushal Majmundar {Kushal Majmundar Dblpcggxbajj}; Sachin Goyal {Sachin Goyal Dblpicxcgaf}; Praneeth Netrapalli {Praneeth Netrapalli Dblpfexihhf}; Prateek Jain {Prateek Jain Dblpdcxegfyc}
+Conditional Contrastive Networks | Emily Mu {Emily Mu Dblpdfbxafaa}; John Guttag {John Guttag Dblpgxjohnvguttag}
+Structural Embedding of Data Files with MAGRITTE | Gerardo Vitagliano {Gerardo Vitagliano Dblpcejxeacd}; Mazhar Hameed; Felix Naumann {Felix Naumann Dblpnxfelixnaumann}
+Active Learning with Table Language Models | Martin Ringsquandl {Martin Ringsquandl Dblpbdexdfbi}; Aneta Koleva {Aneta Koleva Dblpchexaejd}
+Self-supervised Representation Learning Across Sequential and Tabular Features Using Transformers | Rajat Agarwal {Rajat Agarwal Dblpjbxebbi}; Anand Muralidhar {Anand Muralidhar Dblpijxbbbec}; Agniva Som; Hemant Kowshik {Hemant Kowshik Dblpjcxgjei}
+Self Supervised Pre-training for Large Scale Tabular Data | Sharad Chitlangia {Sharad Chitlangia Dblpcejxjdfh}; Anand Muralidhar {Anand Muralidhar Dblpijxbbbec}; Rajat Agarwal {Rajat Agarwal Dblpjbxebbi}
+Tabular Data Generation: Can We Fool XGBoost ? | EL Hacen Zein; Tanguy Urvoy {Tanguy Urvoy Dblpbhxfiib}
+@session Talks and panels |
+@talk Structured Data Inside and Out | Alon Halevy
+@talk Self-supervised Pre-training on Tables | Huan Sun {Huan Sun Dblpddxcjfcyb}
+@talk Pre-trained Models for Learned DBMS Components | Carsten Binnig {Carsten Binnig Dblpefxbffj}
+@talk Unsupervised Methods for Table and Schema Understanding | Graham Neubig {Graham Neubig Dblpadxibff}
+@talk Program Synthesis from Semi-Structured Context | Xinyun Chen {Xinyun Chen Dblpadxiejf}
+@session Organizers |
+@talk Organizing committee | Madelon Hulsebos {Madelon Hulsebos Dblpccgxfhef} [organizer]; Bojan Karlaš {Bojan Karlaš Dblpbifxahib} [organizer]; Pengcheng Yin {Pengcheng Yin Dblpbdaxhdif} [organizer]; haoyu dong [organizer]

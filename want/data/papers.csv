@@ -1,0 +1,52 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Training and inference of large language models using 8-bit floating point,Sergio Perez; Yan Zhang; James Briggs; Charles Blake; Josh Levy-Kramer; Paul Balanca; Carlo Luschi; Stephen Barlow; Andrew Fitzgibbon,,,want2023.txt
+1,2023,paper,MatFormer: Nested Transformer for Elastic Inference,Fnu Devvrit; Sneha Kudugunta; Aditya Kusupati; Tim Dettmers; Kaifeng Chen; Inderjit Dhillon; Yulia Tsvetkov; Hannaneh Hajishirzi; Sham Kakade; Ali Farhadi; Prateek Jain,,,want2023.txt
+1,2023,paper,Sparse Backpropagation for MoE Training,Liyuan Liu; Jianfeng Gao; Weizhu Chen,,,want2023.txt
+1,2023,paper,Efficient Parallelization Layouts for Large-Scale Distributed Model Training,Johannes Hagemann; Samuel Weinbach; Konstantin Dobler; Maximilian Schall; Gerard de Melo,,,want2023.txt
+1,2023,paper,CoTFormer: More Tokens With Attention Make Up For Less Depth,Amirkeivan Mohtashami; Matteo Pagliardini; Martin Jaggi,,,want2023.txt
+1,2023,paper,Efficient LLM Training and Inference on GPUs,Mohammad Shoeybi; Bryan Catanzaro,,,want2023.txt
+1,2023,paper,AI4HPC: Library to Train AI Models on HPC Systems using CFD Datasets,Eray Inanc; Rakesh Sarma; Marcel Aach; Rocco Sedona; Andreas Lintermann,,,want2023.txt
+1,2023,paper,Efficient and Approximate Per-Example Gradient Norms for Gradient Noise Scale,Gavia Gray; Anshul Samar; Joel Hestness,,,want2023.txt
+1,2023,paper,Towards Cheaper Inference in Deep Networks with Lower Bit-Width Accumulators,Yaniv Blumenfeld; Itay Hubara; Daniel Soudry,,,want2023.txt
+1,2023,paper,ReffAKD: Resource-efficient Autoencoder-based Knowledge Distillation,Divyang Doshi; Jung-Eun Kim,,,want2023.txt
+1,2023,paper,Scene-adaptive Knowledge Distillation for Sequential Recommendation via Differentiable Architecture Search,Lei Chen; Fajie Yuan; Jiaxi Yang; Min Yang; Chengming Li,,,want2023.txt
+1,2023,paper,Remaining-Useful-Life Prediction and Uncertainty Quantification using LSTM Ensembles for Aircraft Engines,Oishi Deb; Emmanouil Benetos; Philip Torr,,,want2023.txt
+1,2023,paper,LightSeq: : Sequence Level Parallelism for Distributed Training of Long Context Transformers,Dacheng Li; Rulin Shao; Anze Xie; Eric Xing; Joseph Gonzalez; Ion Stoica; Xuezhe Ma; Hao Zhang,,,want2023.txt
+1,2023,paper,FlexTrain: A Dynamic Training Framework for Heterogeneous Devices Environments,Mert Unsal; Ali Maatouk; Antonio De Domenico; Nicola Piovesan; Fadhel Ayed,,,want2023.txt
+1,2023,paper,DYAD: A Descriptive Yet Abjuring Density efficient approximation to linear neural network layers,Sarin Chandy; Varun Prashant Gangal; Yi Yang; Gabriel Maggiotti,,,want2023.txt
+1,2023,paper,Improving Deep Ensembles without Communication,Konstantinos Pitas; Michael Arbel; Julyan Arbel,,,want2023.txt
+1,2023,paper,ConcatPlexer : Additional Dim1 Batching for Faster ViTs,Donghoon Han; Seunghyeon Seo; Donghyeon Jeon; Jiho Jang; Chaerin Kong; Nojun Kwak,,,want2023.txt
+1,2023,paper,InstaTune: Instantaneous Neural Architecture Search During Fine-Tuning,Sharath Nittur Sridhar; Souvik Kundu; Sairam Sundaresan; Maciej Szankin; Anthony Sarah,,,want2023.txt
+1,2023,paper,ReLoRA: High-Rank Training Through Low-Rank Updates,Vladislav Lialin; Sherin Muckatira; Namrata Shivagunde; Anna Rumshisky,,,want2023.txt
+1,2023,paper,Sparse Iso-FLOP Transformations for Maximizing Training Efficiency,Vithursan Thangarasa; Shreyas Saxena; Abhay Gupta; Sean Lie,,,want2023.txt
+1,2023,paper,Embarrassingly Simple Dataset Distillation,Yunzhen Feng; Shanmukha Ramakrishna Vedantam; Julia Kempe,,,want2023.txt
+1,2023,paper,Model Tells You What to Discard: Adaptive KV Cache Compression for LLMs,Suyu Ge; Yunan Zhang; Liyuan Liu; Minjia Zhang; Jiawei Han; Jianfeng Gao,,,want2023.txt
+1,2023,paper,A Quadratic Synchronization Rule for Distributed Deep Learning,Xinran Gu; Kaifeng Lyu; Sanjeev Arora; Jingzhao Zhang; Longbo Huang,,,want2023.txt
+1,2023,paper,DAREL: Data Reduction with Losses for Training Acceleration of Real and Hypercomplex Neural Networks,Alexander Demidovskij; Aleksei Trutnev; Artyom Tugaryov; Igor Salnikov; Stanislav Pavlov,,,want2023.txt
+1,2023,paper,Accelerating Deep Learning using Ivy,Guillermo Sanchez-Brizuela; Ved Patwardhan; Matthew Barrett; Paul Anderson; Mustafa Hani; Daniel Lenton,,,want2023.txt
+1,2023,paper,Something for (almost) nothing: improving deep ensemble calibration using unlabeled data,Konstantinos Pitas; Julyan Arbel,,,want2023.txt
+1,2023,paper,LeanFlex-GKP: Advancing Hassle-Free Structured Pruning with Simple Flexible Group Count,Jiamu Zhang; Shaochen (Henry) Zhong; Andrew Ye; Zirui Liu; Kaixiong Zhou; Xia Hu; Shuai Xu; Vipin Chaudhary,,,want2023.txt
+1,2023,paper,Patch Gradient Descent: Training Neural Networks on Very Large Images,Deepak Gupta; Gowreesh Mago; Arnav Chavan; Dilip K. Prasad; Rajat Thomas,,,want2023.txt
+1,2023,paper,Batched Low-Rank Adaptation of Foundation Models,Yeming Wen; Swarat Chaudhuri,,,want2023.txt
+1,2023,paper,Local LoRA: Memory-Efficient Fine-Tuning of Large Language Models,Oscar Key; Jean Kaddour; Pasquale Minervini,,,want2023.txt
+1,2023,paper,Early Weight Averaging meets High Learning Rates for LLM Pre-training,Sunny Sanyal; Atula Neerkaje; Jean Kaddour; Abhishek Kumar; Sujay Sanghavi,,,want2023.txt
+1,2023,paper,Bandit-Driven Batch Selection for Robust Learning under Label Noise,Michal Lisicki; Graham Taylor; Mihai Nica,,,want2023.txt
+1,2023,paper,Maestro: Uncovering Low-Rank Structures via Trainable Decomposition,Samuel Horváth; Stefanos Laskaridis; Shashank Rajput; Hongyi Wang,,,want2023.txt
+1,2023,paper,DONUT-hole: DONUT Sparsification by Harnessing Knowledge and Optimizing Learning Efficiency,azhar shaikh; Michael Cochez; Denis Diachkov; Michiel de Rijcke; Sahar Yousefi,,,want2023.txt
+1,2023,paper,Sheared LLaMA: Accelerating Language Model Pre-training via Structured Pruning,Mengzhou Xia; Tianyu Gao; Zhiyuan Zeng; Danqi Chen,,,want2023.txt
+1,2023,paper,A foundation for exact binarized morphological neural networks,Theodore Aouad; Hugues Talbot,,,want2023.txt
+1,2023,paper,Training Bayesian Neural Networks with Sparse Subspace Variational Inference,Junbo Li; Zichen Miao; Qiang Qiu; Ruqi Zhang,,,want2023.txt
+1,2023,paper,Task Arithmetic with LoRA for Continual Learning,Rajas Chitale; Ankit Vaidya; Aditya Kane; Archana Ghotkar,,,want2023.txt
+1,2023,paper,Dynamic Observation Policies in Observation Cost-Sensitive Reinforcement Learning,Colin Bellinger; Mark Crowley; Isaac Tamblyn,,,want2023.txt
+1,2023,paper,Cooperative Learning for Cost-Adaptive Inference,Xingli Fang; Richard Bradford; Jung-Eun Kim,,,want2023.txt
+1,2023,paper,Generalisable Agents for Neural Network Optimisation,Kale-ab Tessera; Callum R. Tilbury; Sasha Abramowitz; Ruan John de Kock; Omayma Mahjoub; Benjamin Rosman; Sara Hooker; Arnu Pretorius,,,want2023.txt
+1,2023,session,Talks and panels,,,,want2023.txt
+1,2023,talk,A Data-Centric View on Workflows that Couple HPC with Large-Scale Models,Ana Gainaru,Talks and panels,,want2023.txt
+1,2023,talk,Rematerialization Algorithms for Memory-efficient Learning,Lionel Eyraud-Dubois,Talks and panels,,want2023.txt
+1,2023,talk,Navigating the Landscape of Enormous AI Model Training,Yang You,Talks and panels,,want2023.txt
+1,2023,talk,Enabling Efficient Trillion Parameter Scale Training for Deep Learning Models,Olatunji Ruwase,Talks and panels,,want2023.txt
+1,2023,talk,"Crafting Computational Efficiency for Large Models: Training Recipes, Scaling Strategies and Sparsity Sorcery with Specialized Hardware",Natalia Vassilieva,Talks and panels,,want2023.txt
+1,2023,talk,Tiny Graph Convolutional Networks with Topologically Consistent Magnitude Pruning,Hichem SAHBI,Talks and panels,,want2023.txt
+1,2023,panel,Panel Discussion,Yang You; Olatunji Ruwase; Natalia Vassilieva; Mohammad Shoeybi; Ana Gainaru; Lionel Eyraud-Dubois; Jean Kossaifi,Talks and panels,,want2023.txt
+1,2023,session,Organizers,,,,want2023.txt
+1,2023,talk,Organizing committee,Julia Gusak (organizer); Jean Kossaifi (organizer); Alena Shilova (organizer); Rocco Sedona (organizer); Cristiana Bentes (organizer); Animashree Anandkumar (organizer); Olivier Beaumont (organizer),Organizers,,want2023.txt

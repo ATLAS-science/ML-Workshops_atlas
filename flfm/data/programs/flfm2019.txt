@@ -1,0 +1,15 @@
+# FL@FM 2019, held with NeurIPS 2019
+# source: https://neurips.cc/Conferences/2019/Schedule?showEvent=13202 (read 2026-12-22)
+# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the organizers and the papers whose title is in dblp.
+Think Locally, Act Globally: Federated Learning with Local and Global Representations | Paul Pu Liang {Paul Pu Liang Dblpcahxjhej}; Terrance Liu {Terrance Liu Dblpcfgxajca}; Liu Ziyin {Liu Ziyin Dblpdjixdecayb}; Ruslan Salakhutdinov {Ruslan Salakhutdinov Dblpgcxfiie}; Louis-Philippe Morency {Louis-Philippe Morency Dblpdbxhdj}
+FedMD: Heterogenous Federated Learning via Model Distillation | Daliang Li {Daliang Li Dblpcadxgbdg}; Junpu Wang {Junpu Wang Dblpcjxgg}
+Private Federated Learning with Domain Adaptation | Daniel W. Peterson {Daniel W. Peterson Dblpcbixhdbd}; Pallika Kanani {Pallika Kanani Dblpbhixihcb}; Virendra J. Marathe {Virendra J. Marathe Dblpdgxffbc}
+Improving Federated Learning Personalization via Model Agnostic Meta Learning | Yihan Jiang {Yihan Jiang Dblpccaxfdie}; Jakub Konecný {Jakub Konecný Dblpbdjxaihc}; Keith Rush {Keith Rush Dblpcejxibdf}; Sreeram Kannan {Sreeram Kannan Dblpgbxihhe}
+MATCHA: Speeding Up Decentralized SGD via Matching Decomposition Sampling | Jianyu Wang {Jianyu Wang Dblpjixgiafybj}; Anit Kumar Sahu {Anit Kumar Sahu Dblpehxbajgg}; Zhouyi Yang {Zhouyi Yang Dblpcebxhdbh}; Gauri Joshi {Gauri Joshi Dblpbbjxdihc}; Soummya Kar {Soummya Kar Dblpdbxcabb}
+A Communication Efficient Vertical Federated Learning Framework | Yang Liu {Yang Liu Dblpfbxdhbaybgf}; Yan Kang {Yan Kang Dblpdcxbgfeyb}; Xinwei Zhang {Xinwei Zhang Dblpffxjihayb}; Liping Li {Liping Li Dblpfexgifaye}; Yong Cheng {Yong Cheng Dblpdexgchg}; Tianjian Chen {Tianjian Chen Dblpdcxgffa}; Mingyi Hong {Mingyi Hong Dblpfhxiafd}; Qiang Yang {Qiang Yang Dblpicxgdgcyb}
+Better Communication Complexity for Local SGD | Ahmed Khaled {Ahmed Khaled Dblpbfexdfjbyb}; Konstantin Mishchenko {Konstantin Mishchenko Dblpcccxjifd}; Peter Richtárik {Peter Richtarik Dblpgcxiaab}
+Federated Learning with Unbiased Gradient Aggregation and Controllable Meta Updating | Xin Yao {Xin Yao Dblpcgxdgegyd}; Tianchi Huang {Tianchi Huang Dblpccaxdeei}; Rui-Xiao Zhang {Rui-Xiao Zhang Dblpccaxddje}; Ruiyu Li {Ruiyu Li Dblpbhgxbejh}; Lifeng Sun {Lifeng Sun Dblpagxcbci}
+Exploring Private Federated Learning with Laplacian Smoothing | Zhicong Liang {Zhicong Liang Dblpbfdxgfci}; Bao Wang {Bao Wang Dblpeaxbadaeyb}; Quanquan Gu {Quanquan Gu Dblpfaxefjh}; Stanley J. Osher {Stanley J. Osher Dblpcexfdfj}; Yuan Yao {Yuan Yao Dblpcfxebca}
+Federated Learning with Bayesian Differential Privacy | Aleksei Triastcyn {Aleksei Triastcyn Dblpbcaxjafg}; Boi Faltings {Boi Faltings Dblpfxboifaltings}
+@session Organizers |
+@talk Organizing committee | Lixin Fan {Lixin Fan Dblpdgxdbbb} [organizer]; Jakub Konečný {Jakub Konecný Dblpbdjxaihc} [organizer]; Yang Liu {Yang Liu Dblpfbxdhbaybgf} [organizer]; Brendan McMahan {H. Brendan McMahan Dblpgexiji} [organizer]; Virginia Smith {Virginia Smith Dblpbcaxajcb} [organizer]; Han Yu [organizer]

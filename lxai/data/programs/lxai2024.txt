@@ -1,0 +1,53 @@
+# LatinX in AI 2024, held with NeurIPS 2024
+# source: https://neurips.cc/virtual/2024/workshop/105017 (read 2026-12-22)
+Anomaly Detection In The Wild: Can SSL Handle Strong Distribution Imbalances? | Daniel Otero {Daniel Otero Dblpbaxihfi}; Rafael Mateus {Rafael Mateus Dblpdgjxfedj}; Randall Balestriero {Randall Balestriero Dblpbhfxfdge}
+Towards Kinetic Manipulation of the Latent Space | Diego Porres {Diego Porres Dblpdafxefcd}
+Visualizing Linear RNNs Through Unrolling | Josue Casco-Rodriguez {Josue Casco-Rodriguez Dblpddbxgcgc}; Tyler Burley; CJ Barberan {CJ Barberan Dblpeehxfbje}; Imtiaz Humayun; Randall Balestriero {Randall Balestriero Dblpbhfxfdge}; Richard Baraniuk {Richard Baraniuk Dblpdcxciae}
+SignAttention: On the Interpretability of Transformer Models for Sign Language Translation | Oscar Stanchi {Oscar Stanchi Dblpddexebic}; Pedro Alejandro Dal Bianco {Pedro Alejandro Dal Bianco Dblpcjjxfgah}; Facundo Manuel Quiroga {Facundo Manuel Quiroga Dblpbhaxdbhd}; Franco Ronchetti {Franco Ronchetti Dblpbedxdbah}; Enzo Ferrante {Enzo Ferrante Dblpbdexjjaj}
+Apple Quality Estimation in the Near Infrared Spectral Band | Patricia Suarez {Patricia Suarez Dblpcadxbdha}; Angel Sappa; Boris Vintimilla
+On Divergence Measures for Training GFlowNets | Tiago Silva {Tiago Silva Dblpjixigjc}; Eliezer de Souza da Silva {Eliezer de Souza da Silva Dblpbfcxbdfa}; Diego Mesquita {Diego Mesquita Dblpbgdxecjd}
+Integrating OPC-UA with Data Mining and NLP techniques: A Systematic Literature Review | Henry Velesaca Lara; Alice Gomez
+A proposal for post-OCR spelling correction using Language Models | Sávio Santos; Byron L D Bezerra {Byron L D Bezerra Dblphfxbghd}; Arthur Neto; Cleber Zanchettin {Cleber Zanchettin Dblphfxfgcj}
+Benchmarking CNN-Based Systems for Corn Leaf Pest Detection using Fine-Tuning | Mariana Risco Cosavalente {Mariana Risco Cosavalente Dblpeacxdfib}; Sulei Román; Carlos Silva
+Enhancing the Generation of Predictions and Natural Language Explanations via Sparse Few-shot Fine-tuning and Prompting | Jesus Solano {Jesus Solano Dblpcegxidie}; Mardhiyah Sanni {Mardhiyah Sanni Dblpdidxgdfj}; Oana-Maria Camburu {Oana-Maria Camburu Dblpcdbxhghd}; Pasquale Minervini {Pasquale Minervini Dblpfixbabec}
+Identification of Antigen Specific B-cell receptors from single-cell V(D)J sequences using a Large Language Model, ASPred | Karen Paco; Zihao Zhang {Zihao Zhang Dblpbfhxahha}; Mariana Paco Mendivil; Peace Olatoyinbo; Sanaz Zebardast; Dhruv Patel {Dhruv Patel Dblpdbfxaice}; Isabel Condori; Jordan Lay; Karine Le Roch; Tristan Yang {Tristan Yang Dblpcebxjfij}; Jonathan Felix; Jeniffer Hernandez; Matthew Sazinsky; Ilya Tolstorukov; Stefano Lonardi {Stefano Lonardi Dblplxstefanolonardi}; Animesh Ray {Animesh Ray Dblpaixecee}
+Generative Interpolation of Sign Language Poses using RVQ-VAE | Fidel Omar Tito Cruz {Fidel Omar Tito Cruz Dblpchbxhcih}; Gissella Bejarano Nicho
+OPPI-GRF: Optimizing Protein-Protein Interaction Prediction with Graph-Based Representation and Fusion | Anusuya Krishnan {Anusuya Krishnan Dblpdfexiiij}; Isaias Ghebrehiwet {Isaias Ghebrehiwet Dblpdhexjhjg}
+Deep Learning as a Decision Financial Tool in the Oil and Gas Industry | Aguinaldo Junio Flor {Aguinaldo Junio Flor Dblpebgxjgcd}; Adiel de Almeida Filho
+Towards unearthing neglected climate innovative solutions using an LLM-based search tool | César Quilodrán-Casas {César Quilodrán-Casas Dblpcgdxffie}; Christopher Waite {Christopher Waite Dblpdjdxcdii}; Nicole Alhadeff {Nicole Alhadeff Dblpdjdxcjfb}; Diyona Dsouza {Diyona Dsouza Dblpdjdxbbja}; Cathal Hughes {Cathal Hughes Dblpdjdxccbc}; Larissa Kunstel-Tabet {Larissa Kunstel-Tabet Dblpdjcxjfca}; Alyssa Gilbert {Alyssa Gilbert Dblpdjcxjcfe}
+FC-Aligner: A Lightweight Regressor Model for Embedding Space Conversion | André Luiz Vieira e Silva; René Ferrari; Álvaro Nolibos {Álvaro Nolibos Dblpciaxhbea}; Gustavo Felipe
+A Kernel Two-Sample Test with the Representation Jensen-Shannon Divergence | Jhoan Keider Hoyos; Luis Sanchez Giraldo {Luis Sanchez Giraldo Dblpbgxiggf}
+Anomaly Detection in Industry 4.0: Supervised vs. Semi-supervised Approaches with OPC-UA integration | William Velesaca; Henry Velesaca Lara
+Human-Aided Discovery of Ancestral Graphs | Tiago Silva {Tiago Silva Dblpjixigjc}; Eliezer de Souza da Silva {Eliezer de Souza da Silva Dblpbfcxbdfa}; Antonio Gois {Antonio Gois Dblpcefxjaag}; Dominik Heider {Dominik Heider Dblpcjxcdef}; Samuel Kaski {Samuel Kaski Dblpgexficg}; Diego Mesquita {Diego Mesquita Dblpbgdxecjd}; Adele Ribeiro {Adele Ribeiro Dblpebdxfgbb}
+Rethinking Multi-Modal Tokenization for Reinforcement Learning with Transformers in Mobility-on-Demand Tasks | Gabriel Schwartz {Gabriel Schwartz Dblpgixbbdei}; Raphael Camargo
+TudoBonus: A Dataset for household appliance recognition to improve circular economy process | Flávio Santos; Michael da Cruz; Babak Rezaei {Babak Rezaei Dblpdeexihea}; Fabio Buiati {Fabio Buiati Dblpcdxbcfd}
+Incremental learning approach using fuzzy logic to mitigate catastrophic forgetting | Lívia de Souza Alexandre {Lívia de Souza Alexandre Dblpedfxibdc}; Cleber Zanchettin {Cleber Zanchettin Dblphfxfgcj}
+Health Prediction: A Comprehensive IoT-Driven Health Monitoring System with Machine Learning Analysis and XAI Insights | Marcelo da Silva {Marcelo da Silva Dblpbjexdihg}; Caio Marques Silva {Caio Marques Silva Dblpdicxdgeg}; Suane da Silva; Elizângela de Souza Rebouças; Caio Cunha; Cilis Benevides; Roger Sarmento; Houbing Song {Houbing Song Dblpejxfje}; Pedro Pedrosa Rebouças Filho {Pedro Pedrosa Rebouças Filho Dblpjbxchga}
+A Hybrid COMTE-LEFTIST Time-Series Explanation Method For a Time-series Classification Bitcoin Recommendation System | lucas rabelo; Teresa Ludermir {Teresa Ludermir Dblpdjexhbad}
+Distilling Visual Information into Symbolic Representations through Self-Supervised Learning | Victor Sebastian Martinez Pozos {Victor Sebastian Martinez Pozos Dblpeabxiedd}; Ivan Vladimir Meza Ruiz
+Training-Free Approach of Convolutional Neural Networks with Astrocyte-Inspired Architectures | Ana Ribas-Rodriguez {Ana Ribas-Rodriguez Dblpeaixiaab}; Vanessa Aguiar-Pulido {Vanessa Aguiar-Pulido Dblpidxji}; Francisco Cedron
+Evaluating Federated Kolmogorov-Arnold Networks on Non-IID Data | Arthur M. Sasse; Claudio de Farias
+Enhancing Graph-to-Text Systems in Low-Resource Settings: Distilling Chain-Of-Thought Reasoning For Task-Specific Workflows | David Guzman Piedrahita {David Guzman Piedrahita Dblpdicxjibc}; Arnisa Fazla {Arnisa Fazla Dblpdghxefcb}; Anna Kiepura {Anna Kiepura Dblpeecxdhbh}
+Keep on Swimming: Real Attackers Only Need Partial Knowledge of a Multi-Model System | Julian Collado {Julian Collado Dblpbhaxghee}; Kevin Stangl {Kevin Stangl Dblpbifxajfd}
+Evaluating the Usefulness of Large Language Models for Synthetic Samples Generation via Few-shot Learning | Maynara Souza; Flávio Santos; Cleber Zanchettin {Cleber Zanchettin Dblphfxfgcj}
+Testing Memory Capabilities in Large Language Models with the Sequential Ordered Recall Task | Mathis Pink {Mathis Pink Dblpdjaxafab}; Vy Vo {Vy Vo Dblpchfxdiff}; Qinyuan Wu {Qinyuan Wu Dblpchhxaghh}; Jianing Mu {Jianing Mu Dblpdjaxbfbh}; Javier Turek {Javier Turek Dblpdhxiaaa}; Uri Hasson {Uri Hasson Dblpggxicgh}; Kenneth Norman {Kenneth Norman Dblpcgjxcecc}; Sebastian Michelmann {Sebastian Michelmann Dblpcchxebaj}; Alexander Huth {Alexander Huth Dblpeexiiga}; Mariya Toneva {Mariya Toneva Dblpbgaxeghh}
+Optimizing the Gabriel graph construction algorithm | Jose Geraldo Fernandes {Jose Geraldo Fernandes Dblpdfixdhhj}; Vitor Hanriot; Antonio de Padua Braga {Antonio de Padua Braga Dblpgcxfeca}
+Adaptive LoRA Merging for Efficient Domain Incremental Learning | Luigi Quarantiello {Luigi Quarantiello Dblpdfcxeafi}; Eric Nuertey Coleman {Eric Nuertey Coleman Dblpdfhxeiic}; Julio Hurtado {Julio Hurtado Dblpbhixecff}; Vincenzo Lomonaco {Vincenzo Lomonaco Dblpbfhxfbch}
+Hyphatia: a Card-Not-Present Fraud Detection System based on Self-Supervised Tabular Learning | Josue Genaro Almaraz-Rivera {Josue Genaro Almaraz-Rivera Dblpdcbxcfcb}; Jose Antonio Cantoral-Ceballos {Jose Antonio Cantoral-Ceballos Dblpcbixhccb}; Juan Botero; Francisco Muñoz; Brian Martinez
+Improving Wild Pig Detection through Data Augmentation and Thermal Imagery: A Comparative Study of Model Performance | Alhim Adonai Vera Gonzalez {Alhim Adonai Vera Gonzalez Dblpdihxdiga}; Donghoon Kim {Donghoon Kim Dblpbjxehgh}
+Modeling cognitive processes of natural reading with transformer-based Language Models | Bruno Bianchi {Bruno Bianchi Dblpbfaxhdea}; Fermín Travi {Fermín Travi Dblpdajxgada}; Juan Esteban Kamienkowski {Juan Esteban Kamienkowski Dblpbegxaccf}
+Evaluating Privacy Risks in Synthetic Clinical Text Generation in Spanish | Luis Miranda {Luis Miranda Dblpcegxfacg}; Jocelyn Dunstan {Jocelyn Dunstan Dblpcgixafhd}; Matías Toro {Matías Toro Dblpbgjxgidg}; Federico Olmedo {Federico Olmedo Dblphjxhdjh}; Felix Melo
+@session Talks and panels |
+@talk Breaking Barriers: From a primary school classroom in South America to a top 10 University Worldwide | Jesus Solano {Jesus Solano Dblpcegxidie}
+@talk From MVP to Production - Scaling and Deploying Generative AI | Melissa Montes
+@talk Talk | Paula Ramos {Paula Ramos Dblpdibxcehb}
+@talk DNA-Diffusion: Leveraging Generative Models for Controlling Chromatin Accessibility and Gene Expression via Synthetic Regulatory Elements | Luca Pinello {Luca Pinello Dblpgbxiif}
+@talk Enhancing Medical NLP Systems: Integrating Upstash Vector and BGE-M3 for Accurate and Ethical Healthcare Data Management with Reduced Bias | BINXI XIE
+@talk User-Centered Feature Fusion | Marleny Hilasaca
+@talk Interpreting business process case outcome prediction with XAI | Ana Rocío Cárdenas Maita {Ana Rocío Cárdenas Maita Dblpbhaxeegf}
+@talk Subnormal Number Attacks on Binarized Neural Networks | Nicolás Berrios {Nicolás Berrios Dblpebaxedih}
+@talk Morphological Typology as a Determinant in BPE Subword Productivity and Language Modeling | Iñigo Parra {Iñigo Parra Dblpdghxeedf}
+@talk Collaborative Training | Ariana Villegas Suárez
+@talk Hand Gesture Classification Using Kolmogorov–Arnold Networks (KAN) | Edson Luque
+@session Organizers |
+@talk Organizing committee | Laura Montoya {Laura Montoya Dblpeedxijbi} [organizer]; Ana Maria Quintero [organizer]; Abraham Ramos [organizer]; Ana María Quintero-Ossa {Ana María Quintero-Ossa Dblpdddxaice} [organizer]; Daniel Otero {Daniel Otero Dblpbaxihfi} [organizer]

@@ -1,0 +1,100 @@
+# Climate Change AI 2020, held with NeurIPS 2020
+# source: https://neurips.cc/virtual/2020/workshop/16155 (read 2026-12-22)
+Climate Change and ML for Policy | Angel Hsu {Angel Hsu Dblpceexgggb}; Dava Newman {Dava Newman Dblpbjixfjhb}; James Rattling Leaf Sr.; Mouhamadou M Cisse {Mouhamadou M Cisse Dblpciaxbdbj}
+Climate Change and ML in the Private Sector | Aisha Walcott-Bryant {Aisha Walcott-Bryant Dblpbcdxgfch}; Lea Boche; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+pymgrid: An Open-Source Python Microgrid Simulator for Applied Artificial Intelligence Research | Gonzague Henri {Gonzague Henri Dblpcbdxgbag}; Tanguy Levent {Tanguy Levent Dblpcfdxibcj}; Avishai Halev {Avishai Halev Dblpchixifii}; Réda Alami {Réda Alami Dblpbgaxibij}; Philippe Cordier {Philippe Cordier Dblpchixhjec}
+The Human Effect Requires Affect: Addressing Social-Psychological Factors of Climate Change with Machine Learning | Kyle Tilbury {Kyle Tilbury Dblpcfixeidf}; Jesse Hoey {Jesse Hoey Dblpdfxbccc}
+A Temporally Consistent Image-based Sun Tracking Algorithm for Solar Energy Forecasting Applications | Quentin Paletta {Quentin Paletta Dblpcggxbfcb}; Joan Lasenby {Joan Lasenby Dblpgcxdidd}
+Characterization of Industrial Smoke Plumes from Remote Sensing Data | Michael Mommert {Michael Mommert Dblpcghxdceb}; Mario Sigel {Mario Sigel Dblpbidxdgea}; Marcel Neuhausler {Marcel Neuhausler Dblpchjxdhfc}; Linus Scheibenreif {Linus Scheibenreif Dblpcegxbhcc}; Damian Borth {Damian Borth Dblpeixbejc}
+Formatting the Landscape: Spatial conditional GAN for varying population in satellite imagery | Tomas Langer {Tomas Langer Dblpcidxfecf}; Natalia Fedorova {Natalia Fedorova Dblpbidxdcch}; Ron Hagensieker {Ron Hagensieker Dblpcagxggjb}
+Predicting Landsat Reflectance with Deep Generative Fusion | Shahine Bouabid {Shahine Bouabid Dblpcgaxaiff}; Maxim Chernetskiy {Maxim Chernetskiy Dblpcafxaidh}; Maxime Rischard {Maxime Rischard Dblpchixcjfb}; Jevgenij Gamper {Jevgenij Gamper Dblpccgxdjhj}
+Quantitative Assessment of Drought Impacts Using XGBoost based on the Drought Impact Reporter | Beichen Zhang {Beichen Zhang Dblphbxjcfhyh}; Fatima K. Abu Salem {Fatima K. Abu Salem Dblpgixcfhg}; Michael J. Hayes {Michael J. Hayes Dblpahxbedc}; Tsegaye Tadesse {Tsegaye Tadesse Dblpddxdddh}
+Monitoring the Impact of Wildfires on Tree Species with Deep Learning | Wang Zhou {Wang Zhou Dblpaexiffg}; Levente J. Klein {Levente J. Klein Dblpbcbxgccc}
+ForestNet: Classifying Drivers of Deforestation in Indonesia using Deep Learning on Satellite Imagery | Jeremy Irvin {Jeremy Irvin Dblpcajxjgdd}; Hao Sheng {Hao Sheng Dblphfxbahiyd}; Neel Ramachandran {Neel Ramachandran Dblpchixdbcj}; Sonja Johnson-Yu {Sonja Johnson-Yu Dblpchixdcjd}; Sharon Zhou {Sharon Zhou Dblpbhjxehfi}; Kyle Story {Kyle Story Dblpchixcgfd}; Rose Rustowicz {Rose Rustowicz Dblpchixchbe}; Cooper Elsworth {Cooper Elsworth Dblpchixdaeh}; Kemen Austin {Kemen Austin Dblpchixcjbb}; Andrew Y. Ng {Andrew Ng Dblpnxandrewyng}
+Deep learning architectures for inference of AC-OPF solutions | Thomas Falconer {Thomas Falconer Dblpcdjxafhg}; Letif Mones {Letif Mones Dblpbfjxehdg}
+Predicting the Solar Potential of Rooftops using Image Segmentation and Structured Data | Daniel de Barros Soares {Daniel de Barros Soares Dblpcjgxbifb}; François Andrieux {François Andrieux Dblpcjgxbjcb}; Bastien Hell {Bastien Hell Dblpcjgxcbei}; Julien Lenhardt {Julien Lenhardt Dblpcjgxbgei}; Jordi Badosa {Jordi Badosa Dblpcfdxiefb}; Sylvain Gavoille {Sylvain Gavoille Dblpcjgxbfig}; Stéphane Gaïffas {Stéphane Gaïffas Dblpfixjija}; Emmanuel Bacry {Emmanuel Bacry Dblphbxfgfc}
+NightVision: Generating Nighttime Satellite Imagery from Infra-Red Observations | Paula Harder {Paula Harder Dblpcgexfffd}; William K. Jones {William K. Jones Dblpiexdfib}; Redouane Lguensat {Redouane Lguensat Dblpbejxcejf}; Shahine Bouabid {Shahine Bouabid Dblpcgaxaiff}; James Fulton {James Fulton Dblpbhdxbcfd}; Dánell Quesada-Chacón {Dánell Quesada-Chacón Dblpchixifdc}; Aris Marcolongo {Aris Marcolongo Dblpchixigae}; Sofija Stefanovic {Sofija Stefanovic Dblpchixhjeb}; Yuhan Rao {Yuhan Rao Dblpbecxgcei}; Peter Manshausen {Peter Manshausen Dblpchixhifb}; Duncan Watson-Parris {Duncan Watson-Parris Dblpcfexdacb}
+Analyzing Sustainability Reports Using Natural Language Processing | Alexandra Luccioni {Alexandra Luccioni Dblpcjcxecai}; Emily Baylor {Emily Baylor Dblpchixichf}; Nicolas Duchene {Nicolas Duchene Dblpchixiddj}
+Street to Cloud: Improving Flood Maps With Crowdsourcing and Semantic Segmentation | Veda Sunkara {Veda Sunkara Dblpchixifba}; Matthew Purri {Matthew Purri Dblpcdjxffjg}; Bertrand Le Saux {Bertrand Le Saux Dblpegxeabj}; Jennifer Adams {Jennifer Adams Dblpbidxfaea}
+Graph Neural Networks for Improved El Ni√±o Forecasting | Salva Rühling Cachay {Salva Rühling Cachay Dblpciaxbabg}; Emma Erickson {Emma Erickson Dblpciaxbaee}; Arthur Fender C. Bucker {Arthur Fender C. Bucker Dblpciaxaiei}; Ernest Pokropek {Ernest Pokropek Dblpcfjxbbjg}; Willa Potosnak {Willa Potosnak Dblpciaxaffa}; Salomey Osei {Salomey Osei Dblpchfxjjca}; Björn Lütjens {Björn Lütjens Dblpccixicda}
+Narratives and Needs: Analyzing Experiences of Cyclone Amphan Using Twitter Discourse | Ancil Crayton {Ancil Crayton Dblpcchxccij}; João Fonseca {João Fonseca Dblpfaxjejh}; Kanav Mehra {Kanav Mehra Dblpcaaxbfcg}; Michelle Ng {Michelle Ng Dblpchexcbag}; Jared Ross {Jared Ross Dblpchexcaci}; Marcelo Sandoval-Castañeda {Marcelo Sandoval-Castañeda Dblpchexcebf}; Rachel von Gnechten {Rachel von Gnechten Dblpchexcagj}
+Satellite imagery analysis for Land Use, Land Use Change and Forestry: A pilot study in Kigali, Rwanda | Bright Aboh {Bright Aboh Dblpchaxbdbi}; Alphonse Mutabazi {Alphonse Mutabazi Dblpchaxbafb}
+EarthNet2021: A novel large-scale dataset and challenge for forecasting localized climate impacts | Christian Requena-Mesa {Christian Requena-Mesa Dblpccjxfdbe}; Vitus Benson {Vitus Benson Dblpchjxdajf}; Joachim Denzler {Joachim Denzler Dblpdxjoachimdenzler}; Jakob Runge {Jakob Runge Dblpbcaxhgjf}; Markus Reichstein {Markus Reichstein Dblpajxjgbj}
+DeepWaste: Applying Deep Learning to Waste Classification for a Sustainable Planet | Yash Narayan {Yash Narayan Dblpcidxfjca}
+VConstruct: Filling Gaps in Chl-a Data Using a Variational Autoencoder | Matthew Ehrler {Matthew Ehrler Dblpciexahha}; Neil A. Ernst {Neil A. Ernst Dblpgixdgjb}
+ACED: Accelerated Computational Electrochemical systems Discovery | Rachel C. Kurchin {Rachel C. Kurchin Dblpchixcggi}; Eric Muckley {Eric Muckley Dblpchixcdgd}; Lance Kavalsky {Lance Kavalsky Dblpchixcjcg}; Vinay I. Hegde {Vinay I. Hegde Dblpdhcxhbfe}; Dhairya Gandhi {Dhairya Gandhi Dblpcdaxdfhf}; Xiaoyu Sun {Xiaoyu Sun Dblpcdxhhge}; Matthew Johnson {Matthew Johnson Dblpbhixcicf}; Alan Edelman {Alan Edelman Dblphjxebgg}; James E. Saal {James E. Saal Dblpcbbxagag}; Christopher Vincent Rackauckas {Christopher Vincent Rackauckas Dblpccdxgaia}; Bryce Meredig {Bryce Meredig Dblpbjexehcg}; Viral B. Shah {Viral B. Shah Dblpbbjxfbbc}; Venkatasubramanian Viswanathan {Venkatasubramanian Viswanathan Dblphcxbaiac}
+Loosely Conditioned Emulation of Global Climate Models With Generative Adversarial Networks | Alexis Ayala {Alexis Ayala Dblpcfcxegae}; Christopher Drazic {Christopher Drazic Dblpcjcxhgcd}; Brian Hutchinson {Brian Hutchinson Dblpjfxcfch}; Ben Kravitz {Ben Kravitz Dblpbfixfede}; Claudia Tebaldi {Claudia Tebaldi Dblpcjcxhedi}
+High-resolution global irrigation prediction with Sentinel-2 30m data | Weixin Wu {Weixin Wu Dblpdjxccag}; Sonal Thakkar {Sonal Thakkar Dblpcibxhabi}; Will Hawkins {Will Hawkins Dblpcibxhajb}; Puya Vahabi {Puya Vahabi Dblpbaxigbc}; Alberto Todeschini {Alberto Todeschini Dblpcibxggjg}
+ClimaText: A Dataset for Climate Change Topic Detection | Francesco S. Varini {Francesco S. Varini Dblpciaxadai}; Jordan L. Boyd-Graber {Jordan L. Boyd-Graber Dblpfhxfjfa}; Massimiliano Ciaramita {Massimiliano Ciaramita Dblpdbxjbg}; Markus Leippold {Markus Leippold Dblpfdxjehg}
+@session Talks and panels |
+@talk Deep Learning for Climate Model Output Statistics | Michael Steininger {Michael Steininger Dblpcfjxbdba}
+@talk An Enriched Automated PV Registry: Combining Image Recognition and 3D Building Data | Kevin Mayer {Kevin Mayer Dblpdcxebb}
+@talk Interpretability in Convolutional Neural Networks for Building Damage Classification in Satellite Imagery | Thomas Chen {Thomas Chen Dblpgfxbjce}
+@talk A Machine Learning Approach to Methane Emissions Mitigation in the Oil and Gas Industry | Jiayang Wang {Jiayang Wang Dblpeaxbfbc}
+@talk RainBench: Enabling Data-Driven Precipitation Forecasting on a Global Scale | Catherine Tong {Catherine Tong Dblpcbgxgfcf}
+@talk The Peruvian Amazon Forestry Dataset: A Leaf Image Classification Corpus | Gerson Waldyr Vizcarra Aguilar
+@talk Data-driven modeling of cooling demand in a commercial building | Aqsa Naeem {Aqsa Naeem Dblpbhcxehaj}
+@talk Structural Forecasting for Tropical Cyclone Intensity Prediction: Providing Insight with Deep Learning | Trey McNeely {Trey McNeely Dblpchgxfchd}
+@talk FireSRnet: Geoscience-driven super-resolution of future fire risk from climate change | Tristan Ballard {Tristan Ballard Dblpchjxgdij}
+@talk Spatiotemporal Features Improve Fine-Grained Butterfly Image Classification | Marta Skreta {Marta Skreta Dblpcffxfbgh}
+@talk Machine Learning for Glacier Monitoring in the Hindu Kush Himalaya | Kris Sankaran {Kris Sankaran Dblpcaxbaefb}
+@talk Wildfire Smoke and Air Quality: How Machine Learning Can Guide Forest Management | Lorenzo Tomaselli
+@talk OGNet: Towards a Global Oil and Gas Infrastructure Database using Deep Learning on Remotely Sensed Imagery | Hao Sheng {Hao Sheng Dblphfxbahiyd}
+@talk Climate Change Driven Crop Yield Failures | Somya Sharma {Somya Sharma Dblpbdjxjibc}
+@talk Towards Tracking the Emissions of Every Power Plant on the Planet | Heather Couture
+@talk Electric Vehicle Range Improvement by Utilizing Deep Learning to Optimize Occupant Thermal Comfort | Alok Warey {Alok Warey Dblpdbexgjbf}
+@talk Explaining Complex Energy Systems: A Challenge | Jonas Hülsmann {Jonas Hülsmann Dblpdajxjggg}
+@talk Is Africa leapfrogging to renewables or heading for carbon lock-in? A machine-learning-based approach to predicting success of power-generation projects | Galina Alova
+@talk Optimal District Heating in China with Deep Reinforcement Learning | Adrien Le Coz {Adrien Le Coz Dblpcibxhedj}
+@talk Deep Reinforcement Learning in Electricity Generation Investment for the Minimization of Long-Term Carbon Emissions and Electricity Costs | Alexander Kell
+@talk Term Solar Irradiance Forecasting Using Calibrated Probabilistic Models | Eric Zelikman {Eric Zelikman Dblpcbhxcdhi}
+@talk A Way Toward Low-Carbon Shipping: Improving Port Operations Planning using Machine Learning | Sara El Mekkaoui {Sara El Mekkaoui Dblpchixheag}
+@talk Learning the distribution of extreme precipitation from atmospheric general circulation model variables | Philipp Hess
+@talk Spatio-Temporal Learning for Feature Extraction inTime-Series Images | Gael Kamdem De Teyou {Gael Kamdem De Teyou Dblpbfjxeaee}
+@talk Meta-modeling strategy for data-driven forecasting | Dominic Skinner {Dominic Skinner Dblpcfgxfagh}
+@talk Privacy Preserving Demand Forecasting to Encourage Consumer Acceptance of Smart Energy Meters | Chris Briggs {Chris Briggs Dblpcedxecgi}
+@talk term prediction of photovoltaic power generation using Gaussian process regression | Yahya Al Lawati {Yahya Al Lawati Dblpchgxaeeb}
+@talk Leveraging Machine learning for Sustainable and Self-sufficient Energy Communities | Anthony Faustine {Anthony Faustine Dblpbjixajbh}
+@talk Storing Energy with Organic Molecules: Towards a Metric for Improving Molecular Performance for Redox Flow Batteries | Luis Martin Mejia Mendoza {Luis Martin Mejia Mendoza Dblpebaxddhg}
+@talk Estimating Forest Ground Vegetation Cover From Nadir Photographs Using Deep Convolutional Neural Networks | Martin Barczyk {Martin Barczyk Dblpcdxbbaeh}
+@talk Hyperspectral Remote Sensing of Aquatic Microbes to Support Water Resource Management | Grace Kim {Grace Kim Dblpajxejie}
+@talk HECT: High-Dimensional Ensemble Consistency Testing for Climate Models | Niccolo Dalmasso {Niccolo Dalmasso Dblpcfjxdbdf}
+@talk Towards DeepSentinel: An extensible corpus of labelled Sentinel-1 and -2 imagery and a proposed general purpose sensor-fusion semantic embedding model | Lucas Kruitwagen {Lucas Kruitwagen Dblpcifxfbjf}
+@talk Monitoring Shorelines via High-Resolution Satellite Imagery and Deep Learning | Venkatesh Ramesh {Venkatesh Ramesh Dblpdahxfaae}
+@talk Mangrove Ecosystem Detection using Mixed-Resolution Imagery with a Hybrid-Convolutional Neural Network | Dillon Hicks
+@talk Context-Aware Urban Energy Efficiency Optimization Using Hybrid Physical Models | Benjamin Choi {Benjamin Choi Dblpbdfxidhd}
+@talk Revealing the Oil Majors' Adaptive Capacity to the Energy Transition with Deep Multi-Agent Reinforcement Learning | Dylan Radovic
+@talk Quantifying the presence of air pollutants over a road network in high spatio-temporal resolution | Matteo Bohm {Matteo Bohm Dblpcebxjeaa}
+@talk Annual and in-season mapping of cropland at field scale with sparse labels | Gabriel Tseng {Gabriel Tseng Dblpcgixgiag}
+@talk Automated Identification of Oil Field Features using CNNs | SONU DILEEP {SONU DILEEP Dblpebixebaj}
+@talk Using attention to model long-term dependencies in occupancy behavior | Max Kleinebrahm {Max Kleinebrahm Dblpcjixdhbe}
+@talk Accurate river level predictions using a Wavenet-like model | Shannon Doyle {Shannon Doyle Dblpdhaxeeaa}
+@talk Movement Tracks for the Automatic Detection of Fish Behavior in Videos | Declan GD McIntosh
+@talk Residue Density Segmentation for Monitoring and Optimizing Tillage Practices | Jennifer Hobbs {Jennifer Hobbs Dblpbhgxidcj}
+@talk Counting Cows: Tracking Illegal Cattle Ranching From High-Resolution Satellite Imagery | Issam Hadj Laradji {Issam Hadj Laradji Dblpbecxaaed}
+@talk Machine learning for advanced solar cell production: adversarial denoising, sub-pixel alignment and the digital twin | Matthias Demant {Matthias Demant Dblpebhxcigf}
+@talk Physics-constrained Deep Recurrent Neural Models of Building Thermal Dynamics | Jan Drgona {Jan Drgona Dblpbedxfhfa}
+@talk Machine Learning Informed Policy for Environmental Justice in Atlanta with Climate Justice Implications | Lelia Hampton {Lelia Hampton Dblpcdixeehg}
+@talk FlowDB: A new large scale river flow, flash flood, and precipitation dataset | Isaac Godfried {Isaac Godfried Dblpcibxhfeh}
+@talk Can Federated Learning Save The Planet ? | Xinchi Qiu {Xinchi Qiu Dblpcgfxgffj}
+@talk A Multi-source, End-to-End Solution for Tracking Climate Change Adaptation in Agriculture | Alejandro Coca-Castro {Alejandro Coca-Castro Dblpcdcxcabb}
+@talk Machine Learning Climate Model Dynamics: Offline versus Online Performance | Noah Brenowitz {Noah Brenowitz Dblpbhjxcjib}
+@talk Expert-in-the-loop Systems Towards Safety-critical Machine Learning Technology in Wildfire Intelligence | Maria João Sousa {Maria João Sousa Dblpcecxhfcd}
+@talk A Comparison of Data-Driven Models for Predicting Stream Water Temperature | Helen Weierbach {Helen Weierbach Dblpdjbxfgch}
+@talk Automated Salmonid Counting in Sonar Data | Peter Kulits {Peter Kulits Dblpcjgxaehh}
+@talk Forecasting Marginal Emissions Factors in PJM | Amy Wang {Amy Wang Dblpffxchhh}
+@talk term PV output prediction using convolutional neural network: learning from an imbalanced sky images dataset via sampling and data augmentation | Yuhao Nie {Yuhao Nie Dblpdcdxibge}
+@talk OfficeLearn: An OpenAI Gym Environment for Building Level Energy Demand Response | Lucas Spangher {Lucas Spangher Dblpcghxihhc}
+@talk Investigating two super-resolution methods for downscaling precipitation: ESRGAN and CAR | Campbell Watson
+@talk Emerging Trends of Sustainability Reporting in the ICT Industry: Insights from Discriminative Topic Mining | Lin Shi {Lin Shi Dblpbfxfebc}
+@talk Do Occupants in a Building exhibit patterns in Energy Consumption? Analyzing Clusters in Energy Social Games | Hari Prasanna Das {Hari Prasanna Das Dblpccixidgc}
+@talk In-N-Out: Pre-Training and Self-Training using Auxiliary Information for Out-of-Distribution Robustness | Robert Jones {Robert Jones Dblpfixecgf}
+@talk Artificial Intelligence, Machine Learning and Modeling for Understanding the Oceans and Climate Change | Luis Martí
+@talk Understanding global fire regimes using Artificial Intelligence | Cristobal Pais {Cristobal Pais Dblpceixjafe}
+@talk Towards Data-Driven Physics-Informed Global Precipitation Forecasting from Satellite Imagery | Valentina Zantedeschi {Valentina Zantedeschi Dblpbhjxcbih}
+@talk A Generative Adversarial Gated Recurrent Network for Power Disaggregation & Consumption Awareness | Maria Kaselimi {Maria Kaselimi Dblpcbgxiebg}
+@talk Deep Fire Topology: Understanding the role of landscape spatial patterns in wildfire susceptibility | Cristobal Pais {Cristobal Pais Dblpceixjafe}
+@talk Machine Learning towards a Global Parametrization of Atmospheric New Particle Formation and Growth | Mihalis Nicolaou {Mihalis Nicolaou Dblpdcxigbf}
+@talk Long-Range Seasonal Forecasting of 2m-Temperature with Machine Learning | Etienne Vos
+@session Organizers |
+@talk Organizing committee | David Dao {David Dao Dblpbihxfeji} [organizer]; Evan Sherwin {Evan Sherwin Dblpcedxcghi} [organizer]; Priya Donti {Priya Donti Dblpbjixafaa} [organizer]; Lauren Kuntz [organizer]; Lynn Kaack {Lynn Kaack Dblpecaxhgce} [organizer]; Yumna Yusuf [organizer]; David Rolnick {David Rolnick Dblpdhxbahbi} [organizer]; Catherine Nakalembe {Catherine Nakalembe Dblpcafxbfba} [organizer]; Claire Monteleoni {Claire Monteleoni Dblpbcxbagh} [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]

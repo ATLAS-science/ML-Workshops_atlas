@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,Enhancing Generalization in Sparse Mixture of Experts Models: The Case for Increased Expert Activation in Compositional Tasks,Jinze Zhao; Junjie Yang; Peihao Wang; Yingbin Liang; Zhangyang &quot Atlas&quot Wang,,,complearn2024.txt
+1,2024,paper,Geometric Signatures of Compositionality in Language Models,Thomas Jiralerspong; Jin Hwa Lee; Lei Yu; Emily Cheng,,,complearn2024.txt
+1,2024,paper,A Linear Network Theory of Iterated Learning,Devon Jarvis; Richard Klein; Benjamin Rosman; Andrew Saxe,,,complearn2024.txt
+1,2024,paper,Compositional Risk Minimization,Divyat Mahajan; Mohammad Pezeshki; Ioannis Mitliagkas; Kartik Ahuja; Pascal Vincent,,,complearn2024.txt
+1,2024,paper,Transformer-based Imagination with Slot Attention,Yosuke Nishimoto; Takashi Matsubara,,,complearn2024.txt
+1,2024,paper,Scalable and interpretable quantum natural language processing: an implementation on trapped ions,Tiffany Duneau; Saskia Bruhn; Gabriel Matos; Tuomas Laakkonen; Katerina Saiti; Anna Pearson; Konstantinos Meichanetzidis; Bob Coecke,,,complearn2024.txt
+1,2024,paper,Relational composition during attribute retrieval in GPT is not purely linear,Michael McCoy; Anna Leshinskaya,,,complearn2024.txt
+1,2024,paper,Object-Centric Temporal Consistency via Conditional Autoregressive Inductive Biases,Cristian Meo; Akihiro Nakano; Mircea Lică; Aniket Didolkar; Masahiro Suzuki; Anirudh Goyal; Mengmi Zhang; Justin Dauwels; Yutaka Matsuo; Yoshua Bengio,,,complearn2024.txt
+1,2024,paper,Faster Slot Decoding using Masked Transformer,Akihiro Nakano; Masahiro Suzuki; Yutaka Matsuo,,,complearn2024.txt
+1,2024,paper,CoS: Enhancing Personalization with Context Steering,Sashrika Pandey; Jerry He; Mariah Schrum; Anca Dragan,,,complearn2024.txt
+1,2024,paper,Provably Learning Concepts by Comparison,Yujia Zheng; Shaoan Xie; Kun Zhang,,,complearn2024.txt
+1,2024,paper,OC-CLIP : Object-centric Binding in Contrastive Language-Image Pretraining,Rim Assouel; Pietro Astolfi; Florian Bordes; Michal Drozdzal; Adriana Romero,,,complearn2024.txt
+1,2024,paper,Exploring A Bayesian View On Compositional and Counterfactual Generalization,Patrik Reizinger; Rahul Krishnan,,,complearn2024.txt
+1,2024,paper,Towards Object-Centric Learning with General Purpose Architectures,Jack Brady; Julius von Kügelgen; Sébastien Lachapelle; Simon Buchholz; Thomas Kipf; Wieland Brendel,,,complearn2024.txt
+1,2024,paper,Generating Intermediate Representations for Compositional Text-To-Image Generation,Ran Galun; Sagie Benaim,,,complearn2024.txt
+1,2024,paper,Diffusion Beats Autoregressive: An Evaluation of Compositional Generation in Text-to-Image Models,Arash Mari Oriyad; Rezaei; Mahdieh Soleymani; Mohammad Hossein Rohban,,,complearn2024.txt
+1,2024,paper,From Text to Pose to Image: Improving Diffusion Model Control and Quality,Clément Bonnet; Ariel Lee; Franck Wertel; Antoine Tamano; Tanguy Cizain; Pablo Ducru,,,complearn2024.txt
+1,2024,paper,Understanding Simplicity Bias towards Compositional Mappings via Learning Dynamics,Yi Ren; Danica J. Sutherland,,,complearn2024.txt
+1,2024,paper,GSR-Bench: A Benchmark for Grounded Spatial Reasoning Evaluation via Multimodal LLMs,Navid Rajabi; Jana Kosecka,,,complearn2024.txt
+1,2024,paper,Latent Concept-based Explanation of NLP Models,Xuemin Yu; Fahim Dalvi; Nadir Durrani; Marzia Nouri; Hassan Sajjad,,,complearn2024.txt
+1,2024,paper,Pretraining Frequency Predicts Compositional Generalization of CLIP on Real-World Tasks,Thaddäus Wiedemer; Yash Sharma; Ameya Prabhu; Matthias Bethge; Wieland Brendel,,,complearn2024.txt
+1,2024,paper,A Multimodal Chain of Tools for Described Object Detection,Kwanyong Park; Youngwan Lee; Yong-Ju Lee,,,complearn2024.txt
+1,2024,paper,Crosslingual Capabilities and Knowledge Barriers in Multilingual Large Language Models,Lynn Chua; Badih Ghazi; Yangsibo Huang; Pritish Kamath; Ravi Kumar; Pasin Manurangsi; Amer Sinha; Chulin Xie; Chiyuan Zhang,,,complearn2024.txt
+1,2024,paper,Compositional Communication with LLMs and Reasoning about Chemical Structures,Sarathkrishna Swaminathan; Dmitry Zubarev,,,complearn2024.txt
+1,2024,paper,Unraveling the Latent Hierarchical Structure of Language and Images via Diffusion Models,Antonio Sclocchi; Noam Levi; Alessandro Favero; Matthieu Wyart,,,complearn2024.txt
+1,2024,paper,Evaluating Language Models Planning Capabilities on Goal Ordering Challenges,Eran Hirsch; Guy Uziel; Ateret Anaby Tavor,,,complearn2024.txt
+1,2024,paper,An Integrated Approach to Open-World Compositional Zero-Shot Learning,Hirunima Jayasekara; Khoi Pham; Nirat Saini; Abhinav Shrivastava,,,complearn2024.txt
+1,2024,paper,Sometimes I am a Tree: Data Drives Fragile Hierarchical Generalization,Tian Qin; Naomi Saphra; David Alvarez-Melis,,,complearn2024.txt
+1,2024,paper,Can Models Learn Skill Composition from Examples?,Haoyu Zhao; Simran Kaur; Dingli Yu; Anirudh Goyal; Sanjeev Arora,,,complearn2024.txt
+1,2024,paper,Rule Extrapolation in Language Models: A Study of Compositional Generalization on OOD Prompts,Anna Mészáros; Szilvia Ujváry; Wieland Brendel; Patrik Reizinger; Ferenc Huszar,,,complearn2024.txt
+1,2024,paper,Dynamic Symbolic Representation and LLM to Enhance Task Abstraction in Hierarchical Reinforcement Learning,Sao Mai Nguyen; Zihe Ji; Mehdi Zadem,,,complearn2024.txt
+1,2024,paper,The role of segmentation in compositional generalisation,Milton Montero; Jeffrey Bowers; Gaurav Malhotra,,,complearn2024.txt
+1,2024,paper,Learning Via Imagination: Controlled Diffusion Image Augmentation,Judah Goldfeder; Patrick Puma; Gabriel Guo; Gabriel Trigo; Hod Lipson,,,complearn2024.txt
+1,2024,paper,Instruct-SkillMix: A Powerful Pipeline for LLM Instruction Tuning,Simran Kaur; Simon Park; Anirudh Goyal; Sanjeev Arora,,,complearn2024.txt
+1,2024,paper,HAMMR : HierArchical MultiModal React agents for generic VQA,Lluis Castrejon; Thomas Mensink; Howard Zhou; Vittorio Ferrari; Andre Araujo; Jasper Uijlings,,,complearn2024.txt
+1,2024,paper,Can language model plan in extrapolated environments?: Casestudy in textualized Gridworld,Doyoung Kim; Jongwon Lee; Jinho Park; Minjoon Seo,,,complearn2024.txt
+1,2024,paper,Compositional Visual Reasoning with SlotSSMs,Jindong Jiang; Fei Deng; Gautam Singh; Minseung Lee; Sungjin Ahn,,,complearn2024.txt
+1,2024,paper,Transformers Can Learn Meta-skills for Task Generalization in In-Context Learning,Ying Fan; Steve Yadlowsky; Dimitris Papailiopoulos; Kangwook Lee,,,complearn2024.txt
+1,2024,paper,Compositional Few-shot Learning of Motions,Omkar Patil; Anant Sah; Nakul Gopalan,,,complearn2024.txt
+1,2024,paper,ConceptMix: A Compositional Image Generation Benchmark with Controllable Difficulty,Xindi Wu; Dingli Yu; Yangsibo Huang; Olga Russakovsky; Sanjeev Arora,,,complearn2024.txt
+1,2024,session,Talks and panels,,,,complearn2024.txt
+1,2024,talk,Crafting Global Optimizers to Reasoning Tasks via Algebraic Objects in Neural Nets,Yuandong Tian,Talks and panels,,complearn2024.txt
+1,2024,session,Organizers,,,,complearn2024.txt
+1,2024,talk,Organizing committee,Ying Wei (organizer); Jonathan Richard Schwarz (organizer); Yilun Du (organizer); Laurent Charlin (organizer); Mengye Ren (organizer); Matthias Bethge (organizer),Organizers,,complearn2024.txt

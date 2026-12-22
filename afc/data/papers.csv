@@ -1,0 +1,169 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,session,Talks and panels,,,,afc2020.txt
+1,2020,invited,"On Prediction, Action and Interference",Ricardo Silva,Talks and panels,,afc2020.txt
+1,2020,session,Organizers,,,,afc2020.txt
+1,2020,talk,Organizing committee,Awa Dieng (organizer); Jessica Schrouff (organizer); Matt Kusner (organizer); Golnoosh Farnadi (organizer); Fernando Diaz (organizer),Organizers,,afc2020.txt
+2,2021,paper,Algorithmic Bias and Data Bias: Understanding the Relation between Distributionally Robust Optimization and Data Curation,Agnieszka Słowik; Leon Bottou,,,afc2021.txt
+2,2021,paper,On the Impossibility of Fairness-Aware Learning from Corrupted Data,Nikola Konstantinov; Christoph Lampert,,,afc2021.txt
+2,2021,paper,Achieving Counterfactual Fairness for Causal Bandit,Wen Huang; Lu Zhang; Xintao Wu,,,afc2021.txt
+2,2021,paper,Fairness for Robust Learning to Rank,Omid Memarrast; Ashkan Rezaei; Rizal Fathony; Brian Ziebart,,,afc2021.txt
+2,2021,paper,Cooperative Multi-Agent Fairness and Equivariant Policies,Niko Grupen; Bart Selman; Daniel Lee,,,afc2021.txt
+2,2021,paper,Fair SA: Sensitivity Analysis for Fairness in Face Recognition,Aparna Joshi; Xavier Suau Cuadros; Nivedha Sivakumar; Luca Zappella; Nicholas Apostoloff,,,afc2021.txt
+2,2021,paper,"Measure Twice, Cut Once: Quantifying Bias and Fairness in Deep Networks",Ziliang Zong; Cody Blakeney; Gentry Atkinson; Nathaniel Huish; Vangelis Metsis,,,afc2021.txt
+2,2021,paper,Bounded Fairness Transferability subject to Distribution Shift,Reilly Raab; Yatong Chen; Yang Liu,,,afc2021.txt
+2,2021,paper,Counterfactual Fairness in Mortgage Lending via Matching and Randomization,Sama Ghoba; Nathan Colaner,,,afc2021.txt
+2,2021,paper,Structural Interventions on Automated Decision Making Systems,efren cruz; Sarah Rajtmajer; Debashis Ghosh,,,afc2021.txt
+2,2021,paper,Balancing Robustness and Fairness via Partial Invariance,Moulik Choraria; Ibtihal Ferwana; Ankur Mani; Lav Varshney,,,afc2021.txt
+2,2021,paper,Implications of Modeled Beliefs for Algorithmic Fairness in Machine Learning,Ruth Urner; Jeff Edmonds; Karan Singh,,,afc2021.txt
+2,2021,paper,Fairness Degrading Adversarial Attacks Against Clustering Algorithms,Anshuman Chhabra; Adish Singla; Prasant Mohapatra,,,afc2021.txt
+2,2021,paper,The Many Roles that Causal Reasoning Plays in Reasoning about Fairness in Machine Learning,Irene Y Chen; Hal Daumé III; Solon Barocas,,,afc2021.txt
+2,2021,paper,Detecting Bias in the Presence of Spatial Autocorrelation,Subhabrata Majumdar; Cheryl Flynn; Ritwik Mitra,,,afc2021.txt
+2,2021,paper,Fair Clustering Using Antidote Data,Anshuman Chhabra; Adish Singla; Prasant Mohapatra,,,afc2021.txt
+2,2021,session,Talks and panels,,,,afc2021.txt
+2,2021,invited,"Generalizability, robustness and fairness in machine learning risk prediction models",Rumi Chunara,Talks and panels,,afc2021.txt
+2,2021,invited,Path-specific effects and ML fairness,Silvia Chiappa,Talks and panels,,afc2021.txt
+2,2021,invited,"Causality and fairness in ML: promises, challenges & open questions",Isabel Valera,Talks and panels,,afc2021.txt
+2,2021,invited,Causality and Fairness,Elias Bareinboim,Talks and panels,,afc2021.txt
+2,2021,invited,Towards Reliable and Robust Model Explanations,Himabindu Lakkaraju,Talks and panels,,afc2021.txt
+2,2021,invited,Lessons from robust machine learning,Aditi Raghunathan,Talks and panels,,afc2021.txt
+2,2021,session,Organizers,,,,afc2021.txt
+2,2021,talk,Organizing committee,Jessica Schrouff (organizer); Awa Dieng (organizer); Golnoosh Farnadi (organizer); Mark Kwegyir-Aggrey (organizer); Miriam Rateike (organizer),Organizers,,afc2021.txt
+3,2022,paper,Disparate Impact in Differential Privacy from Gradient Misalignment,Maria Esipova; Atiyeh Ashari; Yaqiao Luo; Jesse Cresswell,,,afc2022.txt
+3,2022,paper,Practical Approaches for Fair Learning with Multitype and Multivariate Sensitive Attributes,Tennison Liu; Alex Chan; Boris van Breugel; Mihaela van der Schaar,,,afc2022.txt
+3,2022,paper,Tensions Between the Proxies of Human Values in AI,Teresa Datta; Daniel Nissani; Max Cembalest; Akash Khanna; Haley Massa; John Dickerson,,,afc2022.txt
+3,2022,paper,Stochastic Differentially Private and Fair Learning,Andrew Lowy; Devansh Gupta; Meisam Razaviyayn,,,afc2022.txt
+3,2022,paper,Causality for Temporal Unfairness Evaluation and Mitigation,Aida Rahmattalabi; Alice Xiang,,,afc2022.txt
+3,2022,paper,Causal Discovery for Fairness,Ruta Binkyte-Sadauskiene; Karima Makhlouf; Carlos Pinzon; Sami Zhioua; Catuscia Palamidessi,,,afc2022.txt
+3,2022,paper,Tier Balancing: Towards Dynamic Fairness over Underlying Causal Factors,Zeyu Tang; Yatong Chen; Yang Liu; Kun Zhang,,,afc2022.txt
+3,2022,paper,Equality of Effort via Algorithmic Recourse,Francesca Raimondi; Andrew Lawrence; Hana Chockler,,,afc2022.txt
+3,2022,paper,Counterfactual Situation Testing: Fairness given the Difference,Jose Alvarez; Salvatore Ruggieri,,,afc2022.txt
+3,2022,paper,Learning Counterfactually Invariant Predictors,Cecilia Casolo; Krikamol Muandet,,,afc2022.txt
+3,2022,paper,Bias Mitigation Framework for Intersectional Subgroups in Neural Networks,Narine Kokhlikyan; Bilal Alsallakh; Fulton Wang; Vivek Miglani; Aobo Yang; David Adkins,,,afc2022.txt
+3,2022,paper,A Closer Look at the Calibration of Differential Private Learners,Hanlin Zhang; Xuechen (Chen) Li; Prithviraj Sen; Salim Roukos; Tatsunori Hashimoto,,,afc2022.txt
+3,2022,paper,Can Querying for Bias Leak Protected Attributes? Achieving Privacy With Smooth Sensitivity,Faisal Hamman; Jiahao Chen; Sanghamitra Dutta,,,afc2022.txt
+3,2022,paper,I Prefer not to Say – Operationalizing Fair and User-guided Data Minimization,Tobias Leemann; Martin Pawelczyk; Christian Eberle; Gjergji Kasneci,,,afc2022.txt
+3,2022,paper,Minimax Optimal Fair Regression under Linear Model,Kazuto Fukuchi; Jun Sakuma,,,afc2022.txt
+3,2022,paper,A Deep Dive into Dataset Imbalance and Bias in Face Identification,Valeriia Cherepanova; Steven Reich; Samuel Dooley; Hossein Souri; John Dickerson; Micah Goldblum; Tom Goldstein,,,afc2022.txt
+3,2022,paper,Pragmatic Fairness: Optimizing Policies with Outcome Disparity Control,Limor Gultchin; Siyuan Guo; Alan Malek; Silvia Chiappa; Ricardo Silva,,,afc2022.txt
+3,2022,paper,Counterfactual Risk Assessments under Unmeasured Confounding,Amanda Coston; Edward Kennedy; Ashesh Rambachan,,,afc2022.txt
+3,2022,paper,Perception as a Fairness Parameter,Jose Alvarez; Mayra Russo,,,afc2022.txt
+3,2022,paper,Causal Fairness for Affect Recognition,Jiaee Cheong; Sinan Kalkan; Hatice Gunes,,,afc2022.txt
+3,2022,paper,Simple improvements for better measuring private model disparities,Judy Hanwen Shen; Soham De; Sam Smith; Jamie Hayes; Leonard Berrada; David Stutz; Borja De Balle Pigem,,,afc2022.txt
+3,2022,paper,Addressing observational biases in algorithmic fairness assessments,Chirag Nagpal; Olawale Salaudeen; Sanmi Koyejo; Stephen Pfohl,,,afc2022.txt
+3,2022,paper,Parity in predictive performance is neither necessary nor sufficient for fairness,Justin Engelmann; Miguel Bernabeu; Amos Storkey,,,afc2022.txt
+3,2022,paper,Can Causal (or Counterfactual) Representations benefit from Quantum Computing?,Rakshit Naidu; Daniel Justice,,,afc2022.txt
+3,2022,paper,A Bayesian Causal Inference Approach for Assessing Fairness in Clinical Decision-Making,Linying Zhang; Lauren Richter; Yixin Wang; Anna Ostropolets; Noemie Elhadad; David Blei; George Hripcsak,,,afc2022.txt
+3,2022,paper,"You Can't Fix What You Can't Measure"": Privately Measuring Demographic Performance Disparities in Federated Learning",Marc Juarez; Aleksandra Korolova,,,afc2022.txt
+3,2022,paper,Privacy Aware Experimentation over Sensitive Groups: A General Chi Square Approach,Rina Friedberg; Ryan Rogers,,,afc2022.txt
+3,2022,paper,When Fairness Meets Privacy: Fair Classification with Semi-Private Sensitive Attributes,Canyu Chen; Yueqing Liang; Xiongxiao Xu; Shangyu Xie; Yuan Hong; Kai Shu,,,afc2022.txt
+3,2022,paper,Fairness Certificates for Differentially Private Classification,Paul Mangold; Michaël Perrot; Marc Tommasi; Aurélien Bellet,,,afc2022.txt
+3,2022,paper,Conditional Demographic Parity Through Optimal Transport,Luhao Zhang; Mohsen Ghassemi; Ivan Brugere; Niccolo Dalmasso; Alan Mishler; Vamsi Potluru; Tucker Balch; Manuela Veloso,,,afc2022.txt
+3,2022,paper,Adjusting the Gender Wage Gap with a Low-Dimensional Representation of Job History,Keyon Vafa; Susan Athey; David Blei,,,afc2022.txt
+3,2022,paper,Privacy-Preserving Group Fairness in Cross-Device Federated Learning,Sikha Pentyala; Nicola Neophytou; Anderson Nascimento; Martine De Cock; Golnoosh Farnadi,,,afc2022.txt
+3,2022,paper,Predictive Multiplicity in Probabilistic Classification,Jamelle Watson-Daniels; David Parkes; Berk Ustun,,,afc2022.txt
+3,2022,session,Talks and panels,,,,afc2022.txt
+3,2022,talk,"Fairness of Interaction in Ranking under Exposure, Selection, and Trust Bias",Zohreh Ovaisi,Talks and panels,,afc2022.txt
+3,2022,talk,Towards a genealogical approach to explaining algorithmic bias,Marta Ziosi,Talks and panels,,afc2022.txt
+3,2022,talk,Caused by Race or Caused by Racism? Limitations in Envisioning Fair Counterfactuals,Evan Dong,Talks and panels,,afc2022.txt
+3,2022,panel,Causality Roundtable,Dhanya Sridhar; Amanda Coston,Talks and panels,,afc2022.txt
+3,2022,panel,Privacy Roundtable,Ulrich Aïvodji,Talks and panels,,afc2022.txt
+3,2022,panel,Ethics Roundtable,Negar Rostamzadeh; Sina Fazelpour; Nyalleng Moorosi,Talks and panels,,afc2022.txt
+3,2022,panel,Panel discussion,Kristian Lum; Rachel Cummings; Jake Goldenfein; Sara Hooker; Joshua Loftus,Talks and panels,,afc2022.txt
+3,2022,session,Organizers,,,,afc2022.txt
+3,2022,talk,Organizing committee,Awa Dieng (organizer); Miriam Rateike (organizer); Golnoosh Farnadi (organizer); Ferdinando Fioretto (organizer); Matt Kusner (organizer); Jessica Schrouff (organizer),Organizers,,afc2022.txt
+4,2023,paper,Information-Theoretic Bounds on The Removal of Attribute-Specific Bias From Neural Networks,Jiazhi Li; Mahyar Khayatkhoei; Jiageng Zhu; Hanchen Xie; Mohamed Hussein; Wael Abd-Almageed,,,afc2023.txt
+4,2023,paper,Is My Prediction Arbitrary? Confounding Effects of Variance in Fair Classification,A. Feder Cooper; Katherine Lee; Madiha Choksi; Solon Barocas; Christopher De Sa; James Grimmelmann; Jon Kleinberg; Siddhartha Sen; Baobao Zhang,,,afc2023.txt
+4,2023,paper,Procedural Fairness Through Decoupling Objectionable Data Generating Components,Zeyu Tang; Jialu Wang; Yang Liu; Peter Spirtes; Kun Zhang,,,afc2023.txt
+4,2023,paper,Exploring Predictive Arbitrariness as Unfairness via Predictive Multiplicity and Predictive Churn,Jamelle Watson-Daniels; Lance Strait; Mehadi Hassen; Amy Skerry-Ryan; Alexander D'Amour,,,afc2023.txt
+4,2023,paper,Improving Fairness-Accuracy tradeoff with few Test Samples under Covariate Shift,Shreyas Havaldar; Jatin Chauhan; Karthikeyan Shanmugam; Jay Nandy; Aravindan Raghuveer,,,afc2023.txt
+4,2023,paper,Loss Modeling for Multi-Annotator Datasets,Uthman Jinadu; Jesse Annan; Shanshan Wen; Yi Ding,,,afc2023.txt
+4,2023,paper,Measuring fairness of synthetic oversampling on credit datasets,Decio Miranda Filho; Thalita Veronese; Marcos M. Raimundo,,,afc2023.txt
+4,2023,paper,Transparency Through the Lens of Recourse and Manipulation,Yatong Chen; Andrew Estornell; Yevgeniy Vorobeychik; Yang Liu,,,afc2023.txt
+4,2023,paper,Variation of Gender Biases in Visual Recognition Models Before and After Finetuning,Jaspreet Ranjit; Tianlu Wang; Baishakhi Ray; Vicente Ordonez,,,afc2023.txt
+4,2023,paper,On Comparing Fair classifiers under Data Bias,mohit sharma; Amit Deshpande; Rajiv Ratn Shah,,,afc2023.txt
+4,2023,paper,Reevaluating COMPAS: Base Rate Tracking and Racial Bias,Victor Crespo; Javier Rando; Benjamin Eva; Vijay Keswani; Walter Sinnott-Armstrong,,,afc2023.txt
+4,2023,paper,Performativity and Prospective Fairness,Sebastian Zezulka; Konstantin Genin,,,afc2023.txt
+4,2023,paper,Explaining knock-on effects of bias mitigation,Svetoslav Nizhnichenkov; Rahul Nair; Elizabeth Daly; Brian Mac Namee,,,afc2023.txt
+4,2023,paper,Addressing The Cost Of Fairness In A Data Market Over Time,Augustin Chaintreau; Roland Maio; Juba Ziani,,,afc2023.txt
+4,2023,paper,On Mitigating Unconscious Bias through Bandits with Evolving Biased Feedback,Matthew Faw; Constantine Caramanis; Sanjay Shakkottai; Jessica Hoffmann,,,afc2023.txt
+4,2023,paper,"Everything, Everywhere All in One Evaluation: Using Multiverse Analysis to Evaluate the Influence of Model Design Decisions on Algorithmic Fairness",Jan Simson; Florian Pfisterer; Christoph Kern,,,afc2023.txt
+4,2023,paper,Fairer and More Accurate Models Through NAS,Richeek Das; Samuel Dooley,,,afc2023.txt
+4,2023,paper,Causal Dependence Plots,Joshua Loftus; Lucius Bynum; Sakina Hansen,,,afc2023.txt
+4,2023,paper,Fairness in link analysis ranking algorithms,Ana-Andreea Stoica; Augustin Chaintreau; Nelly Litvak,,,afc2023.txt
+4,2023,paper,A Causal Perspective on Label Bias,Vishwali Mhasawade; Alexander D'Amour; Stephen Pfohl,,,afc2023.txt
+4,2023,paper,Remembering to Be Fair: On Non-Markovian Fairness in Sequential Decision Making,Parand A. Alamdari; Toryn Klassen; Elliot Creager; Sheila McIlraith,,,afc2023.txt
+4,2023,paper,FAIR-Ensemble: Homogeneous Deep Ensembling Naturally Attenuates Disparate Group Performances,Wei-Yin Ko; Daniel Dsouza; Karina Nguyen; Randall Balestriero; Sara Hooker,,,afc2023.txt
+4,2023,paper,Fair Clustering: Critique and Future Directions,John Dickerson; Seyed Esmaeili; Jamie Morgenstern; Claire Jie Zhang,,,afc2023.txt
+4,2023,paper,Seller-side Outcome Fairness in Online Marketplaces,Zikun Ye; Reza Yousefi Maragheh; Lalitesh Morishetti; Shanu Vashishtha; Jason Cho; Kaushiki Nag; Sushant Kumar; Kannan Achan,,,afc2023.txt
+4,2023,paper,Mitigating stereotypical biases in text to image generative systems,Piero Esposito; Parmida Atighehchian; Anastasis Germanidis; Deepti Ghadiyaram,,,afc2023.txt
+4,2023,paper,Dr. FERMI: A Stochastic Distributionally Robust Fair Empirical Risk Minimization Framework,Sina Baharlouei; Meisam Razaviyayn,,,afc2023.txt
+4,2023,paper,Designing Long-term Group Fair Policies in Dynamical Systems,Miriam Rateike; Isabel Valera; Patrick Forré,,,afc2023.txt
+4,2023,paper,Backtracking Counterfactual Fairness,Lucius Bynum; Joshua Loftus; Julia Stoyanovich,,,afc2023.txt
+4,2023,paper,Learning in reverse causal strategic environments with ramifications on two sided markets,Seamus Somerstep; Yuekai Sun; Ya'acov Ritov,,,afc2023.txt
+4,2023,paper,Repairing Regressors for Fair Binary Classification at Any Decision Threshold,Kweku Kwegyir-Aggrey; Jessica Dai; A. Feder Cooper; John Dickerson; Suresh Venkatasubramanian; Keegan Hines,,,afc2023.txt
+4,2023,paper,On The Vulnerability of Fairness Constrained Learning to Malicious Noise,Avrim Blum; Princewill Okoroafor; Aadirupa Saha; Kevin Stangl,,,afc2023.txt
+4,2023,paper,Algorithmic Fairness Reproducibility: A Close Look at Data Usage over the Years,Jan Simson; Alessandro Fabris; Christoph Kern,,,afc2023.txt
+4,2023,paper,Bayesian Multilevel Regression and Poststratification for Dynamic Diversity-Aware Modeling,Nicole Osayande; Danilo Bzdok,,,afc2023.txt
+4,2023,paper,The Long-Term Effects of Personalization: Evidence from Youtube,Andreas Haupt; Mihaela Curmei; François-Marie de Jouvencel; Marc Faddoul; Benjamin Recht; Dylan Hadfield-Menell,,,afc2023.txt
+4,2023,paper,Allocating Bonus Points in Sequential Matchings with Preference Dynamics,Meirav Segal; Liu Leqi; Anne-Marie George; Christos Dimitrakakis; Hoda Heidari,,,afc2023.txt
+4,2023,paper,Equal Opportunity under Performative Effects,Sophia Gunluk; Dhanya Sridhar; Antonio Gois; Simon Lacoste-Julien,,,afc2023.txt
+4,2023,paper,Assessing Perceived Fairness in Machine Learning (ML) Process: A Conceptual Framework,Anoop Mishra; Deepak Khazanchi,,,afc2023.txt
+4,2023,paper,Unbiased Sequential Prediction for Fairness in Predictions-to-Decisions Pipelines,Georgy Noarov; Ramya Ramalingam; Aaron Roth; Stephan Xie,,,afc2023.txt
+4,2023,paper,Deep Reinforcement Learning for Efficient and Fair Allocation of Healthcare Resources,Yikuan Li; Chengsheng Mao; Kaixuan Huang; Hanyin Wang; Zheng Yu; Mengdi Wang; Yuan Luo,,,afc2023.txt
+4,2023,paper,Are computational interventions to advance fair lending robust to different modeling choices about the nature of lending?,Benjamin Laufer; Manish Raghavan; Solon Barocas,,,afc2023.txt
+4,2023,paper,Improving Fairness in Facial Recognition Models with Distribution Shifts,Gianluca Barone; Aashrit Cunchala; Rudy Nunez; Nicole Yang,,,afc2023.txt
+4,2023,paper,Detecting Electricity Service Equity Issues with Transfer Counterfactual Learning on Large-Scale Outage Datasets,Song Wei; Xiangrui Kong; Sarah Huestis-Mitchell; Yao Xie; Shixiang Zhu; Alinson Xavier; Feng Qiu,,,afc2023.txt
+4,2023,session,Talks and panels,,,,afc2023.txt
+4,2023,talk,Model Fairness is Constrained by Decision Making Strategy Design,Alexandra Stolyarova,Talks and panels,,afc2023.txt
+4,2023,talk,What Comes After Auditing: Distinguishing Between Algorithmic Errors and Task Specification Issues,Charvi Rastogi,Talks and panels,,afc2023.txt
+4,2023,talk,It’s About Time: Fairness and Temporal Depth,Joshua Loftus,Talks and panels,,afc2023.txt
+4,2023,talk,Democratise with Care: The need for fairness specific features in user-interface based open source AutoML tools,Sundaraparipurnan Narayanan,Talks and panels,,afc2023.txt
+4,2023,session,Organizers,,,,afc2023.txt
+4,2023,talk,Organizing committee,Awa Dieng (organizer); Miriam Rateike (organizer); Golnoosh Farnadi (organizer); Ferdinando Fioretto (organizer); Jessica Schrouff (organizer),Organizers,,afc2023.txt
+5,2024,paper,The Search for Less Discriminatory Algorithms: Limits and Opportunities,Benjamin Laufer; Manish Raghavan; Solon Barocas,,,afc2024.txt
+5,2024,paper,M²FGB: A Min-Max Gradient Boosting Framework for Subgroup Fairness,Jansen Pereira; Giovani Valdrighi; Marcos M. Raimundo,,,afc2024.txt
+5,2024,paper,Toward Large Language Models that Benefit for All: Benchmarking Group Fairness in Reward Models,Kefan Song; Jin Yao; Shangtong Zhang,,,afc2024.txt
+5,2024,paper,Efficient Fairness-Performance Pareto Front Computation,Mark Kozdoba; Benny Perets; Shie Mannor,,,afc2024.txt
+5,2024,paper,Measuring Representational Harms in Image Generation with a Multi-Group Proportional Metric,Sangwon Jung; Claudio Mayrink Verdun; Alex Oesterling; Sajani Vithana; Taesup Moon; Flavio du Pin Calmon,,,afc2024.txt
+5,2024,paper,Mitigating Bias in Facial Recognition Systems: Centroid Fairness Loss Optimization,Jean-Rémy Conti; Stephan Clémençon,,,afc2024.txt
+5,2024,paper,Benchmark to Audit LLM Generated Clinical Notes for Disparities Arising from Biases and Stereotypes,Hongyu Cai; Swetasudha Panda; Naveen Jafer Nizar; Qinlan Shen; Daeja Oxendine; Sumana Srivatsa; Krishnaram Kenthapadi,,,afc2024.txt
+5,2024,paper,Beyond Internal Data: Constructing Complete Datasets for Fairness Testing,Varsha Ramineni; Hossein A. Rahmani; Emine Yilmaz; David Barber,,,afc2024.txt
+5,2024,paper,Beyond the Safety Bundle: Auditing the Helpful and Harmless Dataset,Khaoula Chehbouni; Jonathan Colaço Carr; Yash More; Jackie CK Cheung; Golnoosh Farnadi,,,afc2024.txt
+5,2024,paper,Optimal Selection Using Algorithmic Rankings with Side Information,Kate Donahue; Nicole Immorlica; Brendan Lucier,,,afc2024.txt
+5,2024,paper,Verifiable evaluations of machine learning models using zkSNARKs,Tobin South; Alexander Camuto; Shrey Jain; Robert Mahari; Christian Paquin; Jason Morton; Alex `Sandy' Pentland,,,afc2024.txt
+5,2024,paper,Measuring the Impact of Equal Treatment as Blindness via Explanations Disparity,Carlos Mougan; Salvatore Ruggieri; Laura State; Antonio Ferrara; Steffen Staab,,,afc2024.txt
+5,2024,paper,From Models to Systems: A Comprehensive Fairness Framework for Compositional Recommender Systems,Brian Hsu; Cyrus DiCiccio; Natesh Pillai; Hongseok Namkoong,,,afc2024.txt
+5,2024,paper,Understanding The Effect Of Temperature On Alignment With Human Opinions,Maja Pavlovic; Massimo Poesio,,,afc2024.txt
+5,2024,paper,Towards Reliable Fairness Assessments of Multi-Label Image Classifiers,Melissa Hall; Bobbie Chern; Laura Gustafson; Denisse Ventura; Harshad Kulkarni; Candace Ross; Nicolas Usunier,,,afc2024.txt
+5,2024,paper,Better Bias Benchmarking of Language Models via Multi-factor Analysis,Hannah Powers; Ioana Baldini; Dennis Wei; Kristin P Bennett,,,afc2024.txt
+5,2024,paper,Adaptive Group Robust Ensemble Knowledge Distillation,Patrik Joslin Kenfack; Ulrich Aïvodji; Samira Ebrahimi Kahou,,,afc2024.txt
+5,2024,paper,The Intersectionality Problem for Algorithmic Fairness,Johannes Himmelreich; Arbie Hsu; Kristian Lum; Ellen Veomett,,,afc2024.txt
+5,2024,paper,Counterpart Fairness – Addressing Systematic Between-Group Differences in Fairness Evaluation,Yifei Wang; Zhengyang Zhou; Liqin Wang; John Laurentiev; Peter Hou; Li Zhou; Pengyu Hong,,,afc2024.txt
+5,2024,paper,Multi-Output Distributional Fairness via Post-Processing,Gang Li; Qihang Lin; Ayush Ghosh; Tianbao Yang,,,afc2024.txt
+5,2024,paper,Fair Summarization: Bridging Quality and Diversity in Extractive Summaries,Sina Bagheri Nezhad; Sayan Bandyapadhyay; Ameeta Agrawal,,,afc2024.txt
+5,2024,paper,Improving Bias Metrics in Vision-Language Models by Addressing Inherent Model Disabilities,Lakshmipathi Balaji Darur; Shanmukha Sai Keerthi Gouravarapu; Shashwat Goel; Ponnurangam Kumaraguru,,,afc2024.txt
+5,2024,paper,Imitation Guided Automated Red Teaming,Sajad Mousavi; Desik Rengarajan; Ashwin Ramesh Babu; Vineet Gundecha; Soumyendu Sarkar,,,afc2024.txt
+5,2024,paper,Multilingual Hallucination Gaps in Large Language Models,Cléa Chataigner; Afaf Taik; Golnoosh Farnadi,,,afc2024.txt
+5,2024,paper,Fairness-Enhancing Data Augmentation Methods for Worst-Group Accuracy,Monica Welfert; Nathan Stromberg; Lalitha Sankar,,,afc2024.txt
+5,2024,paper,Evaluating Gender Bias Transfer between Pre-trained and Prompt Adapted Language Models,Nivedha Sivakumar; Natalie Mackraz; Samira Khorshidi; Krishna Patel; Barry-John Theobald; Luca Zappella; Nicholas Apostoloff,,,afc2024.txt
+5,2024,paper,Towards Fair RAG: On the Impact of Fair Ranking in Retrieval-Augmented Generation,To Eun Kim; Fernando Diaz,,,afc2024.txt
+5,2024,paper,Different Horses for Different Courses: Comparing Bias Mitigation Algorithms in ML,Prakhar Ganesh; Usman Gohar; Lu Cheng; Golnoosh Farnadi,,,afc2024.txt
+5,2024,paper,What's in a Query: Examining Distribution-based Amortized Fair Ranking,Aparna Balagopalan; Kai Wang; Asia Biega; Marzyeh Ghassemi,,,afc2024.txt
+5,2024,paper,Evaluating and Mitigating Discrimination in Language Model Decisions,Alex Tamkin; Amanda Askell; Liane Lovitt; Esin DURMUS; Nicholas Joseph; Shauna Kravec; Karina Nguyen; Jared Kaplan; Deep Ganguli,,,afc2024.txt
+5,2024,paper,On Optimal Subgroups for Group Distributionally Robust Optimisation,Anissa Alloula; Daniel McGowan; Bartlomiej W. Papiez,,,afc2024.txt
+5,2024,paper,Demographic (Mis)Alignment of LLMs' Perception of Offensiveness,Shayan Alipour; Indira Sen; Preetam Prabhu Srikar Dammu; Chris Choi; Mattia Samory; Tanu Mitra,,,afc2024.txt
+5,2024,paper,Towards Better Fairness Metrics for Counter-Human Trafficking AI Initiatives,Vidya Sujaya; Pratheeksha Nair; Reihaneh Rabbany,,,afc2024.txt
+5,2024,paper,Examining Distribution-based Amortized Fair Ranking,Aparna Balagopalan; Kai Wang; Asia Biega; Marzyeh Ghassemi,,,afc2024.txt
+5,2024,paper,Exploring AUC-like metrics to propose threshold-independent fairness evaluation,Daniel Gratti; Thalita Veronese; Marcos M. Raimundo,,,afc2024.txt
+5,2024,paper,Integrating Participatory Methods with Technical Fairness Solutions: Enhancing Bias Mitigation and Equity in AI Systems,Abdoul Jalil Djiberou Mahamadou; Lea Goetz,,,afc2024.txt
+5,2024,session,Talks and panels,,,,afc2024.txt
+5,2024,invited,Reflections on Fairness Measurement: From Predictive to Generative AI,Hoda Heidari,Talks and panels,,afc2024.txt
+5,2024,invited,"Harm Detectors and Guardian Models for LLMs: Implementations, Uses, and Limitations",Kush Varshney,Talks and panels,,afc2024.txt
+5,2024,invited,Evaluating the Ethical Competence of LLMs,Seth Lazar,Talks and panels,,afc2024.txt
+5,2024,invited,Fairness through Difference Awareness: Measuring Desired Group Discrimination in LLMs,Sanmi Koyejo; Angelina Wang,Talks and panels,,afc2024.txt
+5,2024,talk,Improving Fairness in Matching under Uncertainty,Piyushi Manupriya,Talks and panels,,afc2024.txt
+5,2024,talk,LLMs Infer Protected Attributes Beyond Proxy Features,Dimitri Staufer,Talks and panels,,afc2024.txt
+5,2024,talk,Q-Morality: Quantum-Enhanced ActAdd-Guided Bias Reduction in LLMs,Shardul Kulkarni,Talks and panels,,afc2024.txt
+5,2024,panel,Panel Discussion: Rethinking fairness in the era of large language models,Hoda Heidari; Sanmi Koyejo; Jessica Schrouff; Alexander D'Amour; Seth Lazar,Talks and panels,,afc2024.txt
+5,2024,session,Organizers,,,,afc2024.txt
+5,2024,talk,Organizing committee,Awa Dieng (organizer); Miriam Rateike (organizer); Jamelle Watson-Daniels (organizer); Golnoosh Farnadi (organizer); Nando Fioretto (organizer),Organizers,,afc2024.txt

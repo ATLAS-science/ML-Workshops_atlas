@@ -1,0 +1,77 @@
+# Black in AI 2022, held with NeurIPS 2022
+# source: https://neurips.cc/virtual/2022/workshop/50034 (read 2026-12-22)
+Contributed Talks 1,2,3,4 | Jean-Rassaire Fouefack {Jean-Rassaire Fouefack Dblpcaixdhgg}; Azeez Idris {Azeez Idris Dblpddgxafgf}; Jonathan Mukiibi {Jonathan Mukiibi Dblpcfaxcchh}; Anais Sandra Nguemto Guiawa
+Contributed Talks 5,6,7 | Jamelle Watson-Daniels {Jamelle Watson-Daniels Dblpdccxafbg}; Alexander Johnson {Alexander Johnson Dblpcbfxdjjf}; Martha Yifiru Tachbelie {Martha Yifiru Tachbelie Dblpcbxjdfi}
+Predictive Multiplicity in Probabilistic Classification | Jamelle Watson-Daniels {Jamelle Watson-Daniels Dblpdccxafbg}; David Parkes {David Parkes Dblppxdavidcparkes}; Berk Ustun {Berk Ustun Dblpbdixffif}
+Improving neural machine translation for low-resource languages using related language resources | Atnafu Lambebo Tonja {Atnafu Lambebo Tonja Dblpdbcxdbgh}; Olga Kolesnikova {Olga Kolesnikova Dblpijxighb}
+Accurate Machine-Learning-Based classification of Leukemia from Blood Smear Images | Simon Mekit; Kokeb Dese Gebremeskel
+Towards Effective Speech-based AI in the Classroom: The Case of AAE-Speaking Children | Alexander Johnson {Alexander Johnson Dblpcbfxdjjf}; Abeer Alwan {Abeer Alwan Dblpeaxgfig}; Alison Bailey {Alison Bailey Dblphjxbjfb}; Robin Morris {Robin Morris Dblpicxbjec}; Julie Washington; Mari Ostendorf {Mari Ostendorf Dblpifxcbij}
+DistillEmb: Distilling Word Embeddings via Contrastive Learning | Amanuel Mersha {Amanuel Mersha Dblpcggxbabf}; Stephen Wu
+DynamicViT: Faster Vision Transformer | Amanuel Mersha {Amanuel Mersha Dblpcggxbabf}; Samuel Assefa {Samuel Assefa Dblpiixhcfa}
+YOSM: Yorùbá Sentiment Corpus for Movie Reviews | Iyanuoluwa Shode {Iyanuoluwa Shode Dblpdbixijjc}; David Adelani {David Adelani Dblpcdaxgjhd}; Anna Feldman {Anna Feldman Dblphhxchig}
+Interactive Video Saliency Prediction: The Stacked ConvLSTM Approach | Natnael Argaw Wondimu {Natnael Argaw Wondimu Dblpdcexfdgg}; Cedric Buche {Cedric Buche Dblpfexcjcf}; Ubbo Visser {Ubbo Visser Dblpjfxggif}
+NigerianPidgin++: Towards End-to-End training of an Automatic Speech recognition system for Nigerian Pidgin Language | Amina Rufai; Abeeb Afolabi; Daniel Ajisafe {Daniel Ajisafe Dblpchhxbcaf}; Oluwabukola Adegboro; Esther Oduntan {Esther Oduntan Dblpchhxbgeg}; O.T. Arulogun
+Convolutional Neural Network deep learning model for early detection of streak virus and lethal necrosis in maize: A case of Northern-highlands, Tanzania | Flavia Mayo {Flavia Mayo Dblpdjaxfjeg}; Neema Mduma {Neema Mduma Dblpbghxdifh}
+Development of a Model to Classify Skin Diseases using Ensemble Machine Learning Techniques | Oluwayemisi Jaiyeoba {Oluwayemisi Jaiyeoba Dblpdjixedei}; Temitope Owolabi; Emeka Ogbuju {Emeka Ogbuju Dblpcgexaacj}
+Studying Bias in GANs through the Lens of Race | Vongani Maluleke {Vongani Maluleke Dblpdcjxdgic}; Neerja Thakkar {Neerja Thakkar Dblpcebxdbbg}; Tim Brooks {Tim Brooks Dblpbfxcbdi}; Ethan Weber {Ethan Weber Dblpcgcxgahg}; Trevor Darrell {Trevor Darrell Dblpdxtrevordarrell}; Alexei Efros {Alexei Efros Dblpeaxgbfi}; Angjoo Kanazawa {Angjoo Kanazawa Dblpbbjxbdaf}; Devin Guillory {Devin Guillory Dblpbiixbagb}
+Set2Set Transformer: Towards End-to-End 3D Object Detection from Point Clouds | Yeabsira Tessema; Abel Mekonnen; Michael Desta; Selameab Demilew
+Impact of Feedback Type on Explanatory Interactive Learning | Misgina Tsighe Hagos {Misgina Tsighe Hagos Dblpcebxgccb}; Kathleen Curran {Kathleen Curran Dblpdixbadgi}; Brian Mac Namee {Brian Mac Namee Dblpidxfdah}
+Image Segmentation of Radio Interferometric Images Using Deep Neural Networks | Ramadimetse Sydil Kupa; Marcellin Atemkeng {Marcellin Atemkeng Dblpcgcxibdc}; Kshitij Thorat {Kshitij Thorat Dblpchbxiddf}; Oleg Smirnov {Oleg Smirnov Dblpjdxgejj}
+Prediction of the ability and motivation to adopt Reproductive Health Behavioural change using anonymized customer center audio data | Olubayo Adekanmbi {Olubayo Adekanmbi Dblpcgbxjfci}; Oluwatoyin Adekanmbi
+Building Identification In Aerial Imagery using Deep learning | Proscovia Nakiranda; Trienko Grobler
+Privacy-Preserving Online Mirror Descent With Single-Sided Trust for Federated Learning | Olusola Odeyomi; Gergely Zaruba {Gergely Zaruba Dblpcbaxedhc}
+Pre-operative glioma grade prediction from multi-modal MR images based on an ensemble of deep learning models | Abdela Ahmed Mossa {Abdela Ahmed Mossa Dblpcefxedee}; Ulus Cevik {Ulus Cevik Dblpgixchcc}; Mohammed Hussen Billal
+End-to-End Multilingual Automatic Speech Recognition for Less-Resourced Ethiopian Languages | Martha Yifiru Tachbelie {Martha Yifiru Tachbelie Dblpcbxjdfi}; Martha Tachbelie
+Cocoa Beans Classification Using Enhanced Image Feature Extraction Techniques and A Regularized Artificial Neural Network Model | Eric Opoku; Rose-Mary Mensah Gyening; Obed Appiah {Obed Appiah Dblpchaxheeb}
+Imitation from Observation With Bootstrapped Contrastive Learning | Medric Sonwa {Medric Sonwa Dblpdeaxdjdd}; Johanna Hansen {Johanna Hansen Dblpcafxdaji}; Eugene Belilovsky {Eugene Belilovsky Dblpecxbbeef}
+Comparison of Classification Algorithms for Predicting Completeness of Measles Vaccination | Peter Oseghale Ohue {Peter Oseghale Ohue Dblpdggxjjfb}; Oluyemi Adewole Okunlola
+INTEGRATING SOIL NUTRIENTS AND LOCATION WEATHER FOR CROP YIELD PREDICTION | Emeka Ogbuju {Emeka Ogbuju Dblpcgexaacj}; Nkechi Dekanu; Ebenezer Oladipe
+Enabling Integration and Interaction for Decentralized Artificial Intelligence in Airline Disruption Management | Kolawole Ogunsina {Kolawole Ogunsina Dblpciexjbfj}; Daniel DeLaurentis {Daniel DeLaurentis Dblpbaxgga}
+Predicting the Level of Anemia among Ethiopian Pregnant Women using Homogeneous Ensemble Machine Learning Algorithm and Deploy on Cloud-based Framework | Belayneh Dejene {Belayneh Dejene Dblpeahxbead}; Tesfamariam Abuhay; Dawit Shibabaw
+Learning to Mitigate AI Collusion on E-Commerce Platforms | Eric Mibuari {Eric Mibuari Dblpjexjfjg}; Gianluca Brero {Gianluca Brero Dblpbegxggaf}; David Parkes {David Parkes Dblppxdavidcparkes}; Nicolas Lepore {Nicolas Lepore Dblpdbexaaai}
+Using Epidemic Multi-agent Synthetic Datasets for Predictions in Communication Networks: An LSTM Perspective | ChukwuNonso H Nwokoye; Chukwuemeka E Etodike; Queen Nkechi Chigbue
+Simulating Health Time Series by Data Augmentation | Louis Gomez {Louis Gomez Dblpbddxaiea}; Adedolapo Toye; Robert Hum {Robert Hum Dblpgcxejah}; Samantha Kleinberg {Samantha Kleinberg Dblpacxfcc}
+Gender Bias Evaluation in Luganda-English Machine Translation | Eric Peter Wairagala {Eric Peter Wairagala Dblpciixbgbc}
+Learning by Injection: Attention Embedded Recurrent Neural Network for Amharic Text-image Recognition | Tariku Adane Gelaw {Tariku Adane Gelaw Dblpdbbxeafh}; Birhanu Hailu Belay {Birhanu Hailu Belay Dblpcfexibfj}; WELEKIROS GEBRESLASIE
+Speech Emotion Recognition | Joy Bello; Taiwo Kolajo {Taiwo Kolajo Dblpcecxffee}
+Mobile-PDC: High-Accuracy Plant Disease Classification for Mobile Devices | Samiiha Nalwooga {Samiiha Nalwooga Dblpcfaxcidd}; Henry Mutegeki {Henry Mutegeki Dblpdicxcgej}
+MKA-Net: Multi-Kernel Attention Conv-Network | Abenezer G Girma; Nana Kankam Gyimah {Nana Kankam Gyimah Dblpdaixgaff}
+Surface Defect Detection: A comparative analysis of Deep Learning-based Frameworks | Nana Kankam Gyimah {Nana Kankam Gyimah Dblpdaixgaff}; Abenezer G Girma
+Stronger is not better: Better Augmentations in Contrastive Learning for Medical Image Segmentation | Azeez Idris {Azeez Idris Dblpddgxafgf}; Abdurahman Ali Mohammed {Abdurahman Ali Mohammed Dblpdeixibcj}; Samuel Fanijo {Samuel Fanijo Dblpdeexgdid}
+Deepware: Imaging performance counters with deep learning to detect ransomware | Gaddisa Olani Ganfure {Gaddisa Olani Ganfure Dblpcfbxgibc}; Yuan-Hao Chang {Yuan-Hao Chang Dblpejxcdjf}
+FacEDiM: A Face Embedding Distribution Model for Few-Shot Biometric Authentication of Cattle | Meshia Cédric Oveneke {Meshia Cédric Oveneke Dblpbbhxjeja}; Rucha Vaishampayan {Rucha Vaishampayan Dblpdebxdegf}; Deogratias Lukamba Nsadisa {Deogratias Lukamba Nsadisa Dblpdebxddgg}
+@session Talks and panels |
+@talk Cross-lingual Transfer for Named Entity Recognition: A study on African Languages | David Adelani {David Adelani Dblpcdaxgjhd}
+@talk Cross-lingual Transfer for Named Entity Recognition: A study on African Languages | David Adelani {David Adelani Dblpcdaxgjhd}
+@talk Unsupervised convolutional neural networks-based 3D reconstruction from 2D medical images guided by generative models | Jean-Rassaire Fouefack {Jean-Rassaire Fouefack Dblpcaixdhgg}
+@talk COVID-19 Radio ASR: Analyzing community voices from radio broadcasts for public health planning, response and policy | Jonathan Mukiibi {Jonathan Mukiibi Dblpcfaxcchh}
+@talk Re-QGAN: an optimized adversarial quantum circuit learning framework | Anais Sandra Nguemto Guiawa
+@talk Learning scene and video understanding with limited labels | Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}
+@talk Learning scene and video understanding with limited labels | Mennatullah Siam {Mennatullah Siam Dblpbgdxjaei}
+@talk Towards trustworthy AI-based algorithms in healthcare: A case of medical images | Mbangula Lameck Amugongo
+@talk Unsupervised convolutional neural networks-based 3D reconstruction from 2D medical images guided by generative models | Jean-Rassaire Fouefack {Jean-Rassaire Fouefack Dblpcaixdhgg}
+@talk Machine Learning Model for Early Detection of Irish Potato Diseases Based on Crop Imagery Data | Hudson Laizer {Hudson Laizer Dblpecdxdehe}
+@talk OCR System for the Recognition of Ethiopic Real-Life Documents | Tesfahunegn Mengistu
+@talk Assessing Schistosomiasis transmission dynamics with heterogeneous intermediate host: A modeling study | Chidozie Chukwu
+@talk Dissecting the Genre of Nigerian Music with Machine Learning Models | Sakinat Folorunso {Sakinat Folorunso Dblpddhxggag}
+@talk Crowdsourcing-Powered Machine Learning Application for Fake Message Validation and Localized Instant Response Platform in Disaster Management | Olubayo Adekanmbi {Olubayo Adekanmbi Dblpcgbxjfci}
+@talk Segmentation of Tuta Absoluta’s Damage on Tomato Plants: A Computer Vision Approach | Loyani Loyani
+@talk Ethical Challenges Facing Data-Driven Policing: A Review | CHIBUZOR OKOCHA {CHIBUZOR OKOCHA Dblpdjjxijei}
+@talk Separate and Extract a Mixed Audio Using Deep Learning | Wesagn Dawit Chemma {Wesagn Dawit Chemma Dblpecdxihij}
+@talk Deep Learning-Based Multi-Vehicle Tracking Model with Speed Estimator for the MLK Smart Corridor in Downtown Chattanooga, TN | Yasir Hassan {Yasir Hassan Dblpdghxcccg}
+@talk Towards Afrocentric AI | Ife Adebara {Ife Adebara Dblpbghxjjci}
+@talk Evaluation of Convolutional Neural Network and Gradient Boosting Methods for Bug Severity Classification | Aminu Ahmad {Aminu Ahmad Dblpfexjagh}
+@talk Re-QGAN: an optimized adversarial quantum circuit learning framework | Anais Sandra Nguemto Guiawa
+@talk COVID-19 Radio ASR: Analyzing community voices from radio broadcasts for public health planning, response and policy | Jonathan Mukiibi {Jonathan Mukiibi Dblpcfaxcchh}
+@talk Detecting gender bias in pre-trained language models for zero-shot text classification | Nile Dixon {Nile Dixon Dblpcidxjfgd}
+@talk Temporal Cycle Consistency: for a Video-to-Video Translation | Kirubel Abebe Senbeto {Kirubel Abebe Senbeto Dblpdbixbhdc}
+@talk An instance segmentation approach for automatic insulator defect detection | ELDAD Antwi-Bekoe {ELDAD Antwi-Bekoe Dblpdbixiceb}
+@talk Unsupervised annotation of differences between genomic datasets | Eman Asfaw
+@talk A Survey of Ensemble Learning: Concepts, Algorithms, Applications, and Prospects | Ibomoiye Domor Mienye {Ibomoiye Domor Mienye Dblpcjbxjgjd}
+@talk Crop Recommendation for Precision Agriculture using Machine Learning techniques – Towards a More Sustainable Agriculture | Damilola Adegoke
+@talk Enhancing Epidemiological Surveillance Systems Using Dynamic Modeling: A Scoping Review | ADEGBOYEGA ADEBAYO
+@talk The Effects of Acoustic Features of Speech on the Performance of an Automatic Speaker Recognition | Tumisho Mokgonyane
+@talk DEEP LEARNING BASED AFAAN OROMO HATE SPEECH DETECTION | Gaddisa Olani Ganfure {Gaddisa Olani Ganfure Dblpcfbxgibc}
+@talk Domain-Specific Lexicon-Based Sentiment Analysis using Contextual Shifter Patterns | Shamsuddeen H Muhammad {Shamsuddeen H Muhammad Dblpbjbxbjbe}
+@session Organizers |
+@talk Organizing committee | Victor Silva [organizer]; Foutse Yuehgoh {Foutse Yuehgoh Dblpdchxjfai} [organizer]; Salomey Osei {Salomey Osei Dblpchfxjjca} [organizer]; Blessing Ogbuokiri {Blessing Ogbuokiri Dblpbiixaefj} [organizer]; Idriss Cabrel Tsewalo Tondji {Idriss Cabrel Tsewalo Tondji Dblpeabxhcda} [organizer]; Deborah Dormah Kanubala {Deborah Dormah Kanubala Dblpdjhxgiid} [organizer]; Lyse Wamba [organizer]

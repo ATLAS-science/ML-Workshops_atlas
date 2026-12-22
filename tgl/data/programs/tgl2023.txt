@@ -1,0 +1,45 @@
+# TGL 2023, held with NeurIPS 2023
+# source: https://neurips.cc/virtual/2023/workshop/66544 (read 2026-12-22)
+Effective Non-Dissipative Propagation for Continuous-Time Dynamic Graphs | Alessio Gravina {Alessio Gravina Dblpccjxjaii}; Giulio Lovisotto {Giulio Lovisotto Dblpbhcxgejg}; Claudio Gallicchio {Claudio Gallicchio Dblpebxjehd}; Davide Bacciu {Davide Bacciu Dblpahxggcg}; Claas Grohnfeldt {Claas Grohnfeldt Dblpbecxfiah}
+Graph-based Time Series Clustering for End-to-End Hierarchical Forecasting | Andrea Cini {Andrea Cini Dblpcejxiccd}; Danilo Mandic {Danilo Mandic Dblpebxgaac}; Cesare Alippi {Cesare Alippi Dblpiexgddh}
+Predicting COVID-19 pandemic by spatio-temporal graph neural networks: A New Zealand's study | Bach Nguyen {Bach Nguyen Dblpcdfxaedj}; Truong Son Hy {Truong Son Hy Dblpcjexebha}; Long Tran-Thanh {Long Tran-Thanh Dblpegxiddd}; Nhung Nghiem {Nhung Nghiem Dblpcfexehej}
+DspGNN: Bringing Spectral Design to Discrete Time Dynamic Graph Neural Networks for Edge Regression | Leshanshui Yang {Leshanshui Yang Dblpdeexgcdg}; Clement Chatelain; Sébastien Adam {Sébastien Adam Dblpadxghbe}
+Continuous-time Graph Representation with Sequential Survival Process | Abdulkadir Celikkanat {Abdulkadir Celikkanat Dblpccixhhge}; Nikolaos Nakis {Nikolaos Nakis Dblpdbixchjb}; Morten Mørup {Morten Mørup Dblpgjxbigg}
+Using Causality-Aware Graph Neural Networks to Predict Temporal Centralities in Dynamic Graphs | Franziska Heeg {Franziska Heeg Dblpdfjxehei}; Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+Fast Temporal Wavelet Graph Neural Networks | Duc Thien Nguyen {Duc Thien Nguyen Dblpbbixdjci}; Tuan Nguyen {Tuan Nguyen Dblpdeaxhbji}; Truong Son Hy {Truong Son Hy Dblpcjexebha}; Risi Kondor {Risi Kondor Dblpjaxigj}
+Adaptive Message Passing Sign Algorithm | Changran Peng {Changran Peng Dblpdghxeihd}; Yi Yan {Yi Yan Dblpfhxfd}; Ercan KURUOGLU {Ercan KURUOGLU Dblpfixfbeb}
+GenTKG: Generative Forecasting on Temporal Knowledge Graph | Ruotong Liao {Ruotong Liao Dblpdbgxjigb}; Xu Jia {Xu Jia Dblpjfxdgbgybc}; Yunpu Ma {Yunpu Ma Dblpbjjxibed}; Volker Tresp {Volker Tresp Dblptxvolkertresp}
+Large-scale Graph Representation Learning of Dynamic Brain Connectome with Transformers | Byung-Hoon Kim {Byung-Hoon Kim Dblpbeexbjbj}; Jungwon Choi {Jungwon Choi Dblpbfixdfbg}; EungGu Yun {EungGu Yun Dblpcjgxechfyb}; Kyungsang Kim {Kyungsang Kim Dblpbbhxbjef}; Xiang Li {Xiang Li Dblpeaxbejbyb}; Juho Lee {Juho Lee Dblpffxdebayb}
+SAUC: Sparsity-Aware Uncertainty Calibration for Spatiotemporal Prediction with Graph Neural Networks | Dingyi Zhuang {Dingyi Zhuang Dblpcghxfgjb}; Yuheng Bu {Yuheng Bu Dblpbgixiddi}; Guang Wang {Guang Wang Dblpfexbhdiyb}; Shenhao Wang {Shenhao Wang Dblpcdcxedcg}; Jinhua Zhao {Jinhua Zhao Dblpeixdgcayb}
+Leveraging Temporal Graph Networks Using Module Decoupling | Or Feldman {Or Feldman Dblpdbcxgjdf}; Chaim Baskin {Chaim Baskin Dblpcafxcdai}
+Exploring Graph Structure in Graph Neural Networks for Epidemic Forecasting | Sai Supriya Varugunda; ChingHao Fan; Lijing Wang {Lijing Wang Dblpeixgceiyb}
+Gen-T: Reduce Distributed Tracing Operational Costs Using Generative Models | Saar Tochner {Saar Tochner Dblpccixhhjj}; Giulia Fanti {Giulia Fanti Dblpbebxjjba}; Vyas Sekar {Vyas Sekar Dblpefxeaee}
+Do Temporal Knowledge Graph Embedding Models Learn or Memorize | Jiaxin Pan; Mojtaba Nayyeri {Mojtaba Nayyeri Dblpcadxgggg}; Yinan Li {Yinan Li Dblpejxgbc}; Steffen Staab {Steffen Staab Dblpsxsteffenstaab}
+Marked Neural Spatio-Temporal Point Process Involving a Dynamic Graph Neural Network | Silvia Beddar-Wiesing {Silvia Beddar-Wiesing Dblpcfgxfcfe}; Alice Moallemy-Oureh {Alice Moallemy-Oureh Dblpdacxdidf}; Rüdiger Nather {Rüdiger Nather Dblpdacxefhc}; Josephine Thomas
+Temporal graph models fail to capture global temporal dynamics | Michal Daniluk {Michal Daniluk Dblpbfaxdihd}; Jacek Dabrowski {Jacek Dabrowski Dblpcgaxajia}
+Graph Kalman Filters | Daniele Zambon {Daniele Zambon Dblpbifxbdbj}; Cesare Alippi {Cesare Alippi Dblpiexgddh}
+A Generative Self-Supervised Framework using Functional Connectivity in fMRI Data | Jungwon Choi {Jungwon Choi Dblpbfixdfbg}; Seongho Keum {Seongho Keum Dblpdgcxchff}; EungGu Yun {EungGu Yun Dblpcjgxechfyb}; Byung-Hoon Kim {Byung-Hoon Kim Dblpbeexbjbj}; Juho Lee {Juho Lee Dblpffxdebayb}
+Deep graph kernel point processes | Zheng Dong {Zheng Dong Dblpchxbcahyf}; Matthew Repasky {Matthew Repasky Dblpdcexcjgi}; Xiuyuan Cheng {Xiuyuan Cheng Dblphjxjheh}; Yao Xie {Yao Xie Dblpbdxececyc}
+Topological and Temporal Data Augmentation for Temporal Graph Networks | Haoran Liu {Haoran Liu Dblpjbxebjd}; Jianling Wang {Jianling Wang Dblpfaxicab}; Kaize Ding {Kaize Ding Dblpcdexgihi}; James Caverlee {James Caverlee Dblpffxdgjh}
+Spatial-Temporal DAG Convolutional Networks for End-to-End Joint Effective Connectivity Learning and Resting-State fMRI Classification | Rui Yang {Rui Yang Dblpjcxbjecybe}; Wenrui Dai {Wenrui Dai Dblpbgxfbdf}; Huajun She {Huajun She Dblpbfxhgjj}; Yiping Du {Yiping Du Dblpjcxbbccj}; Dapeng Wu {Dapeng Wu Dblpiixbgaa}; Hongkai Xiong {Hongkai Xiong Dblpcbxdfgj}
+Hierarchical Joint Graph Learning and Multivariate Time Series Forecasting | JuHyeon Kim {JuHyeon Kim Dblpjbxgfgi}; HyunGeun Lee {HyunGeun Lee Dblpdcjxfcca}; Seungwon Yu {Seungwon Yu Dblpcegxdiej}; Ung Hwang {Ung Hwang Dblpcexbahhc}; Wooyul Jung {Wooyul Jung Dblpdgbxgebj}; Miseon Park {Miseon Park Dblpdbjxfief}; Kijung Yoon {Kijung Yoon Dblpcbhxcdfc}
+Exploring Time Granularity on Temporal Graphs for Dynamic Link Prediction in Real-world Networks | Xiangjian Jiang {Xiangjian Jiang Dblpdaaxegca}; Yanyi Pu {Yanyi Pu Dblpdeaxchcg}
+Inductive Link Prediction in Static and Temporal Graphs for Isolated Nodes | Ayan Chatterjee {Ayan Chatterjee Dblpbdixbbhd}; Robin Walters {Robin Walters Dblpcfixdebg}; Giulia Menichetti {Giulia Menichetti Dblpbdjxafjf}; Tina Eliassi-Rad {Tina Eliassi-Rad Dblpextinaeliassirad}
+TBoost: Gradient Boosting Temporal Graph Neural Networks | Pritam Kumar Nath {Pritam Kumar Nath Dblpdajxgdci}; Govind Waghmare {Govind Waghmare Dblpdbfxdfic}; Nancy Agrawal {Nancy Agrawal Dblpbhhxhicg}; Nitish Kumar {Nitish Kumar Dblpcadxfbhe}; Siddhartha Asthana {Siddhartha Asthana Dblpbcgxdfeg}
+Towards predicting future time intervals on Temporal Knowledge Graphs | Roxana Pop {Roxana Pop Dblpccjxdgcg}; Egor Kostylev {Egor Kostylev Dblpccxhjca}
+STGraph: A Framework for Temporal Graph Neural Networks | Nithin Manoj; Joel Mathew Cherian {Joel Mathew Cherian Dblpdicxdhca}; Kevin Concessao; Unnikrishnan Cheramgalath
+Anomaly Detection in Continuous-Time Temporal Provenance Graphs | Jakub Reha {Jakub Reha Dblpdgixadef}; Giulio Lovisotto {Giulio Lovisotto Dblpbhcxgejg}; Michele Russo {Michele Russo Dblphaxgbif}; Alessio Gravina {Alessio Gravina Dblpccjxjaii}; Claas Grohnfeldt {Claas Grohnfeldt Dblpbecxfiah}
+DURENDAL: Graph deep learning framework for temporal heterogeneous networks | Manuel Dileo {Manuel Dileo Dblpddcxggch}; Matteo Zignani {Matteo Zignani Dblpbfxijcj}; Sabrina Gaito {Sabrina Gaito Dblpibxcaia}
+Learning Temporal Higher-order Patterns to Detect Anomalous Brain Activity | Ali Behrouz {Ali Behrouz Dblpccaxebgd}; Farnoosh Hashemi {Farnoosh Hashemi Dblpdbixjfhe}
+Mitigating Cold-start Problem using Cold Causal Demand Forecasting Model | Zahra Fatemi {Zahra Fatemi Dblpbidxgbjg}; Minh Huynh {Minh Huynh Dblpcaxefij}; Elena Zheleva {Elena Zheleva Dblpabxfhfa}; Zamir Syed {Zamir Syed Dblphixfaih}; Xiaojun Di {Xiaojun Di Dblpjjxbb}
+Todyformer: Towards Holistic Dynamic Graph Transformers with Structure-Aware Tokenization | Mahdi Biparva {Mahdi Biparva Dblpcafxcjbd}; Raika Karimi {Raika Karimi Dblpcfhxjajg}; Faezeh Faez {Faezeh Faez Dblpcicxecad}; Yingxueff Zhang {Yingxueff Zhang Dblpbhexaabayb}
+@session Talks and panels |
+@invited Talk | Daniele Zambon {Daniele Zambon Dblpbifxbdbj}
+@invited Talk | Ingo Scholtes {Ingo Scholtes Dblpsxingoscholtes}
+@invited Talk | Rex Ying {Rex Ying Dblpbhdxfcic}
+@invited Talk | Marinka Zitnik {Marinka Zitnik Dblpfdxbbchh}
+@invited Talk | Kelsey Allen
+@talk BitGraph: A Framework For Scaling Temporal Graph Queries on GPUs | Alexandria Barghi {Alexandria Barghi Dblpdjhxgiga}
+@talk An Information-Theoretic Analysis on Temporal Graph Evolution | Amirmohammad Farzaneh {Amirmohammad Farzaneh Dblpcjcxhihf}
+@session Organizers |
+@talk Organizing committee | Shenyang Huang {Shenyang Huang Dblpcejxccaj} [organizer]; Farimah Poursafaei {Farimah Poursafaei Dblpchhxacbf} [organizer]; Kellin Pelrine {Kellin Pelrine Dblpcibxagac} [organizer]; Julia Gastinger {Julia Gastinger Dblpcdjxfbce} [organizer]; Emanuele Rossi {Emanuele Rossi Dblpddxihbhyb} [organizer]; Michael Bronstein [organizer]; Reihaneh Rabbany {Reihaneh Rabbany Dblpjexjace} [organizer]

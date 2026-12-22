@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2023,paper,Algorithmic Scenario Generation as Quality Diversity Optimization,Stefanos Nikolaidis,,,aloe2023.txt
+1,2023,paper,Motif: Intrinsic Motivation from Artificial Intelligence Feedback,Martin Klissarov; Pierluca D& x27 Oro; Shagun Sodhani; Roberta Raileanu; Pierre-Luc Bacon; Pascal Vincent; Amy Zhang; Mikael Henaff,,,aloe2023.txt
+1,2023,paper,Noisy ZSC: Breaking The Common Knowledge Assumption In Zero-Shot Coordination Games,Usman Anwar; Jia Wan; David Krueger; Jakob Foerster,,,aloe2023.txt
+1,2023,paper,Stackelberg Driver Model for Continual Policy Improvement in Scenario-Based Closed-Loop Autonomous Driving,Haoyi Niu; Qimao Chen; Yingyue Li; Jianming HU,,,aloe2023.txt
+1,2023,paper,Rethinking Teacher-Student Curriculum Learning under the Cooperative Mechanics of Experience,Manfred Diaz; Liam Paull; Andrea Tacchetti,,,aloe2023.txt
+1,2023,paper,Multi-Agent Diagnostics for Robustness via Illuminated Diversity,Mikayel Samvelyan; Davide Paglieri; Minqi Jiang; Jack Parker-Holder; Tim Rocktäschel,,,aloe2023.txt
+1,2023,paper,JARVIS-1: Open-Ended Multi-task Agents with Memory-Augmented Multimodal Language Models,Zihao Wang; Shaofei Cai; Anji Liu; Xiaojian (Shawn) Ma; Yitao Liang,,,aloe2023.txt
+1,2023,paper,minimax: Efficient Baselines for Autocurricula in JAX,Minqi Jiang; Michael Dennis; Edward Grefenstette; Tim Rocktäschel,,,aloe2023.txt
+1,2023,paper,ACES: generating diverse programming puzzles with autotelic language models and semantic descriptors,Julien Pourcel; Cédric Colas; Pierre-Yves Oudeyer; Laetitia Teodorescu,,,aloe2023.txt
+1,2023,paper,On the importance of data collection for training general goal-reaching policies,Alexis Jacq; Manu Orsini; Gabriel Dulac-Arnold; Olivier Pietquin; Matthieu Geist; Olivier Bachem,,,aloe2023.txt
+1,2023,paper,LiFT: Unsupervised Reinforcement Learning with Foundation Models as Teachers,Taewook Nam; Juyong Lee; Jesse Zhang; Sung Ju Hwang; Joseph Lim; Karl Pertsch,,,aloe2023.txt
+1,2023,paper,WebArena: A Realistic Web Environment for Building Autonomous Agents,Shuyan Zhou; Frank F. Xu; Hao Zhu; Xuhui Zhou; Robert Lo; Abishek Sridhar; Xianyi Cheng; Tianyue Ou; Yonatan Bisk; Daniel Fried; Uri Alon; Graham Neubig,,,aloe2023.txt
+1,2023,paper,DOGE: Domain Reweighting with Generalization Estimation,Simin Fan; Matteo Pagliardini; Martin Jaggi,,,aloe2023.txt
+1,2023,paper,Voyager: An Open-Ended Embodied Agent with Large Language Models,Guanzhi Wang; Yuqi Xie; Yunfan Jiang; Ajay Mandlekar; Chaowei Xiao; Yuke Zhu; Linxi Fan; Animashree Anandkumar,,,aloe2023.txt
+1,2023,paper,Curriculum Learning for Cooperation in Multi-Agent Reinforcement Learning,Rupali Bhati; Vijaya Sai Krishna Gottipati; Clodéric Mars; Matthew Taylor,,,aloe2023.txt
+1,2023,paper,Continual Driving Policy Optimization with Closed-Loop Individualized Curricula,Haoyi Niu; Yizhou Xu; Xingjian Jiang; Jianming HU,,,aloe2023.txt
+1,2023,paper,Emergence of collective open-ended exploration from Decentralized Meta-Reinforcement learning,Richard Bornemann; Gautier Hamon; Eleni Nisioti; Clément Moulin-Frier,,,aloe2023.txt
+1,2023,paper,Does behavioral diversity in intrinsic rewards help exploration?,Aya Kayal; Eduardo Pignatelli; Laura Toni,,,aloe2023.txt
+1,2023,paper,OMNI: Open-endedness via Models of human Notions of Interestingness,Jenny Zhang; Joel Lehman; Kenneth Stanley; Jeff Clune,,,aloe2023.txt
+1,2023,paper,Objectives Are All You Need: Solving Deceptive Problems Without Explicit Diversity Maintenance,Ryan Boldi; Li Ding; Lee Spector,,,aloe2023.txt
+1,2023,paper,SmartPlay : A Benchmark for LLMs as Intelligent Agents,Yue Wu; Xuan Tang; Tom Mitchell; Yuanzhi Li,,,aloe2023.txt
+1,2023,paper,Learning to Act without Actions,Dominik Schmidt; Minqi Jiang,,,aloe2023.txt
+1,2023,paper,Adaptive Coalition Structure Generation,Lucia Cipolina Kun; Ignacio Carlucho; Kalesha Bullard,,,aloe2023.txt
+1,2023,paper,MCU: A Task-centric Framework for Open-ended Agent Evaluation in Minecraft,Haowei Lin; Zihao Wang; Jianzhu Ma; Yitao Liang,,,aloe2023.txt
+1,2023,paper,Exploration with Principles for Diverse AI Supervision,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,aloe2023.txt
+1,2023,paper,Toward Open-ended Embodied Tasks Solving,Wei Wang; Dongqi Han; Xufang Luo; Yifei Shen; Charles Ling; Boyu Wang; Dongsheng Li,,,aloe2023.txt
+1,2023,paper,Mastering Memory Tasks with World Models,Mohammad Reza Samsami; Artem Zholus; Janarthanan Rajendran; Sarath Chandar,,,aloe2023.txt
+1,2023,paper,Mini-BEHAVIOR: A Procedurally Generated Benchmark for Long-horizon Decision-Making in Embodied AI,Emily Jin; Jiaheng Hu; Zhuoyi Huang; Ruohan Zhang; Jiajun Wu; Fei-Fei Li; Roberto Martín-Martín,,,aloe2023.txt
+1,2023,paper,Quality-Diversity through AI Feedback,Herbie Bradley; Andrew Dai; Hannah Teufel; Jenny Zhang; Koen Oostermeijer; Marco Bellagente; Jeff Clune; Kenneth Stanley; Grégory Schott; Joel Lehman,,,aloe2023.txt
+1,2023,paper,Quality Diversity through Human Feedback,Li Ding; Jenny Zhang; Jeff Clune; Lee Spector; Joel Lehman,,,aloe2023.txt
+1,2023,paper,Mix-ME: Quality-Diversity for Multi-Agent Learning,Garðar Ingvarsson Juto; Mikayel Samvelyan; Manon Flageat; Bryan Lim; Antoine Cully; Tim Rocktäschel,,,aloe2023.txt
+1,2023,paper,What can AI Learn from Human Exploration? Intrinsically-Motivated Humans and Agents in Open-World Exploration,Yuqing Du; Eliza Kosoy; Alyssa L Dayan; Maria Rufova; Alison Gopnik; Pieter Abbeel,,,aloe2023.txt
+1,2023,paper,How the level sampling process impacts zero-shot generalisation in deep reinforcement learning,Samuel Garcin; James Doran; Shangmin Guo; Christopher G Lucas; Stefano Albrecht,,,aloe2023.txt
+1,2023,paper,Vision-Language Models as a Source of Rewards,Harris Chan; Volodymyr Mnih; Feryal Behbahani; Michael Laskin; Luyu Wang; Fabio Pardo; Maxime Gazeau; Himanshu Sahni; Daniel Horgan; Kate Baumli; Yannick Schroecker; Stephen Spencer; Richie Steigerwald; John Quan; Gheorghe Comanici; Sebastian Flennerhag; Alexander Neitz; Lei Zhang; Tom Schaul; Satinder Singh; Clare Lyle; Tim Rocktäschel; Jack Parker-Holder; Kristian Holsheimer,,,aloe2023.txt
+1,2023,paper,Discovering Temporally-Aware Reinforcement Learning Algorithms,Matthew T Jackson; Chris Lu; Louis Kirsch; Robert Lange; Shimon Whiteson; Jakob Foerster,,,aloe2023.txt
+1,2023,paper,CRITIC: Large Language Models Can Self-Correct with Tool-Interactive Critiquing,Zhibin Gou; Zhihong Shao; Yeyun Gong; yelong shen; Yujiu Yang; Nan Duan; Weizhu Chen,,,aloe2023.txt
+1,2023,paper,RAVL: Reach-Aware Value Learning for the Edge-of-Reach Problem in Offline Model-Based Reinforcement Learning,Anya Sims; Cong Lu; Yee Whye Teh,,,aloe2023.txt
+1,2023,paper,Improving Intrinsic Exploration by Creating Stationary Objectives,Roger Creus Castanyer; Joshua Romoff; Glen Berseth,,,aloe2023.txt
+1,2023,paper,Training Reinforcement Learning Agents and Humans with Difficulty-Conditioned Generators,Sidney Tio; Pradeep Varakantham,,,aloe2023.txt
+1,2023,paper,Eureka: Human-Level Reward Design via Coding Large Language Models,Jason Ma; William Liang; Guanzhi Wang; De-An Huang; Osbert Bastani; Dinesh Jayaraman; Yuke Zhu; Linxi Fan; Animashree Anandkumar,,,aloe2023.txt
+1,2023,paper,Quality Diversity in the Amorphous Fortress: Evolving for Complexity in 0-Player Games,Sam Earle; M Charity; Julian Togelius; Dipika Rajesh,,,aloe2023.txt
+1,2023,paper,SOTOPIA: Interactive Evaluation for Social Intelligence in Language Agents,Xuhui Zhou; Hao Zhu; Leena Mathur; Ruohong Zhang; Haofei Yu; Zhengyang Qi; Louis-Philippe Morency; Yonatan Bisk; Daniel Fried; Graham Neubig; Maarten Sap,,,aloe2023.txt
+1,2023,paper,HomeRobot: Open-Vocabulary Mobile Manipulation,Sriram Yenamandra; Arun Ramachandran; Karmesh Yadav; Austin Wang; Mukul Khanna; Theophile Gervet; Tsung-Yen Yang; Vidhi Jain; Alexander Clegg; John Turner; Zsolt Kira; Manolis Savva; Angel Chang; Devendra Singh Chaplot; Dhruv Batra; Roozbeh Mottaghi; Yonatan Bisk; Chris Paxton,,,aloe2023.txt
+1,2023,paper,AgentTorch: Agent-based Modeling with Automatic Differentiation,Ayush Chopra; Jayakumar Subramanian; Balaji Krishnamurthy; Ramesh Raskar,,,aloe2023.txt
+1,2023,paper,Diversity from Human Feedback,Ren-Jian Wang; Ke Xue; Yutong Wang; Peng Yang; Haobo Fu; Qiang Fu; Chao Qian,,,aloe2023.txt
+1,2023,paper,Unlocking the Power of Representations in Long-term Novelty-based Exploration,Steven Kapturowski; Alaa Saade; Daniele Calandriello; Charles Blundell; Pablo Sprechmann; Leopoldo Sarra; Oliver Groth; Michal Valko; Bilal Piot,,,aloe2023.txt
+1,2023,paper,Diverse Offline Imitation Learning,Marin Vlastelica Pogančić; Jin Cheng; Georg Martius; Pavel Kolev,,,aloe2023.txt
+1,2023,paper,From Centralized to Self-Supervised: Pursuing Realistic Multi-Agent Reinforcement Learning,Violet Xiang; Logan Cross; Jan-Philipp Fraenken; Nick Haber,,,aloe2023.txt
+1,2023,paper,JaxMARL: Multi-Agent RL Environments in JAX,Alexander Rutherford; Benjamin Ellis; Matteo Gallici; Jonathan Cook; Andrei Lupu; Garðar Ingvarsson Juto; Timon Willi; Akbir Khan; Christian Schroeder de Witt; Alexandra Souly; Saptarashmi Bandyopadhyay; Mikayel Samvelyan; Minqi Jiang; Robert Lange; Shimon Whiteson; Bruno Lacerda; Nick Hawes; Tim Rocktäschel; Chris Lu; Jakob Foerster,,,aloe2023.txt
+1,2023,paper,CLIN: A Continually Learning Language Agent for Rapid Task Adaptation and Generalization,Bodhisattwa Prasad Majumder; Bhavana Dalvi Mishra; Peter A Jansen; Oyvind Tafjord; Niket Tandon; Li Zhang; Chris Callison-Burch; Peter Clark,,,aloe2023.txt
+1,2023,paper,Skill-Conditioned Policy Optimization with Successor Features Representations,Luca Grillotti; Maxence Faldor; Borja G. León; Antoine Cully,,,aloe2023.txt
+1,2023,paper,AssemblyCA: A Benchmark of Open-Endedness for Discrete Cellular Automata,Keith Patarroyo; Abhishek Sharma; Sara Walker; Lee Cronin,,,aloe2023.txt
+1,2023,paper,PufferLib: Making Reinforcement Learning Libraries and Environments Play Nice,Joseph Suarez,,,aloe2023.txt
+1,2023,paper,t-DGR: A Trajectory-Based Deep Generative Replay Method for Continual Learning in Decision Making,William Yue; Bo Liu; Peter Stone,,,aloe2023.txt
+1,2023,paper,Curriculum Learning from Smart Retail Investors: Towards Financial Open-endedness,Kent Wu; Ziyi Xia; Shuaiyu Chen; Xiao-Yang Liu,,,aloe2023.txt
+1,2023,session,Talks and panels,,,,aloe2023.txt
+1,2023,talk,Is Simulation Dead?,Tim Rocktäschel,Talks and panels,,aloe2023.txt
+1,2023,talk,Talk,Lisa Soros,Talks and panels,,aloe2023.txt
+1,2023,talk,Adaptive Machines: Unleashing the Power of Evolutionary Reinforcement Learning for Versatile and Resilient Robotics,Antoine Cully,Talks and panels,,aloe2023.txt
+1,2023,talk,Amorphous Fortress: Exploring Emergent Behavior in Open-Ended Simulations,M Charity,Talks and panels,,aloe2023.txt
+1,2023,talk,"Abstraction and Analogy are the Keys to Robust, Open-Ended AI",Melanie Mitchell,Talks and panels,,aloe2023.txt
+1,2023,talk,Open-Ended and AI-Generating Algorithms in the Era of Foundation,Jeff Clune,Talks and panels,,aloe2023.txt
+1,2023,talk,Talk,Feryal Behbahani,Talks and panels,,aloe2023.txt
+1,2023,talk,Syllabus: Curriculum Learning Made Easy,Ryan Sullivan,Talks and panels,,aloe2023.txt
+1,2023,talk,Procedural generation of meta-reinforcement learning tasks,Thomas Miconi,Talks and panels,,aloe2023.txt
+1,2023,panel,Discussion Panel,Jeff Clune; Linxi Fan; M Charity; Antoine Cully; Stefanos Nikolaidis; Roberta Raileanu; Tim Rocktäschel,Talks and panels,,aloe2023.txt
+1,2023,session,Organizers,,,,aloe2023.txt
+1,2023,talk,Organizing committee,Minqi Jiang (organizer); Mikayel Samvelyan (organizer); Jack Parker-Holder (organizer); Mayalen Etcheverry (organizer); Yingchen Xu (organizer); Michael Dennis (organizer); Roberta Raileanu (organizer),Organizers,,aloe2023.txt

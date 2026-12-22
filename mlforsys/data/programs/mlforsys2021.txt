@@ -1,0 +1,24 @@
+# ML for Systems 2021, held with NeurIPS 2021
+# source: https://neurips.cc/virtual/2021/workshop/21866 (read 2026-12-22)
+Towards instance-optimized data systems | Tim Kraska {Tim Kraska Dblpcgxgadh}
+Towards Intelligent Load Balancing in Data Centers | Zhiyuan Yao {Zhiyuan Yao Dblpafxicdf}; Thomas Heide Clausen {Thomas Heide Clausen Dblpgfxgbgf}
+Learning to Combine Instructions in LLVM Compiler | sandya mannarswamy {sandya mannarswamy Dblphdxddaf}; Dibyendu Das {Dibyendu Das Dblpcexdbif}
+Generative Optimization Networks for Memory Efficient Data Generation | Shreshth Tuli {Shreshth Tuli Dblpcdaxhjhj}; Shikhar Tuli {Shikhar Tuli Dblpcdaxhjhe}; Giuliano Casale {Giuliano Casale Dblpbgxcdgf}; Nicholas Jennings {Nicholas Jennings Dblpjxnicholasrjennings}
+DeepRNG: Towards Deep Reinforcement Learning-Assisted Generative Testing of Software | Chuan-Yung Tsai {Chuan-Yung Tsai Dblpjjxdaec}; Graham Taylor {Graham Taylor Dblpbhxbgdd}
+Interpretability of Machine Learning in Computer Systems: Analyzing a Caching Model | Leon Sixt {Leon Sixt Dblpbjaxhdda}; Evan Liu {Evan Liu Dblpbjbxjghd}; Marie Pellat {Marie Pellat Dblpdacxdejd}; James Wexler {James Wexler Dblpcbaxfebc}; Milad Hashemi {Milad Hashemi Dblpbchxjaeg}; Been Kim {Been Kim Dblphhxidgf}; Martin Maas
+Automap: Towards Ergonomic Automated Parallelism for ML Models | Michael Schaarschmidt {Michael Schaarschmidt Dblpfcxechi}; Adam Paszke {Adam Paszke Dblpbiaxfhbg}
+Resource Allocation in Disaggregated Data Centre Systems with Reinforcement Learning | Zacharaya Shabka {Zacharaya Shabka Dblpcgaxghhe}; Georgios Zervas {Georgios Zervas Dblpigxeiag}
+Reinforced Workload Distribution Fairness | Zhiyuan Yao {Zhiyuan Yao Dblpafxicdf}; Zihan Ding {Zihan Ding Dblpcccxdfed}; Thomas Heide Clausen {Thomas Heide Clausen Dblpgfxgbgf}
+Community Infrastructure for Applying Reinforcement Learning to Compiler Optimizations | Chris Cummins {Chris Cummins Dblpcexjjh}; Bram Wasti {Bram Wasti Dblpccaxdjdb}; Brandon Cui {Brandon Cui Dblpcghxccii}; Olivier Teytaud {Olivier Teytaud Dblpfdxcfie}; Benoit Steiner {Benoit Steiner Dblpbhhxjdhh}; Yuandong Tian {Yuandong Tian Dblptxyuandongtian}; Hugh Leather {Hugh Leather Dblpehxffdf}
+Neuroevolution-Enhanced Multi-Objective Optimization for Mixed-Precision Quantization | Santiago Miret {Santiago Miret Dblpcebxfada}; Vui Seng Chua {Vui Seng Chua Dblpcbaxdbdc}; Mattias Marder {Mattias Marder Dblpbbxbaeab}; Mariano Phielipp {Mariano Phielipp Dblpcdxefbi}; Nilesh Jain {Nilesh Jain Dblpbdexgded}; Somdeb Majumdar {Somdeb Majumdar Dblpgdxidca}
+Low-Precision Training in Logarithmic Number System using Multiplicative Weight Update | Jiawei Zhao {Jiawei Zhao Dblpcbixbjei}; Steve Dai {Steve Dai Dblpiaxbadjh}; Rangha Venkatesan; Brian Zimmer {Brian Zimmer Dblpbcfxhjcc}; Mustafa Ali {Mustafa Ali Dblpcfxhejb}; Ming-Yu Liu {Ming-Yu Liu Dblpbhxidgiyb}; Brucek Khailany {Brucek Khailany Dblpcjxdfia}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+Data-Driven Offline Optimization for Architecting Hardware Accelerators | Aviral Kumar {Aviral Kumar Dblpcacxhjgb}; Amir Yazdanbakhsh {Amir Yazdanbakhsh Dblpeexihef}; Milad Hashemi {Milad Hashemi Dblpbchxjaeg}; Kevin Swersky {Kevin Swersky Dblpdfxjdib}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Achieving Low Complexity Neural Decoders via Iterative Pruning | Vikrant Malik {Vikrant Malik Dblpdaexijcg}; Rohan Ghosh {Rohan Ghosh Dblpbhbxiche}; Mehul Motani {Mehul Motani Dblpidxeadf}
+@session Talks and panels |
+@talk Accelerating Systems and ML for Science | Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}
+@talk Learning Neurosymbolic Performance Models | Michael Carbin {Michael Carbin Dblpahxdbbj}
+@talk Learned Compiler Optimizations | Luis Ceze {Luis Ceze Dblpjfxfcgd}
+@talk ML for Autotuning Production ML Compilers | Phitchaya Phothilimtha
+@talk ML-guided iterative refinement for system optimization | Yuandong Tian {Yuandong Tian Dblptxyuandongtian}
+@session Organizers |
+@talk Organizing committee | Benoit Steiner {Benoit Steiner Dblpbhhxjdhh} [organizer]; Jonathan Raiman {Jonathan Raiman Dblpbgexfhjf} [organizer]; Martin Maas [organizer]; Azade Nova {Azade Nova Dblpdcexehcg} [organizer]; Mimee Xu {Mimee Xu Dblpcibxgjga} [organizer]; Anna Goldie {Anna Goldie Dblpbedxjbjd} [organizer]

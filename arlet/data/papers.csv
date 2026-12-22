@@ -1,0 +1,109 @@
+edition,year,kind,title,people,session,track,programme
+1,2025,paper,Quantile Reward Policy Optimization: Alignment with Pointwise Regression and Exact Partition Functions,Simon Matrenok; Skander Moalla; Caglar Gulcehre,,,arlet2025.txt
+1,2025,paper,Efficient Restarts in Non-Stationary Model-Free Reinforcement Learning,Hiroshi Nonaka; Simon Ambrozak; Sofia Miskala-Dinc; Amedeo Ercole; Aviva Prins,,,arlet2025.txt
+1,2025,paper,Uncertainty-Aware Policy-Preserving Abstractions with Abstention for One-Shot Decisions,Koranis Tanwisuth; Daniel Leja,,,arlet2025.txt
+1,2025,paper,Fictive Learning Augments Model-Based Reinforcement Learning in the Two-Step Task,Jianning Chen; Masakazu Taira; Kenji Doya,,,arlet2025.txt
+1,2025,paper,Demystifying the Mechanisms Behind Emergent Exploration in Goal-conditioned RL,Mahsa Bastankhah; Grace Liu; Dilip Arumugam; Tom Griffiths; Benjamin Eysenbach,,,arlet2025.txt
+1,2025,paper,Reward Model Overoptimisation in Iterated RLHF,Lorenz Wolf; Robert Kirk; Mirco Musolesi,,,arlet2025.txt
+1,2025,paper,A Theoretical Analysis of Information Bottlenecks for Zero-Shot Transfer in Reinforcement Learning,Kenzo Clauw; Daniel Polani; Nicola Catenacci Volpi,,,arlet2025.txt
+1,2025,paper,LLM-Driven Policy Diffusion: Enhancing Generalization in Offline Reinforcement Learning,Hanping Zhang; Yuhong Guo,,,arlet2025.txt
+1,2025,paper,Policy Optimization in CMDPs with Bandit Feedback: Learning with Stochastic and Adversarial Constraints,Francesco Emanuele Stradi; Anna Lunghi; Matteo Castiglioni; Alberto Marchesi; Nicola Gatti,,,arlet2025.txt
+1,2025,paper,State Entropy Regularization for Robust Reinforcement Learning,Uri Koren; Yonatan Ashlag; Mirco Mutti; Esther Derman; Pierre-Luc Bacon; Shie Mannor,,,arlet2025.txt
+1,2025,paper,Enhancing Diversity in Large Language Models via Determinantal Point Processes,Yilei Chen; Lorenz Wolf; Souradip Chakraborty; Aldo Pacchiano; Yannis Paschalidis,,,arlet2025.txt
+1,2025,paper,Linear Dynamics meets Linear MDPs: Closed-Form Optimal Policies via Reinforcement Learning,Abed AlRahman Al Makdah; Oliver Kosut; Lalitha Sankar; Shaofeng Zou,,,arlet2025.txt
+1,2025,paper,Generating Auxiliary Tasks with Reinforcement Learning,Judah Goldfeder; Matthew So; Hod Lipson,,,arlet2025.txt
+1,2025,paper,Policy Testing in Markov Decision Processes,Kaito Ariu; Po-An Wang; Alexandre Proutiere; Kenshi Abe,,,arlet2025.txt
+1,2025,paper,Spectral Collapse Drives Loss of Plasticity in Deep Continual Learning,Naicheng He; Kaicheng Guo; Arjun Prakash; Saket Tiwari; Tyrone Serapio; Ruo Yu Tao; Amy Greenwald; George Konidaris,,,arlet2025.txt
+1,2025,paper,Ada-Diffuser: Latent-Aware Adaptive Diffusion for Decision-Making,Fan Feng; Selena Ge; Minghao Fu; Zijian Li; Yujia Zheng; Zeyu Tang; Yingyao Hu; Biwei Huang; Kun Zhang,,,arlet2025.txt
+1,2025,paper,Provably Efficient and Agile Randomized Q-Learning,He Wang; Xingyu Xu; Yuejie Chi,,,arlet2025.txt
+1,2025,paper,SUSD: Structured Unsupervised Skill Discovery through State Factorization,Seyed Mohammad Hadi Hosseini; Mahdieh Soleymani,,,arlet2025.txt
+1,2025,paper,Active Learning for Stochastic Contextual Linear Bandits,Emma Brunskill; Ishani Karmarkar; Zhaoqi Li,,,arlet2025.txt
+1,2025,paper,Optimistic Actor-Critic with Parametric Policies: Unifying Sample Efficiency and Practicality,Max Lin; Reza Asad; Kevin Tan; Haque Ishfaq; Csaba Szepesvari; Sharan Vaswani,,,arlet2025.txt
+1,2025,paper,Speaking the Language of Teamwork: LLM-Guided Credit Assignment in Multi-Agent Reinforcement Learning,Muhan Lin; Shuyang Shi; Yue Guo; Vaishnav Tadiparthi; Behdad Chalaki; Ehsan Moradi Pari; Simon Stepputtis; Woojun Kim; Joseph Campbell; Katia Sycara,,,arlet2025.txt
+1,2025,paper,Scaling Offline RL via Efficient and Expressive Shortcut Models,Nicolas Espinosa-Dice; Yiyi Zhang; Yiding Chen; Bradley Guo; Owen Oertell; Gokul Swamy; Kianté Brantley; Wen Sun,,,arlet2025.txt
+1,2025,paper,Unifying Agent Interaction and World Information for Multi-agent Coordination,Dongsu Lee; Daehee Lee; Yaru Niu; Honguk Woo; Amy Zhang; DING ZHAO,,,arlet2025.txt
+1,2025,paper,Real-World Reinforcement Learning of Active Perception Behaviors,Edward Hu; Jie Wang; Xingfang Yuan; Fiona Luo; Muyao Li; Gaspard Lambrechts; Oleh Rybkin; Dinesh Jayaraman,,,arlet2025.txt
+1,2025,paper,Replicable Reinforcement Learning with Linear Function Approximation,Eric Eaton; Marcel Hussing; Michael Kearns; Aaron Roth; Sikata Sengupta; Jessica Sorrell,,,arlet2025.txt
+1,2025,paper,Compute-Optimal Scaling for Value-Based Deep RL,Preston Fu; Oleh Rybkin; Zhiyuan (Paul) Zhou; Michal Nauman; Pieter Abbeel; Sergey Levine; Aviral Kumar,,,arlet2025.txt
+1,2025,paper,Generalized Linear Bandits: Almost Optimal Regret with One-Pass Update,Yu-Jie Zhang; Sheng-An Xu; Peng Zhao; Masashi Sugiyama,,,arlet2025.txt
+1,2025,paper,Data-Dependent Regret Bounds for MABs with Constraints,Gianmarco Genalti; Francesco Emanuele Stradi; Matteo Castiglioni; Alberto Marchesi; Nicola Gatti,,,arlet2025.txt
+1,2025,paper,Horizon Reduction Makes RL Scalable,Seohong Park; Kevin Frans; Deepinder Mann; Benjamin Eysenbach; Aviral Kumar; Sergey Levine,,,arlet2025.txt
+1,2025,paper,Policy Compatible Skill Incremental Learning via Lazy Learning Interface,Daehee Lee; TaeYoon Kwack; Dongsu Lee; Wonje Choi; Honguk Woo,,,arlet2025.txt
+1,2025,paper,Long-Horizon Model-Based Offline Reinforcement Learning Without Conservatism,Tianwei Ni; Esther Derman; Vineet Jain; Vincent Taboga; Siamak Ravanbakhsh; Pierre-Luc Bacon,,,arlet2025.txt
+1,2025,paper,Large Language Model-Enhanced RL for Diverse and Novel Recommendations,Jiin Woo; Alireza Bagheri Garakani; Tianchen Zhou; Zhishen Huang; Yan Gao,,,arlet2025.txt
+1,2025,paper,DHP: Discrete Hierarchical Planning for HRL Agents,Shashank Sharma; Janina A. Hoffmann; Vinay Namboodiri,,,arlet2025.txt
+1,2025,paper,TARC: Time-Adaptive Robotic Control,Arnav Sukhija; Lenart Treven; Jin Cheng; Florian Dorfler; Stelian Coros; Andreas Krause,,,arlet2025.txt
+1,2025,paper,Hybrid Training for Enhanced Multi-task Generalization in Multi-agent Reinforcement Learning,Mingliang Zhang; Sichang Su; Chengyang He; Guillaume Sartoretti,,,arlet2025.txt
+1,2025,paper,Sharp Gap-Dependent Variance-Aware Regret Bounds for Tabular MDPs,Shulun Chen; Runlong Zhou; Zihan Zhang; Maryam Fazel; Simon Du,,,arlet2025.txt
+1,2025,paper,Improved Regret Bounds for Linear Bandits with Heavy-Tailed Rewards,Artin Tajdini; Jonathan Scarlett; Kevin Jamieson,,,arlet2025.txt
+1,2025,paper,Accelerating Diffusion Planners in Offline RL via Reward-Aware Consistency Trajectory Distillation,Xintong Duan; Yutong He; Fahim Tajwar; Ruslan Salakhutdinov; Zico Kolter; Jeff Schneider,,,arlet2025.txt
+1,2025,paper,Automatic Reward Shaping from Multi-Objective Human Heuristics,Yuqing Xie; Jiayu Chen; Chao Yu; Yu Wang,,,arlet2025.txt
+1,2025,paper,Bandit and Delayed Feedback in Online Structured Prediction,Yuki Shibukawa; Taira Tsuchiya; Shinsaku Sakaue; Kenji Yamanishi,,,arlet2025.txt
+1,2025,paper,Principled Learning-to-Communicate in Cooperative MARL: An Information-Structure Perspective,Xiangyu Liu; Haoyi You; Kaiqing Zhang,,,arlet2025.txt
+1,2025,paper,Bootstrap Ensemble Uncertainty for State-Adaptive Regularization in Offline Reinforcement Learning,Rishav Rishav; Vincent Michalski; Samira Ebrahimi Kahou,,,arlet2025.txt
+1,2025,paper,A Regularized Actor-Critic Algorithm for Bi-Level Reinforcement Learning,Sihan Zeng; Sujay Bhatt; Sumitra Ganesh; Alec Koppel,,,arlet2025.txt
+1,2025,paper,Test Time Risk Adaption with Mixture of Agents,Mohamad Chehade; Amrit Singh Bedi; Souradip Chakraborty; Amy Zhang; Hao Zhu,,,arlet2025.txt
+1,2025,paper,Efficient Adversarial Attacks on High-dimensional Offline Bandits,Seyed Mohammad Hadi Hosseini; Amir Najafi; Mahdieh Soleymani,,,arlet2025.txt
+1,2025,paper,Towards shutdownable agents via stochastic choice,Elliott Thornley; Alexander Roman; Christos Ziakas; Louis Thomson; Leyton Ho,,,arlet2025.txt
+1,2025,paper,All Roads Lead to Likelihood: The Value of RL in Fine-Tuning,Gokul Swamy; Sanjiban Choudhury; Wen Sun; Steven Wu; J. Bagnell,,,arlet2025.txt
+1,2025,paper,Robust Constrained Offline Reinforcement Learning with Linear Function Approximation,Wenbin Wang; He Wang,,,arlet2025.txt
+1,2025,paper,Safe Exploration via Policy Priors,Manuel Wendl; Yarden As; Manish Prajapat; Anton Pollak; Stelian Coros; Andreas Krause,,,arlet2025.txt
+1,2025,paper,Structure Matters: Dynamic Policy Gradient,Sara Klein; Xiangyuan Zhang; Tamer Basar; Simon Weissmann; Leif Döring,,,arlet2025.txt
+1,2025,paper,floq: Training Critics via Flow-Matching for Scaling Compute in Value-Based RL,Bhavya Agrawalla; Michal Nauman; Khush Agrawal; Aviral Kumar,,,arlet2025.txt
+1,2025,paper,Regret Bounds for Adversarial Contextual Bandits with General Function Approximation and Delayed Feedback,Orin Levy; Liad Erez; Alon Peled-Cohen; Yishay Mansour,,,arlet2025.txt
+1,2025,paper,Improved Training Mechanisms for Reinforcement Learning via Online Model Selection,Aida Afshar; Aldo Pacchiano,,,arlet2025.txt
+1,2025,paper,When Maximum Entropy Misleads Policy Optimization,Ruipeng Zhang; Ya-Chien Chang; Sicun Gao,,,arlet2025.txt
+1,2025,paper,Outcome-based Exploration for LLM Reasoning,Yuda Song; Julia Kempe; Remi Munos,,,arlet2025.txt
+1,2025,paper,Intent‑Based Reward Inference for Value‑Aligned Reinforcement Learning,Masudur Rahman; Juan Wachs,,,arlet2025.txt
+1,2025,paper,Beyond RLHF and NLHF: Population-Proportional Alignment under an Axiomatic Framework,Kihyun Kim; Jiawei Zhang; Asuman Ozdaglar; Pablo A Parrilo,,,arlet2025.txt
+1,2025,paper,Revisiting Mixture Policies in Entropy-Regularized Actor-Critic,Jiamin He; Samuel Neumann; Jincheng Mei; Adam White; Martha White,,,arlet2025.txt
+1,2025,paper,"Bigger, Regularized, Categorical: High-Capacity Value Functions are Efficient Multi-Task Learners",Michal Nauman; Marek Cygan; Carmelo Sferrazza; Aviral Kumar; Pieter Abbeel,,,arlet2025.txt
+1,2025,paper,Safe Guaranteed Dynamics Exploration with Probabilistic Models,Manish Prajapat; Johannes Köhler; Melanie Zeilinger; Andreas Krause,,,arlet2025.txt
+1,2025,paper,Idea: Sharpe Ratio-Optimized Thompson Sampling for Risk-Aware Online Learning,Sabrina Khurshid; Mohammad Taha Shah; Gourab Ghatak,,,arlet2025.txt
+1,2025,paper,"The Good, The Bad, and The Hybrid: A Reward Structure Showdown in Reasoning Models Training",Subramanyam Sahoo,,,arlet2025.txt
+1,2025,paper,The Role of Preference Data and Unembeddings in the Convergence Rate of DPO,Gayathri Chandran; Sai Nalli; Sruthi Gorantla; Amit Deshpande; Anand Louis,,,arlet2025.txt
+1,2025,paper,Behavior-Aware Off-Policy Selection in High-Stake Human-Centric Environments,Ge Gao; Aishwarya Mandyam; Joy He-Yueya; Min Chi; Emma Brunskill,,,arlet2025.txt
+1,2025,paper,The Minimax Complexity of Preference-Based Decision Making in Multi-Objective Reinforcement Learning,Kalyan Cherukuri; Aarav Lala,,,arlet2025.txt
+1,2025,paper,Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game,Barna Pásztor; Thomas Kleine Buening; Andreas Krause,,,arlet2025.txt
+1,2025,paper,Oracle-RLAIF: An Improved Fine-Tuning Framework for Multi-modal Video Models through Reinforcement Learning from Ranking Feedback,Derek Shi; Ruben Glatt; Christine Klymko; Shubham Mohole; Hongjun Choi; Shashank Kushwaha; Wesam Sakla; Felipe Leno da Silva,,,arlet2025.txt
+1,2025,paper,Thinking vs. Doing: Agents that Reason by Scaling Test-Time Interaction,Junhong Shen; Hao Bai; Lunjun Zhang; Yifei Zhou; Amrith Setlur; Peter Tong; Diego Caples; Nan Jiang; Tong Zhang; Ameet Talwalkar; Aviral Kumar,,,arlet2025.txt
+1,2025,paper,Human-Inspired Multi-Level Reinforcement Learning,Mingkang Wu; Devin White; Vernon Lawhern; Nicholas Waytowich; Yongcan Cao,,,arlet2025.txt
+1,2025,paper,SpatialThinker: Reinforcing 3D Reasoning in Multimodal LLMs via Spatial Rewards,Hunar Batra; Haoqin Tu; Hardy Chen; Yuanze Lin; Cihang Xie; Ronald Clark,,,arlet2025.txt
+1,2025,paper,"On the relation of bisimulation, model irrelevance, and corresponding regret bounds",Alperen Tercan; Necmiye Ozay,,,arlet2025.txt
+1,2025,paper,A Reinforcement Learning Approach for Health-Behavioural Recommendations to Reduce Cancer Risk,Gloria Desideri; Andrés Pasinetti,,,arlet2025.txt
+1,2025,paper,Learning a Pessimistic Reward in RLHF: KL Regularization is Not Necessary,Yinglun Xu; Hangoo Kang; Tarun Suresh; Yuxuan Wan; Gagandeep Singh,,,arlet2025.txt
+1,2025,paper,Revisiting Actor-Critic Methods in Discrete Action Off-Policy Reinforcement Learning,Reza Asad; Reza Babanezhad Harikandeh; Sharan Vaswani,,,arlet2025.txt
+1,2025,paper,Efficiently Robust In-Context Reinforcement Learning with Adversarial Generalization and Adaptation,Juncheng Dong; Hao-Lun Hsu; Miroslav Pajic; Vahid Tarokh,,,arlet2025.txt
+1,2025,paper,Improving Value Estimation Critically Enhances Vanilla Policy Gradient,Tao Wang; Sicun Gao,,,arlet2025.txt
+1,2025,paper,"Safe, Trust Region Policy Optimization for Constrained Reinforcement Learning",Md Asifur Rahman; Risal Shahriar Shefin; Debashis Gupta; Sarra Alqahtani,,,arlet2025.txt
+1,2025,paper,How to Provably Improve Return Conditioned Supervised Learning?,Zhishuai Liu; Yu Yang; Ruhan Wang; Pan Xu; Dongruo Zhou,,,arlet2025.txt
+1,2025,paper,Beyond Marginals: Capturing Correlated Returns through Joint Distributional Reinforcement Learning,Ege Kaya; Mahsa Ghasemi; Abolfazl Hashemi,,,arlet2025.txt
+1,2025,paper,Idea: Bridging Theoretical Fairness Definitions with Multi-Agent Coordination in the Real World,Promise Ekpo; Brian La; Thomas Wiener; Saesha Agarwal; Arshia Agrawal; Gonzalo Gonzalez-Pumariega; Olalekan Ogunmolu; Angelique Taylor,,,arlet2025.txt
+1,2025,paper,Unsupervised Contrastive Goal Reaching,Ahmed Turkman; Raj Ghugare; Benjamin Eysenbach,,,arlet2025.txt
+1,2025,paper,Towards Parameter-Free Temporal Difference Learning,Yunxiang Li; Mark Schmidt; Reza Babanezhad Harikandeh; Sharan Vaswani,,,arlet2025.txt
+1,2025,paper,Robust Policy Gradient Optimization through Parameter Perturbation in Reinforcement Learning,Masudur Rahman; Juan Wachs; Yexiang Xue,,,arlet2025.txt
+1,2025,paper,RL's Razor: Why On-Policy Reinforcement Learning Forgets Less,Idan Shenfeld; Jyo Pari; Pulkit Agrawal,,,arlet2025.txt
+1,2025,paper,Idea: Fairness Constraints as Reliability Guarantees for RLHF Reward Models,Advay Samnerkar; Sagnik Bhattacharya; Kailash Ranganathan; Ashwinee Panda; Kevin Zhu,,,arlet2025.txt
+1,2025,paper,Policy Search via Bayesian Optimization with Temporal Difference Gaussian Processes,Armin Lederer; Anuj Srivastava; Andreas Krause,,,arlet2025.txt
+1,2025,paper,Exploration Implies Data Augmentation: Reachability and Generalisation in Contextual MDPs,Max Weltevrede; Caroline Horsch; Matthijs Spaan; Wendelin Boehmer,,,arlet2025.txt
+1,2025,paper,When Data is the Algorithm: A Systematic Study and Curation of Preference Optimization Datasets,Aladin Djuhera; Farhan Ahmed; Swanand Kadhe; Syed Zawad; Heiko Ludwig; Holger Boche,,,arlet2025.txt
+1,2025,paper,Optimal Regret Bounds for Policy Optimization in Contextual Bandits,Orin Levy; Yishay Mansour,,,arlet2025.txt
+1,2025,paper,Exploring Time-Step Size in Reinforcement Learning for Sepsis Treatment,Yingchuan Sun; Shengpu Tang,,,arlet2025.txt
+1,2025,paper,Convergence and Sample Complexity of First-Order Methods for Agnostic Reinforcement Learning,Uri Sherman; Tomer Koren; Yishay Mansour,,,arlet2025.txt
+1,2025,paper,Sail into the Headwind: Alignment via Robust Rewards and Dynamic Labels against Reward Hacking,Paria Rashidinejad; Yuandong Tian,,,arlet2025.txt
+1,2025,paper,MOBODY: Model-Based Off-Dynamics Offline Reinforcement Learning,Yihong Guo; Yu Yang; Pan Xu; Anqi Liu,,,arlet2025.txt
+1,2025,paper,What Makes a Reward Model a Good Teacher? An Optimization Perspective,Noam Razin; Zixuan Wang; Hubert Strauss; Stanley Wei; Jason Lee; Sanjeev Arora,,,arlet2025.txt
+1,2025,paper,From Contextual Combinatorial Semi-Bandits to Bandit List Classification: Improved Sample Complexity with Sparse Rewards,Liad Erez; Tomer Koren,,,arlet2025.txt
+1,2025,paper,Policy Gradient Guidance Enables Test Time Control,Jianing Qi; Hao Tang; Zhigang Zhu,,,arlet2025.txt
+1,2025,paper,Constrained Linear Thompson Sampling,Aditya Gangrade; Venkatesh Saligrama,,,arlet2025.txt
+1,2025,paper,Shift Before You Learn: Enabling Low-Rank Representations in Reinforcement Learning,Bastien Dubail; Stefan Stojanovic; Alexandre Proutiere,,,arlet2025.txt
+1,2025,paper,Bandit Learning on Dynamic Graphs,Amit Rege; Sourav Chakraborty; Lijun Chen; Claire Monteleoni,,,arlet2025.txt
+1,2025,session,Talks and panels,,,,arlet2025.txt
+1,2025,invited,Talk,Andrew Wagenmaker,Talks and panels,,arlet2025.txt
+1,2025,invited,Talk,Nan Jiang,Talks and panels,,arlet2025.txt
+1,2025,invited,Talk,Mengdi Wang,Talks and panels,,arlet2025.txt
+1,2025,talk,Steering Diffusion Policies with Value-Guided Denoising,Hanming Ye,Talks and panels,,arlet2025.txt
+1,2025,talk,Open Problem: Order Optimal Regret Bounds for Non-Markovian Rewards,Aya Shabbar,Talks and panels,,arlet2025.txt
+1,2025,panel,Panel Discussion,Csaba Szepesvari; Amy Zhang; David Silver; Wen Sun; Kevin Jamieson,Talks and panels,,arlet2025.txt
+1,2025,session,Organizers,,,,arlet2025.txt
+1,2025,talk,Organizing committee,Marco Mussi (organizer); Till Freihaut (organizer); Antoine Moulin (organizer); Giorgia Ramponi (organizer); Dirk van der Hoeven (organizer); Alberto Maria Metelli (organizer); Felix Berkenkamp (organizer); Francesco Trovò (organizer); Csaba Szepesvari (organizer),Organizers,,arlet2025.txt
