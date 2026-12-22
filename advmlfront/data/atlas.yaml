@@ -1,12 +1,12 @@
 # Settings of the AdvML-Frontiers atlas. It has no repository of its own: it lives in
-# the folder advml/ of the atlas of machine learning workshops, and its page is docs/advml/
-# (build: ATLAS_SUB=advml). Made by tools/import_workshops.py.
-id: advml
+# the folder advmlfront/ of the atlas of machine learning workshops, and its page is docs/advmlfront/
+# (build: ATLAS_SUB=advmlfront). Made by tools/import_workshops.py.
+id: advmlfront
 short: "AdvML-Frontiers"
 name: "Workshop on New Frontiers in Adversarial Machine Learning"
 edition_word: workshop
 repo: https://github.com/ATLAS-science/ML-Workshops_atlas
-site: https://atlas-science.github.io/ML-Workshops_atlas/advml/
+site: https://atlas-science.github.io/ML-Workshops_atlas/advmlfront/
 intro: >-
   Every circle is a person who took part in AdvML-Frontiers (Workshop on New Frontiers in Adversarial Machine Learning).
   It is about attacks on models and the defence.
