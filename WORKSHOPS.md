@@ -4,7 +4,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 
 | Workshop | Full name | Years | Papers |
 |---|---|---|---|
-| [AdvML-Frontiers](https://atlas-science.github.io/ML-Workshops_atlas/advml/) | Workshop on New Frontiers in Adversarial Machine Learning | 2024 | 36 |
+| [AdvML-Frontiers](https://atlas-science.github.io/ML-Workshops_atlas/advmlfront/) | Workshop on New Frontiers in Adversarial Machine Learning | 2024 | 36 |
 | [AFC (AFCI, AFCP, AFCR, AFT, AFME)](https://atlas-science.github.io/ML-Workshops_atlas/afc/) | Algorithmic Fairness through the Lens of Causality, Robustness, Privacy, Time and Metrics | 2020-2024 | 127 |
 | [AI for Earth Sciences](https://atlas-science.github.io/ML-Workshops_atlas/ai4earth/) | AI for Earth Sciences Workshop | 2020 | 16 |
 | [AI4Mat](https://atlas-science.github.io/ML-Workshops_atlas/ai4mat/) | AI for Accelerated Materials Design | 2022-2026 | 304 |

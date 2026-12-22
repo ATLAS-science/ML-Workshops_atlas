@@ -2,12 +2,12 @@
  "format": "conference-atlas-exchange",
  "version": 1,
  "conference": {
-  "id": "advml",
+  "id": "advmlfront",
   "short": "AdvML-Frontiers",
   "name": "Workshop on New Frontiers in Adversarial Machine Learning",
   "edition_word": "workshop",
   "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
-  "site": "https://atlas-science.github.io/ML-Workshops_atlas/advml/"
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/advmlfront/"
  },
  "editions": [
   {
@@ -1940,7 +1940,7 @@
  ],
  "items": [
   {
-   "id": "advml2024:000",
+   "id": "advmlfront2024:000",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -1962,7 +1962,7 @@
    ]
   },
   {
-   "id": "advml2024:001",
+   "id": "advmlfront2024:001",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -1992,7 +1992,7 @@
    ]
   },
   {
-   "id": "advml2024:002",
+   "id": "advmlfront2024:002",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2026,7 +2026,7 @@
    ]
   },
   {
-   "id": "advml2024:003",
+   "id": "advmlfront2024:003",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2056,7 +2056,7 @@
    ]
   },
   {
-   "id": "advml2024:004",
+   "id": "advmlfront2024:004",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2086,7 +2086,7 @@
    ]
   },
   {
-   "id": "advml2024:005",
+   "id": "advmlfront2024:005",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2112,7 +2112,7 @@
    ]
   },
   {
-   "id": "advml2024:006",
+   "id": "advmlfront2024:006",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2130,7 +2130,7 @@
    ]
   },
   {
-   "id": "advml2024:007",
+   "id": "advmlfront2024:007",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2148,7 +2148,7 @@
    ]
   },
   {
-   "id": "advml2024:008",
+   "id": "advmlfront2024:008",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2174,7 +2174,7 @@
    ]
   },
   {
-   "id": "advml2024:009",
+   "id": "advmlfront2024:009",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2212,7 +2212,7 @@
    ]
   },
   {
-   "id": "advml2024:010",
+   "id": "advmlfront2024:010",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2250,7 +2250,7 @@
    ]
   },
   {
-   "id": "advml2024:011",
+   "id": "advmlfront2024:011",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2276,7 +2276,7 @@
    ]
   },
   {
-   "id": "advml2024:012",
+   "id": "advmlfront2024:012",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2350,7 +2350,7 @@
    ]
   },
   {
-   "id": "advml2024:013",
+   "id": "advmlfront2024:013",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2368,7 +2368,7 @@
    ]
   },
   {
-   "id": "advml2024:014",
+   "id": "advmlfront2024:014",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2390,7 +2390,7 @@
    ]
   },
   {
-   "id": "advml2024:015",
+   "id": "advmlfront2024:015",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2412,7 +2412,7 @@
    ]
   },
   {
-   "id": "advml2024:016",
+   "id": "advmlfront2024:016",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2434,7 +2434,7 @@
    ]
   },
   {
-   "id": "advml2024:017",
+   "id": "advmlfront2024:017",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2456,7 +2456,7 @@
    ]
   },
   {
-   "id": "advml2024:018",
+   "id": "advmlfront2024:018",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2482,7 +2482,7 @@
    ]
   },
   {
-   "id": "advml2024:019",
+   "id": "advmlfront2024:019",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2508,7 +2508,7 @@
    ]
   },
   {
-   "id": "advml2024:020",
+   "id": "advmlfront2024:020",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2558,7 +2558,7 @@
    ]
   },
   {
-   "id": "advml2024:021",
+   "id": "advmlfront2024:021",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2604,7 +2604,7 @@
    ]
   },
   {
-   "id": "advml2024:022",
+   "id": "advmlfront2024:022",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2626,7 +2626,7 @@
    ]
   },
   {
-   "id": "advml2024:023",
+   "id": "advmlfront2024:023",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2652,7 +2652,7 @@
    ]
   },
   {
-   "id": "advml2024:024",
+   "id": "advmlfront2024:024",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2674,7 +2674,7 @@
    ]
   },
   {
-   "id": "advml2024:025",
+   "id": "advmlfront2024:025",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2708,7 +2708,7 @@
    ]
   },
   {
-   "id": "advml2024:026",
+   "id": "advmlfront2024:026",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2734,7 +2734,7 @@
    ]
   },
   {
-   "id": "advml2024:027",
+   "id": "advmlfront2024:027",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2764,7 +2764,7 @@
    ]
   },
   {
-   "id": "advml2024:028",
+   "id": "advmlfront2024:028",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2794,7 +2794,7 @@
    ]
   },
   {
-   "id": "advml2024:029",
+   "id": "advmlfront2024:029",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2820,7 +2820,7 @@
    ]
   },
   {
-   "id": "advml2024:030",
+   "id": "advmlfront2024:030",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2866,7 +2866,7 @@
    ]
   },
   {
-   "id": "advml2024:031",
+   "id": "advmlfront2024:031",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2884,7 +2884,7 @@
    ]
   },
   {
-   "id": "advml2024:032",
+   "id": "advmlfront2024:032",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2902,7 +2902,7 @@
    ]
   },
   {
-   "id": "advml2024:033",
+   "id": "advmlfront2024:033",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2924,7 +2924,7 @@
    ]
   },
   {
-   "id": "advml2024:034",
+   "id": "advmlfront2024:034",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2946,7 +2946,7 @@
    ]
   },
   {
-   "id": "advml2024:035",
+   "id": "advmlfront2024:035",
    "edition": 1,
    "year": 2024,
    "kind": "paper",
@@ -2964,7 +2964,7 @@
    ]
   },
   {
-   "id": "advml2024:036",
+   "id": "advmlfront2024:036",
    "edition": 1,
    "year": 2024,
    "kind": "session",
@@ -2973,7 +2973,7 @@
    "people": []
   },
   {
-   "id": "advml2024:037",
+   "id": "advmlfront2024:037",
    "edition": 1,
    "year": 2024,
    "kind": "talk",
@@ -2987,7 +2987,7 @@
    ]
   },
   {
-   "id": "advml2024:038",
+   "id": "advmlfront2024:038",
    "edition": 1,
    "year": 2024,
    "kind": "session",
@@ -2996,7 +2996,7 @@
    "people": []
   },
   {
-   "id": "advml2024:039",
+   "id": "advmlfront2024:039",
    "edition": 1,
    "year": 2024,
    "kind": "talk",
