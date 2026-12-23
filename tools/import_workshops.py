@@ -236,8 +236,10 @@ joins two people who wrote a paper together. Click a workshop to open its map.</
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo", required=True, help="name of this repository in ATLAS-science")
-    ap.add_argument("--page", default=str(REPO / "docs" / "index.html"), help="the page of any atlas, for new workshops")
+    ap.add_argument("--page", help="the page of any atlas, for new workshops (default: a page that is here already)")
     args = ap.parse_args()
+    # the start page of a repository of workshops only is a list, not a map: there take the page of a workshop
+    maps = [REPO / "docs" / "index.html"] if (REPO / "data" / "atlas.yaml").exists() else sorted(REPO.glob("docs/*/index.html"))
     hosts, when = {}, {}
     for conf, short, name, year, dates, place in table("hosts.tsv", 6):
         hosts[conf] = (short, name)
@@ -287,7 +289,7 @@ def main():
         page = REPO / "docs" / wid / "index.html"
         if not page.exists():                  # the page is the same for every atlas
             page.parent.mkdir(parents=True, exist_ok=True)
-            page.write_text(pathlib.Path(args.page).read_text(encoding="utf-8"), encoding="utf-8")
+            page.write_text(pathlib.Path(args.page or maps[0]).read_text(encoding="utf-8"), encoding="utf-8")
         write_meta(sub, wid, short, name, about, eds, args.repo, hosts)
         write_people(sub, pid_of)
         index.append((short, name, wid, spans({e["year"] for e in eds}), papers))
