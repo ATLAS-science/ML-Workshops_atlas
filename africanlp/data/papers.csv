@@ -1,0 +1,54 @@
+edition,year,kind,title,people,session,track,programme
+1,2020,paper,Towards Supervised and Unsupervised Neural Machine Translation Baselines for Nigerian Pidgin,Orevaoghene Ahia; Kelechi Ogueji,,,africanlp2020.txt
+1,2020,paper,Tunizi: A Tunisian Arabizi Sentiment Analysis Dataset,Chayma Fourati; Abir Messaoudi; Hatem Haddad,,,africanlp2020.txt
+1,2020,paper,Unsupervised Pidgin Text Generation By Pivoting English Data and Self-Training,Ernie Chang; David Adelani; Xiaoyu Shen; Vera Demberg,,,africanlp2020.txt
+1,2020,paper,A Hierarchical Transformer for Unsupervised Parsing,Ashok Thillaisundaram,,,africanlp2020.txt
+1,2020,paper,On optimal transformer depth for low-resource language translation,Elan Van Biljon; Arnu Pretorius; Julia Kreutzer,,,africanlp2020.txt
+1,2020,paper,Combining Pretrained High-Resource Embeddings and Subword Representations for Low-Resource Languages,Machel Reid; Edison Marrese-Taylor; Yutaka Matsuo,,,africanlp2020.txt
+1,2020,paper,Evaluating Amharic Machine Translation,Asmelash Teka Hadgu; Adam Beaudoin; Abel Aregawi,,,africanlp2020.txt
+1,2020,paper,Using Punkt for Sentence Segmentation in non-Latin Scripts: Experiments on Kurdish (Sorani) Texts,Roshna Omer Abdulrahman; Hossein Hassani,,,africanlp2020.txt
+1,2020,paper,Tigrinya Neural Machine Translation with Transfer Learning for Humanitarian Response,Alp Öktem; Mirko Plitt; Grace Tang,,,africanlp2020.txt
+1,2020,paper,Towards A Sign Language Gloss Representation Of Modern Standard Arabic,Salma El Anigri; Mohamed Majid Himmi; Abdelhak Mahmoudi,,,africanlp2020.txt
+1,2020,paper,"Investigating an approach for low resource language dataset creation, curation and classification: Setswana and Sepedi",Vukosi Marivate; Tshephisho Sefara; Vongani Chabalala; Keamogetswe Makhaya; Tumisho B. Mokgonyane; Rethabile Mokoena; Abiodun Modupe,,,africanlp2020.txt
+1,2020,paper,Neural Machine Translation for South Africa's Official Languages,Laura Martinus; Jason Webster; Joanne Moonsamy; Moses Shaba Jnr; Ridha Moosa; Robert Fairon,,,africanlp2020.txt
+1,2020,paper,Low Resource Neural Machine Translation: A Benchmark for Five African Languages,Surafel Melaku Lakew; Matteo Negri; Marco Turchi,,,africanlp2020.txt
+1,2020,paper,Neurals Networks for Projecting Named Entities from English to Ewondo,Michael Franklin Mbouopda; Paulin Melatagia Yonta; Guy Stephane B. Fedim Lombo,,,africanlp2020.txt
+1,2020,paper,Towards Neural Machine Translation for Edoid Languages,Iroro Orife,,,africanlp2020.txt
+1,2020,session,Talks and panels,,,,africanlp2020.txt
+1,2020,invited,"Masakhane, A Focus on Machine Translation for African Languages",Jade Abbott,Talks and panels,,africanlp2020.txt
+1,2020,invited,Introduction to Multilingual Wikipedia Data for NLP,Isaac Johnson,Talks and panels,,africanlp2020.txt
+1,2020,invited,"The Low-resource Natural Language Processing Toolbox, 2020 Version",Graham Neubig,Talks and panels,,africanlp2020.txt
+1,2020,talk,Distant Supervision and Noisy Label Learning for Low Resource Named Entity Recognition: A Study on Hausa and Yorùbá,David Adelani,Talks and panels,,africanlp2020.txt
+1,2020,talk,Crowdsourcing a Wolof ASR dataset using a custom built tool,Thierno Diop,Talks and panels,,africanlp2020.txt
+1,2020,talk,The Modified Segmentation Algorithm for Recognition of Ancient Ge’ez Scripts Written on the Vellum,Girma Sisay,Talks and panels,,africanlp2020.txt
+1,2020,talk,Using LSTM Networks to Translate from French to Senegalese Local Languages: Wolof as a Case Study,Alla Lo,Talks and panels,,africanlp2020.txt
+1,2020,talk,Amharic Abstractive Text Summarization,Amr Zaki,Talks and panels,,africanlp2020.txt
+1,2020,talk,FFR V1.0: Fon-French Neural Machine Translation,Chris Emezue; Bonaventure Dossou,Talks and panels,,africanlp2020.txt
+1,2020,talk,Improving Yorùbá Diacritic Restoration,David Adelani,Talks and panels,,africanlp2020.txt
+1,2020,talk,Creating MT and ASR datasets from online sources,Dosseh Ameck Guy Max Desire,Talks and panels,,africanlp2020.txt
+1,2020,talk,Pooled Embeddings for Unsupervised IndUTCion of Yorùbá Morphology,Olamilekan Wahab,Talks and panels,,africanlp2020.txt
+1,2020,talk,Assessing Human Translations from French to Bambara for Machine Learning: a Pilot Study,Allahsera Auguste Tapo,Talks and panels,,africanlp2020.txt
+1,2020,talk,A Benchmark Dataset for Igbo-English Machine Translation,Ignatius Ezeani,Talks and panels,,africanlp2020.txt
+1,2020,talk,Bert Fine-tuning For Arabic Text Summarization,Khalid Elmadani,Talks and panels,,africanlp2020.txt
+1,2020,talk,Semantic Enrichment of Nigerian Pidgin English for Contextual Sentiment Classification,Wuraola Oyewusi,Talks and panels,,africanlp2020.txt
+1,2020,talk,Neural Machine Translation for African Languages,Xian Li,Talks and panels,,africanlp2020.txt
+1,2020,panel,What are African NLP's Moonshot Problems?,Natalie Schluter; Sebastian Ruder; Surafel Melaku Lakew; Jade Abbott,Talks and panels,,africanlp2020.txt
+1,2020,session,Organizers,,,,africanlp2020.txt
+1,2020,talk,Organizing committee,Kathleen Siminyu (organizer); Vukosi Marivate (organizer); Davor Orlic (organizer); Laura Martinus (organizer),Organizers,,africanlp2020.txt
+2,2022,session,Organizers,,,,africanlp2022.txt
+2,2022,talk,Organizing committee,David Adelani (organizer); Angela Fan (organizer); Jade Abbott (organizer); Perez Ogayo (organizer); Hady Elsahar (organizer); Salomey Osei (organizer); Mohamed Ahmed (organizer); Constantine Lignos (organizer); Shamsuddeen Muhammad (organizer),Organizers,,africanlp2022.txt
+3,2023,paper,AfriSign: Machine Translation for African Sign Languages,Shester Gueuwou; Kate Takyi; Mathias Müller; Marco Stanley Nyarko; Richard Adade; Rose-Mary Owusuaa Mensah Gyening,,,africanlp2023.txt
+3,2023,session,Talks and panels,,,,africanlp2023.txt
+3,2023,invited,Morning Keynote:Non bigtech African NLP - Asmelash Teka,Asmelash Teka Hadgu,Talks and panels,,africanlp2023.txt
+3,2023,invited,Visual Text Representation,Elizabeth Salesky,Talks and panels,,africanlp2023.txt
+3,2023,invited,Sentiment/Hate Speech,Seid Muhie Yimam,Talks and panels,,africanlp2023.txt
+3,2023,invited,Text to Speech,Perez Ogayo,Talks and panels,,africanlp2023.txt
+3,2023,talk,AfriSenti: A Benchmark Twitter Sentiment Analysis for African Languages,Shamsuddeen Muhammad,Talks and panels,,africanlp2023.txt
+3,2023,talk,NLLB: No Language Left Behind,Paco Guzmán,Talks and panels,,africanlp2023.txt
+3,2023,session,Organizers,,,,africanlp2023.txt
+3,2023,talk,Organizing committee,Bonaventure Dossou (organizer); Constantine Lignos (organizer); Hady Elsahar (organizer); David Adelani (organizer); Atnafu Lambebo Tonja (organizer); Salomey Osei (organizer); Happy Buzaaba (organizer); Clemencia N Siro (organizer); Vukosi Marivate (organizer); Shamsuddeen Muhammad (organizer); Tajuddeen Gwadabe (organizer); Anuoluwapo Aremu (organizer),Organizers,,africanlp2023.txt
+4,2024,session,Talks and panels,,,,africanlp2024.txt
+4,2024,invited,Generative Speech XTTS,Josh Meyer,Talks and panels,,africanlp2024.txt
+4,2024,invited,Building a Multimodal Dataset for African languages,Claytone Sikasote,Talks and panels,,africanlp2024.txt
+4,2024,session,Organizers,,,,africanlp2024.txt
+4,2024,talk,Organizing committee,Happy Buzaaba (organizer); Bonaventure Dossou (organizer); David Adelani (organizer); Hady Elsahar (organizer); Constantine Lignos (organizer); Atnafu Lambebo Tonja (organizer); Salomey Osei (organizer); Anuoluwapo Aremu (organizer); Clemencia N Siro (organizer); Shamsuddeen Muhammad (organizer); Tajuddeen Gwadabe (organizer); Perez Ogayo (organizer); Israel Abebe Azime (organizer); Kayode K Olaleye (organizer),Organizers,,africanlp2024.txt

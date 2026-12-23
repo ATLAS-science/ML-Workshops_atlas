@@ -40,7 +40,7 @@ edition,year,kind,title,people,session,track,programme
 1,2024,paper,SeisLM: a Foundation Model for Seismic Waveforms,Tianlin Liu; Jannes Münchmeyer; Laura Laurenti; Chris Marone; Maarten V. de Hoop; Ivan Dokmanić,,,fm4science2024.txt
 1,2024,paper,Agnostic Causality-Driven Enhancement of Chemical Foundation Models on Downstream Tasks,Victor Yukio Shirasuna; Eduardo Soares; Emilio Vital Brazil; Karen Fiorella Gutierrez; Renato Cerqueira; Dmitry Zubarev; Kristin Schmidt,,,fm4science2024.txt
 1,2024,paper,Can we pre-train ICL-based SFMs for the zero-shot inference of the 1D CDR problem with noisy data?,Mingu Kang; Dongseok Lee; Woojin Cho; Kookjin Lee; Anthony Gruber; Nathaniel Trask; Youngjoon Hong; Noseong Park,,,fm4science2024.txt
-1,2024,paper,Maven: A Multimodal Foundation Model for Supernova Science,Gemma Zhang; Thomas Helfer; Alex Gagliano; Siddharth Mishra-Sharma; V Villar,,,fm4science2024.txt
+1,2024,paper,Maven: A Multimodal Foundation Model for Supernova Science,Gemma Zhang; Thomas Helfer; Alex Gagliano; Siddharth Mishra-Sharma; V Ashley Villar,,,fm4science2024.txt
 1,2024,paper,Understanding Protein-DNA Interactions by Paying Attention to Protein and Genomics Foundation Models,Dhruva Rajwade; Erica Wang; Aryan Satpathy; Alexander Brace; Hongyu Guo; Arvind Ramanathan; Shengchao Liu; Animashree Anandkumar,,,fm4science2024.txt
 1,2024,paper,"Multi-View Mixture-of-Experts for Predicting Molecular Properties Using SMILES, SELFIES, and Graph-Based Representations",Eduardo Soares; Indra Priyadarsini S; Emilio Vital Brazil; Victor Yukio Shirasuna; Seiji Takeda,,,fm4science2024.txt
 1,2024,paper,A Foundation Model for Metagenomic Sequences,Ollie Liu; sami jaghouar; Johannes Hagemann; Jeff Kaufman; Willie Neiswanger,,,fm4science2024.txt
@@ -76,3 +76,95 @@ edition,year,kind,title,people,session,track,programme
 1,2024,talk,ProtDiff: Function-Conditioned Masked Diffusion Models for Robust Directed Protein Generation,Vishrut Thoutam,Talks and panels,,fm4science2024.txt
 1,2024,session,Organizers,,,,fm4science2024.txt
 1,2024,talk,Organizing committee,Wuyang Chen (organizer); Pu Ren (organizer); Elena Massara (organizer); Yongji Wang (organizer); N. Benjamin Erichson (organizer); Laurence Perreault-Levasseur (organizer); Bo Li (organizer); Swarat Chaudhuri (organizer),Organizers,,fm4science2024.txt
+2,2026,paper,MOOSE: Targeted Small Molecule Generation via Multi-Objective-Guided Discrete Diffusion,Elizabeth H Mahood; William Pattie; Ethan M. Jones; Sophia Vincoff; Adi Mashiach; Pranam Chatterjee,,,fm4science2026.txt
+2,2026,paper,Want to train KANS at scale? Now UKAN!,Alireza Moradzadeh; Srimukh Prasad Veccham; Lukasz Wawrzyniak; Miles Macklin; Saee Gopal Paliwal,,,fm4science2026.txt
+2,2026,paper,SNOOPPI: Sequence-Normalized Database of On- and Off-Target Protein-Protein Interactions,Sophia Vincoff; Pranam Chatterjee,,,fm4science2026.txt
+2,2026,paper,Single-Position Intervention Fails: Distributed Output Templates Drive In-Context Learning,Bryan Cheng; Jasper Zhang,,,fm4science2026.txt
+2,2026,paper,Foundation models for agricultural sciences - Challenges and opportunities,Ioannis N. Athanasiadis,,,fm4science2026.txt
+2,2026,paper,Kraus Constrained Sequence Learning For Quantum Trajectories from Continuous Measurement,Priyanshi Singh; Krishna Bhatia,,,fm4science2026.txt
+2,2026,paper,Does Aurora Encode Atmospheric Structure? Latent Regime Analysis and Attribution,Emma Kasteleyn; Ana Lucic,,,fm4science2026.txt
+2,2026,paper,Optimizing Materials With CliqueFlowmer,Jakub Grudzien Kuba; Benjamin Kurt Miller; Sergey Levine; Pieter Abbeel,,,fm4science2026.txt
+2,2026,paper,MMAI Gym for Science: Training Liquid Foundation Models for Drug Discovery,Maksim Kuznetsov; Zulfat Miftahutdinov; Rim Shayakhmetov; Mikolaj Mizera; Roman Schutski; Bogdan Zagribelnyy; Ivan Ilin; Nikita Bondarev; Mihir Bafna; Kaeli Kaymak-Loveless; Thomas MacDougall; Mathieu Reymond; Eugene Babin; Maxim Malkov; Mathias Lechner; Ramin Hasani; Alexander Amini; Vladimir Aladinskiy; Alex Aliper; Alex Zhavoronkov,,,fm4science2026.txt
+2,2026,paper,EvoFlows: Evolutionary Edit-Based Flow-Matching for Protein Engineering,Shayan Aziznejad; Eli Bixby; Nicolas Deutschmann; Constance Ferragu; Jonathan D. Ziegler,,,fm4science2026.txt
+2,2026,paper,Zatom-1: A Multimodal Flow Foundation Model for 3D Molecules and Materials,Alex Morehead; Miruna Cretu; Antonia Panescu; Rishabh Anand; Maurice Weiler; Ty Perez; Samuel M Blau; Steven Farrell; Wahid Bhimji; Anubhav Jain; Hrushikesh Sahasrabuddhe; Pietro Lio; Tommi Jaakkola; Rafael Gomez-Bombarelli; Rex Ying; N. Benjamin Erichson; Michael W Mahoney,,,fm4science2026.txt
+2,2026,paper,Efficient Tail-Aware Generative Optimization via Flow Model Fine-Tuning,Zifan Wang; Riccardo De Santi; Xiaoyu Mo; Michael M. Zavlanos; Andreas Krause; Karl Henrik Johansson,,,fm4science2026.txt
+2,2026,paper,On Neural Scaling Laws for Weather Emulation through Continual Training,Shashank Subramanian; Alexander Kiefer; Arnur Nigmetov; Amir Gholami; Dmitriy Morozov; Michael W Mahoney,,,fm4science2026.txt
+2,2026,paper,FlowMS: Flow Matching for De Novo Structure Elucidation from Mass Spectra,Jianan Nie; Peng Gao,,,fm4science2026.txt
+2,2026,paper,The Reliability Gap in Agentic Evidence Verification for Materials Science,Albert Gong; James J. Kim; Anmol Kabra; Aaditya Panigrahi; Jiashuo Wang; Arjun B. Mulchandani; Michael Freeman; Fatmagul Katmer; Joshua Peters Wakefield; Linxi Zhao; Chao Wan; Akanksha Sarkar; Yoav Artzi; Leslie M Schoop; John Thickstun; Kilian Q Weinberger; Eun-Ah Kim; Peter I. Frazier; Jennifer J. Sun,,,fm4science2026.txt
+2,2026,paper,"Back to BERT in 2026: ModernGENA as a Strong, Efficient Baseline for DNA Foundation Models",Alena Aspidova; Yuri Kuratov; Artem Shadskiy; Mikhail Burtsev; Veniamin Fishman,,,fm4science2026.txt
+2,2026,paper,Augmenting representations with scientific papers,Nicolò Oreste Pinciroli Vago; Rocco Di Tella; Carolina Cuesta-Lazaro; Michael J. Smith; Cecilia Garraffo; Juan Rafael Martínez-Galarza,,,fm4science2026.txt
+2,2026,paper,Language-Enhanced Representation Learning for Single-Cell Transcriptomics,Jiaqi Yang; Zhiyuan Liu; Yaorui Shi; Qingchuan Zhang; Changhao Nai; Junfeng Fang; Yahui Long; Yang Zhang; Xiang Wang,,,fm4science2026.txt
+2,2026,paper,Rethinking Perturbation Prediction Baselines,Junwei Sun; Ouyang Zhu; Yiqun T. Chen,,,fm4science2026.txt
+2,2026,paper,"SENDAI: A Hierarchical Sparse-measurement, EfficieNt Data AssImilation Framework",Xingyue Zhang; Yuxuan Bao; Mars Liyao Gao; J. Nathan Kutz,,,fm4science2026.txt
+2,2026,paper,Self-Attention for Quantum Entanglement Prediction,Anuj Gore; Roopayan Ghosh; Dylan Lewis; Sougato Bose,,,fm4science2026.txt
+2,2026,paper,Symmetry-Aware Entropy Reinforcement Learning for Chaos Accurate Holographic Duals in NISQ Hardware,Leonidas Tam,,,fm4science2026.txt
+2,2026,paper,FIRE: Multi-fidelity Regression with Distribution-conditioned In-context Learning using Tabular Foundation Models,Rosen Ting-Ying Yu; Nicholas Sung; Faez Ahmed,,,fm4science2026.txt
+2,2026,paper,ST-Align: Multi-Scale Image-Gene Foundation Modeling for Spatial Transcriptomics via Spot-Niche Alignment,Yuxiang Lin; Ling Luo; Ying Chen; Xushi Zhang; Zihui Wang; Rongshan Yu,,,fm4science2026.txt
+2,2026,paper,SaDiT: Efficient Protein Backbone Design via Latent Structural Tokenization and Diffusion Transformers,Shentong Mo; Lanqing Li,,,fm4science2026.txt
+2,2026,paper,EVIDENCE-GATED SCIENTIFIC QA WITH EXPLICIT ABSTENTION AND PAGE-LEVEL PROVENANCE,Bruno Leonardo Santos Menezes; Fábio Porto,,,fm4science2026.txt
+2,2026,paper,Understanding The Limits Of Text-Only Molecular Reasoning: A Case Study In Synthetic Chain-Of-Thought Supervision,Deepa Mal Korani; Mohammad Madani; Josefa Lia Stoisser; Marc Boubnovski Martell; Lawrence Phillips; Kristine Deibler,,,fm4science2026.txt
+2,2026,paper,Vehicle Surface Pressure Prediction from 2D Sketches via a Pre-Trained Diffusion Model,Shunya Nakamura,,,fm4science2026.txt
+2,2026,paper,Agentic Discovery of Multi-Channel Bioacoustic Association Algorithms,Paramjyoti Mohapatra; Irina Tolkova; Akanksha Sarkar; Atharva Sehgal; Daniel P. Salisbury; Andrew L. Von Duyke; Léa Bouffaut; Holger Klinck; Jennifer J. Sun,,,fm4science2026.txt
+2,2026,paper,Position: Science is Collaborative—LLM for Science Should Be Too,Terry Jingchen Zhang; Wenyuan Jiang; David Guzman Piedrahita; Yongjin Yang; Sirui Lu; Bernhard Schölkopf; Zhijing Jin,,,fm4science2026.txt
+2,2026,paper,Full-length mRNA Design with Reward-Guided Masked Diffusion Model Fine-Tuning,Sawan Patel; Sophia Tang; Pranam Chatterjee; Sherwood Yao,,,fm4science2026.txt
+2,2026,paper,"ECLIPSE: A Composable Pipeline for Predicting ecDNA Formation, Evolution, and Therapeutic Vulnerabilities in Cancer",Bryan Cheng; Jasper Zhang,,,fm4science2026.txt
+2,2026,paper,Foundation Models as Physical Priors: Decoupling Geometric Reasoning from Small-Molecule Solubility Prediction,Jonathan Broadbent; Michael Bailey; Mingxuan Li; Abhishek Paul; Louis de Lescure; Paul Chauvin; Lorenzo Kogler Anele; Yasser Jangjou; Sven Jager,,,fm4science2026.txt
+2,2026,paper,GeoPT: Scaling Physics Simulation via Lifted Geometric Pre-Training,Haixu Wu; Minghao Guo; Zongyi Li; Zhiyang Dou; Mingsheng Long; Kaiming He; Wojciech Matusik,,,fm4science2026.txt
+2,2026,paper,Deep Learning for BioImaging: What Are We Learning?,Ivan Svatko; Maxime Sanchez; Ihab Bendidi; Gilles Cottrell; Auguste Genovesio,,,fm4science2026.txt
+2,2026,paper,Two-Stage Ligand-Protein Complex Sequence Design with L-Caliby,Jinho Kim; Richard W. Shuai; Po-Ssu Huang,,,fm4science2026.txt
+2,2026,paper,Effective Biological Representation Learning by Masking Gene Expression,Kian Kenyon-Dean; Ihab Bendidi; Alina Selega; Jordan M. Sorokin; Luca Bertinetto; David Errington; Oren Kraus; Hayley Donnella,,,fm4science2026.txt
+2,2026,paper,From Weather to Weathering: Foundation Models for Carbon Removal via Rock Weathering,Sasankh Munukutla; Felipe Oviedo; Kenji Takeda,,,fm4science2026.txt
+2,2026,paper,Constructing Machine-Precision Neural Networks with Quasi-Interpolants,Catherine Deng; Junmiao Hu; Milan Rohatgi; Jerry Weihong Liu; Christopher Re,,,fm4science2026.txt
+2,2026,paper,When Protein Dynamics Matter: Integrating Molecular Dynamics into Protein Foundation Models,Reem Aboelsoud; Javad Kasravi; Stefan Kesselheim; Alina Bazarova,,,fm4science2026.txt
+2,2026,paper,NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks,Sunkalp Chandra; Seungyong Yang; Gautham Korrapati; Saketh Satti; Dheeraj Chintapalli; Jainish H. Patel,,,fm4science2026.txt
+2,2026,paper,Unified Cross-Scale 3D Generation and Understanding via Autoregressive Modeling,Shuqi Lu; Haowei Lin; Lin Yao; Zhifeng Gao; Xiaohong Ji; Yitao Liang; Weinan E; Linfeng Zhang; Guolin Ke,,,fm4science2026.txt
+2,2026,paper,CausalGame: Benchmarking Causal Thinking of LLM Agents in Games,Zhenhao Chen; Yongqiang Chen; Chenxi Liu; Junchi Yu; Xiangchen Song; Zijian Li; Jialin Li; Philip Torr; Bo Han; Kun Zhang,,,fm4science2026.txt
+2,2026,paper,The Right Inductive Bias for the Job: Dependency-Aware Masking for Scientific Foundation Models,Alon Hacohen; Joseph Charles Bingham; Binyamin Perets; Dvir Aran,,,fm4science2026.txt
+2,2026,paper,[Short] Real-Time Explanations for Tabular Foundation Models,Luan Borges Teodoro Reis Sena; Francisco Galuppo Azevedo,,,fm4science2026.txt
+2,2026,paper,Accurate Tokenization of 3D Small Organic Molecules,Filya Geikyan; Hrant Khachatrian,,,fm4science2026.txt
+2,2026,paper,Hierarchy-Guided Multimodal Representation Learning for Taxonomic Inference,Sk Miraj Ahmed; Xi Yu; Yunqi Li; Yuewei Lin; Wei Xu,,,fm4science2026.txt
+2,2026,paper,Beyond Independent Frames: Latent Attention Masked Autoencoders for Multi-View Echocardiography,Simon Böhi; Irene Cannistraci; Sergio Muñoz Gonzalez; Moritz Vandenhirtz; Sonia Laguna; Samuel Ruiperez-Campillo; Max Krähenmann; Andrea Agostini; Ece Ozkan; Thomas M. Sutter; Julia E Vogt,,,fm4science2026.txt
+2,2026,paper,CausalEvolve: Towards Open-Ended Discovery with Causal Scratchpad,Yongqiang Chen; Chenxi Liu; Zhenhao Chen; Tongliang Liu; Bo Han; Kun Zhang,,,fm4science2026.txt
+2,2026,paper,"Sparse Probes, Murky Physics: Interpretability Challenges in a Foundation Model for Continuum Dynamics",Katherine A. Rosenfeld; Maike Sonnewald,,,fm4science2026.txt
+2,2026,paper,Foundation Model for Cardiac Time Series via Masked Latent Attention,Moritz Vandenhirtz; Samuel Ruiperez-Campillo; Sonia Laguna; Simon Böhi; Irene Cannistraci; Andrea Agostini; Ece Ozkan; Thomas M. Sutter; Julia E Vogt,,,fm4science2026.txt
+2,2026,paper,Darwin-7B: A Multi-Omic Foundation Model for the Human Gut Microbiome\\via Sparsified Quality-Aware Tokenization,Arvid E. Gollwitzer; David de Gruijl,,,fm4science2026.txt
+2,2026,paper,LUMINA: Foundation Models for Topology Transferable ACOPF,Yijiang Li; Zeeshan Memon; Hongwei Jin; Stefano Fenu; Keunju Song; Sunash B Sharma; Parfait Gasana; Hongseok Kim; Liang Zhao; Kibaek Kim,,,fm4science2026.txt
+2,2026,paper,Towards Foundation Models for Quantum Unitary Synthesis via Zero-Shot MDL,Lukas Theißinger; Thore Gerlach; David Berghaus; Christian Bauckhage,,,fm4science2026.txt
+2,2026,paper,Higher-order grammar representations for molecular generation and learning,Yiming Huang; Yujie Zeng; Vijay Prakash Dwivedi; Simone Foti; Jianmin Wang; Tolga Birdal,,,fm4science2026.txt
+2,2026,paper,When Does Context Help? A Systematic Study of Target-Conditional Molecular Property Prediction,Bryan Cheng; Jasper Zhang,,,fm4science2026.txt
+2,2026,paper,FINGERS-7B: A Multi-Omic Foundation Model for Precision Biomarker Discovery,Arvid E. Gollwitzer; Adrián Noriega de la Colina; Deepak A. Subramanian; Giovanni Traverso,,,fm4science2026.txt
+2,2026,paper,Surrogate-Assisted Pedestrian Protection Design via a Foundation Model–Orchestrated Workflow,Osamu Ito; Akihiko Katagiri; Yoshikazu Nakagawa; Shin Saeki; Jun Shiraishi; Masato Sasaki,,,fm4science2026.txt
+2,2026,paper,SciPredict: Can LLMs Predict the Outcomes of Scientific Experiments in Natural Sciences?,Udari Madhushani Sehwag; Elaine Lau; Haniyeh Ehsani Oskouie; Shayan Shabihi; Erich Liang; Andrea Sarai Echeverria Toledo; Guillermo A. Mangialardi; Sergio Fonrouge; Ed-Yeremai Hernandez-Cardona; Paula Vergara; Utkarsh Tyagi; Chen Bo Calvin Zhang; Pavi Bhatter; Nicholas E. Johnson; Furong Huang; Ernesto Gabriel Hernández Montoya; Bing Liu,,,fm4science2026.txt
+2,2026,paper,Test-Time Tuned Language Models Enable End-to-end De Novo Molecular Structure Generation from MS/MS Spectra,Laura Mismetti; Marvin Alberts; Andreas Krause; Mara Graziani,,,fm4science2026.txt
+2,2026,paper,WIND: Weather Inverse Diffusion for Zero-Shot Atmospheric Modeling,Andreas Fürst; Michael Aich; Florian Sestak; Carlos Ruiz-Gonzalez; Niklas Boers; Johannes Brandstetter,,,fm4science2026.txt
+2,2026,paper,Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning,Bryan Cheng; Jasper Zhang,,,fm4science2026.txt
+2,2026,paper,Evaluating Expert Specialization in Mixture-of-Experts Antibody Language Models,Sarah M. Burbach; Simone Spandau; Jonathan Hurtado; Bryan Briney,,,fm4science2026.txt
+2,2026,paper,Learning Enhanced Protein Representations from Molecular Dynamics Trajectories via Temporal GNNs,Sajal Chaurasia; Pengkang Guo; Bruno Correia; Pierre Vandergheynst,,,fm4science2026.txt
+2,2026,paper,"Learning What's Real: Disentangling Signal and Measurement Artifacts in Multi-Sensor Data, with Applications to Astrophysics",Pablo Mercader-Perez; Carolina Cuesta-Lazaro; Daniel Muthukrishna; Jeroen Audenaert; V Ashley Villar; David W Hogg; Marc Huertas-Company; William T. Freeman,,,fm4science2026.txt
+2,2026,paper,PepRePs: Peptide-Retargeted Phosphatases via Generative Language Models,Lauren Hong; Tai-Chen Ho; Yi-Shiuan Tseng; Sophia Vincoff; Tong Chen; Pohan chen; Pranam Chatterjee,,,fm4science2026.txt
+2,2026,paper,LunarFM: a multimodal representation of the Moon's surface,Jakob Gawlikowski; Marc Girona-Mata; Sumit Goski; Gautier Bardi de Fourtou; Abigail Calzada-Diaz; Sylvester Kaczmarek; Raul Ramos-Pollán,,,fm4science2026.txt
+2,2026,paper,AI Driven Discovery of Bio Ecological Mediation in Cascading Heatwave Risks,Yiquan Wang; Tin-Yeh Huang; Qingyun Gao; Yuhan Chang; Jialin Zhang,,,fm4science2026.txt
+2,2026,paper,FragmentFlow: Scalable Transition State Generation for Large Molecules,Ron Shprints; Peter Holderrieth; Juno Nam; Rafael Gomez-Bombarelli; Tommi Jaakkola,,,fm4science2026.txt
+2,2026,paper,Predicting New Concept--Object Associations in Astronomy by Mining the Literature,Jinchu Li; Yuan-Sen Ting; Alberto Accomazzi; Tirthankar Ghosal; Nesar Soorve Ramachandra,,,fm4science2026.txt
+2,2026,paper,Towards Understanding Hybrid Protein Language Model Design: A Systematic Ablation and Interpretability Study,Yash Semlani; Nauman Javed; Frederick Hoffman; Krithik Ramesh,,,fm4science2026.txt
+2,2026,paper,(Sparse) Attention to the Details: Preserving Spectral Fidelity in ML-based Weather Forecasting Models,Maksim Zhdanov; Ana Lucic; Max Welling; Jan-Willem van de Meent,,,fm4science2026.txt
+2,2026,paper,A Systematic Study of Behavioral Cloning for Scientific Data Annotation,Ishaan Singh Chandok; Core Francisco Park,,,fm4science2026.txt
+2,2026,paper,Multimodal Datasets with Controllable Mutual Information,Raheem K Hashmani; Garrett W. Merz; Helen Qu; Mariel Pettee; Kyle Cranmer,,,fm4science2026.txt
+2,2026,paper,MEG-XL: Data-Efficient Brain-to-Text via Long-Context Pre-Training,Dulhan Jayalath; Oiwi Parker Jones,,,fm4science2026.txt
+2,2026,paper,Neural Scaling Laws for Boosted Jet Tagging,Matthias Vigl; Nicole Hartman; Michael Kagan; Lukas Heinrich,,,fm4science2026.txt
+2,2026,paper,Built-in Safeguards for Auto-regressive Protein Foundation Models through Self-play,Xiaoyi Fu; Yang Xu; King L. Chow; Yuan Yao,,,fm4science2026.txt
+2,2026,paper,Benchmarking foundation models for unsupervised discovery in large multimodal astrophysical datasets,Maxime Ronceray; Marc Huertas-Company; Alexandre Chanson; Malgorzata Siudek; Anna Preto; Michael J. Smith; J. Zoubian; Clara Bonini,,,fm4science2026.txt
+2,2026,paper,Learning Enhanced Protein Representations from Molecular Dynamics via Temporal GNNs,Sajal Chaurasia; Pengkang Guo; Bruno Correia; Pierre Vandergheynst,,,fm4science2026.txt
+2,2026,paper,Higher-order grammar representations for molecular topology generation and understanding,Yiming Huang; Yujie Zeng; Vijay Prakash Dwivedi; Simone Foti; Jianmin Wang; Tolga Birdal,,,fm4science2026.txt
+2,2026,paper,Ligand-Conditioned Protein Sequence Design with L-Caliby,Jinho Kim; Richard W. Shuai; Po-Ssu Huang,,,fm4science2026.txt
+2,2026,paper,Hybrid Physics-Informed Transformers vs. Traditional Machine Learning for Operational Snow Water Equivalent Forecasting: A Multi-Basin Evaluation,Brandon Yee; Mihir Tekal; Upmanu Lall,,,fm4science2026.txt
+2,2026,paper,On Neural Scaling Laws for Weather Emulation through Continual Learning,Shashank Subramanian; Alexander Kiefer; Arnur Nigmetov; Amir Gholami; Dmitriy Morozov; Michael W Mahoney,,,fm4science2026.txt
+2,2026,session,Talks and panels,,,,fm4science2026.txt
+2,2026,talk,Controlling complex fluid flows with reinforcement learning and differentiable solvers,Sajeda Mokbel,Talks and panels,,fm4science2026.txt
+2,2026,talk,Can we hope that scientific foundation models learn the bitter lesson and achieve neural scaling?,Michael W Mahoney,Talks and panels,,fm4science2026.txt
+2,2026,talk,Rethinking Diffusion Models for Science: From Generation to Faithful Reconstruction,Mahdi Soltanolkotabi,Talks and panels,,fm4science2026.txt
+2,2026,talk,Foundation Models for Structured Data,Bernie Wang,Talks and panels,,fm4science2026.txt
+2,2026,talk,What physics can ML models discover from data? Exploring General-Purpose Models from Molecular Dynamics to 3D Turbulence,Aditi Krishnapriyan,Talks and panels,,fm4science2026.txt
+2,2026,talk,Grounding foundation models for physical sciences,Rose Yu,Talks and panels,,fm4science2026.txt
+2,2026,session,Organizers,,,,fm4science2026.txt
+2,2026,talk,Organizing committee,Wuyang Chen (organizer); Yongji Wang (organizer); N. Benjamin Erichson (organizer); Laurence Perreault-Levasseur (organizer); Bo Li (organizer); Damian Borth (organizer); Swarat Chaudhuri (organizer),Organizers,,fm4science2026.txt

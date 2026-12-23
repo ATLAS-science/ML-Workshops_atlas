@@ -1,318 +1,332 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,Teaching Algorithmic Reasoning via In-context Learning,Hattie Zhou; Azade Nova; Aaron Courville; Hugo Larochelle; Behnam Neyshabur; Hanie Sedghi,,,mathai2022.txt
-1,2022,paper,Solving Math Word Problems with Process-based and Outcome-based Feedback,Jonathan Uesato; Nate Kushman; Ramana Kumar; H. Francis Song; Noah Siegel; Lisa Wang; Antonia Creswell; Geoffrey Irving; Irina Higgins,,,mathai2022.txt
-1,2022,paper,ProofNet: A Benchmark for Autoformalizing and Formally Proving Undergraduate-Level Mathematics Problems,Zhangir Azerbayev; Bartosz Piotrowski; Jeremy Avigad,,,mathai2022.txt
-1,2022,paper,MATH-AI: Toward Human-Level Mathematical Reasoning,Francois Charton; Noah Goodman; Behnam Neyshabur; Talia Ringer; Daniel Selsam,,,mathai2022.txt
-1,2022,paper,Neural Combinatorial Logic Circuit Synthesis from Input-Output Examples,Peter Belcak; Roger Wattenhofer,,,mathai2022.txt
-1,2022,paper,Automatic Generation of Socratic Questions for Learning to Solve Math Word Problems,Kumar Shridhar; Jakub Macina; Menna El-Assady; tanmay sinha; Mrinmaya Sachan,,,mathai2022.txt
-1,2022,paper,A Causal Framework to Quantify Robustness of Mathematical Reasoning with Language Models,Alessandro Stolfo; Zhijing Jin; Kumar Shridhar; Bernhard Schölkopf; Mrinmaya Sachan,,,mathai2022.txt
-1,2022,paper,What is my math transformer doing? Three results on interpretability and generalization,Francois Charton,,,mathai2022.txt
-1,2022,paper,Learning to Understand Plane Geometry Diagram,Mlingliang Zhang; Fei yin; Yihan Hao; Cheng-lin Liu,,,mathai2022.txt
-1,2022,paper,Lemma: Bootstrapping High-Level Mathematical Reasoning with Learned Symbolic Abstractions,Zhening Li; Gabriel Poesia; Omar Costilla Reyes; Noah Goodman; Armando Solar-Lezama,,,mathai2022.txt
-1,2022,paper,MWP-BERT: A Numeracy-augmented Pre-trained Encoder for Math Word Problems,Zhenwen Liang; Jipeng ZHANG; Lei Wang; Wei QIN; Jie Shao; Xiangliang Zhang,,,mathai2022.txt
-1,2022,paper,Inversely Eliciting Numerical Reasoning in Language Models via Solving Linear Systems,Fan Zhou; Haoyu Dong; Qian Liu; Zhoujun Cheng; Shi Han; Dongmei Zhang,,,mathai2022.txt
-1,2022,paper,EuclidNet: Deep Visual Reasoning for Constructible Problems in Geometry,Man Fai Wong; Xintong Qi; Chee-Wei Tan,,,mathai2022.txt
-1,2022,paper,Estimating Numbers without Regression,Avijit Thawani; Jay Pujara; Ashwin Kalyan,,,mathai2022.txt
-1,2022,paper,Learn to Select Good Examples with Reinforcement Learning for Semi-structured Mathematical Reasoning,Pan Lu; Liang Qiu; Kai-Wei Chang; Ying Nian Wu; Song-Chun Zhu; Tanmay Rajpurohit; Peter Clark; Ashwin Kalyan,,,mathai2022.txt
-1,2022,paper,"Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",Albert Q. Jiang; Sean Welleck; Jin Peng Zhou; Timothee Lacroix; Jiacheng Liu; Wenda Li; Mateja Jamnik; Guillaume Lample; Yuhuai Wu,,,mathai2022.txt
-1,2022,paper,Overcoming Barriers to Skill Injection in Language Modeling: Case Study in Arithmetic,Mandar Sharma; Nikhil Muralidhar; Naren Ramakrishnan,,,mathai2022.txt
-1,2022,paper,Broken Neural Scaling Laws,Ethan Caballero; Kshitij Gupta; Irina Rish; David Krueger,,,mathai2022.txt
-1,2022,paper,Towards automating formalisation of theorem statements using large language models,Siddhartha Gadgil; Anand Tadipatri; Navin Goyal; Ayush Agrawal; Ashvni Narayanan,,,mathai2022.txt
-1,2022,paper,Graph neural networks for Ramsey graphs,Amur Ghose; Amit Levi; Yingxueff Zhang,,,mathai2022.txt
-1,2022,paper,Improving Compositional Generalization in Math Word Problem Solving,Yunshi Lan; Lei Wang; Jing Jiang; Ee-peng Lim,,,mathai2022.txt
-1,2022,paper,Learning to Reason With Relational Abstractions,Andrew Nam; James McClelland; Mengye Ren; Chelsea Finn,,,mathai2022.txt
-1,2022,paper,Out-of-Distribution Generalization in Algorithmic Reasoning Through Curriculum Learning,Andrew Nam; Mustafa Abdool; Trevor Maxfield; James McClelland,,,mathai2022.txt
-1,2022,paper,On the Abilities of Mathematical Extrapolation with Implicit Models,Alicia Tsai; Juliette Decugis; Ashwin Ganesh; Max Emerling; Laurent El Ghaoui,,,mathai2022.txt
-1,2022,paper,Program Synthesis for Integer Sequence Generation,Natasha Butt; Auke Wiggers; Taco Cohen; Max Welling,,,mathai2022.txt
-1,2022,paper,LILA: A Unified Benchmark for Mathematical Reasoning,Swaroop Mishra; Matthew Finlayson; Pan Lu; Leonard Tang; Sean Welleck; Chitta Baral; Tanmay Rajpurohit; Oyvind Tafjord; Ashish Sabharwal; Peter Clark; Ashwin Kalyan,,,mathai2022.txt
-1,2022,session,Talks and panels,,,,mathai2022.txt
-1,2022,talk,Reasoning and Abstraction as Challenges for AI,Cezary Kaliszyk,Talks and panels,,mathai2022.txt
-1,2022,talk,Length Generalization in Quantitative Reasoning,Behnam Neyshabur,Talks and panels,,mathai2022.txt
-1,2022,talk,Has Progress on Math been Surprising?,Jacob Steinhardt,Talks and panels,,mathai2022.txt
-1,2022,talk,Towards Systematic Reasoning with Language Models,Peter Clark,Talks and panels,,mathai2022.txt
-1,2022,talk,Leveraging Maths to Understand Transformers,Francois Charton,Talks and panels,,mathai2022.txt
-1,2022,talk,Learning Mathematical Reasoning for Education,Noah Goodman,Talks and panels,,mathai2022.txt
-1,2022,talk,Generating Reflexive Polytopes via Sequence Modeling,Bernt Ivar Utstøl Nødland,Talks and panels,,mathai2022.txt
-1,2022,session,Organizers,,,,mathai2022.txt
-1,2022,talk,Organizing committee,Pan Lu (organizer); Swaroop Mishra (organizer); Sean Welleck (organizer); Yuhuai Wu (organizer); Hannaneh Hajishirzi (organizer); Percy Liang (organizer),Organizers,,mathai2022.txt
-2,2023,paper,Navigating Beyond the Dead End: A Math Problem Solving Framework by Switching among Diverse Reasoning Thoughts,Tengxiao Liu; Qipeng Guo; Yuqing Yang; Xiangkun Hu; Yue Zhang; Xipeng Qiu; Zheng Zhang,,,mathai2023.txt
-2,2023,paper,Finding Increasingly Large Extremal Graphs with AlphaZero and Tabu Search,Abbas Mehrabian; Ankit Anand; Hyunjik Kim; Nicolas Sonnerat; Tudor Berariu; Matej Balog; Gheorghe Comanici; Andrew Lee; Anian Ruoss; Anna Bulanova; Daniel Toyama; Sam Blackwell; Bernardino Romera-Paredes; Laurent Orseau; Petar Veličković; Anurag Murty Naredla; Joonkyung Lee; Adam Wagner; Doina Precup,,,mathai2023.txt
-2,2023,paper,Augmenting Large Language Models with Symbolic Rule Learning for Robust Numerical Reasoning,Hadeel Al-Negheimish; Pranava Madhyastha; Alessandra Russo,,,mathai2023.txt
-2,2023,paper,Understanding Length Generalization by Thinking Like Transformers - Poster,Hattie Zhou; Arwen Bradley; Etai Littwin; Noam Razin; Omid Saremi; Joshua Susskind; Samy Bengio; Preetum Nakkiran,,,mathai2023.txt
-2,2023,paper,Temperature-scaled large language models for Lean proofstep prediction,Fabian Gloeckle; Baptiste Roziere; Amaury Hayat; Gabriel Synnaeve,,,mathai2023.txt
-2,2023,paper,Probabilistic Abduction for Visual Abstract Reasoning via Learning Rules in Vector-symbolic Architectures,Michael Hersche; Francesco Di Stefano; Thomas Hofmann; Abu Sebastian; Abbas Rahimi,,,mathai2023.txt
-2,2023,paper,Reinforcement Learning in Control Theory: A New Approach to Mathematical Problem Solving,Kala Bidi; Jean-Michel Coron; Amaury Hayat; Nathan Lichtlé,,,mathai2023.txt
-2,2023,paper,Can We Count on Deep Learning: Exploring and Characterizing Combinatorial Structures Using Machine Learning,Helen Jenne; Herman Chau; Davis Brown; Jackson Warley; Tim Doster; Henry Kvinge,,,mathai2023.txt
-2,2023,paper,Solving Math Word Problems by Combining Language Models With Symbolic Solvers,Joy He-Yueya; Gabriel Poesia; Rose Wang; Noah Goodman,,,mathai2023.txt
-2,2023,paper,WAMP: A Competition-Level Dataset for Assessing the Mathematical Reasoning Capabilities of LLMs,Yujun Mao; Yoon Kim; Yilun Zhou,,,mathai2023.txt
-2,2023,paper,AI for Mathematics: A Cognitive Science Perspective,Cedegao (Ced) Zhang; Katie Collins; Adrian Weller; Josh Tenenbaum,,,mathai2023.txt
-2,2023,paper,A Language-Agent Approach to Formal Theorem-Proving,Amitayush Thakur; Yeming Wen; Swarat Chaudhuri,,,mathai2023.txt
-2,2023,paper,MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts,Pan Lu; Hritik Bansal; Tanglin Xia; Jiacheng Liu; Chunyuan Li; Hannaneh Hajishirzi; Hao Cheng; Kai-Wei Chang; Michel Galley; Jianfeng Gao,,,mathai2023.txt
-2,2023,paper,ToolDec: Syntax Error-Free and Generalizable Tool Use for LLMs via Finite-State Decoding,Hongqiao Chen; Kexun Zhang; Lei Li; William Yang Wang,,,mathai2023.txt
-2,2023,paper,Teaching small transformers to rewrite ZX diagrams,Francois Charton; Alexandre Krajenbrink; Konstantinos Meichanetzidis; Richie Yeung,,,mathai2023.txt
-2,2023,paper,Teaching Arithmetic to Small Transformers,Nayoung Lee; Kartik Sreenivasan; Jason Lee; Kangwook Lee; Dimitris Papailiopoulos,,,mathai2023.txt
-2,2023,paper,Magnushammer: A Transformer-Based Approach to Premise Selection,Maciej Mikuła; Szymon Antoniak; Szymon Tworkowski; Bartosz Piotrowski; Albert Q. Jiang; Jin Peng Zhou; Christian Szegedy; Łukasz Kuciński; Piotr Miłoś; Yuhuai Wu,,,mathai2023.txt
-2,2023,paper,SIRD: Symbolic Integration Rules Dataset,Vaibhav Sharma; Abhinav Nagpal; Muhammed Fatih Balin,,,mathai2023.txt
-2,2023,paper,MinT: Boosting Generalization in Mathematical Reasoning via Multi-View Fine-Tuning,Zhenwen Liang; Dian Yu; Xiaoman Pan; Wenlin Yao; Qingkai Zeng; Xiangliang Zhang; Dong Yu,,,mathai2023.txt
-2,2023,paper,Exploration with Principles for Diverse AI Supervision,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,mathai2023.txt
-2,2023,paper,EchoPrompt: Instructing the Model to Rephrase Queries for Improved In-context Learning,Raja Sekhar Reddy Mekala; Yasaman Razeghi; Sameer Singh,,,mathai2023.txt
-2,2023,paper,TinyGSM: achieving 80% on GSM8k with one billion parameters,Bingbin Liu; Sebastien Bubeck; Ronen Eldan; Janardhan Kulkarni; Yuanzhi Li; Anh Nguyen; Rachel Ward; Yi Zhang,,,mathai2023.txt
-2,2023,paper,llmstep: LLM proofstep suggestions in Lean,Sean Welleck; Rahul Saha,,,mathai2023.txt
-2,2023,paper,Lemur: Integrating Large Language Models in Automated Program Verification,Haoze Wu; Clark Barrett; Nina Narodytska,,,mathai2023.txt
-2,2023,paper,Learning Multi-Step Reasoning by Solving Arithmetic Tasks,Tianduo Wang; Wei Lu,,,mathai2023.txt
-2,2023,paper,Continual Learning and Out of Distribution Generalization in a Systematic Reasoning Task,Mustafa Abdool; Andrew Nam; James McClelland,,,mathai2023.txt
-2,2023,paper,Spoken Language Understanding Evaluations for Home-Based Basic Math Learning,Eda Okur; Saurav Sahay; Nachman,,,mathai2023.txt
-2,2023,paper,LLMs vs ITPs,Simon Frieder; Martin Trimmel; Rashid Alawadhi; Klaus Gy,,,mathai2023.txt
-2,2023,paper,Towards Large Language Models as Copilots for Theorem Proving in Lean,Peiyang Song; Kaiyu Yang; Animashree Anandkumar,,,mathai2023.txt
-2,2023,paper,CNN models' sensitivity to numerosity concepts,Neha Upadhyay; Sashank Varma,,,mathai2023.txt
-2,2023,paper,Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models,Pan Lu; Baolin Peng; Hao Cheng; Michel Galley; Kai-Wei Chang; Ying Nian Wu; Song-Chun Zhu; Jianfeng Gao,,,mathai2023.txt
-2,2023,paper,SCIBENCH: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models,Xiaoxuan Wang; Ziniu Hu; Pan Lu; Yanqiao Zhu; Jieyu Zhang; Satyen Subramaniam; Arjun Loomba; Shichang Zhang; Yizhou Sun; Wei Wang,,,mathai2023.txt
-2,2023,paper,SatLM: Satisfiability-Aided Language Models Using Declarative Prompting,Xi Ye; Qiaochu Chen; Isil Dillig; Greg Durrett,,,mathai2023.txt
-2,2023,paper,ARB: Advanced Reasoning Benchmark for Large Language Models,Tom Sawada; Daniel Paleka; Alexander Havrilla; Pranav Tadepalli; Paula Vidas; Alexander Kranias; John Nay; Kshitij Gupta; Aran Komatsuzaki,,,mathai2023.txt
-2,2023,paper,OpenWebMath: An Open Dataset of High-Quality Mathematical Web Text - Poster,Keiran Paster; Marco Dos Santos; Zhangir Azerbayev; Jimmy Ba,,,mathai2023.txt
-2,2023,paper,Solving Math Word Problems with Reexamination,Yi Bin; WENHAO SHI; Yujuan Ding; Yang Yang; See-Kiong Ng,,,mathai2023.txt
-2,2023,paper,Discovering Lyapunov functions with transformers,Alberto Alfarano; Francois Charton; Amaury Hayat,,,mathai2023.txt
-2,2023,paper,Llemma: An Open Language Model For Mathematics,Zhangir Azerbayev; Hailey Schoelkopf; Keiran Paster; Marco Dos Santos; Stephen McAleer; Albert Q. Jiang; Jia Deng; Stella Biderman; Sean Welleck,,,mathai2023.txt
-2,2023,session,Talks and panels,,,,mathai2023.txt
-2,2023,talk,Basic Arithmetic Properties in the Space of Language Model Prompts,Mateusz Krubiński,Talks and panels,,mathai2023.txt
-2,2023,talk,Vertical AI-driven Scientific Discovery,Yexiang Xue,Talks and panels,,mathai2023.txt
-2,2023,talk,Learning the greatest divisor - Explainable predictions in transformers,Francois Charton,Talks and panels,,mathai2023.txt
-2,2023,session,Organizers,,,,mathai2023.txt
-2,2023,talk,Organizing committee,Zhenwen Liang (organizer); Albert Q. Jiang (organizer); Katie Collins (organizer); Pan Lu (organizer); Kaiyu Yang (organizer); Sean Welleck (organizer); James McClelland (organizer),Organizers,,mathai2023.txt
-3,2024,paper,Math for AI: On the Generalization of Learning Mathematical Problem Solving,Ruochen Zhou; Minrui Xu; Shiqi Chen; Junteng Liu; Yunqi Li; LIN Xinxin; Zhengyu Chen; Junxian He,,,mathai2024.txt
-3,2024,paper,CAFA: Coding as Auto-Formulation Can Boost Large Language Models in Solving Linear Programming Problem,Haoxuan Deng; Bohao Zheng; YURI JIANG; Trung Tran,,,mathai2024.txt
-3,2024,paper,Probabilistic Proof State Compression: Optimizing LLM-Guided Formal Verification,Noor Rahim; Ali Rahim,,,mathai2024.txt
-3,2024,paper,Intermediate Fine-Tuning Improves Mathematical Reasoning in Smaller Models,Neeraj Gangwar; Suma Bhat; Nickvash Kani,,,mathai2024.txt
-3,2024,paper,LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery,Pingchuan Ma; Tsun-Hsuan Johnson Wang; Minghao Guo; Zhiqing Sun; Josh Tenenbaum; Daniela Rus; Chuang Gan; Wojciech Matusik,,,mathai2024.txt
-3,2024,paper,Flow-DPO: Improving LLM Mathematical Reasoning through Online Multi-Agent Learning,Yihe Deng; Paul Mineiro,,,mathai2024.txt
-3,2024,paper,Skywork-Math: Data Scaling Laws for Mathematical Reasoning in LLMs — The Story Goes On,Liang Zeng; Liangjun Zhong,,,mathai2024.txt
-3,2024,paper,Learning Mathematical Rules with Large Language Models,Antoine Gorceix; Bastien Le Chenadec; Ahmad Rammal; Nelson Vadori; Manuela Veloso,,,mathai2024.txt
-3,2024,paper,Learning Elementary Cellular Automata with Transformers,Mikhail Burtsev,,,mathai2024.txt
-3,2024,paper,Repeated examples help learn arithmetic,Francois Charton; Julia Kempe,,,mathai2024.txt
-3,2024,paper,Structure Based Dataset on SAT Solving with Graph Neural Networks,Yi Fu; Anthony Tompkins; Yang Song; Maurice Pagnucco,,,mathai2024.txt
-3,2024,paper,Proving Olympiad Algebraic Inequalities without Human Demonstrations,Chenrui Wei; Mengzhou Sun; Wei Wang,,,mathai2024.txt
-3,2024,paper,MathDSL: A Domain-Specific Language for Concise Mathematical Solutions Via Program Synthesis,Sagnik Anupam; Matthew Bowers; Omar Costilla Reyes; Armando Solar-Lezama,,,mathai2024.txt
-3,2024,paper,Decomposing Complex Visual Comprehension into Atomic Visual Skills for Vision Language Models,Hyunsik Chae; Seungwoo Yoon; Chloe Yewon Chun; Gyehun Go; Yongin Cho; Gyeongmin Lee; Ernest Ryu,,,mathai2024.txt
-3,2024,paper,On Memorization of Large Language Models in Logical Reasoning,Chulin Xie; Yangsibo Huang; Chiyuan Zhang; Da Yu; Xinyun Chen; Bill Yuchen Lin; Bo Li; Badih Ghazi; Ravi Kumar,,,mathai2024.txt
-3,2024,paper,OpenMathInstruct-2: Accelerating AI for Math with Massive Open-Source Instruction Data,Shubham Toshniwal; Wei Du; Ivan Moshkov; Branislav Kisacanin; Alexan Ayrapetyan; Igor Gitman,,,mathai2024.txt
-3,2024,paper,ABEL: Sample Efficient Online Reinforcement Learning for Neural Theorem Proving,Fabian Gloeckle; Jannis Limperg; Gabriel Synnaeve; Amaury Hayat,,,mathai2024.txt
-3,2024,paper,How Transformers Reason: A Case Study on a Synthetic Propositional Logic Problem,Guan Zhe Hong; Nishanth Dikkala; Enming Luo; Cyrus Rashtchian; Xin Wang; Rina Panigrahy,,,mathai2024.txt
-3,2024,paper,STEM-PoM: Evaluating Language Models Math-Symbol Reasoning in Document Parsing,Jiaru Zou; Qing Wang; Pratyush Thakur; Nickvash Kani,,,mathai2024.txt
-3,2024,paper,Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for LLM Problem-Solving,Yangzhen Wu; Zhiqing Sun; Shanda Li; Sean Welleck; Yiming Yang,,,mathai2024.txt
-3,2024,paper,Constraint-Based Synthetic Data Generation for LLM Mathematical Reasoning,Timofey Fedoseev; Dimitar I. Dimitrov; Timon Gehr; Martin Vechev,,,mathai2024.txt
-3,2024,paper,HARDMATH: A Benchmark Dataset for Challenging Problems in Applied Mathematics,Jingxuan Fan; Sarah Martinson; Erik Wang; Kaylie Hausknecht; Jonah Brenner; Danxian Liu; Nianli Peng; Corey Wang; Michael Brenner,,,mathai2024.txt
-3,2024,paper,Reasoning and Tools for Forecasting,Elvis Hsieh; Preston Fu; Jonathan Chen,,,mathai2024.txt
-3,2024,paper,SBI-RAG: Enhancing Math Word Problem Solving for Students through Schema-Based Instruction and Retrieval-Augmented Generation,Prakhar Dixit; Tim Oates,,,mathai2024.txt
-3,2024,paper,miniCTX: Neural Theorem Proving with (Long-)Contexts,Jiewen Hu; Thomas Zhu; Sean Welleck,,,mathai2024.txt
-3,2024,paper,Library Learning Doesn’t: The Curious Case of the Single-Use “Library,Ian Berlot-Attwell; Frank Rudzicz; Xujie Si,,,mathai2024.txt
-3,2024,paper,Synchronizing Verbal Responses and Board Writing for Multimodal Math Instruction with LLMs,Yuan-Hao Jiang; Ruijia Li; Yuang Wei; Rui Jia; Xiaobao Shao; Hanglei Hu; Bo Jiang,,,mathai2024.txt
-3,2024,paper,Give me a hint: Can LLMs take a hint to solve math problems?,Vansh Agrawal; Pratham Singla; Amitoj Miglani; Shivank Garg; Ayush Mangal,,,mathai2024.txt
-3,2024,paper,Math2Sym: A System for Solving Elementary Problems via Large Language Models and Symbolic Solvers,Nguyen Phu; Phuong Pham; Man Ngo; Tuan Minh Kha,,,mathai2024.txt
-3,2024,paper,Transformers Can Do Arithmetic with the Right Embeddings,Sean McLeish; Arpit Bansal; Alex Stein; Neel Jain; John Kirchenbauer; Brian Bartoldson; Bhavya Kailkhura; Abhinav Bhatele; Jonas Geiping; Avi Schwarzschild; Tom Goldstein,,,mathai2024.txt
-3,2024,paper,Transformers to Predict the Applicability of Symbolic Integration Routines,Rashid Barket; Uzma Shafiq; Matthew England; Juergen Gerhard,,,mathai2024.txt
-3,2024,paper,Mining Math Conjectures from LLMs: A Pruning Approach,Jake Chuharski; Elias Rojas Collins; Mark Meringolo,,,mathai2024.txt
-3,2024,paper,Wu’s Method Boosts Symbolic AI to Rival Silver Medalists and AlphaGeometry to Outperform Gold Medalists at IMO Geometry,Shiven Sinha; Ameya Prabhu; Ponnurangam Kumaraguru; Siddharth Bhat; Matthias Bethge,,,mathai2024.txt
-3,2024,paper,Putnam-AXIOM: A Functional and Static Benchmark for Measuring Higher Level Mathematical Reasoning,Aryan Gulati; Brando Miranda; Eric Chen; Emily Xia; Kai Fronsdal; Bruno de Moraes Dumont; Sanmi Koyejo,,,mathai2024.txt
-3,2024,paper,TurtleBench: A Visual Programming Benchmark in Turtle Geometry,Sina Rismanchian; Yasaman Razeghi; Sameer Singh; Shayan Doroudi,,,mathai2024.txt
-3,2024,paper,InfiMM-WebMath-40B: Advancing Multimodal Pre-Training for Enhanced Mathematical Reasoning,Xiaotian Han; Yiren Jian; Xuefeng Hu; Haogeng Liu; Yiqi Wang; Qihang Fan; Yuang Ai; Huaibo Huang; Ran He; Zhenheng Yang; Quanzeng You,,,mathai2024.txt
-3,2024,paper,"WILT: A Multi-turn, Memorization-Robust Inductive Logic Benchmark for LLMs",Eryk Banatt; Jonathan Cheng; Tiffany Hwu,,,mathai2024.txt
-3,2024,paper,Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data,Huajian Xin; Daya Guo; Zhihong Shao; Z.Z. Ren; Qihao Zhu; Bo Liu; Chong Ruan; Wenda Li; Xiaodan Liang,,,mathai2024.txt
-3,2024,paper,Machines and Mathematical Mutations: Using GNNs to Characterize Quiver Mutation Classes,Jesse He; Helen Jenne; Herman Chau; Davis Brown; Mark Raugas; Sara Billey; Henry Kvinge,,,mathai2024.txt
-3,2024,paper,The Karp Dataset,Mason DiCicco; Eamon Worden; Daniel Reichman; Neil Heffernan; Conner Olsen; Nikhil Gangaram,,,mathai2024.txt
-3,2024,paper,Not All LLM Reasoners Are Created Equal,Arian Hosseini; Alessandro Sordoni; Daniel Toyama; Aaron Courville; Rishabh Agarwal,,,mathai2024.txt
-3,2024,paper,NLIR: Natural Language Intermediate Representation for Mechanized Theorem Proving,Laetitia Teodorescu; Guillaume Baudart; Emilio Arias; Marc Lelarge,,,mathai2024.txt
-3,2024,paper,DafnyBench: A Benchmark for Formal Software Verification,Chloe Loughridge; Qinyi Sun; Seth Ahrenbach; Federico Cassano; Chuyue (Livia) Sun; Ying Sheng; Anish Mudide; Md Rakib Hossain Misu; Nada Amin; Max Tegmark,,,mathai2024.txt
-3,2024,paper,Looped Transformers for Length Generalization,Ying Fan; Yilun Du; Kannan Ramchandran; Kangwook Lee,,,mathai2024.txt
-3,2024,paper,Genetic Curriculum Learning for Distribution Generalization on the Travelling Salesman Problem,Michael Li; Christopher Haberland; Natasha Jaques,,,mathai2024.txt
-3,2024,paper,Synthesizing Verified Mathematical Problems,Xuefeng Li; Yanheng He; Pengfei Liu,,,mathai2024.txt
-3,2024,paper,VinePPO: Accurate Credit Assignment in RL for LLM Mathematical Reasoning,Amirhossein Kazemnejad; Milad Aghajohari; Eva Portelance; Alessandro Sordoni; Siva Reddy; Aaron Courville; Nicolas Le Roux,,,mathai2024.txt
-3,2024,paper,Machine Learning meets Algebraic Combinatorics: A Suite of Datasets to Accelerate AI for Mathematics Research,Herman Chau; Helen Jenne; Davis Brown; Jesse He; Mark Raugas; Sara Billey; Henry Kvinge,,,mathai2024.txt
-3,2024,paper,SBSC: Step-by-Step Coding for Improving Mathematical Olympiad Performance,Kunal Singh; Ankan Biswas; Sayandeep Bhowmick; Pradeep Moturi,,,mathai2024.txt
-3,2024,paper,Models Can and Should Embrace the Communicative Nature of Human-Generated Math,Sasha Boguraev; Ben Lipkin; Leonie Weissweiler; Kyle Mahowald,,,mathai2024.txt
-3,2024,paper,MathCAMPS: Fine-grained Synthesis of Mathematical Problems From Human Curricula,Shubhra Mishra; Gabriel Poesia; Belinda Mo; Noah Goodman,,,mathai2024.txt
-3,2024,paper,"Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling",Hritik Bansal; Arian Hosseini; Rishabh Agarwal; Vinh Tran; Mehran Kazemi,,,mathai2024.txt
-3,2024,paper,"VerMCTS: Synthesizing Multi-Step Programs using a Verifier, a Large Language Model, and Tree Search",David Brandfonbrener; Simon Henniger; Sibi Raja; Tarun Prasad; Chloe Loughridge; Federico Cassano; Sabrina Hu; Jianang Yang; William Byrd; Robert Zinkov; Nada Amin,,,mathai2024.txt
-3,2024,paper,Reasoning in Reasoning: A Hierarchical Framework for Better and Faster Neural Theorem Proving,Ziyu Ye; Jiacheng Chen; Jonathan Li; Yifei Wang; Jiankai Sun; Mac Schwager; Philip Torr; Guohao Li; Yuxin Chen; Kaiyu Yang; Yisong Yue; Ziniu Hu,,,mathai2024.txt
-3,2024,paper,Attention Bias as an Inductive Bias: How to Teach Transformers Simple Arithmetic,Shaoxiong Duan; Yining Shi; Wei Xu,,,mathai2024.txt
-3,2024,paper,Formal Theorem Proving by Rewarding LLMs to Decompose Proofs Hierarchically,Kefan Dong; Arvind Mahankali; Tengyu Ma,,,mathai2024.txt
-3,2024,paper,Generative Verifiers: Reward Modeling as Next-Token Prediction,Lunjun Zhang; Arian Hosseini; Hritik Bansal; Mehran Kazemi; Aviral Kumar; Rishabh Agarwal,,,mathai2024.txt
-3,2024,paper,"Regress, Don’t Guess – A Regression-like Loss on Number Tokens for Language Models",Jonas Zausinger; Lars Pennig; Kacper Chlodny; Vincent Limbach; Anna Ketteler; Thorben Prein; Vishwa Mohan Singh; Michael Danziger; Jannis Born,,,mathai2024.txt
-3,2024,paper,A Hessian View of Grokking in Mathematical Reasoning,Zhenshuo Zhang; Jerry Liu; Christopher Ré; Hongyang Zhang,,,mathai2024.txt
-3,2024,paper,Lean-STaR: Learning to Interleave Thinking and Proving,Haohan Lin; Zhiqing Sun; Sean Welleck; Yiming Yang,,,mathai2024.txt
-3,2024,paper,Formal Representation and Solution of Plane Geometric Problems,Xiaokai Zhang; Na Zhu; Cheng Qin; LI Yang; Zhenbing Zeng; Tuo Leng,,,mathai2024.txt
-3,2024,paper,Interleaving Text and Number Embeddings to Solve Mathemathics Problems,Marvin Alberts; Gianmarco Gabrieli; Irina Morales,,,mathai2024.txt
-3,2024,paper,AI-Assisted Generation of Difficult Math Questions,Vedant Shah; Dingli Yu; Kaifeng Lyu; Simon Park; Jiatong Yu; Yinghui He; Nan Rosemary Ke; Michael Mozer; Yoshua Bengio; Sanjeev Arora; Anirudh Goyal,,,mathai2024.txt
-3,2024,paper,The Art of Knowing When to Stop: Analysis of Optimal Stopping in People and Machines,Fukun Zhang; Bonan Zhao,,,mathai2024.txt
-3,2024,paper,"Towards Faster Quantum Circuit Simulation Using Graph Decompositions, GNNs and Reinforcement Learning",Alexander Koziell-Pipe; Richie Yeung; Matthew Sutcliffe,,,mathai2024.txt
-3,2024,paper,FEABench: Evaluating Language Models on Real World Physics Reasoning Ability,Nayantara Mudur; Hao Cui; Subhashini Venugopalan; Paul Raccuglia; Michael Brenner; Peter Norgaard,,,mathai2024.txt
-3,2024,paper,Semantic Self-Consistency: Enhancing Language Model Reasoning via Semantic Weighting,Tim Knappe; Ryan L Li; Ayush Chauhan; Kaylee Chhua; Kevin Zhu; Sean O& x27 Brien,,,mathai2024.txt
-3,2024,paper,DrawEduMath: Evaluating Vision Language Models with Expert-Annotated Students’ Hand-Drawn Math Images,Sami Baral; Li Lucy; Ryan Knight; Alice Ng; Luca Soldaini; Neil Heffernan; Kyle Lo,,,mathai2024.txt
-3,2024,session,Talks and panels,,,,mathai2024.txt
-3,2024,invited,UC Berkeley,Dawn Song,Talks and panels,,mathai2024.txt
-3,2024,invited,Talk,Samy Bengio,Talks and panels,,mathai2024.txt
-3,2024,invited,Talk,Noam Brown,Talks and panels,,mathai2024.txt
-3,2024,invited,"Adam Wagner, Google Deepmind",Adam Zsolt Wagner,Talks and panels,,mathai2024.txt
-3,2024,invited,Talk,Jeremy Avigad,Talks and panels,,mathai2024.txt
-3,2024,invited,Talk,James Zou,Talks and panels,,mathai2024.txt
-3,2024,talk,CausalBench: A Comprehensive Benchmark for Evaluating Causal Reasoning Capabilities of Large Language Models,ZEYU WANG,Talks and panels,,mathai2024.txt
-3,2024,panel,"Dawn Song, Jeremy Avigad, Noam Brown, Junehyuk Jung (moderator: Swaroop Mishra)",Dawn Song; Jeremy Avigad; Junehyuk Jung; Swaroop Mishra; Noam Brown,Talks and panels,,mathai2024.txt
-3,2024,session,Organizers,,,,mathai2024.txt
-3,2024,talk,Organizing committee,Alex Gu (organizer); Gabriel Poesia (organizer); Cedegao (Ced) Zhang (organizer); Hattie Zhou (organizer); Pan Lu (organizer); Swaroop Mishra (organizer); Kai-Wei Chang (organizer); Armando Solar-Lezama (organizer),Organizers,,mathai2024.txt
-4,2025,paper,"A Toolbox, Not a Hammer -- Multi-TAG: Scaling Math Reasoning with Multi-Tool Aggregation",Bohan Yao; Vikas Yadav,,,mathai2025.txt
-4,2025,paper,ARM: Discovering Agentic Reasoning Modules for Mathematical Problem-Solving,Bohan Yao; Shiva Krishna Reddy Malay; Vikas Yadav,,,mathai2025.txt
-4,2025,paper,Learning to Reason on Hard Problems with Privileged On-Policy Exploration,Yuxiao Qu; Amrith Setlur; Virginia Smith; Ruslan Salakhutdinov; Aviral Kumar,,,mathai2025.txt
-4,2025,paper,SPG: Sandwiched Policy Gradient for Mask Diffusion Language Models,Chenyu Wang; Paria Rashidinejad; DiJia Su; Song Jiang; Sid Wang; Siyan Zhao; Cai Zhou; Zejiang Shen; Feiyu Chen; Tommi Jaakkola; Yuandong Tian; Bo Liu,,,mathai2025.txt
-4,2025,paper,CombiGraph-Vis: A Curated Multimodal Olympiad Benchmark for Discrete Mathematical Reasoning,Hamed Mahdavi; Pouria Mahdavinia; Alireza Farhadi; Pegah Mohammadipour; Samira Malek; Majid Daliri; Pedram Mohammadipour; Alireza Hashemi; Amir Khasahmadi; Vasant Honavar,,,mathai2025.txt
-4,2025,paper,Minif2f in Rocq: Automatic Translation Between Proof Assistants — A Case Study,Jules Viennot; Guillaume Baudart; Emilio Arias; Marc Lelarge,,,mathai2025.txt
-4,2025,paper,"SAND-Math: Using LLMs to Generate Novel, Difficult and Useful Mathematics Questions and Answers",Chaitanya Manem; Pratik Brahma; Prakamya Mishra; Zicheng Liu; Emad Barsoum,,,mathai2025.txt
-4,2025,paper,VeriBench-FTP: A Formal Theorem Proving Benchmark in Lean 4 for Code Verification,Slim Barkallah; Srivatsava Daruru; Brando Miranda; Leni Aniva; Allen Nie; Sanmi Koyejo,,,mathai2025.txt
-4,2025,paper,Can Large Language Models Learn Formal Logic? A Data-Driven Training and Evaluation Framework,Yuan Xia; Akanksha Atrey; Fadoua Khmaissia; Kedar Namjoshi,,,mathai2025.txt
-4,2025,paper,Why GRPO Needs Normalization: A Local-Curvature Perspective on Adaptive Gradients,Cheng Ge; Heqi Yin; Hao Liang; Jiawei Zhang,,,mathai2025.txt
-4,2025,paper,Climbing the Ladder of Reasoning: What LLMs Can—and Still Can’t—Solve after SFT?,Yiyou Sun; Georgia Zhou; Haoyue Bai; Hao Wang; Dacheng Li; Nouha Dziri; Dawn Song,,,mathai2025.txt
-4,2025,paper,Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models,Sayam Goyal; Brad Peters; Maria Emilia Granda; Akshath Narmadha; Dharunish Yugeswardeenoo; Callum McDougall; Sean O'Brien; Ashwinee Panda; Kevin Zhu; Cole Blondin,,,mathai2025.txt
-4,2025,paper,PAG: Multi-Turn Reinforced LLM Self-Correction with Policy as Generative Verifier,Yuhua Jiang; Yuwen Xiong; Yufeng Yuan; Chao Xin; Wenyuan Xu; Yu Yue; Qianchuan Zhao; Lin Yan,,,mathai2025.txt
-4,2025,paper,Analytical Lyapunov Function Discovery: An RL-based Generative Approach,Haohan Zou; Jie Feng; Hao Zhao; Yuanyuan Shi,,,mathai2025.txt
-4,2025,paper,LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean,Ryan Hsiang; Will Adkisson; Robert Joseph George; Animashree Anandkumar,,,mathai2025.txt
-4,2025,paper,Concept Generalization in Humans and Large Language Models: Insights from the Number Game,Arghavan Bazigaran; Hansem Sohn,,,mathai2025.txt
-4,2025,paper,Towards Scaling Laws for Symbolic Regression,David Otte; Jörg Franke; Frank Hutter,,,mathai2025.txt
-4,2025,paper,Winning Gold at IMO 2025 with a Model-Agnostic Verification-and-Refinement Pipeline,Yichen Huang; Lin Yang,,,mathai2025.txt
-4,2025,paper,CayleyPy Growth: Efficient growth computations and hundreds of new conjectures on Cayley graphs,Alexander Chervov; Dmytro Fedoriaka; Mark Obozov; Elena Konstantinova; Anton Naumov; Igor Kiselev; Anastasia Sheveleva; Ivan Koltsov; Sergei Lytkin; Andrei Smolensky; Alexander Soibelman; Fedor Levkovich-Maslyuk; Ruslan Grimov; Dmitry Volovich; Artem Isakov; Anton Kostin; Michael Litvinov; Nick Vilkin-Krom; Alim Bidzhiev; Artem Krasnyi; Mikhail Evseev; Elizaveta Geraseva; Liliya Grunwald; Sergey Galkin; Eduard Koldunov; Stanislav Diner; Artem Chevychelov; Evelina Kudasheva; Arsenii Sychev; Zakhar Kogan; Altana Natyrova; Lidia Shishina; Lyudmila Cheldieva; Vladislav Zamkovoy; Dmitrii Kovalenko; Oleg Papulov; Kudashev Sergey; Dmitry Shiltsov; Rustem Turtayev; Olga Nikitina; Dariya Mamayeva; Nikolenko Sergei; Anton Titarenko; Antonina Dolgorukova; Alexey Aparnev; Orianne Debeaupuis; Simo Alami; Herve Isambert,,,mathai2025.txt
-4,2025,paper,Inpainting-Guided Policy Optimization for Diffusion Large Language Models,Siyan Zhao; Mengchen Liu; Jing Huang; Miao Liu; Chenyu Wang; Bo Liu; Yuandong Tian; Guan Pang; Sean Bell; Aditya Grover; Feiyu Chen,,,mathai2025.txt
-4,2025,paper,Measuring Off-Trajectory Math Reasoning of LLMs,Aochong Li; Tanya Goyal,,,mathai2025.txt
-4,2025,paper,Process-Verified Reinforcement Learning for Theorem Proving via Lean,Minsu Kim; Se-Young Yun,,,mathai2025.txt
-4,2025,paper,Learning Permuted Congruential Sequences with Transformers,Tao Tao; Maissam Barkeshli,,,mathai2025.txt
-4,2025,paper,MathNet: a Global Multimodal Benchmark for Mathematical Reasoning and Retrieval,Shaden Alshammari; Kevin Wen; Abrar Zainal; Mark Hamilton; Navid Safaei; Albarakati; Bill Freeman; Antonio Torralba,,,mathai2025.txt
-4,2025,paper,RefGrader: Automated Grading of Mathematical Competition Proofs using Agentic Workflows,Hamed Mahdavi; Pouria Mahdavinia; Pegah Mohammadipour; Samira Malek; Alireza Farhadi; Majid Daliri; Alireza Hashemi; Niloofar Mireshghallah; Amir Khasahmadi; Vasant Honavar,,,mathai2025.txt
-4,2025,paper,Kimina Lean Server: A High-Performance Lean Server for Large-Scale Verification,Marco Dos Santos; Hugues de Saxcé; Haiming Wang; Mantas Baksys; Mert Unsal; Junqi Liu; Zhengying Liu; Jia LI,,,mathai2025.txt
-4,2025,paper,PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning,Wanjia Zhao; Qinwei Ma; Jingzhe Shi; Shirley Wu; Jiaqi Han; Yijia Xiao; Si-Yuan Chen; Xiao Luo; Ludwig Schmidt; James Zou,,,mathai2025.txt
-4,2025,paper,R-Zero: Self-Evolving Reasoning LLM from Zero Data,Chengsong Huang; Wenhao Yu; Xiaoyang Wang; Hongming Zhang; Zongxia Li; Ruosen Li; Jiaxin Huang; Haitao Mi; Dong Yu,,,mathai2025.txt
-4,2025,paper,CircuitSense: A Hierarchical Circuit System Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process,Arman Akbari; Jian Gao; Yifei Zou; Mei Yang; Jinru Duan; Dmitrii Torbunov; Yanzhi Wang; Yihui Ren; Xuan Zhang,,,mathai2025.txt
-4,2025,paper,Aryabhata: An exam-focused language model for JEE Math,Ritvik Rastogi; Sachin Dharashivkar; Sandeep Penmetsa,,,mathai2025.txt
-4,2025,paper,STAT: Skill-Targeted Adaptive Training,Yinghui He; Abhishek Panigrahi; Yong Lin; Sanjeev Arora,,,mathai2025.txt
-4,2025,paper,DELTA: How Does RL Unlock and Transfer New Algorithms in LLMs?,Yiyou Sun; Yuhan Cao; Pohao Huang; Haoyue Bai; Hannaneh Hajishirzi; Nouha Dziri; Dawn Song,,,mathai2025.txt
-4,2025,paper,Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead,Feiyang Kang; Michael Kuchnik; Karthik Padthe; Marin Vlastelica; Ruoxi Jia; Carole-Jean Wu; Newsha Ardalani,,,mathai2025.txt
-4,2025,paper,AI-Driven Mathematical Discovery for the Andrews–Curtis Conjecture,Caroline Zhang; Aaron Zhou; Robert Joseph George; Sergei Gukov; Animashree Anandkumar,,,mathai2025.txt
-4,2025,paper,Hilbert: Recursively Building Formal Proofs with Informal Reasoning,Sumanth Varambally; Thomas Voice; Yanchao Sun; Zhifeng Chen; Rose Yu; Ke Ye,,,mathai2025.txt
-4,2025,paper,"Decompose, Adapt, and Evolve: Towards Efficient Scientific Equation Discovery with Large Language Models",Pouya Behzadifar; Parshin Shojaee; Sanchit Kabra; Kazem Meidani; Chandan Reddy,,,mathai2025.txt
-4,2025,paper,Automated Discovery of Conservation Laws via Hybrid Neural ODE-Transformers,Vivan Doshi,,,mathai2025.txt
-4,2025,paper,"SciML Agents: Write the Solver, Not the Solution",Saarth Gaonkar; Xiang Zheng; Haocheng Xi; Rishabh Tiwari; Kurt Keutzer; Dmitriy Morozov; Michael Mahoney; Amir Gholami,,,mathai2025.txt
-4,2025,paper,A Matter of Interest: Understanding Interestingness of Math Problems in Humans and Language Models,Shubhra Mishra; Yuka Machino; Gabriel Poesia; Albert Q. Jiang; Joy Hsu; Adrian Weller; Challenger Mishra; David Broman; Josh Tenenbaum; Mateja Jamnik; Cedegao (Ced) Zhang; Katie Collins,,,mathai2025.txt
-4,2025,paper,Tool-Assisted Multi-Turn Theorem Proving with LLMs,Kanan Gupta; Jannis Limperg; Udaya Ghai,,,mathai2025.txt
-4,2025,paper,A Small Math Model: Recasting Strategy Choice Theory in an LLM-Inspired Architecture,Roussel Rahman; Jeff Shrager,,,mathai2025.txt
-4,2025,paper,CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models,Runpeng(Leo) Dai; Linfeng Song; Haolin Liu; Zhenwen Liang; Dian Yu; Haitao Mi; Zhaopeng Tu; Rui Liu; Tong Zheng; Hongtu Zhu; Dong Yu,,,mathai2025.txt
-4,2025,paper,Beyond Correctness: Harmonizing Process and Outcome Rewards through RL Training,Chenlu Ye; Zhou Yu; Ziji Zhang; Hao Chen; Narayanan Sadagopan; Jing Huang; Tong Zhang; Anurag Beniwal,,,mathai2025.txt
-4,2025,paper,of-L: Cross-Lingual Reward Modeling for Mathematical Reasoning,Sara Rajaee; Rochelle Choenni; Ekaterina Shutova; Christof Monz,,,mathai2025.txt
-4,2025,paper,"Credit Cards, Confusion, Computation, and Consequences: How Well Do LLMs Reason About Financial Literacy?",Arnav Hiray; Agam Shah; Caleb Lu; Meghaj Tarte; Sreya Tummalapelly; Harsit Mittal; Sudheer Chava,,,mathai2025.txt
-4,2025,paper,ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations,Alex Gu; Bartosz Piotrowski; Fabian Gloeckle; Kaiyu Yang; Aram Markosyan,,,mathai2025.txt
-4,2025,paper,Patching Gaps In LLM Reasoning With Interventional Training,Matthew Yang; Hao Bai; Ian Wu; Gene Yang; Amrith Setlur; Aviral Kumar,,,mathai2025.txt
-4,2025,paper,StreetMath: Study of LLMs’ Approximation Behaviors,Chiung-Yi Tseng; Maisha thasin; Somshubhra Roy; Danyang Zhang; Blessing Effiong,,,mathai2025.txt
-4,2025,paper,A NUMA Aware Compiler Framework for Large Scale Mathematical Reasoning Inference on PCIe Based Multi Accelerator Systems,JooHyoung Cha; Yongin Kwon,,,mathai2025.txt
-4,2025,paper,Faults in our Formal Benchmarks,Pawan Sasanka Ammanmanchi; Siddharth Bhat,,,mathai2025.txt
-4,2025,paper,Tales from a Graph: a Pipeline for Mathematical Problem Generation,Bastien Le Chenadec; Eleonora Kreacic; Mathieu Sibue; Gabriel Mercier; Jannik Brinkmann; Nelson Vadori; Manuela Veloso,,,mathai2025.txt
-4,2025,paper,STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision,Chen Li; Han Zhang; Zhantao Yang; Fangyi Chen; ZIHAN WANG; Anudeepsekhar Bolimera; Marios Savvides,,,mathai2025.txt
-4,2025,paper,"On the Evolution of Language Models without Labels: Majority Drives Selection, Novelty Promotes Variation",Yujun Zhou; Zhenwen Liang; Haolin Liu; Wenhao Yu; Kishan Panaganti; Linfeng Song; Dian Yu; Xiangliang Zhang; Haitao Mi; Dong Yu,,,mathai2025.txt
-4,2025,paper,FoCus: Improving Faithfulness in Chain-of-Thoughts by Training on Structured Reasoning Data,Guan-Yi Lin; Chung-En Sun; Lily Weng,,,mathai2025.txt
-4,2025,paper,TRACE: A Framework for Analyzing and Enhancing Stepwise Reasoning in Vision-Language Models,Shima Imani; Seungwhan Moon; Lambert Mathias; Lu Zhang; Babak Damavandi,,,mathai2025.txt
-4,2025,paper,SATBench: Benchmarking LLMs' Logical Reasoning via Automated Puzzle Generation from SAT Formulas,Anjiang Wei; Yuheng Wu; Yingjia (Alisa) Wan; Tarun Suresh; Huanmi Tan; Zhanke Zhou; Sanmi Koyejo; Ke Wang; Alex Aiken,,,mathai2025.txt
-4,2025,paper,Infinite-Dimensional HiPPO Provides an Explicit Formula for LSSLs,Atsushi Takabatake; Takaharu Yaguchi,,,mathai2025.txt
-4,2025,paper,HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization,Hongzheng Chen; Yingheng Wang; Yaohui Cai; Hins Hu; Jiajie Li; Shirley Huang; Chenhui Deng; Rongjian Liang; Shufeng Kong; Haoxing Ren; Samitha Samaranayake; Carla Gomes; Zhiru Zhang,,,mathai2025.txt
-4,2025,paper,You Need Reasoning to Learn Reasoning: The Limitations of Label-Free RL in Weak Base Models,Shuvendu Roy; Hossein Hajimirsadeghi; Mengyao Zhai; Golnoosh Samei,,,mathai2025.txt
-4,2025,paper,Expanding the Action Space of LLMs to Reason Beyond Language,Zhongqi Yue; Weishi Wang; Yundaichuan Zhan; Juncheng Li; Daniel Dahlmeier; Fredrik Johansson,,,mathai2025.txt
-4,2025,paper,ThinkEdit: Interpretable Weight Editing to Mitigate Overly Short Thinking in Reasoning Models,Chung-En Sun; Ge Yan; Lily Weng,,,mathai2025.txt
-4,2025,paper,In Good GRACES: Principled Teacher Selection for Knowledge Distillation,Abhishek Panigrahi; Bingbin Liu; Sadhika Malladi; Sham Kakade; Surbhi Goel,,,mathai2025.txt
-4,2025,paper,Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models,Zhanke Zhou; Zhaocheng Zhu; Xuan Li; Michael Galkin; Xiao Feng; Sanmi Koyejo; Jian Tang; Bo Han,,,mathai2025.txt
-4,2025,paper,Pretraining Scaling Laws for Generative Evaluations of Language Models,Rylan Schaeffer; Noam Levi; Brando Miranda; Sanmi Koyejo,,,mathai2025.txt
-4,2025,paper,Improving autoformalization via cycle consistency and incremental type-checking using language-model probabilistic programs,Mauricio Barba; Fabian Zaiser; Katie Collins; Romir Patel; Timothy O'Donnell; Alexander Lew; Josh Tenenbaum; Vikash Mansinghka; Cameron Freer,,,mathai2025.txt
-4,2025,paper,Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards,Yiran Shen; Yu Xia; Jonathan Chang; Prithviraj Ammanabrolu,,,mathai2025.txt
-4,2025,paper,Reinforcement Learning for Hierarchical Proof Generation in Lean 4,Fabian Gloeckle; Alex Gu; Gabriel Synnaeve; Amaury Hayat,,,mathai2025.txt
-4,2025,paper,Stepwise Guided Policy Optimization: Coloring your Incorrect Reasoning in GRPO,Peter Chen; Xiaopeng Li; Ziniu Li; Xi Chen; Tianyi Lin,,,mathai2025.txt
-4,2025,paper,Babel-formal: Translation of Proofs between Lean and Rocq,Théo Stoskopf; Cyril Cohen; Nicolas Tabareau,,,mathai2025.txt
-4,2025,paper,Specifying exact circuit algorithms in universal transformers,Takuya Ito; Ruchir Puri; Parikshit Ram,,,mathai2025.txt
-4,2025,paper,"Think, Align, Select: Query–Key Scores for LLM Reasoning",Mark Obozov; Eduard Tulchinskii; Kristian Kuznetsov; Michael Diskin; Serguei Barannikov,,,mathai2025.txt
-4,2025,paper,OpenVLThinker: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles,Yihe Deng; Hritik Bansal; Fan Yin; Nanyun Peng; Wei Wang; Kai-Wei Chang,,,mathai2025.txt
-4,2025,paper,Investigating the interaction of linguistic and mathematical reasoning in language models using multilingual number puzzles,Antara R Bhattacharya; Isabel Papadimitriou; Kathryn Davidson; David Alvarez-Melis,,,mathai2025.txt
-4,2025,paper,Solving Inequality Proofs with Large Language Models,Jiayi Sheng; Luna Lyu; Jikai Jin; Tanglin Xia; Alex Gu; James Zou; Pan Lu,,,mathai2025.txt
-4,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,mathai2025.txt
-4,2025,paper,BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs,Ivo Petrov; Jasper Dekoninck; Martin Vechev,,,mathai2025.txt
-4,2025,paper,IMProofBench: Benchmarking AI on Research-Level Mathematical Proof Generation,Johannes Schmitt; Gergely Bérczi; Jasper Dekoninck; Jeremy Feusi; Tim Gehrunger; Raphael Appenzeller; Jim Bryan; Niklas Canova; Timo de Wolff; Filippo Gaia; Michel van Garrel; Baran Hashemi; David Holmes; Aitor Lopez; Victor Jaeck; Martina Jørgensen; Steven Kelk; Stefan Kuhlmann; Adam Kurpisz; Chiara Meroni; Ingmar Metzler; Samuel Muñoz-Echániz; Robert Nowak; Georg Oberdieck; Daniel Platt; Dylan Possamaï; Gabriel Ribeiro; Raúl Sánchez Galán; Zheming Sun; Josef Teichmann; Richard Thomas; Charles Vial,,,mathai2025.txt
-4,2025,paper,Controllable Mathematical Reasoning via Self-Optimizing Thought Vectors,Xuying LI,,,mathai2025.txt
-4,2025,paper,Usefulness-Driven Learning of Formal Mathematics,Timothe Kasriel; Thomas Lu; Devon Ding; Jingxuan He; Dawn Song,,,mathai2025.txt
-4,2025,paper,Exact Learning of Arithmetic with Differentiable Agents,Hristo Papazov; Francesco D'Angelo; Nicolas Flammarion,,,mathai2025.txt
-4,2025,paper,ProofGym: Unifying LLM-Based Theorem Proving Across Formal Systems,Xinrui Li; Wenjie Ma; Hangrui Bi; Zhaoyu Li; Xujie Si; Kaiyu Yang,,,mathai2025.txt
-4,2025,paper,SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification,Rocky Klopfenstein; Yang He; Andrew Tremante; Yuepeng Wang; Nina Narodytska; Haoze Wu,,,mathai2025.txt
-4,2025,paper,CauSciBench: Assessing LLM Causal Reasoning for Scientific Research,Sawal Acharya; Terry Jingchen Zhang; Andrew Kim; Xianlin Sun; Anahita Haghighat; Maximilian Mordig; Rahul Babu Shrestha; Clijo Jose; Yahang Qi; Pepijn Cobben; Bernhard Schölkopf; Mrinmaya Sachan; Zhijing Jin,,,mathai2025.txt
-4,2025,paper,"Learning How to Use Tools, Not Just When: Pattern-Aware Tool-Integrated Reasoning",Ningning Xu; Yuxuan Jiang; Shubhashis Roy Dipta,,,mathai2025.txt
-4,2025,paper,Mirage or Method? How Model–Task Alignment Induces Divergent RL Conclusions,Haoze Wu; Cheng Wang; Wenshuo Zhao; Junxian He,,,mathai2025.txt
-4,2025,paper,CoDaPO: Confidence and Difficulty-Adaptive Policy Optimization for Language Models,Zhanke Zhou; Xiangyu Lu; Chentao Cao; Brando Miranda; Tongliang Liu; Bo Han; Sanmi Koyejo,,,mathai2025.txt
-4,2025,paper,Adaptive Coopetition: Leveraging Coarse Verifier Signals for Resilient Multi-Agent LLM Reasoning,Rui Jerry Huang; Anastasia Miin; Wendy Liu; Lei Ding,,,mathai2025.txt
-4,2025,paper,PVSGym: A Proof Learning Environment,Manoj Acharya; Karthik Nukala; Natarajan Shankar,,,mathai2025.txt
-4,2025,paper,Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models,Yuhua Jiang; Jiawei Huang; Yufeng Yuan; Xin Mao; Yu Yue; Qianchuan Zhao; Lin Yan,,,mathai2025.txt
-4,2025,paper,Revisiting the Uniform Information Density Hypothesis in LLM Reasoning Traces,Minju Gwak; Guijin Son; Jaehyung Kim,,,mathai2025.txt
-4,2025,paper,"Bridging Vision, Language, and Mathematics: Pictographic Character Reconstruction with Bézier Curves",Zihao Wan; Pau Tong Lin Xu; Fuwen Luo; Ziyue Wang; Peng Li; Yang Liu,,,mathai2025.txt
-4,2025,paper,Tree-OPO: Off-policy Monte Carlo Tree-Guided Advantage Optimization for Multistep Reasoning,Bingning Huang; Tu Nguyen; Matthieu Zimmer,,,mathai2025.txt
-4,2025,paper,Why Reinforcement Learning Struggles with Expression Simplification: A Reward Analysis,Oleksii Shuhailo; Karel Chvalovsky; Tomáš Pevný,,,mathai2025.txt
-4,2025,paper,Axiom-Aware FunSearch for Non-Constructive Mathematics,Massimiliano Esposito; Besart Shyti,,,mathai2025.txt
-4,2025,paper,One Token to Fool LLM-as-a-Judge,Yulai Zhao; Haolin Liu; Dian Yu; Sunyuan Kung; MEIJIA CHEN; Haitao Mi; Dong Yu,,,mathai2025.txt
-4,2025,paper,On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning,Yifan Zhang; Yifeng Liu; Huizhuo Yuan; Yang Yuan; Quanquan Gu; Andrew Yao,,,mathai2025.txt
-4,2025,paper,I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models,Giacomo Camposampiero; Michael Hersche; Roger Wattenhofer; Abu Sebastian; Abbas Rahimi,,,mathai2025.txt
-4,2025,paper,Improving ML attacks on LWE with data repetition and stepwise regression,Alberto Alfarano; Eshika Saxena; Emily Wenger; Francois Charton; Kristin E. Lauter,,,mathai2025.txt
-4,2025,paper,ProxyThinker: Test-Time Guidance through Small Visual Reasoners,Zilin Xiao; Jaywon Koo; Siru Ouyang; Jefferson Hernandez; Yu Meng; Vicente Ordonez,,,mathai2025.txt
-4,2025,paper,Meta Thinker: Thinking What AI Thinks,Junyu guo; Shangding Gu; Costas J Spanos; Javad Lavaei,,,mathai2025.txt
-4,2025,paper,Learning Modular Exponentiation with Transformers,David Demitri Africa; sara kapoor; Simon Sorg; Challenger Mishra,,,mathai2025.txt
-4,2025,paper,Fractional Reasoning via Latent Steering Vectors Improves Inference Time Compute,Sheng Liu; Tianlang Chen; Pan Lu; Haotian Ye; Yizheng Chen; Lei Xing; James Zou,,,mathai2025.txt
-4,2025,paper,Single-stream Policy Optimization,Zhongwen Xu; Zihan Ding,,,mathai2025.txt
-4,2025,paper,Scheherazade: Evaluating Chain-of-Thought Math Reasoning in LLMs with Chain-of-Problems,Stephen Miner; Yoshiki Takashima; Sophia Han; Sam Kouteili; Ferhat Erata; Ruzica Piskac; Scott Shapiro,,,mathai2025.txt
-4,2025,paper,Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM Step-Provers,Ran Xin; Zeyu Zheng; Yanchen Nie; Kun Yuan; Xia Xiao,,,mathai2025.txt
-4,2025,paper,Blind Spot Navigation in Large Language Model Reasoning with Thought Space Explorer,Jinghan Zhang; Fengran Mo; Tharindu Cyril Weerasooriya; Kunpeng Liu,,,mathai2025.txt
-4,2025,paper,Understanding Tool-Integrated Reasoning,Heng Lin; Zhongwen Xu,,,mathai2025.txt
-4,2025,paper,Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models,Zizhuo Zhang; Jianing Zhu; Xinmu Ge; Zihua Zhao; Zhanke Zhou; Xuan Li; Xiao Feng; Jiangchao Yao; Bo Han,,,mathai2025.txt
-4,2025,paper,Numbers Already Carry Their Own Embeddings,Suhyun Bae; Donghun Lee,,,mathai2025.txt
-4,2025,paper,Beyond Accuracy: Evaluating Multimodal Mathematical and Scientific Reasoning Through Error Analysis and Self-Correction,Arka Mukherjee; Shreya Ghosh,,,mathai2025.txt
-4,2025,paper,Skill-Aware Data Selection and Fine-Tuning for Data-Efficient Reasoning Distillation,Lechen Zhang; Yunxiang Zhang; Wei Hu; Lu Wang,,,mathai2025.txt
-4,2025,paper,Limits of Generalization in RLVR: Two Case Studies in Mathematical Reasoning,Md Tanvirul Alam; Nidhi Rastogi,,,mathai2025.txt
-4,2025,paper,Towards Understanding Self-play for LLM Reasoning,Justin Chae; Md Tanvirul Alam; Nidhi Rastogi,,,mathai2025.txt
-4,2025,paper,"Exploration v.s. Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward",Peter Chen; Xiaopeng Li; Ziniu Li; Wotao Yin; Xi Chen; Tianyi Lin,,,mathai2025.txt
-4,2025,paper,FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory,Xiao-Wen Yang; Zihao Zhang; Jianuo Cao; Zhi Zhou; Zenan Li; Lan-Zhe Guo; Yuan Yao; Taolue Chen; Yu-Feng Li; Xiaoxing Ma,,,mathai2025.txt
-4,2025,paper,FractalBench: Diagnosing Visual-Mathematical Reasoning Through Recursive Program Synthesis,Jan Ondras; Marek Suppa,,,mathai2025.txt
-4,2025,paper,AlphaOne: Reasoning Models Thinking Slow and Fast at Test Time,Junyu Zhang; Runpei Dong; Han Wang; Xuying Ning; Haoran Geng; Peihao Li; Xialin He; Yutong Bai; Jitendra Malik; Saurabh Gupta; Huan Zhang,,,mathai2025.txt
-4,2025,paper,RLVR vs. Distillation: Understanding Accuracy and Capability in LLM Mathematical Reasoning,Minwu Kim; Anubhav Shrestha; Safal Shrestha; Aadim Nepal; Keith Ross,,,mathai2025.txt
-4,2025,paper,AI Impact on Human Proof Formalization Workflows,Katie Collins; Simon Frieder; Jonas Bayer; Jacob Loader; Jeck Lim; Peiyang Song; Fabian Zaiser; Lexin Zhou; Shanda Li; Shi Zhuo Looi; José Hernández-Orallo; Josh Tenenbaum; Cameron Freer; Umang Bhatt; Adrian Weller; Valerie Chen; Ilia Sucholutsky,,,mathai2025.txt
-4,2025,paper,In-the-Flow Agentic System Optimization for Effective Planning and Tool Use,Zhuofeng Li; Haoxiang Zhang; Seungju Han; Sheng Liu; Jianwen Xie; Yu Zhang; Yejin Choi; James Zou; Pan Lu,,,mathai2025.txt
-4,2025,paper,DiagramIR: An Automatic Pipeline for Educational Math Diagram Evaluation,Vishal Kumar; Shubhra Mishra; Rebecca Hao; Rizwaan Malik; David Broman; Dorottya Demszky,,,mathai2025.txt
-4,2025,paper,MathSticks: A Benchmark for Visual Symbolic Compositional Reasoning with Matchstick Puzzles,Yuheng Ji; Huajie Tan; Cheng Chi; Yijie Xu; Yuting Zhao; Enshen Zhou; Huaihai Lyu; Pengwei Wang; Zhongyuan Wang; Shanghang Zhang; Xiaolong Zheng,,,mathai2025.txt
-4,2025,paper,Local Coherence or Global Validity? Investigating RLVR Traces in Math Domains,Soumya Rani Samineni; Durgesh Kalwar; Vardaan Gangal; Siddhant Bhambri; Subbarao Kambhampati,,,mathai2025.txt
-4,2025,paper,Reliable Fine-Grained Evaluation of Natural Language Math Proofs,Wenjie Ma; Andrei Cojocaru; Neel Kolhe; Robin Sharif; Haihan Zhang; Vincent Zhuang; Matei A Zaharia; Sewon Min,,,mathai2025.txt
-4,2025,paper,RADAR: Reasoning–Ability and Difficulty-Aware Routing for Reasoning LLMs,Nigel Fernandez; Branislav Kveton; Ryan Rossi; Andrew Lan; Zichao Wang,,,mathai2025.txt
-4,2025,paper,"OMEGA: Can LLMs Reason Outside the Box in Math? Evaluating Exploratory, Compositional, and Transformative Generalization",Yiyou Sun; Shawn Hu; Georgia Zhou; Ken Zheng; Hannaneh Hajishirzi; Nouha Dziri; Dawn Song,,,mathai2025.txt
-4,2025,paper,Combining Textual and Structural Information for Premise Selection in Lean,Job Petrovčič; David Narváez; Ljupco Todorovski,,,mathai2025.txt
-4,2025,paper,Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision,Dulhan Jayalath; Shashwat Goel; Thomas Foster; Parag Jain; Suchin Gururangan; Cheng Zhang; Anirudh Goyal; Alan Schelten,,,mathai2025.txt
-4,2025,paper,Layer Importance for Mathematical Reasoning is Forged in Pre-Training and Invariant after Post-Training,Aadim Nepal; Safal Shrestha; Anubhav Shrestha; Minwu Kim; Jalal Naghiyev; Ravid Shwartz-Ziv; Keith Ross,,,mathai2025.txt
-4,2025,paper,AntiderivBench: Evaluating language models on indefinite integration,Bartosz Piotrowski; Kaiyu Yang,,,mathai2025.txt
-4,2025,paper,DAG-Math: Graph-Guided Mathematical Reasoning in LLMs,Yuanhe Zhang; Ilja Kuzborskij; Jason Lee; Chenlei Leng; Fanghui Liu,,,mathai2025.txt
-4,2025,paper,DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning,Qi Cao; Ruiyi Wang; Ruiyi Zhang; Sai Ashish Somayajula; Pengtao Xie,,,mathai2025.txt
-4,2025,paper,From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization,Haonian Ji; Shi Qiu; Siyang Xin; Siwei Han; Zhaorun Chen; Dake Zhang; Hongyi Wang; Huaxiu Yao,,,mathai2025.txt
-4,2025,paper,Restructuring the Corpus Makes RAG Work for Math,Negar Arabzadeh; Wenjie Ma; Sewon Min; Matei A Zaharia,,,mathai2025.txt
-4,2025,paper,Decoupling Reasoning from Proving: A New Framework for Tackling Olympiad-Level Mathematics,Zhenwen Liang; Linfeng Song; Yang Li; TAO YANG; feng zhang; Haitao Mi; Dong Yu,,,mathai2025.txt
-4,2025,paper,How does RL induce skill composition? A Case Study using Countdown,Simon Park; Simran Kaur; Sanjeev Arora,,,mathai2025.txt
-4,2025,paper,Scaling Generative Verifiers For Natural Language Mathematical Proof Verification And Selection,Sadegh Mahdavi; Branislav Kisacanin; Shubham Toshniwal; Wei Du; Ivan Moshkov; George Armstrong; Renjie Liao; Christos Thrampoulidis; Igor Gitman,,,mathai2025.txt
-4,2025,paper,Amortized Latent Steering: Low-Cost Alternative to Test-Time Optimization,Nathan Egbuna; Saatvik Gaur; Kevin Zhu; Sunishchal Dev; Ashwinee Panda; Maheep Chaudhary,,,mathai2025.txt
-4,2025,paper,EchoRL: Learning to Plan through Experience for Efficient Reinforcement Learning,Dong Liu; Yanxuan Yu; Ying Nian Wu,,,mathai2025.txt
-4,2025,paper,Modeling Chain-of-Thought Collapse in Pruned Language Models: Fidelity and Similarity Analysis for Mathematical Reasoning,Avinash Kumar Sharma; Tushar Shinde,,,mathai2025.txt
-4,2025,paper,RAISE: Enhancing Scientific Reasoning in LLMs via Step-by-Step Retrieval,Minhae Oh; Jeonghye Kim; Nakyung Lee; Donggeon Seo; Taeuk Kim; Jungwoo Lee,,,mathai2025.txt
-4,2025,paper,Stoic Reasoner: Dual-Mode Transformers that Compress to Think and Decompress to Speak,Angeliki Giannou; Liu Yang; Kangwook Lee; Robert Nowak; Dimitris Papailiopoulos,,,mathai2025.txt
-4,2025,paper,Limits of PRM-Guided Tree Search for Mathematical Reasoning with LLMs,Tristan Cinquin; Geoff Pleiss; Agustinus Kristiadi,,,mathai2025.txt
-4,2025,paper,HYBRIDMIND: Meta Selection of Natural Language and Symbolic Language for Enhanced LLM Reasoning,Sophia Han; Tianyu Liu; Chuhan Li; Xuyuan Xiong; Arman Cohan,,,mathai2025.txt
-4,2025,paper,Adaptive Control for Test-time Scaling,Taneesh Gupta; Rahul Madhavan; Rishabh Tiwari; Xuchao Zhang; Chetan Bansal; Saravan Rajmohan; Kurt Keutzer,,,mathai2025.txt
-4,2025,paper,Unspoken Logic: Understanding and bridging the gap between free-form and LLM-interpretable natural language mathematical proofs,Chenjun Guo; Manooshree Patel; Bjorn Hartmann; J.D. Zamfirescu-Pereira; Sarah Chasins; Gireeja Ranade,,,mathai2025.txt
-4,2025,session,Talks and panels,,,,mathai2025.txt
-4,2025,talk,"\textsc{Gambit}: Generating Automated Mathematical Bounds, Inequalities, and Theorems",Randy Davila,Talks and panels,,mathai2025.txt
-4,2025,talk,Nested Depth Generalization in Transformers,Emile Richard,Talks and panels,,mathai2025.txt
-4,2025,talk,Evaluating Spatial Reasoning in Language Models,Aarush Gupta,Talks and panels,,mathai2025.txt
-4,2025,talk,MathBode: Understanding LLM Reasoning with Dynamical Systems,Charles Wang,Talks and panels,,mathai2025.txt
-4,2025,talk,LLM-Generated Search Heuristics Can Solve Open Instances of Combinatorial Design Problems,Christopher Rosin,Talks and panels,,mathai2025.txt
-4,2025,talk,Systematic Diagnosis of Brittle Reasoning in Large Language Models,V Subrahmanya Raghu Ram Kishore Parupudi,Talks and panels,,mathai2025.txt
-4,2025,talk,Curiosity-driven RL for symbolic equation solving,Kevin O'Keeffe,Talks and panels,,mathai2025.txt
-4,2025,session,Organizers,,,,mathai2025.txt
-4,2025,talk,Organizing committee,Kaiyu Yang (organizer); Sophia Han (organizer); Pan Lu (organizer); Wei Xiong (organizer); Eric Zelikman (organizer); Yong Lin (organizer); Zhizhen Qin (organizer); Soonho Kong (organizer); He He (organizer); Dawn Song (organizer); Sanjeev Arora (organizer),Organizers,,mathai2025.txt
-5,2026,session,Organizers,,,,mathai2026.txt
-5,2026,talk,Organizing committee,Peiyang Song (organizer); Kaiyu Yang (organizer); Patrick Shafto (organizer); Sanjeev Arora (organizer); Katie Collins (organizer); Sean Welleck (organizer); Mateja Jamnik (organizer),Organizers,,mathai2026.txt
+1,2021,paper,Training a First-Order Theorem Prover from Synthetic Data,Vlad Firoiu; Eser Aygün; Ankit Anand; Zafarali Ahmed; Xavier Glorot; Laurent Orseau; Lei M. Zhang; Doina Precup; Shibl Mourad,,,mathai2021.txt
+1,2021,paper,Proof Artifact Co-training for Theorem Proving With Language Models,Jesse Michael Han; Jason Rute; Yuhuai Wu; Edward W. Ayers; Stanislas Polu,,,mathai2021.txt
+1,2021,paper,Improving Exploration in Policy Gradient Search: Application to Symbolic Optimization,Mikel Landajuela; Brenden K. Petersen; Soo K. Kim; Cláudio P. Santiago; Ruben Glatt; T. Nathan Mundhenk; Jacob F. Pettit; Daniel M. Faissol,,,mathai2021.txt
+1,2021,session,Talks and panels,,,,mathai2021.txt
+1,2021,talk,Theorem Proving and Artificial Intelligence - A Brief Introduction,Josef Urban,Talks and panels,,mathai2021.txt
+1,2021,talk,Reasoning with Deep Learning Architectures Based on System 2 Inductive Biases,Yoshua Bengio,Talks and panels,,mathai2021.txt
+1,2021,talk,The Relevance of Computational Creativity to Mathematical Reasoning Machines,Alison Pease,Talks and panels,,mathai2021.txt
+1,2021,talk,Towards A Human-Like Reasoning System,Mateja Jamnik,Talks and panels,,mathai2021.txt
+1,2021,talk,Mathematical Reasoning in Humans,James McClelland,Talks and panels,,mathai2021.txt
+1,2021,talk,From Hammer to Scalpel: Progress in Automated Theorem Proving,Markus Rabe,Talks and panels,,mathai2021.txt
+1,2021,talk,"Formal vs Informal Mathematics, Reasoning and AGI",Stanislas Polu,Talks and panels,,mathai2021.txt
+1,2021,panel,Panel Discussion,Timothy Gowers,Talks and panels,,mathai2021.txt
+1,2021,session,Organizers,,,,mathai2021.txt
+1,2021,talk,Organizing committee,Yuhuai Wu (organizer); Kshitij Bansal (organizer); Wenda Li (organizer); Melanie Mitchell (organizer); David McAllester (organizer); John Harrison (organizer),Organizers,,mathai2021.txt
+2,2022,paper,Teaching Algorithmic Reasoning via In-context Learning,Hattie Zhou; Azade Nova; Aaron Courville; Hugo Larochelle; Behnam Neyshabur; Hanie Sedghi,,,mathai2022.txt
+2,2022,paper,Solving Math Word Problems with Process-based and Outcome-based Feedback,Jonathan Uesato; Nate Kushman; Ramana Kumar; H. Francis Song; Noah Siegel; Lisa Wang; Antonia Creswell; Geoffrey Irving; Irina Higgins,,,mathai2022.txt
+2,2022,paper,ProofNet: A Benchmark for Autoformalizing and Formally Proving Undergraduate-Level Mathematics Problems,Zhangir Azerbayev; Bartosz Piotrowski; Jeremy Avigad,,,mathai2022.txt
+2,2022,paper,MATH-AI: Toward Human-Level Mathematical Reasoning,Francois Charton; Noah Goodman; Behnam Neyshabur; Talia Ringer; Daniel Selsam,,,mathai2022.txt
+2,2022,paper,Neural Combinatorial Logic Circuit Synthesis from Input-Output Examples,Peter Belcak; Roger Wattenhofer,,,mathai2022.txt
+2,2022,paper,Automatic Generation of Socratic Questions for Learning to Solve Math Word Problems,Kumar Shridhar; Jakub Macina; Menna El-Assady; tanmay sinha; Mrinmaya Sachan,,,mathai2022.txt
+2,2022,paper,A Causal Framework to Quantify Robustness of Mathematical Reasoning with Language Models,Alessandro Stolfo; Zhijing Jin; Kumar Shridhar; Bernhard Schölkopf; Mrinmaya Sachan,,,mathai2022.txt
+2,2022,paper,What is my math transformer doing? Three results on interpretability and generalization,Francois Charton,,,mathai2022.txt
+2,2022,paper,Learning to Understand Plane Geometry Diagram,Mlingliang Zhang; Fei yin; Yihan Hao; Cheng-lin Liu,,,mathai2022.txt
+2,2022,paper,Lemma: Bootstrapping High-Level Mathematical Reasoning with Learned Symbolic Abstractions,Zhening Li; Gabriel Poesia; Omar Costilla Reyes; Noah Goodman; Armando Solar-Lezama,,,mathai2022.txt
+2,2022,paper,MWP-BERT: A Numeracy-augmented Pre-trained Encoder for Math Word Problems,Zhenwen Liang; Jipeng ZHANG; Lei Wang; Wei QIN; Jie Shao; Xiangliang Zhang,,,mathai2022.txt
+2,2022,paper,Inversely Eliciting Numerical Reasoning in Language Models via Solving Linear Systems,Fan Zhou; Haoyu Dong; Qian Liu; Zhoujun Cheng; Shi Han; Dongmei Zhang,,,mathai2022.txt
+2,2022,paper,EuclidNet: Deep Visual Reasoning for Constructible Problems in Geometry,Man Fai Wong; Xintong Qi; Chee-Wei Tan,,,mathai2022.txt
+2,2022,paper,Estimating Numbers without Regression,Avijit Thawani; Jay Pujara; Ashwin Kalyan,,,mathai2022.txt
+2,2022,paper,Learn to Select Good Examples with Reinforcement Learning for Semi-structured Mathematical Reasoning,Pan Lu; Liang Qiu; Kai-Wei Chang; Ying Nian Wu; Song-Chun Zhu; Tanmay Rajpurohit; Peter Clark; Ashwin Kalyan,,,mathai2022.txt
+2,2022,paper,"Draft, Sketch, and Prove: Guiding Formal Theorem Provers with Informal Proofs",Albert Q. Jiang; Sean Welleck; Jin Peng Zhou; Timothee Lacroix; Jiacheng Liu; Wenda Li; Mateja Jamnik; Guillaume Lample; Yuhuai Wu,,,mathai2022.txt
+2,2022,paper,Overcoming Barriers to Skill Injection in Language Modeling: Case Study in Arithmetic,Mandar Sharma; Nikhil Muralidhar; Naren Ramakrishnan,,,mathai2022.txt
+2,2022,paper,Broken Neural Scaling Laws,Ethan Caballero; Kshitij Gupta; Irina Rish; David Krueger,,,mathai2022.txt
+2,2022,paper,Towards automating formalisation of theorem statements using large language models,Siddhartha Gadgil; Anand Tadipatri; Navin Goyal; Ayush Agrawal; Ashvni Narayanan,,,mathai2022.txt
+2,2022,paper,Graph neural networks for Ramsey graphs,Amur Ghose; Amit Levi; Yingxueff Zhang,,,mathai2022.txt
+2,2022,paper,Improving Compositional Generalization in Math Word Problem Solving,Yunshi Lan; Lei Wang; Jing Jiang; Ee-peng Lim,,,mathai2022.txt
+2,2022,paper,Learning to Reason With Relational Abstractions,Andrew Nam; James McClelland; Mengye Ren; Chelsea Finn,,,mathai2022.txt
+2,2022,paper,Out-of-Distribution Generalization in Algorithmic Reasoning Through Curriculum Learning,Andrew Nam; Mustafa Abdool; Trevor Maxfield; James McClelland,,,mathai2022.txt
+2,2022,paper,On the Abilities of Mathematical Extrapolation with Implicit Models,Alicia Tsai; Juliette Decugis; Ashwin Ganesh; Max Emerling; Laurent El Ghaoui,,,mathai2022.txt
+2,2022,paper,Program Synthesis for Integer Sequence Generation,Natasha Butt; Auke Wiggers; Taco Cohen; Max Welling,,,mathai2022.txt
+2,2022,paper,LILA: A Unified Benchmark for Mathematical Reasoning,Swaroop Mishra; Matthew Finlayson; Pan Lu; Leonard Tang; Sean Welleck; Chitta Baral; Tanmay Rajpurohit; Oyvind Tafjord; Ashish Sabharwal; Peter Clark; Ashwin Kalyan,,,mathai2022.txt
+2,2022,session,Talks and panels,,,,mathai2022.txt
+2,2022,talk,Reasoning and Abstraction as Challenges for AI,Cezary Kaliszyk,Talks and panels,,mathai2022.txt
+2,2022,talk,Length Generalization in Quantitative Reasoning,Behnam Neyshabur,Talks and panels,,mathai2022.txt
+2,2022,talk,Has Progress on Math been Surprising?,Jacob Steinhardt,Talks and panels,,mathai2022.txt
+2,2022,talk,Towards Systematic Reasoning with Language Models,Peter Clark,Talks and panels,,mathai2022.txt
+2,2022,talk,Leveraging Maths to Understand Transformers,Francois Charton,Talks and panels,,mathai2022.txt
+2,2022,talk,Learning Mathematical Reasoning for Education,Noah Goodman,Talks and panels,,mathai2022.txt
+2,2022,talk,Generating Reflexive Polytopes via Sequence Modeling,Bernt Ivar Utstøl Nødland,Talks and panels,,mathai2022.txt
+2,2022,session,Organizers,,,,mathai2022.txt
+2,2022,talk,Organizing committee,Pan Lu (organizer); Swaroop Mishra (organizer); Sean Welleck (organizer); Yuhuai Wu (organizer); Hannaneh Hajishirzi (organizer); Percy Liang (organizer),Organizers,,mathai2022.txt
+3,2023,paper,Navigating Beyond the Dead End: A Math Problem Solving Framework by Switching among Diverse Reasoning Thoughts,Tengxiao Liu; Qipeng Guo; Yuqing Yang; Xiangkun Hu; Yue Zhang; Xipeng Qiu; Zheng Zhang,,,mathai2023.txt
+3,2023,paper,Finding Increasingly Large Extremal Graphs with AlphaZero and Tabu Search,Abbas Mehrabian; Ankit Anand; Hyunjik Kim; Nicolas Sonnerat; Tudor Berariu; Matej Balog; Gheorghe Comanici; Andrew Lee; Anian Ruoss; Anna Bulanova; Daniel Toyama; Sam Blackwell; Bernardino Romera-Paredes; Laurent Orseau; Petar Veličković; Anurag Murty Naredla; Joonkyung Lee; Adam Wagner; Doina Precup,,,mathai2023.txt
+3,2023,paper,Augmenting Large Language Models with Symbolic Rule Learning for Robust Numerical Reasoning,Hadeel Al-Negheimish; Pranava Madhyastha; Alessandra Russo,,,mathai2023.txt
+3,2023,paper,Understanding Length Generalization by Thinking Like Transformers - Poster,Hattie Zhou; Arwen Bradley; Etai Littwin; Noam Razin; Omid Saremi; Joshua Susskind; Samy Bengio; Preetum Nakkiran,,,mathai2023.txt
+3,2023,paper,Temperature-scaled large language models for Lean proofstep prediction,Fabian Gloeckle; Baptiste Roziere; Amaury Hayat; Gabriel Synnaeve,,,mathai2023.txt
+3,2023,paper,Probabilistic Abduction for Visual Abstract Reasoning via Learning Rules in Vector-symbolic Architectures,Michael Hersche; Francesco Di Stefano; Thomas Hofmann; Abu Sebastian; Abbas Rahimi,,,mathai2023.txt
+3,2023,paper,Reinforcement Learning in Control Theory: A New Approach to Mathematical Problem Solving,Kala Bidi; Jean-Michel Coron; Amaury Hayat; Nathan Lichtlé,,,mathai2023.txt
+3,2023,paper,Can We Count on Deep Learning: Exploring and Characterizing Combinatorial Structures Using Machine Learning,Helen Jenne; Herman Chau; Davis Brown; Jackson Warley; Tim Doster; Henry Kvinge,,,mathai2023.txt
+3,2023,paper,Solving Math Word Problems by Combining Language Models With Symbolic Solvers,Joy He-Yueya; Gabriel Poesia; Rose Wang; Noah Goodman,,,mathai2023.txt
+3,2023,paper,WAMP: A Competition-Level Dataset for Assessing the Mathematical Reasoning Capabilities of LLMs,Yujun Mao; Yoon Kim; Yilun Zhou,,,mathai2023.txt
+3,2023,paper,AI for Mathematics: A Cognitive Science Perspective,Cedegao (Ced) Zhang; Katie Collins; Adrian Weller; Josh Tenenbaum,,,mathai2023.txt
+3,2023,paper,A Language-Agent Approach to Formal Theorem-Proving,Amitayush Thakur; Yeming Wen; Swarat Chaudhuri,,,mathai2023.txt
+3,2023,paper,MathVista: Evaluating Mathematical Reasoning of Foundation Models in Visual Contexts,Pan Lu; Hritik Bansal; Tanglin Xia; Jiacheng Liu; Chunyuan Li; Hannaneh Hajishirzi; Hao Cheng; Kai-Wei Chang; Michel Galley; Jianfeng Gao,,,mathai2023.txt
+3,2023,paper,ToolDec: Syntax Error-Free and Generalizable Tool Use for LLMs via Finite-State Decoding,Hongqiao Chen; Kexun Zhang; Lei Li; William Yang Wang,,,mathai2023.txt
+3,2023,paper,Teaching small transformers to rewrite ZX diagrams,Francois Charton; Alexandre Krajenbrink; Konstantinos Meichanetzidis; Richie Yeung,,,mathai2023.txt
+3,2023,paper,Teaching Arithmetic to Small Transformers,Nayoung Lee; Kartik Sreenivasan; Jason Lee; Kangwook Lee; Dimitris Papailiopoulos,,,mathai2023.txt
+3,2023,paper,Magnushammer: A Transformer-Based Approach to Premise Selection,Maciej Mikuła; Szymon Antoniak; Szymon Tworkowski; Bartosz Piotrowski; Albert Q. Jiang; Jin Peng Zhou; Christian Szegedy; Łukasz Kuciński; Piotr Miłoś; Yuhuai Wu,,,mathai2023.txt
+3,2023,paper,SIRD: Symbolic Integration Rules Dataset,Vaibhav Sharma; Abhinav Nagpal; Muhammed Fatih Balin,,,mathai2023.txt
+3,2023,paper,MinT: Boosting Generalization in Mathematical Reasoning via Multi-View Fine-Tuning,Zhenwen Liang; Dian Yu; Xiaoman Pan; Wenlin Yao; Qingkai Zeng; Xiangliang Zhang; Dong Yu,,,mathai2023.txt
+3,2023,paper,Exploration with Principles for Diverse AI Supervision,Hao Liu; Matei A Zaharia; Pieter Abbeel,,,mathai2023.txt
+3,2023,paper,EchoPrompt: Instructing the Model to Rephrase Queries for Improved In-context Learning,Raja Sekhar Reddy Mekala; Yasaman Razeghi; Sameer Singh,,,mathai2023.txt
+3,2023,paper,TinyGSM: achieving 80% on GSM8k with one billion parameters,Bingbin Liu; Sebastien Bubeck; Ronen Eldan; Janardhan Kulkarni; Yuanzhi Li; Anh Nguyen; Rachel Ward; Yi Zhang,,,mathai2023.txt
+3,2023,paper,llmstep: LLM proofstep suggestions in Lean,Sean Welleck; Rahul Saha,,,mathai2023.txt
+3,2023,paper,Lemur: Integrating Large Language Models in Automated Program Verification,Haoze Wu; Clark Barrett; Nina Narodytska,,,mathai2023.txt
+3,2023,paper,Learning Multi-Step Reasoning by Solving Arithmetic Tasks,Tianduo Wang; Wei Lu,,,mathai2023.txt
+3,2023,paper,Continual Learning and Out of Distribution Generalization in a Systematic Reasoning Task,Mustafa Abdool; Andrew Nam; James McClelland,,,mathai2023.txt
+3,2023,paper,Spoken Language Understanding Evaluations for Home-Based Basic Math Learning,Eda Okur; Saurav Sahay; Nachman,,,mathai2023.txt
+3,2023,paper,LLMs vs ITPs,Simon Frieder; Martin Trimmel; Rashid Alawadhi; Klaus Gy,,,mathai2023.txt
+3,2023,paper,Towards Large Language Models as Copilots for Theorem Proving in Lean,Peiyang Song; Kaiyu Yang; Animashree Anandkumar,,,mathai2023.txt
+3,2023,paper,CNN models' sensitivity to numerosity concepts,Neha Upadhyay; Sashank Varma,,,mathai2023.txt
+3,2023,paper,Chameleon: Plug-and-Play Compositional Reasoning with Large Language Models,Pan Lu; Baolin Peng; Hao Cheng; Michel Galley; Kai-Wei Chang; Ying Nian Wu; Song-Chun Zhu; Jianfeng Gao,,,mathai2023.txt
+3,2023,paper,SCIBENCH: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models,Xiaoxuan Wang; Ziniu Hu; Pan Lu; Yanqiao Zhu; Jieyu Zhang; Satyen Subramaniam; Arjun Loomba; Shichang Zhang; Yizhou Sun; Wei Wang,,,mathai2023.txt
+3,2023,paper,SatLM: Satisfiability-Aided Language Models Using Declarative Prompting,Xi Ye; Qiaochu Chen; Isil Dillig; Greg Durrett,,,mathai2023.txt
+3,2023,paper,ARB: Advanced Reasoning Benchmark for Large Language Models,Tom Sawada; Daniel Paleka; Alexander Havrilla; Pranav Tadepalli; Paula Vidas; Alexander Kranias; John Nay; Kshitij Gupta; Aran Komatsuzaki,,,mathai2023.txt
+3,2023,paper,OpenWebMath: An Open Dataset of High-Quality Mathematical Web Text - Poster,Keiran Paster; Marco Dos Santos; Zhangir Azerbayev; Jimmy Ba,,,mathai2023.txt
+3,2023,paper,Solving Math Word Problems with Reexamination,Yi Bin; WENHAO SHI; Yujuan Ding; Yang Yang; See-Kiong Ng,,,mathai2023.txt
+3,2023,paper,Discovering Lyapunov functions with transformers,Alberto Alfarano; Francois Charton; Amaury Hayat,,,mathai2023.txt
+3,2023,paper,Llemma: An Open Language Model For Mathematics,Zhangir Azerbayev; Hailey Schoelkopf; Keiran Paster; Marco Dos Santos; Stephen McAleer; Albert Q. Jiang; Jia Deng; Stella Biderman; Sean Welleck,,,mathai2023.txt
+3,2023,session,Talks and panels,,,,mathai2023.txt
+3,2023,talk,Basic Arithmetic Properties in the Space of Language Model Prompts,Mateusz Krubiński,Talks and panels,,mathai2023.txt
+3,2023,talk,Vertical AI-driven Scientific Discovery,Yexiang Xue,Talks and panels,,mathai2023.txt
+3,2023,talk,Learning the greatest divisor - Explainable predictions in transformers,Francois Charton,Talks and panels,,mathai2023.txt
+3,2023,session,Organizers,,,,mathai2023.txt
+3,2023,talk,Organizing committee,Zhenwen Liang (organizer); Albert Q. Jiang (organizer); Katie Collins (organizer); Pan Lu (organizer); Kaiyu Yang (organizer); Sean Welleck (organizer); James McClelland (organizer),Organizers,,mathai2023.txt
+4,2024,paper,Math for AI: On the Generalization of Learning Mathematical Problem Solving,Ruochen Zhou; Minrui Xu; Shiqi Chen; Junteng Liu; Yunqi Li; LIN Xinxin; Zhengyu Chen; Junxian He,,,mathai2024.txt
+4,2024,paper,CAFA: Coding as Auto-Formulation Can Boost Large Language Models in Solving Linear Programming Problem,Haoxuan Deng; Bohao Zheng; YURI JIANG; Trung Tran,,,mathai2024.txt
+4,2024,paper,Probabilistic Proof State Compression: Optimizing LLM-Guided Formal Verification,Noor Rahim; Ali Rahim,,,mathai2024.txt
+4,2024,paper,Intermediate Fine-Tuning Improves Mathematical Reasoning in Smaller Models,Neeraj Gangwar; Suma Bhat; Nickvash Kani,,,mathai2024.txt
+4,2024,paper,LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery,Pingchuan Ma; Tsun-Hsuan Johnson Wang; Minghao Guo; Zhiqing Sun; Josh Tenenbaum; Daniela Rus; Chuang Gan; Wojciech Matusik,,,mathai2024.txt
+4,2024,paper,Flow-DPO: Improving LLM Mathematical Reasoning through Online Multi-Agent Learning,Yihe Deng; Paul Mineiro,,,mathai2024.txt
+4,2024,paper,Skywork-Math: Data Scaling Laws for Mathematical Reasoning in LLMs — The Story Goes On,Liang Zeng; Liangjun Zhong,,,mathai2024.txt
+4,2024,paper,Learning Mathematical Rules with Large Language Models,Antoine Gorceix; Bastien Le Chenadec; Ahmad Rammal; Nelson Vadori; Manuela Veloso,,,mathai2024.txt
+4,2024,paper,Learning Elementary Cellular Automata with Transformers,Mikhail Burtsev,,,mathai2024.txt
+4,2024,paper,Repeated examples help learn arithmetic,Francois Charton; Julia Kempe,,,mathai2024.txt
+4,2024,paper,Structure Based Dataset on SAT Solving with Graph Neural Networks,Yi Fu; Anthony Tompkins; Yang Song; Maurice Pagnucco,,,mathai2024.txt
+4,2024,paper,Proving Olympiad Algebraic Inequalities without Human Demonstrations,Chenrui Wei; Mengzhou Sun; Wei Wang,,,mathai2024.txt
+4,2024,paper,MathDSL: A Domain-Specific Language for Concise Mathematical Solutions Via Program Synthesis,Sagnik Anupam; Matthew Bowers; Omar Costilla Reyes; Armando Solar-Lezama,,,mathai2024.txt
+4,2024,paper,Decomposing Complex Visual Comprehension into Atomic Visual Skills for Vision Language Models,Hyunsik Chae; Seungwoo Yoon; Chloe Yewon Chun; Gyehun Go; Yongin Cho; Gyeongmin Lee; Ernest Ryu,,,mathai2024.txt
+4,2024,paper,On Memorization of Large Language Models in Logical Reasoning,Chulin Xie; Yangsibo Huang; Chiyuan Zhang; Da Yu; Xinyun Chen; Bill Yuchen Lin; Bo Li; Badih Ghazi; Ravi Kumar,,,mathai2024.txt
+4,2024,paper,OpenMathInstruct-2: Accelerating AI for Math with Massive Open-Source Instruction Data,Shubham Toshniwal; Wei Du; Ivan Moshkov; Branislav Kisacanin; Alexan Ayrapetyan; Igor Gitman,,,mathai2024.txt
+4,2024,paper,ABEL: Sample Efficient Online Reinforcement Learning for Neural Theorem Proving,Fabian Gloeckle; Jannis Limperg; Gabriel Synnaeve; Amaury Hayat,,,mathai2024.txt
+4,2024,paper,How Transformers Reason: A Case Study on a Synthetic Propositional Logic Problem,Guan Zhe Hong; Nishanth Dikkala; Enming Luo; Cyrus Rashtchian; Xin Wang; Rina Panigrahy,,,mathai2024.txt
+4,2024,paper,STEM-PoM: Evaluating Language Models Math-Symbol Reasoning in Document Parsing,Jiaru Zou; Qing Wang; Pratyush Thakur; Nickvash Kani,,,mathai2024.txt
+4,2024,paper,Inference Scaling Laws: An Empirical Analysis of Compute-Optimal Inference for LLM Problem-Solving,Yangzhen Wu; Zhiqing Sun; Shanda Li; Sean Welleck; Yiming Yang,,,mathai2024.txt
+4,2024,paper,Constraint-Based Synthetic Data Generation for LLM Mathematical Reasoning,Timofey Fedoseev; Dimitar I. Dimitrov; Timon Gehr; Martin Vechev,,,mathai2024.txt
+4,2024,paper,HARDMATH: A Benchmark Dataset for Challenging Problems in Applied Mathematics,Jingxuan Fan; Sarah Martinson; Erik Wang; Kaylie Hausknecht; Jonah Brenner; Danxian Liu; Nianli Peng; Corey Wang; Michael Brenner,,,mathai2024.txt
+4,2024,paper,Reasoning and Tools for Forecasting,Elvis Hsieh; Preston Fu; Jonathan Chen,,,mathai2024.txt
+4,2024,paper,SBI-RAG: Enhancing Math Word Problem Solving for Students through Schema-Based Instruction and Retrieval-Augmented Generation,Prakhar Dixit; Tim Oates,,,mathai2024.txt
+4,2024,paper,miniCTX: Neural Theorem Proving with (Long-)Contexts,Jiewen Hu; Thomas Zhu; Sean Welleck,,,mathai2024.txt
+4,2024,paper,Library Learning Doesn’t: The Curious Case of the Single-Use “Library,Ian Berlot-Attwell; Frank Rudzicz; Xujie Si,,,mathai2024.txt
+4,2024,paper,Synchronizing Verbal Responses and Board Writing for Multimodal Math Instruction with LLMs,Yuan-Hao Jiang; Ruijia Li; Yuang Wei; Rui Jia; Xiaobao Shao; Hanglei Hu; Bo Jiang,,,mathai2024.txt
+4,2024,paper,Give me a hint: Can LLMs take a hint to solve math problems?,Vansh Agrawal; Pratham Singla; Amitoj Miglani; Shivank Garg; Ayush Mangal,,,mathai2024.txt
+4,2024,paper,Math2Sym: A System for Solving Elementary Problems via Large Language Models and Symbolic Solvers,Nguyen Phu; Phuong Pham; Man Ngo; Tuan Minh Kha,,,mathai2024.txt
+4,2024,paper,Transformers Can Do Arithmetic with the Right Embeddings,Sean McLeish; Arpit Bansal; Alex Stein; Neel Jain; John Kirchenbauer; Brian Bartoldson; Bhavya Kailkhura; Abhinav Bhatele; Jonas Geiping; Avi Schwarzschild; Tom Goldstein,,,mathai2024.txt
+4,2024,paper,Transformers to Predict the Applicability of Symbolic Integration Routines,Rashid Barket; Uzma Shafiq; Matthew England; Juergen Gerhard,,,mathai2024.txt
+4,2024,paper,Mining Math Conjectures from LLMs: A Pruning Approach,Jake Chuharski; Elias Rojas Collins; Mark Meringolo,,,mathai2024.txt
+4,2024,paper,Wu’s Method Boosts Symbolic AI to Rival Silver Medalists and AlphaGeometry to Outperform Gold Medalists at IMO Geometry,Shiven Sinha; Ameya Prabhu; Ponnurangam Kumaraguru; Siddharth Bhat; Matthias Bethge,,,mathai2024.txt
+4,2024,paper,Putnam-AXIOM: A Functional and Static Benchmark for Measuring Higher Level Mathematical Reasoning,Aryan Gulati; Brando Miranda; Eric Chen; Emily Xia; Kai Fronsdal; Bruno de Moraes Dumont; Sanmi Koyejo,,,mathai2024.txt
+4,2024,paper,TurtleBench: A Visual Programming Benchmark in Turtle Geometry,Sina Rismanchian; Yasaman Razeghi; Sameer Singh; Shayan Doroudi,,,mathai2024.txt
+4,2024,paper,InfiMM-WebMath-40B: Advancing Multimodal Pre-Training for Enhanced Mathematical Reasoning,Xiaotian Han; Yiren Jian; Xuefeng Hu; Haogeng Liu; Yiqi Wang; Qihang Fan; Yuang Ai; Huaibo Huang; Ran He; Zhenheng Yang; Quanzeng You,,,mathai2024.txt
+4,2024,paper,"WILT: A Multi-turn, Memorization-Robust Inductive Logic Benchmark for LLMs",Eryk Banatt; Jonathan Cheng; Tiffany Hwu,,,mathai2024.txt
+4,2024,paper,Advancing Theorem Proving in LLMs through Large-Scale Synthetic Data,Huajian Xin; Daya Guo; Zhihong Shao; Z.Z. Ren; Qihao Zhu; Bo Liu; Chong Ruan; Wenda Li; Xiaodan Liang,,,mathai2024.txt
+4,2024,paper,Machines and Mathematical Mutations: Using GNNs to Characterize Quiver Mutation Classes,Jesse He; Helen Jenne; Herman Chau; Davis Brown; Mark Raugas; Sara Billey; Henry Kvinge,,,mathai2024.txt
+4,2024,paper,The Karp Dataset,Mason DiCicco; Eamon Worden; Daniel Reichman; Neil Heffernan; Conner Olsen; Nikhil Gangaram,,,mathai2024.txt
+4,2024,paper,Not All LLM Reasoners Are Created Equal,Arian Hosseini; Alessandro Sordoni; Daniel Toyama; Aaron Courville; Rishabh Agarwal,,,mathai2024.txt
+4,2024,paper,NLIR: Natural Language Intermediate Representation for Mechanized Theorem Proving,Laetitia Teodorescu; Guillaume Baudart; Emilio Arias; Marc Lelarge,,,mathai2024.txt
+4,2024,paper,DafnyBench: A Benchmark for Formal Software Verification,Chloe Loughridge; Qinyi Sun; Seth Ahrenbach; Federico Cassano; Chuyue (Livia) Sun; Ying Sheng; Anish Mudide; Md Rakib Hossain Misu; Nada Amin; Max Tegmark,,,mathai2024.txt
+4,2024,paper,Looped Transformers for Length Generalization,Ying Fan; Yilun Du; Kannan Ramchandran; Kangwook Lee,,,mathai2024.txt
+4,2024,paper,Genetic Curriculum Learning for Distribution Generalization on the Travelling Salesman Problem,Michael Li; Christopher Haberland; Natasha Jaques,,,mathai2024.txt
+4,2024,paper,Synthesizing Verified Mathematical Problems,Xuefeng Li; Yanheng He; Pengfei Liu,,,mathai2024.txt
+4,2024,paper,VinePPO: Accurate Credit Assignment in RL for LLM Mathematical Reasoning,Amirhossein Kazemnejad; Milad Aghajohari; Eva Portelance; Alessandro Sordoni; Siva Reddy; Aaron Courville; Nicolas Le Roux,,,mathai2024.txt
+4,2024,paper,Machine Learning meets Algebraic Combinatorics: A Suite of Datasets to Accelerate AI for Mathematics Research,Herman Chau; Helen Jenne; Davis Brown; Jesse He; Mark Raugas; Sara Billey; Henry Kvinge,,,mathai2024.txt
+4,2024,paper,SBSC: Step-by-Step Coding for Improving Mathematical Olympiad Performance,Kunal Singh; Ankan Biswas; Sayandeep Bhowmick; Pradeep Moturi,,,mathai2024.txt
+4,2024,paper,Models Can and Should Embrace the Communicative Nature of Human-Generated Math,Sasha Boguraev; Ben Lipkin; Leonie Weissweiler; Kyle Mahowald,,,mathai2024.txt
+4,2024,paper,MathCAMPS: Fine-grained Synthesis of Mathematical Problems From Human Curricula,Shubhra Mishra; Gabriel Poesia; Belinda Mo; Noah Goodman,,,mathai2024.txt
+4,2024,paper,"Smaller, Weaker, Yet Better: Training LLM Reasoners via Compute-Optimal Sampling",Hritik Bansal; Arian Hosseini; Rishabh Agarwal; Vinh Tran; Mehran Kazemi,,,mathai2024.txt
+4,2024,paper,"VerMCTS: Synthesizing Multi-Step Programs using a Verifier, a Large Language Model, and Tree Search",David Brandfonbrener; Simon Henniger; Sibi Raja; Tarun Prasad; Chloe Loughridge; Federico Cassano; Sabrina Hu; Jianang Yang; William Byrd; Robert Zinkov; Nada Amin,,,mathai2024.txt
+4,2024,paper,Reasoning in Reasoning: A Hierarchical Framework for Better and Faster Neural Theorem Proving,Ziyu Ye; Jiacheng Chen; Jonathan Li; Yifei Wang; Jiankai Sun; Mac Schwager; Philip Torr; Guohao Li; Yuxin Chen; Kaiyu Yang; Yisong Yue; Ziniu Hu,,,mathai2024.txt
+4,2024,paper,Attention Bias as an Inductive Bias: How to Teach Transformers Simple Arithmetic,Shaoxiong Duan; Yining Shi; Wei Xu,,,mathai2024.txt
+4,2024,paper,Formal Theorem Proving by Rewarding LLMs to Decompose Proofs Hierarchically,Kefan Dong; Arvind Mahankali; Tengyu Ma,,,mathai2024.txt
+4,2024,paper,Generative Verifiers: Reward Modeling as Next-Token Prediction,Lunjun Zhang; Arian Hosseini; Hritik Bansal; Mehran Kazemi; Aviral Kumar; Rishabh Agarwal,,,mathai2024.txt
+4,2024,paper,"Regress, Don’t Guess – A Regression-like Loss on Number Tokens for Language Models",Jonas Zausinger; Lars Pennig; Kacper Chlodny; Vincent Limbach; Anna Ketteler; Thorben Prein; Vishwa Mohan Singh; Michael Danziger; Jannis Born,,,mathai2024.txt
+4,2024,paper,A Hessian View of Grokking in Mathematical Reasoning,Zhenshuo Zhang; Jerry Liu; Christopher Ré; Hongyang Zhang,,,mathai2024.txt
+4,2024,paper,Lean-STaR: Learning to Interleave Thinking and Proving,Haohan Lin; Zhiqing Sun; Sean Welleck; Yiming Yang,,,mathai2024.txt
+4,2024,paper,Formal Representation and Solution of Plane Geometric Problems,Xiaokai Zhang; Na Zhu; Cheng Qin; LI Yang; Zhenbing Zeng; Tuo Leng,,,mathai2024.txt
+4,2024,paper,Interleaving Text and Number Embeddings to Solve Mathemathics Problems,Marvin Alberts; Gianmarco Gabrieli; Irina Morales,,,mathai2024.txt
+4,2024,paper,AI-Assisted Generation of Difficult Math Questions,Vedant Shah; Dingli Yu; Kaifeng Lyu; Simon Park; Jiatong Yu; Yinghui He; Nan Rosemary Ke; Michael Mozer; Yoshua Bengio; Sanjeev Arora; Anirudh Goyal,,,mathai2024.txt
+4,2024,paper,The Art of Knowing When to Stop: Analysis of Optimal Stopping in People and Machines,Fukun Zhang; Bonan Zhao,,,mathai2024.txt
+4,2024,paper,"Towards Faster Quantum Circuit Simulation Using Graph Decompositions, GNNs and Reinforcement Learning",Alexander Koziell-Pipe; Richie Yeung; Matthew Sutcliffe,,,mathai2024.txt
+4,2024,paper,FEABench: Evaluating Language Models on Real World Physics Reasoning Ability,Nayantara Mudur; Hao Cui; Subhashini Venugopalan; Paul Raccuglia; Michael Brenner; Peter Norgaard,,,mathai2024.txt
+4,2024,paper,Semantic Self-Consistency: Enhancing Language Model Reasoning via Semantic Weighting,Tim Knappe; Ryan L Li; Ayush Chauhan; Kaylee Chhua; Kevin Zhu; Sean O& x27 Brien,,,mathai2024.txt
+4,2024,paper,DrawEduMath: Evaluating Vision Language Models with Expert-Annotated Students’ Hand-Drawn Math Images,Sami Baral; Li Lucy; Ryan Knight; Alice Ng; Luca Soldaini; Neil Heffernan; Kyle Lo,,,mathai2024.txt
+4,2024,session,Talks and panels,,,,mathai2024.txt
+4,2024,invited,UC Berkeley,Dawn Song,Talks and panels,,mathai2024.txt
+4,2024,invited,Talk,Samy Bengio,Talks and panels,,mathai2024.txt
+4,2024,invited,Talk,Noam Brown,Talks and panels,,mathai2024.txt
+4,2024,invited,"Adam Wagner, Google Deepmind",Adam Zsolt Wagner,Talks and panels,,mathai2024.txt
+4,2024,invited,Talk,Jeremy Avigad,Talks and panels,,mathai2024.txt
+4,2024,invited,Talk,James Zou,Talks and panels,,mathai2024.txt
+4,2024,talk,CausalBench: A Comprehensive Benchmark for Evaluating Causal Reasoning Capabilities of Large Language Models,ZEYU WANG,Talks and panels,,mathai2024.txt
+4,2024,panel,"Dawn Song, Jeremy Avigad, Noam Brown, Junehyuk Jung (moderator: Swaroop Mishra)",Dawn Song; Jeremy Avigad; Junehyuk Jung; Swaroop Mishra; Noam Brown,Talks and panels,,mathai2024.txt
+4,2024,session,Organizers,,,,mathai2024.txt
+4,2024,talk,Organizing committee,Alex Gu (organizer); Gabriel Poesia (organizer); Cedegao (Ced) Zhang (organizer); Hattie Zhou (organizer); Pan Lu (organizer); Swaroop Mishra (organizer); Kai-Wei Chang (organizer); Armando Solar-Lezama (organizer),Organizers,,mathai2024.txt
+5,2025,paper,"A Toolbox, Not a Hammer -- Multi-TAG: Scaling Math Reasoning with Multi-Tool Aggregation",Bohan Yao; Vikas Yadav,,,mathai2025.txt
+5,2025,paper,ARM: Discovering Agentic Reasoning Modules for Mathematical Problem-Solving,Bohan Yao; Shiva Krishna Reddy Malay; Vikas Yadav,,,mathai2025.txt
+5,2025,paper,Learning to Reason on Hard Problems with Privileged On-Policy Exploration,Yuxiao Qu; Amrith Setlur; Virginia Smith; Ruslan Salakhutdinov; Aviral Kumar,,,mathai2025.txt
+5,2025,paper,SPG: Sandwiched Policy Gradient for Mask Diffusion Language Models,Chenyu Wang; Paria Rashidinejad; DiJia Su; Song Jiang; Sid Wang; Siyan Zhao; Cai Zhou; Zejiang Shen; Feiyu Chen; Tommi Jaakkola; Yuandong Tian; Bo Liu,,,mathai2025.txt
+5,2025,paper,CombiGraph-Vis: A Curated Multimodal Olympiad Benchmark for Discrete Mathematical Reasoning,Hamed Mahdavi; Pouria Mahdavinia; Alireza Farhadi; Pegah Mohammadipour; Samira Malek; Majid Daliri; Pedram Mohammadipour; Alireza Hashemi; Amir Khasahmadi; Vasant Honavar,,,mathai2025.txt
+5,2025,paper,Minif2f in Rocq: Automatic Translation Between Proof Assistants — A Case Study,Jules Viennot; Guillaume Baudart; Emilio Arias; Marc Lelarge,,,mathai2025.txt
+5,2025,paper,"SAND-Math: Using LLMs to Generate Novel, Difficult and Useful Mathematics Questions and Answers",Chaitanya Manem; Pratik Brahma; Prakamya Mishra; Zicheng Liu; Emad Barsoum,,,mathai2025.txt
+5,2025,paper,VeriBench-FTP: A Formal Theorem Proving Benchmark in Lean 4 for Code Verification,Slim Barkallah; Srivatsava Daruru; Brando Miranda; Leni Aniva; Allen Nie; Sanmi Koyejo,,,mathai2025.txt
+5,2025,paper,Can Large Language Models Learn Formal Logic? A Data-Driven Training and Evaluation Framework,Yuan Xia; Akanksha Atrey; Fadoua Khmaissia; Kedar Namjoshi,,,mathai2025.txt
+5,2025,paper,Why GRPO Needs Normalization: A Local-Curvature Perspective on Adaptive Gradients,Cheng Ge; Heqi Yin; Hao Liang; Jiawei Zhang,,,mathai2025.txt
+5,2025,paper,Climbing the Ladder of Reasoning: What LLMs Can—and Still Can’t—Solve after SFT?,Yiyou Sun; Georgia Zhou; Haoyue Bai; Hao Wang; Dacheng Li; Nouha Dziri; Dawn Song,,,mathai2025.txt
+5,2025,paper,Scratchpad Thinking: Alternation Between Storage and Computation in Latent Reasoning Models,Sayam Goyal; Brad Peters; Maria Emilia Granda; Akshath Narmadha; Dharunish Yugeswardeenoo; Callum McDougall; Sean O'Brien; Ashwinee Panda; Kevin Zhu; Cole Blondin,,,mathai2025.txt
+5,2025,paper,PAG: Multi-Turn Reinforced LLM Self-Correction with Policy as Generative Verifier,Yuhua Jiang; Yuwen Xiong; Yufeng Yuan; Chao Xin; Wenyuan Xu; Yu Yue; Qianchuan Zhao; Lin Yan,,,mathai2025.txt
+5,2025,paper,Analytical Lyapunov Function Discovery: An RL-based Generative Approach,Haohan Zou; Jie Feng; Hao Zhao; Yuanyuan Shi,,,mathai2025.txt
+5,2025,paper,LeanDojo-v2: A Comprehensive Library for AI-Assisted Theorem Proving in Lean,Ryan Hsiang; Will Adkisson; Robert Joseph George; Animashree Anandkumar,,,mathai2025.txt
+5,2025,paper,Concept Generalization in Humans and Large Language Models: Insights from the Number Game,Arghavan Bazigaran; Hansem Sohn,,,mathai2025.txt
+5,2025,paper,Towards Scaling Laws for Symbolic Regression,David Otte; Jörg Franke; Frank Hutter,,,mathai2025.txt
+5,2025,paper,Winning Gold at IMO 2025 with a Model-Agnostic Verification-and-Refinement Pipeline,Yichen Huang; Lin Yang,,,mathai2025.txt
+5,2025,paper,CayleyPy Growth: Efficient growth computations and hundreds of new conjectures on Cayley graphs,Alexander Chervov; Dmytro Fedoriaka; Mark Obozov; Elena Konstantinova; Anton Naumov; Igor Kiselev; Anastasia Sheveleva; Ivan Koltsov; Sergei Lytkin; Andrei Smolensky; Alexander Soibelman; Fedor Levkovich-Maslyuk; Ruslan Grimov; Dmitry Volovich; Artem Isakov; Anton Kostin; Michael Litvinov; Nick Vilkin-Krom; Alim Bidzhiev; Artem Krasnyi; Mikhail Evseev; Elizaveta Geraseva; Liliya Grunwald; Sergey Galkin; Eduard Koldunov; Stanislav Diner; Artem Chevychelov; Evelina Kudasheva; Arsenii Sychev; Zakhar Kogan; Altana Natyrova; Lidia Shishina; Lyudmila Cheldieva; Vladislav Zamkovoy; Dmitrii Kovalenko; Oleg Papulov; Kudashev Sergey; Dmitry Shiltsov; Rustem Turtayev; Olga Nikitina; Dariya Mamayeva; Nikolenko Sergei; Anton Titarenko; Antonina Dolgorukova; Alexey Aparnev; Orianne Debeaupuis; Simo Alami; Herve Isambert,,,mathai2025.txt
+5,2025,paper,Inpainting-Guided Policy Optimization for Diffusion Large Language Models,Siyan Zhao; Mengchen Liu; Jing Huang; Miao Liu; Chenyu Wang; Bo Liu; Yuandong Tian; Guan Pang; Sean Bell; Aditya Grover; Feiyu Chen,,,mathai2025.txt
+5,2025,paper,Measuring Off-Trajectory Math Reasoning of LLMs,Aochong Li; Tanya Goyal,,,mathai2025.txt
+5,2025,paper,Process-Verified Reinforcement Learning for Theorem Proving via Lean,Minsu Kim; Se-Young Yun,,,mathai2025.txt
+5,2025,paper,Learning Permuted Congruential Sequences with Transformers,Tao Tao; Maissam Barkeshli,,,mathai2025.txt
+5,2025,paper,MathNet: a Global Multimodal Benchmark for Mathematical Reasoning and Retrieval,Shaden Alshammari; Kevin Wen; Abrar Zainal; Mark Hamilton; Navid Safaei; Albarakati; Bill Freeman; Antonio Torralba,,,mathai2025.txt
+5,2025,paper,RefGrader: Automated Grading of Mathematical Competition Proofs using Agentic Workflows,Hamed Mahdavi; Pouria Mahdavinia; Pegah Mohammadipour; Samira Malek; Alireza Farhadi; Majid Daliri; Alireza Hashemi; Niloofar Mireshghallah; Amir Khasahmadi; Vasant Honavar,,,mathai2025.txt
+5,2025,paper,Kimina Lean Server: A High-Performance Lean Server for Large-Scale Verification,Marco Dos Santos; Hugues de Saxcé; Haiming Wang; Mantas Baksys; Mert Unsal; Junqi Liu; Zhengying Liu; Jia LI,,,mathai2025.txt
+5,2025,paper,PRISM-Physics: Causal DAG-Based Process Evaluation for Physics Reasoning,Wanjia Zhao; Qinwei Ma; Jingzhe Shi; Shirley Wu; Jiaqi Han; Yijia Xiao; Si-Yuan Chen; Xiao Luo; Ludwig Schmidt; James Zou,,,mathai2025.txt
+5,2025,paper,R-Zero: Self-Evolving Reasoning LLM from Zero Data,Chengsong Huang; Wenhao Yu; Xiaoyang Wang; Hongming Zhang; Zongxia Li; Ruosen Li; Jiaxin Huang; Haitao Mi; Dong Yu,,,mathai2025.txt
+5,2025,paper,CircuitSense: A Hierarchical Circuit System Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process,Arman Akbari; Jian Gao; Yifei Zou; Mei Yang; Jinru Duan; Dmitrii Torbunov; Yanzhi Wang; Yihui Ren; Xuan Zhang,,,mathai2025.txt
+5,2025,paper,Aryabhata: An exam-focused language model for JEE Math,Ritvik Rastogi; Sachin Dharashivkar; Sandeep Penmetsa,,,mathai2025.txt
+5,2025,paper,STAT: Skill-Targeted Adaptive Training,Yinghui He; Abhishek Panigrahi; Yong Lin; Sanjeev Arora,,,mathai2025.txt
+5,2025,paper,DELTA: How Does RL Unlock and Transfer New Algorithms in LLMs?,Yiyou Sun; Yuhan Cao; Pohao Huang; Haoyue Bai; Hannaneh Hajishirzi; Nouha Dziri; Dawn Song,,,mathai2025.txt
+5,2025,paper,Quagmires in SFT-RL Post-Training: When High SFT Scores Mislead and What to Use Instead,Feiyang Kang; Michael Kuchnik; Karthik Padthe; Marin Vlastelica; Ruoxi Jia; Carole-Jean Wu; Newsha Ardalani,,,mathai2025.txt
+5,2025,paper,AI-Driven Mathematical Discovery for the Andrews–Curtis Conjecture,Caroline Zhang; Aaron Zhou; Robert Joseph George; Sergei Gukov; Animashree Anandkumar,,,mathai2025.txt
+5,2025,paper,Hilbert: Recursively Building Formal Proofs with Informal Reasoning,Sumanth Varambally; Thomas Voice; Yanchao Sun; Zhifeng Chen; Rose Yu; Ke Ye,,,mathai2025.txt
+5,2025,paper,"Decompose, Adapt, and Evolve: Towards Efficient Scientific Equation Discovery with Large Language Models",Pouya Behzadifar; Parshin Shojaee; Sanchit Kabra; Kazem Meidani; Chandan Reddy,,,mathai2025.txt
+5,2025,paper,Automated Discovery of Conservation Laws via Hybrid Neural ODE-Transformers,Vivan Doshi,,,mathai2025.txt
+5,2025,paper,"SciML Agents: Write the Solver, Not the Solution",Saarth Gaonkar; Xiang Zheng; Haocheng Xi; Rishabh Tiwari; Kurt Keutzer; Dmitriy Morozov; Michael Mahoney; Amir Gholami,,,mathai2025.txt
+5,2025,paper,A Matter of Interest: Understanding Interestingness of Math Problems in Humans and Language Models,Shubhra Mishra; Yuka Machino; Gabriel Poesia; Albert Q. Jiang; Joy Hsu; Adrian Weller; Challenger Mishra; David Broman; Josh Tenenbaum; Mateja Jamnik; Cedegao (Ced) Zhang; Katie Collins,,,mathai2025.txt
+5,2025,paper,Tool-Assisted Multi-Turn Theorem Proving with LLMs,Kanan Gupta; Jannis Limperg; Udaya Ghai,,,mathai2025.txt
+5,2025,paper,A Small Math Model: Recasting Strategy Choice Theory in an LLM-Inspired Architecture,Roussel Rahman; Jeff Shrager,,,mathai2025.txt
+5,2025,paper,CDE: Curiosity-Driven Exploration for Efficient Reinforcement Learning in Large Language Models,Runpeng(Leo) Dai; Linfeng Song; Haolin Liu; Zhenwen Liang; Dian Yu; Haitao Mi; Zhaopeng Tu; Rui Liu; Tong Zheng; Hongtu Zhu; Dong Yu,,,mathai2025.txt
+5,2025,paper,Beyond Correctness: Harmonizing Process and Outcome Rewards through RL Training,Chenlu Ye; Zhou Yu; Ziji Zhang; Hao Chen; Narayanan Sadagopan; Jing Huang; Tong Zhang; Anurag Beniwal,,,mathai2025.txt
+5,2025,paper,of-L: Cross-Lingual Reward Modeling for Mathematical Reasoning,Sara Rajaee; Rochelle Choenni; Ekaterina Shutova; Christof Monz,,,mathai2025.txt
+5,2025,paper,"Credit Cards, Confusion, Computation, and Consequences: How Well Do LLMs Reason About Financial Literacy?",Arnav Hiray; Agam Shah; Caleb Lu; Meghaj Tarte; Sreya Tummalapelly; Harsit Mittal; Sudheer Chava,,,mathai2025.txt
+5,2025,paper,ProofOptimizer: Training Language Models to Simplify Proofs without Human Demonstrations,Alex Gu; Bartosz Piotrowski; Fabian Gloeckle; Kaiyu Yang; Aram Markosyan,,,mathai2025.txt
+5,2025,paper,Patching Gaps In LLM Reasoning With Interventional Training,Matthew Yang; Hao Bai; Ian Wu; Gene Yang; Amrith Setlur; Aviral Kumar,,,mathai2025.txt
+5,2025,paper,StreetMath: Study of LLMs’ Approximation Behaviors,Chiung-Yi Tseng; Maisha thasin; Somshubhra Roy; Danyang Zhang; Blessing Effiong,,,mathai2025.txt
+5,2025,paper,A NUMA Aware Compiler Framework for Large Scale Mathematical Reasoning Inference on PCIe Based Multi Accelerator Systems,JooHyoung Cha; Yongin Kwon,,,mathai2025.txt
+5,2025,paper,Faults in our Formal Benchmarks,Pawan Sasanka Ammanmanchi; Siddharth Bhat,,,mathai2025.txt
+5,2025,paper,Tales from a Graph: a Pipeline for Mathematical Problem Generation,Bastien Le Chenadec; Eleonora Kreacic; Mathieu Sibue; Gabriel Mercier; Jannik Brinkmann; Nelson Vadori; Manuela Veloso,,,mathai2025.txt
+5,2025,paper,STELAR-VISION: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision,Chen Li; Han Zhang; Zhantao Yang; Fangyi Chen; ZIHAN WANG; Anudeepsekhar Bolimera; Marios Savvides,,,mathai2025.txt
+5,2025,paper,"On the Evolution of Language Models without Labels: Majority Drives Selection, Novelty Promotes Variation",Yujun Zhou; Zhenwen Liang; Haolin Liu; Wenhao Yu; Kishan Panaganti; Linfeng Song; Dian Yu; Xiangliang Zhang; Haitao Mi; Dong Yu,,,mathai2025.txt
+5,2025,paper,FoCus: Improving Faithfulness in Chain-of-Thoughts by Training on Structured Reasoning Data,Guan-Yi Lin; Chung-En Sun; Lily Weng,,,mathai2025.txt
+5,2025,paper,TRACE: A Framework for Analyzing and Enhancing Stepwise Reasoning in Vision-Language Models,Shima Imani; Seungwhan Moon; Lambert Mathias; Lu Zhang; Babak Damavandi,,,mathai2025.txt
+5,2025,paper,SATBench: Benchmarking LLMs' Logical Reasoning via Automated Puzzle Generation from SAT Formulas,Anjiang Wei; Yuheng Wu; Yingjia (Alisa) Wan; Tarun Suresh; Huanmi Tan; Zhanke Zhou; Sanmi Koyejo; Ke Wang; Alex Aiken,,,mathai2025.txt
+5,2025,paper,Infinite-Dimensional HiPPO Provides an Explicit Formula for LSSLs,Atsushi Takabatake; Takaharu Yaguchi,,,mathai2025.txt
+5,2025,paper,HeuriGym: An Agentic Benchmark for LLM-Crafted Heuristics in Combinatorial Optimization,Hongzheng Chen; Yingheng Wang; Yaohui Cai; Hins Hu; Jiajie Li; Shirley Huang; Chenhui Deng; Rongjian Liang; Shufeng Kong; Haoxing Ren; Samitha Samaranayake; Carla Gomes; Zhiru Zhang,,,mathai2025.txt
+5,2025,paper,You Need Reasoning to Learn Reasoning: The Limitations of Label-Free RL in Weak Base Models,Shuvendu Roy; Hossein Hajimirsadeghi; Mengyao Zhai; Golnoosh Samei,,,mathai2025.txt
+5,2025,paper,Expanding the Action Space of LLMs to Reason Beyond Language,Zhongqi Yue; Weishi Wang; Yundaichuan Zhan; Juncheng Li; Daniel Dahlmeier; Fredrik Johansson,,,mathai2025.txt
+5,2025,paper,ThinkEdit: Interpretable Weight Editing to Mitigate Overly Short Thinking in Reasoning Models,Chung-En Sun; Ge Yan; Lily Weng,,,mathai2025.txt
+5,2025,paper,In Good GRACES: Principled Teacher Selection for Knowledge Distillation,Abhishek Panigrahi; Bingbin Liu; Sadhika Malladi; Sham Kakade; Surbhi Goel,,,mathai2025.txt
+5,2025,paper,Landscape of Thoughts: Visualizing the Reasoning Process of Large Language Models,Zhanke Zhou; Zhaocheng Zhu; Xuan Li; Michael Galkin; Xiao Feng; Sanmi Koyejo; Jian Tang; Bo Han,,,mathai2025.txt
+5,2025,paper,Pretraining Scaling Laws for Generative Evaluations of Language Models,Rylan Schaeffer; Noam Levi; Brando Miranda; Sanmi Koyejo,,,mathai2025.txt
+5,2025,paper,Improving autoformalization via cycle consistency and incremental type-checking using language-model probabilistic programs,Mauricio Barba; Fabian Zaiser; Katie Collins; Romir Patel; Timothy O'Donnell; Alexander Lew; Josh Tenenbaum; Vikash Mansinghka; Cameron Freer,,,mathai2025.txt
+5,2025,paper,Simultaneous Multi-objective Alignment Across Verifiable and Non-verifiable Rewards,Yiran Shen; Yu Xia; Jonathan Chang; Prithviraj Ammanabrolu,,,mathai2025.txt
+5,2025,paper,Reinforcement Learning for Hierarchical Proof Generation in Lean 4,Fabian Gloeckle; Alex Gu; Gabriel Synnaeve; Amaury Hayat,,,mathai2025.txt
+5,2025,paper,Stepwise Guided Policy Optimization: Coloring your Incorrect Reasoning in GRPO,Peter Chen; Xiaopeng Li; Ziniu Li; Xi Chen; Tianyi Lin,,,mathai2025.txt
+5,2025,paper,Babel-formal: Translation of Proofs between Lean and Rocq,Théo Stoskopf; Cyril Cohen; Nicolas Tabareau,,,mathai2025.txt
+5,2025,paper,Specifying exact circuit algorithms in universal transformers,Takuya Ito; Ruchir Puri; Parikshit Ram,,,mathai2025.txt
+5,2025,paper,"Think, Align, Select: Query–Key Scores for LLM Reasoning",Mark Obozov; Eduard Tulchinskii; Kristian Kuznetsov; Michael Diskin; Serguei Barannikov,,,mathai2025.txt
+5,2025,paper,OpenVLThinker: Complex Vision-Language Reasoning via Iterative SFT-RL Cycles,Yihe Deng; Hritik Bansal; Fan Yin; Nanyun Peng; Wei Wang; Kai-Wei Chang,,,mathai2025.txt
+5,2025,paper,Investigating the interaction of linguistic and mathematical reasoning in language models using multilingual number puzzles,Antara R Bhattacharya; Isabel Papadimitriou; Kathryn Davidson; David Alvarez-Melis,,,mathai2025.txt
+5,2025,paper,Solving Inequality Proofs with Large Language Models,Jiayi Sheng; Luna Lyu; Jikai Jin; Tanglin Xia; Alex Gu; James Zou; Pan Lu,,,mathai2025.txt
+5,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,mathai2025.txt
+5,2025,paper,BrokenMath: A Benchmark for Sycophancy in Theorem Proving with LLMs,Ivo Petrov; Jasper Dekoninck; Martin Vechev,,,mathai2025.txt
+5,2025,paper,IMProofBench: Benchmarking AI on Research-Level Mathematical Proof Generation,Johannes Schmitt; Gergely Bérczi; Jasper Dekoninck; Jeremy Feusi; Tim Gehrunger; Raphael Appenzeller; Jim Bryan; Niklas Canova; Timo de Wolff; Filippo Gaia; Michel van Garrel; Baran Hashemi; David Holmes; Aitor Lopez; Victor Jaeck; Martina Jørgensen; Steven Kelk; Stefan Kuhlmann; Adam Kurpisz; Chiara Meroni; Ingmar Metzler; Samuel Muñoz-Echániz; Robert Nowak; Georg Oberdieck; Daniel Platt; Dylan Possamaï; Gabriel Ribeiro; Raúl Sánchez Galán; Zheming Sun; Josef Teichmann; Richard Thomas; Charles Vial,,,mathai2025.txt
+5,2025,paper,Controllable Mathematical Reasoning via Self-Optimizing Thought Vectors,Xuying LI,,,mathai2025.txt
+5,2025,paper,Usefulness-Driven Learning of Formal Mathematics,Timothe Kasriel; Thomas Lu; Devon Ding; Jingxuan He; Dawn Song,,,mathai2025.txt
+5,2025,paper,Exact Learning of Arithmetic with Differentiable Agents,Hristo Papazov; Francesco D'Angelo; Nicolas Flammarion,,,mathai2025.txt
+5,2025,paper,ProofGym: Unifying LLM-Based Theorem Proving Across Formal Systems,Xinrui Li; Wenjie Ma; Hangrui Bi; Zhaoyu Li; Xujie Si; Kaiyu Yang,,,mathai2025.txt
+5,2025,paper,SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification,Rocky Klopfenstein; Yang He; Andrew Tremante; Yuepeng Wang; Nina Narodytska; Haoze Wu,,,mathai2025.txt
+5,2025,paper,CauSciBench: Assessing LLM Causal Reasoning for Scientific Research,Sawal Acharya; Terry Jingchen Zhang; Andrew Kim; Xianlin Sun; Anahita Haghighat; Maximilian Mordig; Rahul Babu Shrestha; Clijo Jose; Yahang Qi; Pepijn Cobben; Bernhard Schölkopf; Mrinmaya Sachan; Zhijing Jin,,,mathai2025.txt
+5,2025,paper,"Learning How to Use Tools, Not Just When: Pattern-Aware Tool-Integrated Reasoning",Ningning Xu; Yuxuan Jiang; Shubhashis Roy Dipta,,,mathai2025.txt
+5,2025,paper,Mirage or Method? How Model–Task Alignment Induces Divergent RL Conclusions,Haoze Wu; Cheng Wang; Wenshuo Zhao; Junxian He,,,mathai2025.txt
+5,2025,paper,CoDaPO: Confidence and Difficulty-Adaptive Policy Optimization for Language Models,Zhanke Zhou; Xiangyu Lu; Chentao Cao; Brando Miranda; Tongliang Liu; Bo Han; Sanmi Koyejo,,,mathai2025.txt
+5,2025,paper,Adaptive Coopetition: Leveraging Coarse Verifier Signals for Resilient Multi-Agent LLM Reasoning,Rui Jerry Huang; Anastasia Miin; Wendy Liu; Lei Ding,,,mathai2025.txt
+5,2025,paper,PVSGym: A Proof Learning Environment,Manoj Acharya; Karthik Nukala; Natarajan Shankar,,,mathai2025.txt
+5,2025,paper,Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models,Yuhua Jiang; Jiawei Huang; Yufeng Yuan; Xin Mao; Yu Yue; Qianchuan Zhao; Lin Yan,,,mathai2025.txt
+5,2025,paper,Revisiting the Uniform Information Density Hypothesis in LLM Reasoning Traces,Minju Gwak; Guijin Son; Jaehyung Kim,,,mathai2025.txt
+5,2025,paper,"Bridging Vision, Language, and Mathematics: Pictographic Character Reconstruction with Bézier Curves",Zihao Wan; Pau Tong Lin Xu; Fuwen Luo; Ziyue Wang; Peng Li; Yang Liu,,,mathai2025.txt
+5,2025,paper,Tree-OPO: Off-policy Monte Carlo Tree-Guided Advantage Optimization for Multistep Reasoning,Bingning Huang; Tu Nguyen; Matthieu Zimmer,,,mathai2025.txt
+5,2025,paper,Why Reinforcement Learning Struggles with Expression Simplification: A Reward Analysis,Oleksii Shuhailo; Karel Chvalovsky; Tomáš Pevný,,,mathai2025.txt
+5,2025,paper,Axiom-Aware FunSearch for Non-Constructive Mathematics,Massimiliano Esposito; Besart Shyti,,,mathai2025.txt
+5,2025,paper,One Token to Fool LLM-as-a-Judge,Yulai Zhao; Haolin Liu; Dian Yu; Sunyuan Kung; MEIJIA CHEN; Haitao Mi; Dong Yu,,,mathai2025.txt
+5,2025,paper,On the Design of KL-Regularized Policy Gradient Algorithms for LLM Reasoning,Yifan Zhang; Yifeng Liu; Huizhuo Yuan; Yang Yuan; Quanquan Gu; Andrew Yao,,,mathai2025.txt
+5,2025,paper,I-RAVEN-X: Benchmarking Generalization and Robustness of Analogical and Mathematical Reasoning in Large Language and Reasoning Models,Giacomo Camposampiero; Michael Hersche; Roger Wattenhofer; Abu Sebastian; Abbas Rahimi,,,mathai2025.txt
+5,2025,paper,Improving ML attacks on LWE with data repetition and stepwise regression,Alberto Alfarano; Eshika Saxena; Emily Wenger; Francois Charton; Kristin E. Lauter,,,mathai2025.txt
+5,2025,paper,ProxyThinker: Test-Time Guidance through Small Visual Reasoners,Zilin Xiao; Jaywon Koo; Siru Ouyang; Jefferson Hernandez; Yu Meng; Vicente Ordonez,,,mathai2025.txt
+5,2025,paper,Meta Thinker: Thinking What AI Thinks,Junyu guo; Shangding Gu; Costas J Spanos; Javad Lavaei,,,mathai2025.txt
+5,2025,paper,Learning Modular Exponentiation with Transformers,David Demitri Africa; sara kapoor; Simon Sorg; Challenger Mishra,,,mathai2025.txt
+5,2025,paper,Fractional Reasoning via Latent Steering Vectors Improves Inference Time Compute,Sheng Liu; Tianlang Chen; Pan Lu; Haotian Ye; Yizheng Chen; Lei Xing; James Zou,,,mathai2025.txt
+5,2025,paper,Single-stream Policy Optimization,Zhongwen Xu; Zihan Ding,,,mathai2025.txt
+5,2025,paper,Scheherazade: Evaluating Chain-of-Thought Math Reasoning in LLMs with Chain-of-Problems,Stephen Miner; Yoshiki Takashima; Sophia Han; Sam Kouteili; Ferhat Erata; Ruzica Piskac; Scott Shapiro,,,mathai2025.txt
+5,2025,paper,Scaling up Multi-Turn Off-Policy RL and Multi-Agent Tree Search for LLM Step-Provers,Ran Xin; Zeyu Zheng; Yanchen Nie; Kun Yuan; Xia Xiao,,,mathai2025.txt
+5,2025,paper,Blind Spot Navigation in Large Language Model Reasoning with Thought Space Explorer,Jinghan Zhang; Fengran Mo; Tharindu Cyril Weerasooriya; Kunpeng Liu,,,mathai2025.txt
+5,2025,paper,Understanding Tool-Integrated Reasoning,Heng Lin; Zhongwen Xu,,,mathai2025.txt
+5,2025,paper,Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models,Zizhuo Zhang; Jianing Zhu; Xinmu Ge; Zihua Zhao; Zhanke Zhou; Xuan Li; Xiao Feng; Jiangchao Yao; Bo Han,,,mathai2025.txt
+5,2025,paper,Numbers Already Carry Their Own Embeddings,Suhyun Bae; Donghun Lee,,,mathai2025.txt
+5,2025,paper,Beyond Accuracy: Evaluating Multimodal Mathematical and Scientific Reasoning Through Error Analysis and Self-Correction,Arka Mukherjee; Shreya Ghosh,,,mathai2025.txt
+5,2025,paper,Skill-Aware Data Selection and Fine-Tuning for Data-Efficient Reasoning Distillation,Lechen Zhang; Yunxiang Zhang; Wei Hu; Lu Wang,,,mathai2025.txt
+5,2025,paper,Limits of Generalization in RLVR: Two Case Studies in Mathematical Reasoning,Md Tanvirul Alam; Nidhi Rastogi,,,mathai2025.txt
+5,2025,paper,Towards Understanding Self-play for LLM Reasoning,Justin Chae; Md Tanvirul Alam; Nidhi Rastogi,,,mathai2025.txt
+5,2025,paper,"Exploration v.s. Exploitation: Rethinking RLVR through Clipping, Entropy, and Spurious Reward",Peter Chen; Xiaopeng Li; Ziniu Li; Wotao Yin; Xi Chen; Tianyi Lin,,,mathai2025.txt
+5,2025,paper,FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory,Xiao-Wen Yang; Zihao Zhang; Jianuo Cao; Zhi Zhou; Zenan Li; Lan-Zhe Guo; Yuan Yao; Taolue Chen; Yu-Feng Li; Xiaoxing Ma,,,mathai2025.txt
+5,2025,paper,FractalBench: Diagnosing Visual-Mathematical Reasoning Through Recursive Program Synthesis,Jan Ondras; Marek Suppa,,,mathai2025.txt
+5,2025,paper,AlphaOne: Reasoning Models Thinking Slow and Fast at Test Time,Junyu Zhang; Runpei Dong; Han Wang; Xuying Ning; Haoran Geng; Peihao Li; Xialin He; Yutong Bai; Jitendra Malik; Saurabh Gupta; Huan Zhang,,,mathai2025.txt
+5,2025,paper,RLVR vs. Distillation: Understanding Accuracy and Capability in LLM Mathematical Reasoning,Minwu Kim; Anubhav Shrestha; Safal Shrestha; Aadim Nepal; Keith Ross,,,mathai2025.txt
+5,2025,paper,AI Impact on Human Proof Formalization Workflows,Katie Collins; Simon Frieder; Jonas Bayer; Jacob Loader; Jeck Lim; Peiyang Song; Fabian Zaiser; Lexin Zhou; Shanda Li; Shi Zhuo Looi; José Hernández-Orallo; Josh Tenenbaum; Cameron Freer; Umang Bhatt; Adrian Weller; Valerie Chen; Ilia Sucholutsky,,,mathai2025.txt
+5,2025,paper,In-the-Flow Agentic System Optimization for Effective Planning and Tool Use,Zhuofeng Li; Haoxiang Zhang; Seungju Han; Sheng Liu; Jianwen Xie; Yu Zhang; Yejin Choi; James Zou; Pan Lu,,,mathai2025.txt
+5,2025,paper,DiagramIR: An Automatic Pipeline for Educational Math Diagram Evaluation,Vishal Kumar; Shubhra Mishra; Rebecca Hao; Rizwaan Malik; David Broman; Dorottya Demszky,,,mathai2025.txt
+5,2025,paper,MathSticks: A Benchmark for Visual Symbolic Compositional Reasoning with Matchstick Puzzles,Yuheng Ji; Huajie Tan; Cheng Chi; Yijie Xu; Yuting Zhao; Enshen Zhou; Huaihai Lyu; Pengwei Wang; Zhongyuan Wang; Shanghang Zhang; Xiaolong Zheng,,,mathai2025.txt
+5,2025,paper,Local Coherence or Global Validity? Investigating RLVR Traces in Math Domains,Soumya Rani Samineni; Durgesh Kalwar; Vardaan Gangal; Siddhant Bhambri; Subbarao Kambhampati,,,mathai2025.txt
+5,2025,paper,Reliable Fine-Grained Evaluation of Natural Language Math Proofs,Wenjie Ma; Andrei Cojocaru; Neel Kolhe; Robin Sharif; Haihan Zhang; Vincent Zhuang; Matei A Zaharia; Sewon Min,,,mathai2025.txt
+5,2025,paper,RADAR: Reasoning–Ability and Difficulty-Aware Routing for Reasoning LLMs,Nigel Fernandez; Branislav Kveton; Ryan Rossi; Andrew Lan; Zichao Wang,,,mathai2025.txt
+5,2025,paper,"OMEGA: Can LLMs Reason Outside the Box in Math? Evaluating Exploratory, Compositional, and Transformative Generalization",Yiyou Sun; Shawn Hu; Georgia Zhou; Ken Zheng; Hannaneh Hajishirzi; Nouha Dziri; Dawn Song,,,mathai2025.txt
+5,2025,paper,Combining Textual and Structural Information for Premise Selection in Lean,Job Petrovčič; David Narváez; Ljupco Todorovski,,,mathai2025.txt
+5,2025,paper,Compute as Teacher: Turning Inference Compute Into Reference-Free Supervision,Dulhan Jayalath; Shashwat Goel; Thomas Foster; Parag Jain; Suchin Gururangan; Cheng Zhang; Anirudh Goyal; Alan Schelten,,,mathai2025.txt
+5,2025,paper,Layer Importance for Mathematical Reasoning is Forged in Pre-Training and Invariant after Post-Training,Aadim Nepal; Safal Shrestha; Anubhav Shrestha; Minwu Kim; Jalal Naghiyev; Ravid Shwartz-Ziv; Keith Ross,,,mathai2025.txt
+5,2025,paper,AntiderivBench: Evaluating language models on indefinite integration,Bartosz Piotrowski; Kaiyu Yang,,,mathai2025.txt
+5,2025,paper,DAG-Math: Graph-Guided Mathematical Reasoning in LLMs,Yuanhe Zhang; Ilja Kuzborskij; Jason Lee; Chenlei Leng; Fanghui Liu,,,mathai2025.txt
+5,2025,paper,DreamPRM: Domain-Reweighted Process Reward Model for Multimodal Reasoning,Qi Cao; Ruiyi Wang; Ruiyi Zhang; Sai Ashish Somayajula; Pengtao Xie,,,mathai2025.txt
+5,2025,paper,From EduVisBench to EduVisAgent: A Benchmark and Multi-Agent Framework for Reasoning-Driven Pedagogical Visualization,Haonian Ji; Shi Qiu; Siyang Xin; Siwei Han; Zhaorun Chen; Dake Zhang; Hongyi Wang; Huaxiu Yao,,,mathai2025.txt
+5,2025,paper,Restructuring the Corpus Makes RAG Work for Math,Negar Arabzadeh; Wenjie Ma; Sewon Min; Matei A Zaharia,,,mathai2025.txt
+5,2025,paper,Decoupling Reasoning from Proving: A New Framework for Tackling Olympiad-Level Mathematics,Zhenwen Liang; Linfeng Song; Yang Li; TAO YANG; feng zhang; Haitao Mi; Dong Yu,,,mathai2025.txt
+5,2025,paper,How does RL induce skill composition? A Case Study using Countdown,Simon Park; Simran Kaur; Sanjeev Arora,,,mathai2025.txt
+5,2025,paper,Scaling Generative Verifiers For Natural Language Mathematical Proof Verification And Selection,Sadegh Mahdavi; Branislav Kisacanin; Shubham Toshniwal; Wei Du; Ivan Moshkov; George Armstrong; Renjie Liao; Christos Thrampoulidis; Igor Gitman,,,mathai2025.txt
+5,2025,paper,Amortized Latent Steering: Low-Cost Alternative to Test-Time Optimization,Nathan Egbuna; Saatvik Gaur; Kevin Zhu; Sunishchal Dev; Ashwinee Panda; Maheep Chaudhary,,,mathai2025.txt
+5,2025,paper,EchoRL: Learning to Plan through Experience for Efficient Reinforcement Learning,Dong Liu; Yanxuan Yu; Ying Nian Wu,,,mathai2025.txt
+5,2025,paper,Modeling Chain-of-Thought Collapse in Pruned Language Models: Fidelity and Similarity Analysis for Mathematical Reasoning,Avinash Kumar Sharma; Tushar Shinde,,,mathai2025.txt
+5,2025,paper,RAISE: Enhancing Scientific Reasoning in LLMs via Step-by-Step Retrieval,Minhae Oh; Jeonghye Kim; Nakyung Lee; Donggeon Seo; Taeuk Kim; Jungwoo Lee,,,mathai2025.txt
+5,2025,paper,Stoic Reasoner: Dual-Mode Transformers that Compress to Think and Decompress to Speak,Angeliki Giannou; Liu Yang; Kangwook Lee; Robert Nowak; Dimitris Papailiopoulos,,,mathai2025.txt
+5,2025,paper,Limits of PRM-Guided Tree Search for Mathematical Reasoning with LLMs,Tristan Cinquin; Geoff Pleiss; Agustinus Kristiadi,,,mathai2025.txt
+5,2025,paper,HYBRIDMIND: Meta Selection of Natural Language and Symbolic Language for Enhanced LLM Reasoning,Sophia Han; Tianyu Liu; Chuhan Li; Xuyuan Xiong; Arman Cohan,,,mathai2025.txt
+5,2025,paper,Adaptive Control for Test-time Scaling,Taneesh Gupta; Rahul Madhavan; Rishabh Tiwari; Xuchao Zhang; Chetan Bansal; Saravan Rajmohan; Kurt Keutzer,,,mathai2025.txt
+5,2025,paper,Unspoken Logic: Understanding and bridging the gap between free-form and LLM-interpretable natural language mathematical proofs,Chenjun Guo; Manooshree Patel; Bjorn Hartmann; J.D. Zamfirescu-Pereira; Sarah Chasins; Gireeja Ranade,,,mathai2025.txt
+5,2025,session,Talks and panels,,,,mathai2025.txt
+5,2025,talk,"\textsc{Gambit}: Generating Automated Mathematical Bounds, Inequalities, and Theorems",Randy Davila,Talks and panels,,mathai2025.txt
+5,2025,talk,Nested Depth Generalization in Transformers,Emile Richard,Talks and panels,,mathai2025.txt
+5,2025,talk,Evaluating Spatial Reasoning in Language Models,Aarush Gupta,Talks and panels,,mathai2025.txt
+5,2025,talk,MathBode: Understanding LLM Reasoning with Dynamical Systems,Charles Wang,Talks and panels,,mathai2025.txt
+5,2025,talk,LLM-Generated Search Heuristics Can Solve Open Instances of Combinatorial Design Problems,Christopher Rosin,Talks and panels,,mathai2025.txt
+5,2025,talk,Systematic Diagnosis of Brittle Reasoning in Large Language Models,V Subrahmanya Raghu Ram Kishore Parupudi,Talks and panels,,mathai2025.txt
+5,2025,talk,Curiosity-driven RL for symbolic equation solving,Kevin O'Keeffe,Talks and panels,,mathai2025.txt
+5,2025,session,Organizers,,,,mathai2025.txt
+5,2025,talk,Organizing committee,Kaiyu Yang (organizer); Sophia Han (organizer); Pan Lu (organizer); Wei Xiong (organizer); Eric Zelikman (organizer); Yong Lin (organizer); Zhizhen Qin (organizer); Soonho Kong (organizer); He He (organizer); Dawn Song (organizer); Sanjeev Arora (organizer),Organizers,,mathai2025.txt
+6,2026,session,Organizers,,,,mathai2026.txt
+6,2026,talk,Organizing committee,Peiyang Song (organizer); Kaiyu Yang (organizer); Patrick Shafto (organizer); Sanjeev Arora (organizer); Katie Collins (organizer); Sean Welleck (organizer); Mateja Jamnik (organizer),Organizers,,mathai2026.txt

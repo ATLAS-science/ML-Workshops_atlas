@@ -124,30 +124,40 @@ edition,year,kind,title,people,session,track,programme
 3,2022,talk,Domain-Specific Lexicon-Based Sentiment Analysis using Contextual Shifter Patterns,Shamsuddeen H Muhammad,Talks and panels,,bai2022.txt
 3,2022,session,Organizers,,,,bai2022.txt
 3,2022,talk,Organizing committee,Victor Silva (organizer); Foutse Yuehgoh (organizer); Salomey Osei (organizer); Blessing Ogbuokiri (organizer); Idriss Cabrel Tsewalo Tondji (organizer); Deborah Dormah Kanubala (organizer); Lyse Wamba (organizer),Organizers,,bai2022.txt
-4,2024,paper,SecureCamPot: An Augmented Reality-Based Honeypot for IoT Camera Security,Volviane Saphir Mfogo; Alain Zemkoho; Laurent Njilla; Marcellin Nkenlifack; Charles Kamhoua,,,bai2024.txt
-4,2024,paper,I Searched for a Religious Song in Amharic and Got Sexual Content Instead”: Investigating Online Harm in Low-Resourced Languages on YouTube,Hellina Hailu Nigatu; Inioluwa Deborah Raji,,,bai2024.txt
-4,2024,paper,Multimodal Amharic Abusive Language Detection on Social media using Deep Learning Techniques,Seid Hassen Yesuf; Shumet Nigatu; Mengistu Belete; Abebe Tegegn; Kibret Bayuh,,,bai2024.txt
-4,2024,paper,Can Large Language Models Provide Emergency Medical Help Where There Is No Ambulance? A Comparative Study on Large Language Model Understanding of Emergency Medical Scenarios in Resource-Constrained Settings,Paulina Boadiwaa Mensah; Nana Seraa Quao; Sesinam Dagadu; Project Genie,,,bai2024.txt
-4,2024,paper,Multi-Label Learning Model for Diabetes Disease Comorbidity,Sakinat Folorunso; Habeeb-Lahi A. Adebanwo; Temitope Folorunso,,,bai2024.txt
-4,2024,paper,Impact of Inaccurate Contamination Ratio on Robust Unsupervised Anomaly Detection,Jordan Felicien MASAKUNA; Pierre Katalay Kafunda,,,bai2024.txt
-4,2024,paper,Self-Supervised Amharic Text-to-Speech Using Unified Encoder-Decoder Pre-Training,Rahel Mekonen Tamiru; ABEL ALEMU,,,bai2024.txt
-4,2024,paper,Enhancing Amharic Sentence Segmentation with Prosodic Features and Neural Network Models,Rahel Mekonen Tamiru; Mengistu Negia; ABEL ALEMU,,,bai2024.txt
-4,2024,paper,Enhanced Audio Extraction with Deep Neural Network,Wesagn Dawit Chemma; Selameab Demilew,,,bai2024.txt
-4,2024,paper,Building a Robust Amharic ASR,Yamlak Asrat Bogale; Yohannes Haile,,,bai2024.txt
-4,2024,paper,Can CNNs learn to encode word representation?,Amanuel Mersha; Tigabu Dagne Akal; Fitsum Alemu,,,bai2024.txt
-4,2024,paper,Two-stage Joint Transductive and Inductive learning for Nuclei Segmentation,Idriss Cabrel Tsewalo Tondji; Mennatullah Siam; Hesham Ali,,,bai2024.txt
-4,2024,paper,Bi-directional Neural machine Translation,Mengistu Negia; Rahel Mekonen Tamiru,,,bai2024.txt
-4,2024,paper,Thermal Image Object Detection via Cross-Modal Knowledge Distillation from RGB,Michael Desta; Abel Mekonnen; Selameab Demilew,,,bai2024.txt
-4,2024,paper,Detection of Stationary Air Pollution Sources using Satellite Imagery and Machine Learning,Proscovia Nakiranda; Engineer Bainomugisha; Deo Okure,,,bai2024.txt
-4,2024,paper,Many-Shot In-Context Learning: A Solution or Just an Enhancement for Low-Resource NLP?,Henok Ademtew; Mikiyas Birbo,,,bai2024.txt
-4,2024,paper,Keystroke Dynamics Authentication using MLP Mixers,Abel Mekonnen; Yeabsira Tessema; Michael Desta,,,bai2024.txt
-4,2024,paper,Acoustic Environmental Sensing on the Edge,Tibabwetiza Muhanguzi; Ernest Mwebaze; Engineer Bainomugisha,,,bai2024.txt
-4,2024,paper,Evaluating Multilingual Dense Embedding Models and a Sparse Model for Information Retrieval in Yoruba: A Comparative Study,Adejumobi Joshua; Anthony Soronnadi; Olubayo Adekanmbi,,,bai2024.txt
-4,2024,session,Talks and panels,,,,bai2024.txt
-4,2024,invited,Scale is Not All You Need!,Elvis Dohmatob,Talks and panels,,bai2024.txt
-4,2024,talk,Explainable Machine Learning Approach for Heart Failure Patient Survival Events Prediction,Abdulkerim Mohammed Yibre,Talks and panels,,bai2024.txt
-4,2024,talk,Explainable Machine Learning Approach for Heart Failure Patient Survival Events Prediction,Abdulkerim Mohammed Yibre,Talks and panels,,bai2024.txt
-4,2024,talk,ORIN: The Nigerian music benchmark dataset for Music Information Retrieval task,Sakinat Folorunso,Talks and panels,,bai2024.txt
-4,2024,panel,Panel Discussion: AI Regulation and Fairness in the Generative AI Era,Blessing Ogbuokiri,Talks and panels,,bai2024.txt
-4,2024,session,Organizers,,,,bai2024.txt
-4,2024,talk,Organizing committee,Mírian Silva (organizer); Marquita Riggins (organizer); Foutse Yuehgoh (organizer); Lyse Wamba (organizer); Blessing Ogbuokiri (organizer),Organizers,,bai2024.txt
+4,2023,session,Talks and panels,,,,bai2023.txt
+4,2023,invited,AI Policy in Africa,Vukosi Marivate,Talks and panels,,bai2023.txt
+4,2023,talk,The State of Large Language Model Research: Open Opportunities and Challenges,Sara Hooker,Talks and panels,,bai2023.txt
+4,2023,talk,AI in Healthcare,Chris Fourie,Talks and panels,,bai2023.txt
+4,2023,talk,"Reflections on Dataset Building, Ideas for Benefit Sharing",Kathleen Siminyu,Talks and panels,,bai2023.txt
+4,2023,talk,Building AI systems for Kinyarwanda,Samuel Rutunda,Talks and panels,,bai2023.txt
+4,2023,talk,AI community in Rwanda,Isaac Manzi,Talks and panels,,bai2023.txt
+4,2023,panel,State of AI in Africa/Rwanda Panel Discussion,Audace Niyonkuru; Amal Rannen-Triki; Joris Cyizere,Talks and panels,,bai2023.txt
+4,2023,session,Organizers,,,,bai2023.txt
+4,2023,talk,Organizing committee,Bruno Ssekiwere (organizer); Pierrette M. Mastel (organizer); Amal Rannen-Triki (organizer); Ulrich Paquet (organizer); Moayad Elamin (organizer); Khalil Liouane (organizer),Organizers,,bai2023.txt
+5,2024,paper,SecureCamPot: An Augmented Reality-Based Honeypot for IoT Camera Security,Volviane Saphir Mfogo; Alain Zemkoho; Laurent Njilla; Marcellin Nkenlifack; Charles Kamhoua,,,bai2024.txt
+5,2024,paper,I Searched for a Religious Song in Amharic and Got Sexual Content Instead”: Investigating Online Harm in Low-Resourced Languages on YouTube,Hellina Hailu Nigatu; Inioluwa Deborah Raji,,,bai2024.txt
+5,2024,paper,Multimodal Amharic Abusive Language Detection on Social media using Deep Learning Techniques,Seid Hassen Yesuf; Shumet Nigatu; Mengistu Belete; Abebe Tegegn; Kibret Bayuh,,,bai2024.txt
+5,2024,paper,Can Large Language Models Provide Emergency Medical Help Where There Is No Ambulance? A Comparative Study on Large Language Model Understanding of Emergency Medical Scenarios in Resource-Constrained Settings,Paulina Boadiwaa Mensah; Nana Seraa Quao; Sesinam Dagadu; Project Genie,,,bai2024.txt
+5,2024,paper,Multi-Label Learning Model for Diabetes Disease Comorbidity,Sakinat Folorunso; Habeeb-Lahi A. Adebanwo; Temitope Folorunso,,,bai2024.txt
+5,2024,paper,Impact of Inaccurate Contamination Ratio on Robust Unsupervised Anomaly Detection,Jordan Felicien MASAKUNA; Pierre Katalay Kafunda,,,bai2024.txt
+5,2024,paper,Self-Supervised Amharic Text-to-Speech Using Unified Encoder-Decoder Pre-Training,Rahel Mekonen Tamiru; ABEL ALEMU,,,bai2024.txt
+5,2024,paper,Enhancing Amharic Sentence Segmentation with Prosodic Features and Neural Network Models,Rahel Mekonen Tamiru; Mengistu Negia; ABEL ALEMU,,,bai2024.txt
+5,2024,paper,Enhanced Audio Extraction with Deep Neural Network,Wesagn Dawit Chemma; Selameab Demilew,,,bai2024.txt
+5,2024,paper,Building a Robust Amharic ASR,Yamlak Asrat Bogale; Yohannes Haile,,,bai2024.txt
+5,2024,paper,Can CNNs learn to encode word representation?,Amanuel Mersha; Tigabu Dagne Akal; Fitsum Alemu,,,bai2024.txt
+5,2024,paper,Two-stage Joint Transductive and Inductive learning for Nuclei Segmentation,Idriss Cabrel Tsewalo Tondji; Mennatullah Siam; Hesham Ali,,,bai2024.txt
+5,2024,paper,Bi-directional Neural machine Translation,Mengistu Negia; Rahel Mekonen Tamiru,,,bai2024.txt
+5,2024,paper,Thermal Image Object Detection via Cross-Modal Knowledge Distillation from RGB,Michael Desta; Abel Mekonnen; Selameab Demilew,,,bai2024.txt
+5,2024,paper,Detection of Stationary Air Pollution Sources using Satellite Imagery and Machine Learning,Proscovia Nakiranda; Engineer Bainomugisha; Deo Okure,,,bai2024.txt
+5,2024,paper,Many-Shot In-Context Learning: A Solution or Just an Enhancement for Low-Resource NLP?,Henok Ademtew; Mikiyas Birbo,,,bai2024.txt
+5,2024,paper,Keystroke Dynamics Authentication using MLP Mixers,Abel Mekonnen; Yeabsira Tessema; Michael Desta,,,bai2024.txt
+5,2024,paper,Acoustic Environmental Sensing on the Edge,Tibabwetiza Muhanguzi; Ernest Mwebaze; Engineer Bainomugisha,,,bai2024.txt
+5,2024,paper,Evaluating Multilingual Dense Embedding Models and a Sparse Model for Information Retrieval in Yoruba: A Comparative Study,Adejumobi Joshua; Anthony Soronnadi; Olubayo Adekanmbi,,,bai2024.txt
+5,2024,session,Talks and panels,,,,bai2024.txt
+5,2024,invited,Scale is Not All You Need!,Elvis Dohmatob,Talks and panels,,bai2024.txt
+5,2024,talk,Explainable Machine Learning Approach for Heart Failure Patient Survival Events Prediction,Abdulkerim Mohammed Yibre,Talks and panels,,bai2024.txt
+5,2024,talk,Explainable Machine Learning Approach for Heart Failure Patient Survival Events Prediction,Abdulkerim Mohammed Yibre,Talks and panels,,bai2024.txt
+5,2024,talk,ORIN: The Nigerian music benchmark dataset for Music Information Retrieval task,Sakinat Folorunso,Talks and panels,,bai2024.txt
+5,2024,panel,Panel Discussion: AI Regulation and Fairness in the Generative AI Era,Blessing Ogbuokiri,Talks and panels,,bai2024.txt
+5,2024,session,Organizers,,,,bai2024.txt
+5,2024,talk,Organizing committee,Mírian Silva (organizer); Marquita Riggins (organizer); Foutse Yuehgoh (organizer); Lyse Wamba (organizer); Blessing Ogbuokiri (organizer),Organizers,,bai2024.txt

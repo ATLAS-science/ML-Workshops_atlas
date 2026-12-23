@@ -50,3 +50,19 @@ tsw	Time Series	Time Series Workshop	predicting the future of a curve
 emc2	EMC2	Workshop on Energy Efficient Machine Learning and Cognitive Computing	learning that needs less electricity
 vigil	ViGIL	Visually Grounded Interaction and Language	words that point to what is seen
 akbc	AKBC	Workshop on Automated Knowledge Base Construction	collecting facts from texts by machine
+emecom	EmeCom	Emergent Communication Workshop	machines that invent a language of their own
+lld	LLD	Learning from Limited Labeled Data	learning when only a few examples have a label
+aisg	AI for Social Good	AI for Social Good	artificial intelligence for health, education, farming and other needs of people
+rml	Reproducibility in ML	Reproducibility in Machine Learning	can others repeat a result and get the same?
+neuralcomp	Neural Compression	Neural Compression: From Information Theory to Applications	networks that pack pictures, sound and video into fewer bits
+haet	HAET	Hardware-Aware Efficient Training of Deep Learning Models	training networks faster and cheaper on real chips
+srml	SRML	Socially Responsible Machine Learning	programs that are fair, private, safe and open to explanation
+ai4abm	AI4ABM	AI for Agent-Based Modelling	simulations of many small actors, such as buyers or drivers, helped by learning
+dmlr	DMLR	Data-centric Machine Learning Research	better data instead of bigger networks
+r2fm	R2-FM	Reliable and Responsible Foundation Models	big general models that can be trusted
+fmwild	FM-Wild	Foundation Models in the Wild	big general models in real life, outside the laboratory
+gram	GRaM	Geometry-grounded Representation Learning and Generative Modeling	networks that respect shapes, turns and other laws of geometry
+ttu	TTU (MAT, PUT)	Test-Time Updates	models that go on learning while they are being used
+africanlp	AfricaNLP	Workshop on African Natural Language Processing	computers that read and speak African languages
+dlg4nlp	DLG4NLP	Deep Learning on Graphs for Natural Language Processing	texts drawn as networks of linked words
+aiwild	AIWILD	Agents in the Wild: Safety, Security, and Beyond	safety of programs that act alone

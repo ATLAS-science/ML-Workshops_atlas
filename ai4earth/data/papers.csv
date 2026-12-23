@@ -1,69 +1,145 @@
 edition,year,kind,title,people,session,track,programme
-1,2020,paper,DeepFish: A realistic fish‑habitat dataset to evaluate algorithms for underwater visual analysis,Alzayat Saleh; Issam Hadj Laradji; David Vázquez,,,ai4earth2020.txt
-1,2020,paper,Automatic three‐dimensional mapping for tree diameter measurements in inventory operations,Jean-François Tremblay; Martin Beland; Richard Gagnon; François Pomerleau; Philippe Giguère,,,ai4earth2020.txt
-1,2020,paper,Graph Learning for Inverse Landscape Genetics,Prathamesh Dharangutte; Christopher Musco,,,ai4earth2020.txt
-1,2020,paper,Understanding Climate Impacts on Vegetation with Gaussian Processes in Granger Causality,Miguel Morata-Dolz; Diego Bueso; Maria Piles; Gustau Camps-Valls,,,ai4earth2020.txt
-1,2020,paper,Efficient Reservoir Management through Deep Reinforcement Learning,Xinrun Wang; Tarun Nair; Haoyang Li; Yuh Sheng Reuben Wong; Nachiket Kelkar; Srinivas Vaidyanathan; Rajat Nayak; Bo An; Jagdish Krishnaswamy; Milind Tambe,,,ai4earth2020.txt
-1,2020,paper,Generating Synthetic Multispectral Satellite Imagery from Sentinel-2,Tharun Mohandoss; Aditya Kulkarni; Daniel Northrup; Ernest Mwebaze; Hamed Alemohammad,,,ai4earth2020.txt
-1,2020,paper,WildfireDB: A Spatio-Temporal Dataset Combining Wildfire Occurrence with Relevant Covariates,Samriddhi Singla; Tina Diao,,,ai4earth2020.txt
-1,2020,paper,LandCoverNet: A global benchmark land cover classification training dataset,Hamed Alemohammad; Kevin Booth,,,ai4earth2020.txt
-1,2020,paper,Applying Machine Learning to Crowd-sourced Data from Earthquake Detective,Omkar Ranadive; Suzan van der Lee; Vivian Tang; Kevin Chao,,,ai4earth2020.txt
-1,2020,paper,Developing High Quality Training Samples for Deep Learning Based Local Climate Classification in Korea,Minho Kim; Doyoung Jeong; Hyoungwoo Choi; Yongil Kim,,,ai4earth2020.txt
-1,2020,paper,Optimising Placement of Pollution Sensors in Windy Environments,Sigrid Passano Hellan; Christopher G. Lucas; Nigel H. Goddard,,,ai4earth2020.txt
-1,2020,paper,Unsupervised Regionalization of Particle-resolved Aerosol Mixing State Indices on the Global Scale,Zhonghua Zheng; Joseph Ching; Jeffrey H. Curtis; Yu Yao; Peng Xu; Matthew West; Nicole Riemer,,,ai4earth2020.txt
-1,2020,paper,Semantic Segmentation of Medium-Resolution Satellite Imagery using Conditional Generative Adversarial Networks,Aditya Kulkarni; Tharun Mohandoss; Daniel Northrup; Ernest Mwebaze; Hamed Alemohammad,,,ai4earth2020.txt
-1,2020,paper,Spectral Unmixing With Multinomial Mixture Kernel and Wasserstein Generative Adversarial Loss,Savas Özkan; Gozde Bozdagi Akar,,,ai4earth2020.txt
-1,2020,paper,Towards Automated Satellite Conjunction Management with Bayesian Deep Learning,Francesco Pinto; Giacomo Acciarini; Sascha Metz; Sarah Boufelja; Sylvester Kaczmarek; Klaus Merz; José A. Martinez-Heras; Francesca Letizia; Christopher Bridges; Atilim Günes Baydin,,,ai4earth2020.txt
-1,2020,paper,Inductive Predictions of Extreme Hydrologic Events in The Wabash River Watershed,Nicholas Majeske; Bidisha Abesh; Chen Zhu; Ariful Azad,,,ai4earth2020.txt
-1,2020,session,Talks and panels,,,,ai4earth2020.txt
-1,2020,talk,Sensors and Sampling,Johanna Hansen,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Yogesh Girdhar - Enabling Vision Guided Interactive Exploration in Bandwidth Limited Environments,Yogesh A Girdhar,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Eyes in the sky without boots on the ground: Using satellites and machine learning to monitor agriculture and food security during COVID-19,Hannah Kerner,Talks and panels,,ai4earth2020.txt
-1,2020,talk,"Autonomous Robot Manipulation for Planetary Science: Mars Sample Return, Climbing Lava Tubes",Renaud Detry,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Ecology,Natasha Dudek,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Dan Morris,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Giulio De Leo,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Segmentation of Soil Degradation Sites in Swiss Alpine Grasslands with Deep Learning,Maxim Samarin,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Novel application of Convolutional Neural Networks for the meta-modeling of large-scale spatial data,Kiri Stern,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Interpreting the Impact of Weather on Crop Yield Using Attention,Tryambak Gangopadhyay,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Water,Surya Karthik Mukkavilli,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Pierre Gentine,Talks and panels,,ai4earth2020.txt
-1,2020,talk,A Machine Learner's Guide to Streamflow Prediction,Martin Gauch,Talks and panels,,ai4earth2020.txt
-1,2020,talk,A Deep Learning Architecture for Conservative Dynamical Systems: Application to Rainfall-Runoff Modeling,Grey Nearing,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Dynamic Hydrology Maps from Satellite-LiDAR Fusion,Gonzalo M García,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Milind Tambe,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Atmosphere,Tom Beucler,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Michael Pritchard,Mike Pritchard,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Elizabeth Barnes,Elizabeth A. Barnes,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Spatio-temporal segmentation and tracking of weather patterns with light-weight Neural Networks,Lukas Kapp-Schwoerer,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Leveraging Lightning with Convolutional Recurrent AutoEncoder and ROCKET for Severe Weather Detection,Nadia Ahmed,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Towards Data-Driven Physics-Informed Global Precipitation Forecasting from Satellite Imagery,Valentina Zantedeschi,Talks and panels,,ai4earth2020.txt
-1,2020,talk,"Simulations, Physics-guided, and ML Theory",Karthik Kashinath,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Stephan Mandt,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Rose Yu,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Multiresolution Tensor Learning for Efficient and Interpretable Spatiotemporal Analysis,Raechel Walker,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Climate-StyleGAN : Modeling Turbulent ClimateDynamics Using Style-GAN,Rishabh Gupta,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Interpretable Deep Generative Spatio-Temporal Point Processes,Shixiang Zhu,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Completing physics-based model by learning hidden dynamics through data assimilation,Arthur Filoche,Talks and panels,,ai4earth2020.txt
-1,2020,talk,People-Earth,Mayur Mudigonda,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Solid Earth,Kelly Kochanski,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Soft Attention Convolutional Neural Networks for Rare Event Detection in Sequences,Mandar Kulkarni,Talks and panels,,ai4earth2020.txt
-1,2020,talk,An End-to-End Earthquake Monitoring Method for Joint Earthquake Detection and Association using Deep Learning,Weiqiang Zhu,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Single-Station Earthquake Location Using Deep Neural Networks,S. Mostafa Mousavi,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Framework for automatic globally optimal well log correlation,Oleh Datskiv,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Benchmark Datasets,Karthik Kashinath,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Talk,Stephan Rasp,Talks and panels,,ai4earth2020.txt
-1,2020,talk,RainBench: Enabling Data-Driven Precipitation Forecasting on a Global Scale,Catherine Tong,Talks and panels,,ai4earth2020.txt
-1,2020,talk,An Active Learning Pipeline to Detect Hurricane Washover in Post-Storm Aerial Images,Evan Goldstein,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Workshop Closing Remarks,Surya Karthik Mukkavilli,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Bias correction of global climate model using machine learning algorithms to determine meteorological variables in different tropical climates of Indonesia,Juan Nathaniel,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Temporally Weighting Machine Learning Models for High-Impact Severe Hail Prediction,Amanda Burke,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Integrating data assimilation with structurally equivariant spatial transformers: Physically consistent data-driven models for weather forecasting,Ashesh Chattopadhyay,Talks and panels,,ai4earth2020.txt
-1,2020,talk,MonarchNet: Differentiating Monarch Butterflies from Those with Similar Appearances,Thomas Chen,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Nowcasting Solar Irradiance Over Oahu,Peter Sadowski,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Interpretability in Convolutional Neural Networks for Building Damage Classification in Satellite Imagery,Thomas Chen,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Domain Adaptive Shake-shake Residual Network for Corn Disease Recognition,Yuan Fang,Talks and panels,,ai4earth2020.txt
-1,2020,talk,A Comparison of Data-Driven Models for Predicting Stream Water Temperature,Helen Weierbach,Talks and panels,,ai4earth2020.txt
-1,2020,talk,Predicting Streamflow By Using BiLSTM with Attention from heterogeneous spatiotemporal remote sensing products,Udit Bhatia - IITGN,Talks and panels,,ai4earth2020.txt
-1,2020,session,Organizers,,,,ai4earth2020.txt
-1,2020,talk,Organizing committee,Surya Karthik Mukkavilli (organizer); Johanna Hansen (organizer); Natasha Dudek (organizer); Tom Beucler (organizer); Kelly Kochanski (organizer); Mayur Mudigonda (organizer); Karthik Kashinath (organizer); Amy McGovern (organizer); Paul D Miller (organizer); Chad Frischmann (organizer); Pierre Gentine (organizer); Gregory Dudek (organizer); Aaron Courville (organizer); Daniel Kammen (organizer); Vipin Kumar (organizer),Organizers,,ai4earth2020.txt
+1,2020,paper,Fully Reversible Neural Networks For Large-scale Surface And Sub-surface Characterization Via Remote Sensing,Bas Peters; Eldad Haber; Keegan Lensink,,,ai4earth2020iclr.txt
+1,2020,paper,In-domain Representation Learning For Remote Sensing,Maxim Neumann; André Susano Pinto; Xiaohua Zhai; Neil Houlsby,,,ai4earth2020iclr.txt
+1,2020,session,Talks and panels,,,,ai4earth2020iclr.txt
+1,2020,invited,Using Machine Learning And Model Interpretation And Visualization Techniques To Gain Physical Insights In Atmospheric Science,Amy McGovern,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,Surrogate Sea Ice Model Enables Efficient Tuning,Kelly Kochanski,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,Hydronets: Leveraging River Structure for Hydrologic Modeling,Zach Moshe,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,Building Disaster Damage Assessment in Satellite Imagery with Multi-Temporal Fusion,Ethan Weber & Hassan Kane,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,Climatenet: Bringing The Power Of Deep Learning To Weather And Climate Sciences Via Open Datasets And Architectures,Lukas Kapp-Schwoerer,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,WeatherBench: A benchmark dataset for data-driven weather forecasting,Stephan Rasp,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,Infrared Solar Module Dataset For Anomaly Detection,Edward W Obropta,Talks and panels,,ai4earth2020iclr.txt
+1,2020,invited,AquaNet,Ankush Khandelwal,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Accurate Air Quality Prediction: A Physical-temporal Collection Model,Haolin Fei,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,A Random Forest Model For The Probability Of Large Wildfires In California,Jing Li,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Generalization Properties Of Machine Learning Based Weather Model Downscaling,Ashray Manepalli,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,A Probabilistic Graphical Model Approach To Identifying Spatial Changes In Monthly Precipitation Under Climate Change,Adway Mitra,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,"Detection Of Housing And Agriculture Areas On Dry-riverbeds For The Evaluation Of Risk By Landslides Using Low-resolution Satellite Imagery Based On Deep Learning. Study Zone: Lima, Peru",Brian Cerrón,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,"Geo-spatial Approach For Assessing The Impact Of Land-use And Land-cover Change On Groundwater Recharge: A Case Study In Akaki Catchment, Central Ethiopia",Mearg Belay B. Shibeshi,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Hierarchical Attentive Modeling Of Earthquake Signals,Seyed M Mousavi,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Semi-supervised Clustering For Oil Prospectivity,Tue Boesen,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Modeling Hydrocarbons Flow From Earth Using Deep Learning,Hadeer A El Ashhab,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Embedding Hard Physical Constraints In Convolutional Neural Networks For 3d Turbulence,Arvind T Mohan,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Wavelet-powered Neural Networks For Turbulence,Arvind T Mohan,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Time-varying Semantic Representations Of Planetary Observations For Discovering Novelties,Srija Chakraborty,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Gaganet: End-to-end Multivariate Time Series Imputation And Prediction With Gated Generated Adversarial Networks,Taesung Kim,Talks and panels,,ai4earth2020iclr.txt
+1,2020,talk,Dataset Labeling Paper: AI-based Earthquake Signal Detection And Processing,Seyed M Mousavi,Talks and panels,,ai4earth2020iclr.txt
+1,2020,session,Organizers,,,,ai4earth2020iclr.txt
+1,2020,talk,Organizing committee,Surya Karthik Mukkavilli (organizer); Kelly Kochanski (organizer); Johanna Hansen (organizer); Trooper Sanders (organizer); Pierre Gentine (organizer); Mary C Hill (organizer); Gregory Dudek (organizer); Aaron Courville (organizer); Vipin Kumar (organizer),Organizers,,ai4earth2020iclr.txt
+2,2020,paper,DeepFish: A realistic fish‑habitat dataset to evaluate algorithms for underwater visual analysis,Alzayat Saleh; Issam Hadj Laradji; David Vázquez,,,ai4earth2020neurips.txt
+2,2020,paper,Automatic three‐dimensional mapping for tree diameter measurements in inventory operations,Jean-François Tremblay; Martin Beland; Richard Gagnon; François Pomerleau; Philippe Giguère,,,ai4earth2020neurips.txt
+2,2020,paper,Graph Learning for Inverse Landscape Genetics,Prathamesh Dharangutte; Christopher Musco,,,ai4earth2020neurips.txt
+2,2020,paper,Understanding Climate Impacts on Vegetation with Gaussian Processes in Granger Causality,Miguel Morata-Dolz; Diego Bueso; Maria Piles; Gustau Camps-Valls,,,ai4earth2020neurips.txt
+2,2020,paper,Efficient Reservoir Management through Deep Reinforcement Learning,Xinrun Wang; Tarun Nair; Haoyang Li; Yuh Sheng Reuben Wong; Nachiket Kelkar; Srinivas Vaidyanathan; Rajat Nayak; Bo An; Jagdish Krishnaswamy; Milind Tambe,,,ai4earth2020neurips.txt
+2,2020,paper,Generating Synthetic Multispectral Satellite Imagery from Sentinel-2,Tharun Mohandoss; Aditya Kulkarni; Daniel Northrup; Ernest Mwebaze; Hamed Alemohammad,,,ai4earth2020neurips.txt
+2,2020,paper,WildfireDB: A Spatio-Temporal Dataset Combining Wildfire Occurrence with Relevant Covariates,Samriddhi Singla; Tina Diao,,,ai4earth2020neurips.txt
+2,2020,paper,LandCoverNet: A global benchmark land cover classification training dataset,Hamed Alemohammad; Kevin Booth,,,ai4earth2020neurips.txt
+2,2020,paper,Applying Machine Learning to Crowd-sourced Data from Earthquake Detective,Omkar Ranadive; Suzan van der Lee; Vivian Tang; Kevin Chao,,,ai4earth2020neurips.txt
+2,2020,paper,Developing High Quality Training Samples for Deep Learning Based Local Climate Classification in Korea,Minho Kim; Doyoung Jeong; Hyoungwoo Choi; Yongil Kim,,,ai4earth2020neurips.txt
+2,2020,paper,Optimising Placement of Pollution Sensors in Windy Environments,Sigrid Passano Hellan; Christopher G. Lucas; Nigel H. Goddard,,,ai4earth2020neurips.txt
+2,2020,paper,Unsupervised Regionalization of Particle-resolved Aerosol Mixing State Indices on the Global Scale,Zhonghua Zheng; Joseph Ching; Jeffrey H. Curtis; Yu Yao; Peng Xu; Matthew West; Nicole Riemer,,,ai4earth2020neurips.txt
+2,2020,paper,Semantic Segmentation of Medium-Resolution Satellite Imagery using Conditional Generative Adversarial Networks,Aditya Kulkarni; Tharun Mohandoss; Daniel Northrup; Ernest Mwebaze; Hamed Alemohammad,,,ai4earth2020neurips.txt
+2,2020,paper,Spectral Unmixing With Multinomial Mixture Kernel and Wasserstein Generative Adversarial Loss,Savas Özkan; Gozde Bozdagi Akar,,,ai4earth2020neurips.txt
+2,2020,paper,Towards Automated Satellite Conjunction Management with Bayesian Deep Learning,Francesco Pinto; Giacomo Acciarini; Sascha Metz; Sarah Boufelja; Sylvester Kaczmarek; Klaus Merz; José A. Martinez-Heras; Francesca Letizia; Christopher Bridges; Atilim Günes Baydin,,,ai4earth2020neurips.txt
+2,2020,paper,Inductive Predictions of Extreme Hydrologic Events in The Wabash River Watershed,Nicholas Majeske; Bidisha Abesh; Chen Zhu; Ariful Azad,,,ai4earth2020neurips.txt
+2,2020,session,Talks and panels,,,,ai4earth2020neurips.txt
+2,2020,talk,Sensors and Sampling,Johanna Hansen,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Yogesh Girdhar - Enabling Vision Guided Interactive Exploration in Bandwidth Limited Environments,Yogesh A Girdhar,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Eyes in the sky without boots on the ground: Using satellites and machine learning to monitor agriculture and food security during COVID-19,Hannah Kerner,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,"Autonomous Robot Manipulation for Planetary Science: Mars Sample Return, Climbing Lava Tubes",Renaud Detry,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Ecology,Natasha Dudek,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Dan Morris,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Giulio De Leo,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Segmentation of Soil Degradation Sites in Swiss Alpine Grasslands with Deep Learning,Maxim Samarin,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Novel application of Convolutional Neural Networks for the meta-modeling of large-scale spatial data,Kiri Stern,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Interpreting the Impact of Weather on Crop Yield Using Attention,Tryambak Gangopadhyay,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Water,Surya Karthik Mukkavilli,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Pierre Gentine,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,A Machine Learner's Guide to Streamflow Prediction,Martin Gauch,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,A Deep Learning Architecture for Conservative Dynamical Systems: Application to Rainfall-Runoff Modeling,Grey Nearing,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Dynamic Hydrology Maps from Satellite-LiDAR Fusion,Gonzalo M García,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Milind Tambe,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Atmosphere,Tom Beucler,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Michael Pritchard,Mike Pritchard,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Elizabeth Barnes,Elizabeth A. Barnes,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Spatio-temporal segmentation and tracking of weather patterns with light-weight Neural Networks,Lukas Kapp-Schwoerer,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Leveraging Lightning with Convolutional Recurrent AutoEncoder and ROCKET for Severe Weather Detection,Nadia Ahmed,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Towards Data-Driven Physics-Informed Global Precipitation Forecasting from Satellite Imagery,Valentina Zantedeschi,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,"Simulations, Physics-guided, and ML Theory",Karthik Kashinath,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Stephan Mandt,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Rose Yu,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Multiresolution Tensor Learning for Efficient and Interpretable Spatiotemporal Analysis,Raechel Walker,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Climate-StyleGAN : Modeling Turbulent ClimateDynamics Using Style-GAN,Rishabh Gupta,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Interpretable Deep Generative Spatio-Temporal Point Processes,Shixiang Zhu,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Completing physics-based model by learning hidden dynamics through data assimilation,Arthur Filoche,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,People-Earth,Mayur Mudigonda,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Solid Earth,Kelly Kochanski,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Soft Attention Convolutional Neural Networks for Rare Event Detection in Sequences,Mandar Kulkarni,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,An End-to-End Earthquake Monitoring Method for Joint Earthquake Detection and Association using Deep Learning,Weiqiang Zhu,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Single-Station Earthquake Location Using Deep Neural Networks,Seyed M Mousavi,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Framework for automatic globally optimal well log correlation,Oleh Datskiv,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Benchmark Datasets,Karthik Kashinath,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Talk,Stephan Rasp,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,RainBench: Enabling Data-Driven Precipitation Forecasting on a Global Scale,Catherine Tong,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,An Active Learning Pipeline to Detect Hurricane Washover in Post-Storm Aerial Images,Evan Goldstein,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Workshop Closing Remarks,Surya Karthik Mukkavilli,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Bias correction of global climate model using machine learning algorithms to determine meteorological variables in different tropical climates of Indonesia,Juan Nathaniel,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Temporally Weighting Machine Learning Models for High-Impact Severe Hail Prediction,Amanda Burke,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Integrating data assimilation with structurally equivariant spatial transformers: Physically consistent data-driven models for weather forecasting,Ashesh Chattopadhyay,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,MonarchNet: Differentiating Monarch Butterflies from Those with Similar Appearances,Thomas Chen,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Nowcasting Solar Irradiance Over Oahu,Peter Sadowski,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Interpretability in Convolutional Neural Networks for Building Damage Classification in Satellite Imagery,Thomas Chen,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Domain Adaptive Shake-shake Residual Network for Corn Disease Recognition,Yuan Fang,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,A Comparison of Data-Driven Models for Predicting Stream Water Temperature,Helen Weierbach,Talks and panels,,ai4earth2020neurips.txt
+2,2020,talk,Predicting Streamflow By Using BiLSTM with Attention from heterogeneous spatiotemporal remote sensing products,Udit Bhatia - IITGN,Talks and panels,,ai4earth2020neurips.txt
+2,2020,session,Organizers,,,,ai4earth2020neurips.txt
+2,2020,talk,Organizing committee,Surya Karthik Mukkavilli (organizer); Johanna Hansen (organizer); Natasha Dudek (organizer); Tom Beucler (organizer); Kelly Kochanski (organizer); Mayur Mudigonda (organizer); Karthik Kashinath (organizer); Amy McGovern (organizer); Paul D Miller (organizer); Chad Frischmann (organizer); Pierre Gentine (organizer); Gregory Dudek (organizer); Aaron Courville (organizer); Daniel Kammen (organizer); Vipin Kumar (organizer),Organizers,,ai4earth2020neurips.txt
+3,2022,paper,Don't Pay Attention to the Noise: Learning Self-supervised Light Curve Representations with a Denoising Time Series Transformer,Mario Morvan; Nikolaos Nikolaou; Kai Yip; Ingo Waldmann,,,ai4earth2022.txt
+3,2022,paper,Group Equivariant Neural Networks for Spectropolarimetric Inversions in Solar Astronomy,Michael Ito; Ian Cunnyngham; Xudong Sun; Peter Sadowski,,,ai4earth2022.txt
+3,2022,paper,MIMSS: A Dataset to evaluate Multi-Image Multi-Spectral Super-Resolution on Sentinel 2,Muhammed Razzak; Gonzalo Mateo-Garcia; Gurvan Lecuyer; Gomez-Chova Luis; Yarin Gal; Freddie Kalaitzis,,,ai4earth2022.txt
+3,2022,paper,Learning latent representations for operational nitrogen response rate prediction,Christos Pylianidis; Ioannis N. Athanasiadis,,,ai4earth2022.txt
+3,2022,paper,Towards Fast Simulation of Environmental Fluid Mechanics with Multi-Scale Graph Neural Networks,Mario Lino Valencia; Stathi Fotiadis; Anil Bharath; Chris Cantwell,,,ai4earth2022.txt
+3,2022,paper,Learning Large-scale Subsurface Simulations with a Hybrid Graph Network Simulator,Tailin Wu; Qinchen Wang; Yinan Zhang; Zhitao Ying; Kaidi Cao; Rok Sosic; Ridwan Jalali; Hassan Hamam; Marko Maucec; Jure Leskovec,,,ai4earth2022.txt
+3,2022,paper,FourCastNet: A Data-driven Model for High-resolution Weather Forecasts using Adaptive Fourier Neural Operators,Jaideep Pathak; Shashank Subramanian; Peter Harrington; Sanjeev Raja; Ashesh Chattopadhyay; Morteza Mardani; Thorsten Kurth; David M. Hall; Zongyi Li; Kamyar Azizzadenesheli; Pedram Hassanzadeh; Karthik Kashinath; Anima Anandkumar,,,ai4earth2022.txt
+3,2022,paper,Street-Level Air Pollution Modelling with Graph Gaussian Processes,Thomas Pinder; Kathryn Turnbull; Christopher Nemeth; David Leslie,,,ai4earth2022.txt
+3,2022,paper,Trainable Wavelet Neural Network for Non-Stationary Signals,Jason Stock; Charles Anderson,,,ai4earth2022.txt
+3,2022,paper,Neural Operator with Regularity Structure for Modeling Dynamics Driven by SPDEs,Peiyan Hu; Qi Meng; Bingguang Chen; Shiqi Gong; Yue Wang; Wei Chen; Rongchan Zhu; Zhi-Ming Ma; Tie-Yan Liu,,,ai4earth2022.txt
+3,2022,paper,Convolutional autoencoders for spatially-informed ensemble post-processing,Sebastian Lerch; Kai Polsterer,,,ai4earth2022.txt
+3,2022,paper,Testing Interpretability Techniques for Deep Statistical Climate Downscaling,Jose González-Abad; Jorge Baño-Medina; José Manuel Gutiérrez,,,ai4earth2022.txt
+3,2022,paper,Meta-Learning and Self-Supervised Pretraining for Storm Event Imagery Translation,Ileana Rugina; Rumen R Dangovski; Mark Veillette; Pooya Khorrami; Brian Cheung; Olga Simek; Marin Soljacic,,,ai4earth2022.txt
+3,2022,paper,Reinforcement Learning State Estimation for High-Dimensional Nonlinear Systems,Saviz Mowlavi; mouhacine Benosman; Saleh Nabi,,,ai4earth2022.txt
+3,2022,paper,Learning Directed Structure for Multi-Output Gaussian Processes with the AcyGP Model,Benjamin J Ayton; Richard Camilli; Brian Williams,,,ai4earth2022.txt
+3,2022,paper,Multimodel Ensemble Predictions of Precipitation using Bayesian Neural Networks,Ming Fan; Dan Lu; Deeksha Rastogi,,,ai4earth2022.txt
+3,2022,paper,Unsupervised Downscaling of Sea Surface Height with Deep Image Prior,Arthur Filoche; Théo Archambault; Dominique Béréziat; Anastase Charantonis,,,ai4earth2022.txt
+3,2022,paper,Comparing Loss Representations for SAR Sea Ice Concentration Charting,Andrzej Kucik; Andreas Stokholm,,,ai4earth2022.txt
+3,2022,paper,Practical Advances in Short-Term Spectral Wave Forecasting with SWRL Net,Chloe Dawson; Noah Reneau; Brian Hutchinson; Sean Crosby,,,ai4earth2022.txt
+3,2022,paper,An interpretable machine learning model for advancing terrestrial ecosystem predictions,Dan Lu; Daniel Ricciuto; Siyan Liu,,,ai4earth2022.txt
+3,2022,paper,A weakly supervised framework for high-resolution crop yield forecasts,Dilli Paudel; Diego Marcos; Allard de Wit; Hendrik Boogaard; Ioannis N. Athanasiadis,,,ai4earth2022.txt
+3,2022,paper,Invertible neural networks for E3SM land model calibration and simulation,Dan Lu; Daniel Ricciuto; Jiaxin Zhang,,,ai4earth2022.txt
+3,2022,paper,Hurricane Forecasting: A Novel Multimodal Machine Learning Approach,Léonard Boussioux; Cynthia Zeng; Théo Guenais; Dimitris Bertsimas,,,ai4earth2022.txt
+3,2022,paper,GRASP EARTH: Intuitive Software for Discovering Changes on the Planet,Waku Hatakeyama; Shiro Kawakita; Ryohei Izawa; Masanari Kimura,,,ai4earth2022.txt
+3,2022,paper,Imbalance-Aware Learning for Deep Physics Modeling,Takahito Yoshida; Takaharu Yaguchi; Takashi Matsubara,,,ai4earth2022.txt
+3,2022,paper,Machine learning based surrogate modelling and parameter identification for wildfire forecasting,Sibo Cheng; Rossella Arcucci,,,ai4earth2022.txt
+3,2022,paper,MACHINE LEARNING FOR BENTHIC TAXON IDENTIFICATION,Aiswarya Vellappally; Mckenzie Love; Freya Watkins; Song Hou; Tim Jackson-Bue,,,ai4earth2022.txt
+3,2022,paper,Interpretable Climate Change Modeling with Progressive Cascade Networks,Charles Anderson; Jason Stock; David Anderson,,,ai4earth2022.txt
+3,2022,paper,Conditional Emulation of Global Precipitation with Generative Adversarial Networks,Alexis Ayala; Chris Drazic; Seth Bassetti; Eric Slyman; Brenna Nieva; Piper Wolters; Kyle Bittner; Claudia Tebaldi; Ben Kravitz; Brian Hutchinson,,,ai4earth2022.txt
+3,2022,paper,Deep Learning-Based Surrogate Modelling of Thermal Plumes for Shallow Subsurface Temperature Approximation,Raphael Leiteritz; Kyle Davis; Miriam Schulte; Dirk Pflüger,,,ai4earth2022.txt
+3,2022,paper,"Improving remote monitoring of carbon stock in tropical forests with machine learning, a case study in Indonesian Borneo",Andrew Chamberlin; Krti Tallam; Zac Liu; Giulio De Leo,,,ai4earth2022.txt
+3,2022,paper,Development and Statistical Analysis of an Automated Meteor Detection Pipeline for GOES Weather Satellites,Jeffrey Smith; Robert Morris; Randolph Longenbaugh; Alexandria Clark; Jessie Dotson; Nina McCurdy; Christopher Henze,,,ai4earth2022.txt
+3,2022,paper,Inferring Antarctica’s Geology with a Variation of Information Inversion and Machine Learning,Mareen Lösing; Max Moorkamp; Jörg Ebbing,,,ai4earth2022.txt
+3,2022,paper,DRIFT-NCRN: A BENCHMARK DATASET FOR DRIFTER TRAJECTORY PREDICTION,Johanna Hansen; Khalil Virji; Travis Manderson; David Meger; Gregory Dudek,,,ai4earth2022.txt
+3,2022,paper,APOGEE Net: An expanded spectral model of both low mass and high mass stars,Dani Sprague; Connor Culhane; Marina Kounkel; Richard Olney; Kevin Covey; Brian Hutchinson,,,ai4earth2022.txt
+3,2022,paper,A multi-modal representation of El Nino Southern Oscillation Diversity,Jakob Schlör; Bedartha Goswami,,,ai4earth2022.txt
+3,2022,paper,Monitoring a High-Arctic food web from space with machine learning,Éliane Duchesne; Marie-Christine Cadieux; Gilles Gauthier; Joël Bêty; Pierre Legagneux; Audrey Durand,,,ai4earth2022.txt
+3,2022,paper,Geospatial Deep Learning Technique to Detect and Classify Geo-structure Failures in Mississippi,Rakesh Salunke; Mohammad Sadik Khan,,,ai4earth2022.txt
+3,2022,session,Talks and panels,,,,ai4earth2022.txt
+3,2022,talk,"Explainable, Interpretable, and Trustworthy AI for the Earth Sciences",Amy McGovern,Talks and panels,,ai4earth2022.txt
+3,2022,talk,Model Interpretability as Key Trust Element for Onboard Science Autonomy,Lukas Mandrake,Talks and panels,,ai4earth2022.txt
+3,2022,talk,Connecting With A Restored Wetland Via A Large-Scale Multimodal Sensor Deployment,Joseph Paradiso,Talks and panels,,ai4earth2022.txt
+3,2022,talk,"Automatically identifying, counting, and describing wild animals in camera-trap images with deep learning",Jeff Clune,Talks and panels,,ai4earth2022.txt
+3,2022,talk,Dissipative Hamiltonian Neural Networks: Learning Dissipative and Conservative Dynamics Separately,Samuel Greydanus,Talks and panels,,ai4earth2022.txt
+3,2022,talk,Detection of southern sea otters (Enhydra lutris nereis) from aerial imaging on the Monterey Peninsula,Margaret Daly,Talks and panels,,ai4earth2022.txt
+3,2022,talk,Explaining Unsupervised Detections of Natural Hazards from Multispectral Satellite Image Time-Series,Srija Chakraborty,Talks and panels,,ai4earth2022.txt
+3,2022,panel,Panel discussion on the future of model interpretability in the Earth and Space Sciences,Andrew Ross; Leilani Gilpin; Natasha Dudek; Antonios Mamalakis; Karianne Bergen,Talks and panels,,ai4earth2022.txt
+3,2022,session,Organizers,,,,ai4earth2022.txt
+3,2022,talk,Organizing committee,Natasha Dudek (organizer); Karianne Bergen (organizer); Stewart Jamieson (organizer); Valentin Tertius Bickel (organizer); Will Chapman (organizer); Johanna Hansen (organizer),Organizers,,ai4earth2022.txt

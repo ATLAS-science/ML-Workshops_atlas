@@ -1,0 +1,11 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,EvalNE: A Framework for Evaluating Network Embeddings on Link Prediction,Alexandru Mara; Jefrey Lijffijt; Tijl De Bie,,,rml2019.txt
+1,2019,paper,Reproducibility and Stability Analysis in Metric-Based Few-Shot Learning,Thomas Boquet; Laure Delisle; Denis Kochetkov; Nathan Schucher; Boris N. Oreshkin; Julien Cornebise,,,rml2019.txt
+1,2019,paper,Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations,Francesco Locatello; Stefan Bauer; Mario Lucic; Gunnar Rätsch; Sylvain Gelly; Bernhard Schölkopf; Olivier Bachem,,,rml2019.txt
+1,2019,paper,Reproducing Meta-learning with differentiable closed-form solvers,Arnout Devos; Sylvain Chatel; Matthias Grossglauser,,,rml2019.txt
+1,2019,paper,A Hitchhiker's Guide to Statistical Comparisons of Reinforcement Learning Algorithms,Cédric Colas; Olivier Sigaud; Pierre-Yves Oudeyer,,,rml2019.txt
+1,2019,paper,simple_rl: Reproducible Reinforcement Learning in Python,David Abel,,,rml2019.txt
+1,2019,paper,Reproducibility in Machine Learning for Health,Matthew B. A. McDermott; Shirly Wang; Nikki Marinsek; Rajesh Ranganath; Marzyeh Ghassemi; Luca Foschini,,,rml2019.txt
+1,2019,paper,Minigo: A Case Study in Reproducing Reinforcement Learning Research,Brian Lee; Andrew Jackson; Tom Madams; Seth Troisi; Derek Jones,,,rml2019.txt
+1,2019,session,Organizers,,,,rml2019.txt
+1,2019,talk,Organizing committee,Nan Rosemary Ke (organizer); Alex Lamb (organizer); Anirudh Goyal (organizer); Olexa Ivan Bilaniuk (organizer); Aaron Courville (organizer); Yoshua Bengio (organizer),Organizers,,rml2019.txt

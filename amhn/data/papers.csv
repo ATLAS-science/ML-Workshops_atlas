@@ -2,12 +2,12 @@ edition,year,kind,title,people,session,track,programme
 1,2023,paper,Rapid Learning without Catastrophic Forgetting in the Morris Water Maze,Raymond Wang; Jaedong Hwang; Akhilan Boopathy; Ila Fiete,,,amhn2023.txt
 1,2023,paper,Sequential Learning and Retrieval in a Sparse Distributed Memory: The K-winner Modern Hopfield Network,Shaunak Bhandarkar; James McClelland,,,amhn2023.txt
 1,2023,paper,In search of dispersed memories: Generative diffusion models are associative memory networks,Luca Ambrogioni,,,amhn2023.txt
-1,2023,paper,The Exponential Capacity of Dense Associative Memories,Carlo Lucibello; Marc Mézard,,,amhn2023.txt
+1,2023,paper,The Exponential Capacity of Dense Associative Memories,Carlo Lucibello; Marc Mezard,,,amhn2023.txt
 1,2023,paper,Hopfield Networks meet Software Engineering,Blaise Aguera y Arcas; Olawale Onabola; Bao Pham; Benjamin Hoover; Hendrik Strobelt,,,amhn2023.txt
 1,2023,paper,Hopfield Boosting for Out-of-Distribution Detection,Claus Hofmann; Simon Schmid; Bernhard Lehner; Daniel Klotz; Sepp Hochreiter,,,amhn2023.txt
 1,2023,paper,Associative Transformer Is A Sparse Representation Learner,Yuwei Sun; Hideya Ochiai; Zhirong Wu; Stephen Lin; Ryota Kanai,,,amhn2023.txt
 1,2023,paper,Retrieving $k$-Nearest Memories with Modern Hopfield Networks,Alexander Davydov; Sean Jaffe; Ambuj K Singh; Francesco Bullo,,,amhn2023.txt
-1,2023,paper,Sparse Modern Hopfield Networks,André Martins; Vlad Niculae; Daniel McNamee,,,amhn2023.txt
+1,2023,paper,Sparse Modern Hopfield Networks,Andre Martins; Vlad Niculae; Daniel McNamee,,,amhn2023.txt
 1,2023,paper,Controlling the bifurcations of attractors in modern Hopfield networks,Maria Yampolskaya; Pankaj Mehta,,,amhn2023.txt
 1,2023,paper,Training a Hopfield Variational Autoencoder with Equilibrium Propagation,Tom Van Der Meersch; Johannes Deleu; Thomas Demeester,,,amhn2023.txt
 1,2023,paper,In-Context Exemplars as Clues to Retrieving from Large Associative Memory,Jiachen Zhao,,,amhn2023.txt
@@ -47,3 +47,95 @@ edition,year,kind,title,people,session,track,programme
 1,2023,talk,Biologically-inspired adaptive learning in the Hopfield-network based self-optimization model,Aisha Belhadi,Talks and panels,,amhn2023.txt
 1,2023,session,Organizers,,,,amhn2023.txt
 1,2023,talk,Organizing committee,Parikshit Ram (organizer); Hilde Kuehne (organizer); Daniel Lee (organizer); Cengiz Pehlevan (organizer); Mohammed Zaki (organizer); Lenka Zdeborová (organizer),Organizers,,amhn2023.txt
+2,2025,paper,"Oscillator associative memories facilitate high-capacity, compositional inference",Christopher Kymn; Connor Bybee; Zeyu Yun; Denis Kleyko; Bruno Olshausen,,,amhn2025.txt
+2,2025,paper,Investigating Hopfield networks on graphs: learning invariance and storing orbits,Michael Murray; Christopher Hillar,,,amhn2025.txt
+2,2025,paper,How Linearly Associative are Memories in Large Language Models?,Akshat Gupta; Nehal Sindhu; Gopala Anumanchipalli,,,amhn2025.txt
+2,2025,paper,Can memory networks play a role in task-specific modulation of neural circuits?,Susmit Agrawal; Krishn Kher; Madhumitha V; Vineeth Balasubramanian,,,amhn2025.txt
+2,2025,paper,MemLLM: Finetuning LLMs to Use Explicit Read-Write Memory,Seyed MohammadAli Modarressi; Abdullatif Köksal; Ayyoob Imani; Mohsen Fayyaz; Hinrich Schuetze,,,amhn2025.txt
+2,2025,paper,Memorization to Generalization: Emergence of Diffusion Models from Associative Memory Networks,Bao Pham; Gabriel Raya; Matteo Negri; Mohammed J Zaki; Luca Ambrogioni; Dmitry Krotov,,,amhn2025.txt
+2,2025,paper,In-context denoising with one-layer transformers: connections between attention and associative memory retrieval,Matthew Smart; Alberto Bietti; Anirvan Sengupta,,,amhn2025.txt
+2,2025,paper,Decision Trees That Remember: Gradient-Based Learning of Recurrent Decision Trees with Memory,Sascha Marton; Moritz Schneider; Jannik Brinkmann; Stefan Lüdtke; Christian Bartelt; Heiner Stuckenschmidt,,,amhn2025.txt
+2,2025,paper,Effects of Feature Correlations on Associative Memory Capacity,Stefan Bielmeier; Gerald Friedland,,,amhn2025.txt
+2,2025,paper,Training Deep Predictive Coding Networks,Chang Qi; Thomas Lukasiewicz; Tommaso Salvatori,,,amhn2025.txt
+2,2025,paper,Associative Memory Learning Through Redundancy Maximization,Mark Blümel; David Ehrlich; Andreas C. Schneider; Abdullah Makkeh; Marcel Graetz; Valentin Neuhaus; Viola Priesemann; Michael Wibral,,,amhn2025.txt
+2,2025,paper,BEYOND DISORDER: UNVEILING COOPERATIVENESS IN MULTIDIRECTIONAL ASSOCIATIVE MEMORIES,Andrea Alessandrelli; Adriano Barra; Federico Ricci-Tersenghi; Andrea Ladiana; Andrea Lepre,,,amhn2025.txt
+2,2025,paper,Dense Hopfield Networks with Hierarchical Memories,Aditya Cowsik; Adithya Sriram,,,amhn2025.txt
+2,2025,paper,Hierarchical Episodic Memory in LLMs via Multi-Scale Event Organization,Martin A Benfeghoul; Haitham Bou Ammar; Jun Wang; Zafeirios Fountas,,,amhn2025.txt
+2,2025,paper,Selective Association in Context Memory for Task-Specific Video Understanding,Shaurjya Mandal; Nutan Sharma,,,amhn2025.txt
+2,2025,paper,Multi-channel pattern reconstruction through $L$-directional associative memories,Alberto Fachechi; Elena Agliari; Andrea Alessandrelli; Paulo Duarte Mourão,,,amhn2025.txt
+2,2025,paper,Learning Memory Mechanisms for Decision Making through Demonstration,William Yue; Bo Liu; Peter Stone,,,amhn2025.txt
+2,2025,paper,Distilled Feedforward Networks Are As Robust as Energy-Based Models trained with Equilibrium Propagation,Siddharth Mansingh; Garrett Kenyon; Michael Teti,,,amhn2025.txt
+2,2025,paper,Modern Hopfield Networks with Continuous-Time Memories,Saul Santos; António Farinhas; Daniel McNamee; Andre Martins,,,amhn2025.txt
+2,2025,paper,Autonomous Memory Rehearsal in Associative Memory Networks and its Implications for Biologically Plausible Continuous Learning,Paul Saighi; Marcelo Rozenberg,,,amhn2025.txt
+2,2025,paper,"Pseudo-likelihood produces associative memories able to generalize, even for asymmetric couplings",Francesco D'Amico; Saverio Rossi; Luca Maria Del Bono; Matteo Negri,,,amhn2025.txt
+2,2025,paper,Lurie networks with $k$-contracting dynamics,Carl Richardson; Matthew Turner; Steve Gunn,,,amhn2025.txt
+2,2025,paper,Test-time scaling meets associative memory: Challenges in subquadratic models,Hamza T. Chaudhry; Mohit Makarand Kulkarni; Cengiz Pehlevan,,,amhn2025.txt
+2,2025,paper,Sequential Pattern Retrieval: New Representations Inspired by Non-equilibrium Physics and Associative Memory Models,Matthew Du; Agnish Kumar Behera; Suriyanarayanan Vaikuntanathan,,,amhn2025.txt
+2,2025,paper,The Capacity of Modern Hopfield Networks under the Data Manifold Hypothesis,Beatrice Achilli; Luca Ambrogioni; Carlo Lucibello; Marc Mezard; Enrico Ventura,,,amhn2025.txt
+2,2025,paper,Limits of Deep Learning: Sequence Modeling through the Lens of Complexity Theory,Nikola Zubic; Federico Soldà; Aurelio Sulser; Davide Scaramuzza,,,amhn2025.txt
+2,2025,paper,Re:Frame - Retrieving Experience From Associative Memory,Daniil Zelezetsky; Egor Cherepanov; Aleksey Kovalev; Aleksandr Panov,,,amhn2025.txt
+2,2025,paper,Working Memory Attack on LLMs,Bibek Upadhayay; Vahid Behzadan; Amin Karbasi,,,amhn2025.txt
+2,2025,paper,Hierarchical Hopfield Network Decomposition: A Spiked Covariance Framework for Latent Prototype Discovery,Saleh Sargolzaei; Luis Rueda,,,amhn2025.txt
+2,2025,paper,Hebbian Sparse Autoencoder,Nikita Kurdiukov; Anton Razzhigaev,,,amhn2025.txt
+2,2025,paper,A BIOLOGICALLY PLAUSIBLE ASSOCIATIVE MEMORY NETWORK,Mohadeseh Shafiei Kafraj; Dmitry Krotov; Brendan Bicknell; Peter Latham,,,amhn2025.txt
+2,2025,paper,Dense Associative Memory with Epanechnikov energy,Benjamin Hoover; Krishna Balasubramanian; Dmitry Krotov; Parikshit Ram,,,amhn2025.txt
+2,2025,paper,Deep Clustering with Associative Memories,Bishwajit Saha; Dmitry Krotov; Mohammed J Zaki; Parikshit Ram,,,amhn2025.txt
+2,2025,session,Talks and panels,,,,amhn2025.txt
+2,2025,talk,Talk,Parikshit Ram,Talks and panels,,amhn2025.txt
+2,2025,talk,Provable neural scaling laws for associative memories,Elvis Dohmatob,Talks and panels,,amhn2025.txt
+2,2025,talk,Talk,Adriano Barra,Talks and panels,,amhn2025.txt
+2,2025,talk,Associative Memory and LLMs,Benjamin Hoover,Talks and panels,,amhn2025.txt
+2,2025,talk,Knowledge Distillation for Random Data: Soft Labels and Similarity Scores May Contain Memorized Information,Freya Behrens,Talks and panels,,amhn2025.txt
+2,2025,session,Organizers,,,,amhn2025.txt
+2,2025,talk,Organizing committee,Julia Kempe (organizer); Dmitry Krotov (organizer); Hilde Kuehne (organizer); Daniel Lee (organizer); Sara Solla (organizer),Organizers,,amhn2025.txt
+3,2026,paper,Adaptive Associative Memory with Differentiable Content-Addressable Memories for Online Learning,Sara Ameli; Ming-Jay Yang; Rishabh Mallik,,,amhn2026.txt
+3,2026,paper,Generative Associative Memory via Equilibrium Matching,Adrian Rodriguez; Benjamin Hoover; Yunhui Guo; Yilun Du,,,amhn2026.txt
+3,2026,paper,Sparse Associative Memories Through the Lens of Compact Kernel Regression,Saul Santos; Nuno Gonçalves; Daniel C McNamee; Marcos Vinicius Treviso; Andre Martins,,,amhn2026.txt
+3,2026,paper,On low-dimensional representations and associative memory energy functions,David Lipshutz,,,amhn2026.txt
+3,2026,paper,Towards Context-Based Retrieval in Associative Memories,Moulik Choraria; Argyrios Gerogiannis; Vidhata Jayaraman; Ankur Mani; Lav R. Varshney,,,amhn2026.txt
+3,2026,paper,Can Local Energy Geometry Predict Per-Pattern Retrieval Reliability in Dense Associative Memories?,Tatiana Petrova,,,amhn2026.txt
+3,2026,paper,The Key to State Reduction in Linear Attention: A Rank-based Perspective,Philipp Nazari; T. Konstantin Rusch,,,amhn2026.txt
+3,2026,paper,Dense Associative Memories with Analog Circuits,Marc Gong Bacvanski; Xincheng You; Dmitry Krotov,,,amhn2026.txt
+3,2026,paper,Intrinsic Dense Associative Memory on Riemannian Manifolds,Zhaoyang Shi; Krishna Balasubramanian,,,amhn2026.txt
+3,2026,paper,Dynamics of modern Hopfield networks,Sofiya Bogakovskaya; Vladimir Fanaskov; Ivan Oseledets,,,amhn2026.txt
+3,2026,paper,Learning to learn dynamical associations with reward-gated local plasticity,Dimitra Maoutsa,,,amhn2026.txt
+3,2026,paper,Boltzmann Routing for Energy-Compatible Mixture of Experts,Bharat Runwal; Bishwajit Saha; Benjamin Hoover; Mauro Martino; Nima Dehmamy,,,amhn2026.txt
+3,2026,paper,Rethinking Machine Unlearning: Models Designed to Forget via Key Deletion,Sonia Laguna; Jorge da Silva Gonçalves; Moritz Vandenhirtz; Alain Ryser; Irene Cannistraci; Julia E Vogt,,,amhn2026.txt
+3,2026,paper,Training a Convergent Energy Transformer with Equilibrium Propagation,Rasmus Høier; Tugdual Kerjan; Benjamin Scellier,,,amhn2026.txt
+3,2026,paper,Optimizing Remasking Schedules for Reasoning in Discrete Diffusion Models,Radostin Cholakov; Zeyneb N. Kaya; Nicole H. Ma,,,amhn2026.txt
+3,2026,paper,Reasoning as Attractor Dynamics: Latent Memory Retrieval via Gibbs-Weighted Energy Minimization,Kanishk Awadhiya,,,amhn2026.txt
+3,2026,paper,Sinkhorn based Associative Memory retrieval using Spherical Hellinger Kantorovich dynamics,Aratrika Mustafi; Soumya Mukherjee,,,amhn2026.txt
+3,2026,paper,To Keep or to Forget: Toward Context-Sensitive Memory in Large Language Models,Noor Ul Zain; Ahsan Adeel,,,amhn2026.txt
+3,2026,paper,Energy Landscapes of Truthfulness in LLM Attention,Sohum Mehta; Shiv Narayan Rai,,,amhn2026.txt
+3,2026,paper,Power-law feature statistics explain test reconstruction gaps in Associative Memories,Sergio E.G. Manfrin; Francesco D'Amico; Marco Gherardi; Aurélien Decelle; Beatriz Seoane; Matteo Negri,,,amhn2026.txt
+3,2026,paper,Continuous-Time Heteroassociative Memory at Biological Timescales,Marc Gong Bacvanski; Liu Ziyin; Tomaso Poggio,,,amhn2026.txt
+3,2026,paper,GradMem: Learning to Write Context into Memory with Test-Time Gradient Descent,Yuri Kuratov; Matvey Kairov; Aydar Bulatov; Ivan Rodkin; Mikhail Burtsev,,,amhn2026.txt
+3,2026,paper,Plan-Aware Automated Context Engineering,Kamer Ali Yuksel; Hassan Sawaf,,,amhn2026.txt
+3,2026,paper,A Dynamical Theory of Sequential Retrieval in Input-Driven Hopfield Networks,Simone Betteti; Sandro Zampieri; Giacomo Baggio,,,amhn2026.txt
+3,2026,paper,Interdomain Attention: Beyond Token-Level Key-Value Memory,Naoki Kiyohara; Harrison Bo Hua Zhu; Zhuo Sun; Wenlong Chen; Samir Bhatt; Yingzhen Li,,,amhn2026.txt
+3,2026,paper,When Memories Collide: Associative Interference Dynamics in Lifelong Agent Memory,Zhaoxiang Feng; Mingyang Yao; David Scott Lewis,,,amhn2026.txt
+3,2026,paper,Thermodynamic Binding: Freezing Chimeric States in Multi-Modal Associative Memories,Elena Agliari; Adriano Barra; Andrea Ladiana; Andrea Lepre,,,amhn2026.txt
+3,2026,paper,Deep Neural Networks as Finite-Step Hopfield Dynamics,Wooyul Jung; Hochan Bang; HEE BIN YOO; Byoung-Tak Zhang,,,amhn2026.txt
+3,2026,paper,Extending LLM Context via Associative Recurrent Memory,Gleb Kuzmin; Ivan Rodkin; Aydar Bulatov; Yuri Kuratov; Timothy Baldwin; Mikhail Burtsev; Artem Shelmanov,,,amhn2026.txt
+3,2026,paper,Language Diffusion Models are Associative Memories,Bao Pham; Mohammed J Zaki; Luca Ambrogioni; Dmitry Krotov; Matteo Negri,,,amhn2026.txt
+3,2026,paper,Energy Minimization for Training Dense Associative Memory,Bao Pham; Benjamin Hoover; Dmitry Krotov; Parikshit Ram,,,amhn2026.txt
+3,2026,paper,Dyadic Learning in Asymmetric ConvNets,Timothy Nest; Rasmus Høier,,,amhn2026.txt
+3,2026,paper,EnergyMap: Unraveling the Data Manifold with Energy-based Dimensionality Reduction,Alec Helbling; Parikshit Ram; Duen Horng Chau; Benjamin Hoover,,,amhn2026.txt
+3,2026,paper,Dense Associative Memory for Gaussian Distributions,Chandan Tankala; Krishna Balasubramanian,,,amhn2026.txt
+3,2026,paper,Parallel Manifold Steering: Efficient Adaptation of Large Associative Memories via Residual Energy Shaping,Kanishk Awadhiya,,,amhn2026.txt
+3,2026,paper,Graph Hopfield Networks: Energy-Based Node Classification with Associative Memory,Alex Wa; Abinav Rao; Rishi Athavale,,,amhn2026.txt
+3,2026,paper,Mixture of Chapters: Scaling Learnt Memory in Transformers,Tasmay Pankaj Tibrewal; Pritish Saha; Ankit Meda; Kunal Singh; Pradeep Moturi,,,amhn2026.txt
+3,2026,paper,Thermal Robustness of Retrieval in Dense Associative Memories: LSE vs LSR Kernels,Tatiana Petrova,,,amhn2026.txt
+3,2026,paper,ASSOCIATIVE RETRIEVAL AS TEST-TIME OPTIMIZATION IN TRANSFORMER ATTENTION,Mahule Roy; Subhas Roy,,,amhn2026.txt
+3,2026,paper,TACE: Token-Aware Chunked Encoding,Parkirat Sandhu; Henry Ndubuaku; Karen Mosoyan; Satyajit Kumar; Justin Lee; Noah Cylich; Jakub Mroz,,,amhn2026.txt
+3,2026,paper,Sharp storage capacity of a simplified model of linear associative memory,Alessio Giorlandino; Sebastian Goldt; Antoine Maillard,,,amhn2026.txt
+3,2026,paper,Algorithmic Analysis of Dense Associative Memory: Finite-Size Guarantees and Adversarial Robustness,Madhava Gaikwad,,,amhn2026.txt
+3,2026,paper,Beyond Scaling Laws: Understanding Transformer Performance with Associative Memory,Xueyan Niu; Bo Bai; Lei Deng; Wei Han,,,amhn2026.txt
+3,2026,paper,"Associative Memory and AI: past, present, and future",James McClelland; Dmitry Krotov; Parikshit Ram,,,amhn2026.txt
+3,2026,session,Talks and panels,,,,amhn2026.txt
+3,2026,talk,Memory for Self-Evolving Multimodal Agents,Paul Liang,Talks and panels,,amhn2026.txt
+3,2026,talk,From Theory to Throughput: Unifying Architectures and Scaling Deep Memory,Meisam Razaviyayn,Talks and panels,,amhn2026.txt
+3,2026,talk,Complementary Learning Systems in Brains and Machines,James McClelland,Talks and panels,,amhn2026.txt
+3,2026,talk,Analog Computing for Associative Memory,Jona Nagerl,Talks and panels,,amhn2026.txt
+3,2026,session,Organizers,,,,amhn2026.txt
+3,2026,talk,Organizing committee,Krishna Balasubramanian (organizer); Benjamin Hoover (organizer); Rogerio Feris (organizer); Julia Kempe (organizer); Hilde Kuehne (organizer); Zhaoyang Shi (organizer),Organizers,,amhn2026.txt

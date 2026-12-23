@@ -1,0 +1,163 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "haet",
+  "short": "HAET",
+  "name": "Hardware-Aware Efficient Training of Deep Learning Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/haet/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2021,
+   "dates": "May 3-7, 2021",
+   "place": "online",
+   "web": "https://iclr.cc/virtual/2021/workshop/2136",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+   "name": "Andreas Moshovos",
+   "aliases": [],
+   "dblp": [
+    "m/AndreasMoshovos"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fan-yang",
+   "name": "Fan Yang",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:francois-leduc-primeau-dblpehxhjaj",
+   "name": "François Leduc-Primeau",
+   "aliases": [],
+   "dblp": [
+    "47/7909"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ghouthi-boukli-hacene-dblpcafxjjie",
+   "name": "Ghouthi Boukli Hacene",
+   "aliases": [],
+   "dblp": [
+    "205/9984"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vahid-partovi-nia-dblpbhixajbc",
+   "name": "Vahid Partovi Nia",
+   "aliases": [],
+   "dblp": [
+    "178/0912"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:vincent-gripon-dblpgexdafi",
+   "name": "Vincent Gripon",
+   "aliases": [],
+   "dblp": [
+    "64/3058"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "haet2021:000",
+   "edition": 1,
+   "year": 2021,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "haet2021:001",
+   "edition": 1,
+   "year": 2021,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:ghouthi-boukli-hacene-dblpcafxjjie",
+     "as_printed": "Ghouthi Boukli Hacene",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vincent-gripon-dblpgexdafi",
+     "as_printed": "Vincent Gripon",
+     "role": "organizer"
+    },
+    {
+     "id": "name:francois-leduc-primeau-dblpehxhjaj",
+     "as_printed": "François Leduc-Primeau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:vahid-partovi-nia-dblpbhixajbc",
+     "as_printed": "Vahid Partovi Nia",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fan-yang",
+     "as_printed": "Fan Yang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:andreas-moshovos-dblpmxandreasmoshovos",
+     "as_printed": "Andreas Moshovos",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

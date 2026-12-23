@@ -1,0 +1,331 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "dmlr",
+  "short": "DMLR",
+  "name": "Data-centric Machine Learning Research",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/dmlr/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "May 7-11, 2024",
+   "place": "Vienna, Austria",
+   "web": "https://iclr.cc/virtual/2024/workshop/20587",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:alicia-parrish-dblpceixhfee",
+   "name": "Alicia Parrish",
+   "aliases": [],
+   "dblp": [
+    "248/7544"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bernard-koch-dblpcejxcfhe",
+   "name": "Bernard Koch",
+   "aliases": [],
+   "dblp": [
+    "249/2574"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:bolei-ma-dblpdfcxegjd",
+   "name": "Bolei Ma",
+   "aliases": [],
+   "dblp": [
+    "352/4693"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chanjun-park",
+   "name": "Chanjun Park",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:danilo-brajovic-dblpdcjxegbc",
+   "name": "Danilo Brajovic",
+   "aliases": [],
+   "dblp": [
+    "329/4612"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:fatimah-alzamzami-dblpedbxcgdc",
+   "name": "Fatimah Alzamzami",
+   "aliases": [],
+   "dblp": [
+    "431/2632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:holger-caesar-dblpbcfxhega",
+   "name": "Holger Caesar",
+   "aliases": [],
+   "dblp": [
+    "125/7460"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jerone-andrews-dblpcccxchbd",
+   "name": "Jerone Andrews",
+   "aliases": [],
+   "dblp": [
+    "222/2713"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lilith-bat-leah-dblpdgbxhbaa",
+   "name": "Lilith Bat-Leah",
+   "aliases": [],
+   "dblp": [
+    "361/7100"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:manil-maskey-dblpaixdeej",
+   "name": "Manil Maskey",
+   "aliases": [],
+   "dblp": [
+    "08/3449"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mayee-chen-dblpbfdxacbb",
+   "name": "Mayee Chen",
+   "aliases": [],
+   "dblp": [
+    "153/0211"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:paolo-climaco-dblpdejxicba",
+   "name": "Paolo Climaco",
+   "aliases": [],
+   "dblp": [
+    "349/8210"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:praveen-paritosh-dblpchxfiig",
+   "name": "Praveen Paritosh",
+   "aliases": [],
+   "dblp": [
+    "27/5886"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sang-truong",
+   "name": "Sang Truong",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:steffen-vogler-dblpcjaxbfhg",
+   "name": "Steffen Vogler",
+   "aliases": [],
+   "dblp": [
+    "290/1576"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:xiaozhe-yao-dblpcbcxijdf",
+   "name": "Xiaozhe Yao",
+   "aliases": [],
+   "dblp": [
+    "212/8935"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhangyang-wang-dblpbbjxeacg",
+   "name": "Zhangyang Wang",
+   "aliases": [],
+   "dblp": [
+    "119/4026"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "dmlr2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "dmlr2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:manil-maskey-dblpaixdeej",
+     "as_printed": "Manil Maskey",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lilith-bat-leah-dblpdgbxhbaa",
+     "as_printed": "Lilith Bat-Leah",
+     "role": "organizer"
+    },
+    {
+     "id": "name:danilo-brajovic-dblpdcjxegbc",
+     "as_printed": "Danilo Brajovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:paolo-climaco-dblpdejxicba",
+     "as_printed": "Paolo Climaco",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alicia-parrish-dblpceixhfee",
+     "as_printed": "Alicia Parrish",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chanjun-park",
+     "as_printed": "Chanjun Park",
+     "role": "organizer"
+    },
+    {
+     "id": "name:xiaozhe-yao-dblpcbcxijdf",
+     "as_printed": "Xiaozhe Yao",
+     "role": "organizer"
+    },
+    {
+     "id": "name:holger-caesar-dblpbcfxhega",
+     "as_printed": "Holger Caesar",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bernard-koch-dblpcejxcfhe",
+     "as_printed": "Bernard Koch",
+     "role": "organizer"
+    },
+    {
+     "id": "name:fatimah-alzamzami-dblpedbxcgdc",
+     "as_printed": "Fatimah Alzamzami",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhangyang-wang-dblpbbjxeacg",
+     "as_printed": "Zhangyang Wang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jerone-andrews-dblpcccxchbd",
+     "as_printed": "Jerone Andrews",
+     "role": "organizer"
+    },
+    {
+     "id": "name:praveen-paritosh-dblpchxfiig",
+     "as_printed": "Praveen Paritosh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:steffen-vogler-dblpcjaxbfhg",
+     "as_printed": "Steffen Vogler",
+     "role": "organizer"
+    },
+    {
+     "id": "name:mayee-chen-dblpbfdxacbb",
+     "as_printed": "Mayee Chen",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sang-truong",
+     "as_printed": "Sang Truong",
+     "role": "organizer"
+    },
+    {
+     "id": "name:bolei-ma-dblpdfcxegjd",
+     "as_printed": "Bolei Ma",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

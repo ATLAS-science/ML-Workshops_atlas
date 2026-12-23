@@ -1,0 +1,14 @@
+# Reproducibility in ML 2019, held with ICLR 2019
+# source: https://iclr.cc/virtual/2019/workshop/635 (read 2026-12-23)
+# source: https://openreview.net/ (the accepted papers of the workshop, read 2026-12-23)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+EvalNE: A Framework for Evaluating Network Embeddings on Link Prediction | Alexandru Mara {Alexandru Mara Dblpbgixccff}; Jefrey Lijffijt {Jefrey Lijffijt Dblpgcxidca}; Tijl De Bie {Tijl De Bie Dblpejxcabi}
+Reproducibility and Stability Analysis in Metric-Based Few-Shot Learning | Thomas Boquet {Thomas Boquet Dblpcbbxhiib}; Laure Delisle {Laure Delisle Dblpcdgxehah}; Denis Kochetkov {Denis Kochetkov Dblpcefxejgc}; Nathan Schucher {Nathan Schucher Dblpcefxejgd}; Boris N. Oreshkin {Boris N. Oreshkin Dblpddxbabh}; Julien Cornebise {Julien Cornebise Dblpjjxhgaa}
+Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations | Francesco Locatello {Francesco Locatello Dblpbjfxgahe}; Stefan Bauer {Stefan Bauer Dblpefxjbba}; Mario Lucic {Mario Lucic Dblpbffxbjef}; Gunnar Rätsch {Gunnar Rätsch Dblpddxdhjg}; Sylvain Gelly {Sylvain Gelly Dblphfxfjhe}; Bernhard Schölkopf {Bernhard Schölkopf Dblpjhxbbj}; Olivier Bachem {Olivier Bachem Dblpbgexhcig}
+Reproducing Meta-learning with differentiable closed-form solvers | Arnout Devos {Arnout Devos Dblpbjfxhhha}; Sylvain Chatel {Sylvain Chatel Dblpcefxejhj}; Matthias Grossglauser {Matthias Grossglauser Dblpgxmgrossglauser}
+A Hitchhiker's Guide to Statistical Comparisons of Reinforcement Learning Algorithms | Cédric Colas {Cédric Colas Dblpcbfxdihc}; Olivier Sigaud {Olivier Sigaud Dblpfaxffcc}; Pierre-Yves Oudeyer {Pierre-Yves Oudeyer Dblpddxffbd}
+simple_rl: Reproducible Reinforcement Learning in Python | David Abel {David Abel Dblpbgcxjjcg}
+Reproducibility in Machine Learning for Health | Matthew B. A. McDermott {Matthew B. A. McDermott Dblpcbixgjie}; Shirly Wang {Shirly Wang Dblpceexccci}; Nikki Marinsek {Nikki Marinsek Dblpceexcaig}; Rajesh Ranganath {Rajesh Ranganath Dblpjhxhafh}; Marzyeh Ghassemi {Marzyeh Ghassemi Dblpbefxgfgd}; Luca Foschini {Luca Foschini Dblpbbxcbchyc}
+Minigo: A Case Study in Reproducing Reinforcement Learning Research | Brian Lee {Brian Lee Dblpjaxcccb}; Andrew Jackson {Andrew Jackson Dblpchxddihye}; Tom Madams {Tom Madams Dblpcefxejgj}; Seth Troisi {Seth Troisi Dblpcefxfabj}; Derek Jones {Derek Jones Dblpcfxbhjh}
+@session Organizers |
+@talk Organizing committee | Nan Rosemary Ke {Nan Rosemary Ke Dblpbcaxfcjb} [organizer]; Alex Lamb {Alex Lamb Dblpbdexdfeg} [organizer]; Anirudh Goyal {Anirudh Goyal Dblpbhcxbadj} [organizer]; Olexa Ivan Bilaniuk {Olexa Ivan Bilaniuk Dblpbfixfhga} [organizer]; Aaron Courville [organizer]; Yoshua Bengio {Yoshua Bengio Dblpfgxjfd} [organizer]
