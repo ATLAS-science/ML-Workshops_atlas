@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/ML-Workshops_atlas/**
 
-Maps of the people of 82 workshops on machine learning that were held together with several conferences: NeurIPS, ICLR,
+Maps of the people of 84 workshops on machine learning that were held together with several conferences: NeurIPS, ICLR,
 ICML or others. Machine learning means that a computer learns from examples instead of following rules
 written by hand. Each workshop has its own organizers and programme committee, so each has a map of its own.
 
@@ -28,7 +28,7 @@ papers, invited talks, panels and organizers. The editions held with other confe
 
 ## What is missing
 
-- The editions held with other conferences than NeurIPS, ICML and ICLR.
+- The editions held with other conferences than NeurIPS, ICML, ICLR and ACL.
 - The papers of some editions held with ICLR: their pages do not name them (the page of the workshop says which years).
 - NeurIPS and ICML: the people of the talks and papers before 2020: the pages of those years name only the titles and the organizers.
   The papers of 2015-2019 whose title is in dblp are here.

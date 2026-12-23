@@ -149,3 +149,26 @@ edition,year,kind,title,people,session,track,programme
 3,2024,panel,Panel TRL in Industry [tbc],Xiao Ling; Shivam Singhal; Douwe Kiela; Maithra Raghu; Binyuan Hui,Talks and panels,,trl2024.txt
 3,2024,session,Organizers,,,,trl2024.txt
 3,2024,talk,Organizing committee,Madelon Hulsebos (organizer); Haoyu Dong (organizer); Laurel Orr (organizer); Qian Liu (organizer); Vadim Borisov (organizer),Organizers,,trl2024.txt
+4,2025,paper,Theme-Explanation Structure for Table Summarization using Large Language Models: A Case Study on Korean Tabular Data,TaeYoon Kwack; Jisoo Kim; Ki Yong Jung; DongGeon Lee; Heesun Park,,,trl2025.txt
+4,2025,paper,Generating Synthetic Relational Tabular Data via Structural Causal Models,Frederik Hoppe; Astrid Franz; Lars Kleinemeier; Udo Göbel,,,trl2025.txt
+4,2025,paper,Tables as Thought: Exploring Structured Thoughts in LLM Reasoning,Zhenjie Sun; Naihao Deng; Haofei Yu; Jiaxuan You,,,trl2025.txt
+4,2025,paper,"R3: “This is My SQL, Are You With Me?” A Consensus-Based Multi-Agent System for Text-to-SQL Tasks",Hanchen Xia; Feng Jiang; Naihao Deng; Cunxiang Wang; Guojiang Zhao; Rada Mihalcea; Yue Zhang,,,trl2025.txt
+4,2025,paper,SQLong: Enhanced NL2SQL for Longer Contexts with LLMs,Dai Quoc Nguyen; Cong Duy Vu Hoang; Duy Quang Vu; Gioacchino Tangari; Thanh Vu; Don Dharmasiri; Yuan-Fang Li; Long Duong,,,trl2025.txt
+4,2025,paper,iTBLS: A Dataset of Interactive Conversations Over Tabular Information,Anirudh Sundar; Christopher Richardson; Adar Avsian; Larry Heck,,,trl2025.txt
+4,2025,paper,Something’s Fishy in the Data Lake: A Critical Re-evaluation of Table Union Search Benchmarks,Allaa Boutaleb; Bernd Amann; Hubert Naacke; Rafael Angarita,,,trl2025.txt
+4,2025,paper,RITT: A Retrieval-Assisted Framework with Image and Text Table Representations for Table Question Answering,Wei Zhou; Mohsen Mesgar; Heike Adel; Annemarie Friedrich,,,trl2025.txt
+4,2025,paper,Ask Me Like I’m Human: LLM-based Evaluation with For-Human Instructions Correlates Better with Human Evaluations than Human Judges,Rudali Huidrom; Anya Belz,,,trl2025.txt
+4,2025,paper,Table Understanding and (Multimodal) LLMs: A Cross-Domain Case Study on Scientific vs. Non-Scientific Data,Ekaterina Borisova; Fabio Barth; Nils Feldhus; Raia Abu Ahmad; Malte Ostendorff; Pedro Ortiz Suarez; Georg Rehm; Sebastian Möller,,,trl2025.txt
+4,2025,paper,Perspective: Leveraging Domain Knowledge for Tabular Machine Learning in the Medical Domain,Arijana Bohr; Thomas Altstidl; Bjoern Eskofier; Emmanuelle Salin,,,trl2025.txt
+4,2025,paper,LLM-Mixer: Multiscale Mixing in LLMs for Time Series Forecasting,Md Kowsher; Md. Shohanur Islam Sobuj; Nusrat Jahan Prottasha; E. Alejandro Alanis; Ozlem Garibay; Niloofar Yousefi,,,trl2025.txt
+4,2025,paper,TableKV: KV Cache Compression for In-Context Table Processing,Giulio Corallo; Elia Faure-Rolland; Miriam Lamari; Paolo Papotti,,,trl2025.txt
+4,2025,paper,OrQA – Open Data Retrieval for Question Answering dataset generation,Giovanni Malaguti; Angelo Mozzillo; Giovanni Simonini,,,trl2025.txt
+4,2025,paper,In-Context Learning of Soft Nearest Neighbor Classifiers for Intelligible Tabular Machine Learning,Mykhailo Koshil; Matthias Feurer; Katharina Eggensperger,,,trl2025.txt
+4,2025,paper,Retrieval-Augmented Forecasting with Tabular Time Series Data,Zichao Li,,,trl2025.txt
+4,2025,paper,Resolution-Alignment-Completion of Tabular Electronic Health Records via Meta-Path Generative Sampling,S Mehryar,,,trl2025.txt
+4,2025,paper,Embeddings for Numerical Features Using tanh Activation,Bingyan Liu; Charles Elkan; Anil N. Hirani,,,trl2025.txt
+4,2025,paper,Improving Table Retrieval with Question Generation from Partial Tables,Hsing-Ping Liang; Che-Wei Chang; Yao-Chung Fan,,,trl2025.txt
+4,2025,paper,Sparks of Tabular Reasoning via Text2SQL Reinforcement Learning,Josefa Lia Stoisser; Marc Boubnovski Martell; Julien Fauqueur,,,trl2025.txt
+4,2025,paper,"How well do LLMs reason over tabular data, really?",Cornelius Wolff; Madelon Hulsebos,,,trl2025.txt
+4,2025,session,Organizers,,,,trl2025.txt
+4,2025,talk,Organizing committee,Shuaichen Chang (organizer); Madelon Hulsebos (organizer); Qian Liu (organizer); Wenhu Chen (organizer); Huan Sun (organizer),Organizers,,trl2025.txt
