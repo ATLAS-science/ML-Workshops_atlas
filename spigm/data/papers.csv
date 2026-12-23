@@ -1,119 +1,559 @@
 edition,year,kind,title,people,session,track,programme
-1,2025,paper,Ambient Diffusion Omni,Giannis Daras; Adrian Rodriguez-Munoz; Adam Klivans; Antonio Torralba; Constantinos Daskalakis,,,spigm2025.txt
-1,2025,paper,SLayR: Scene Layout Generation with Rectified Flow,Cameron Braunstein; Hevra Petekkaya; Jan Eric Lenssen; Mariya Toneva; Eddy Ilg,,,spigm2025.txt
-1,2025,paper,Enhancing Diffusion Model Guidance through Calibration and Regularization,Seyed Alireza Javid; Amirhossein Bagheri; Nuria Prelcic,,,spigm2025.txt
-1,2025,paper,A Multi-Method Interpretability Framework for Probing Cognitive Processing in Deep Neural Networks across Vision and Biomedical Domains,Harshini Suresha; Kavitha H,,,spigm2025.txt
-1,2025,paper,DDS-E-Sim: A Transformer-based Probabilistic Generative Framework for Simulating Error-Prone DNA Sequences for DNA Data Storage,Mst. Naznin; Swarup Sidhartho Mondol; Adnan Faruq; Debashmita Saha; Ahmed Rumi; A. B. M. Alim Al Islam,,,spigm2025.txt
-1,2025,paper,ISUM: Inverse Problem Solver via Unbalanced Optimal Transport Map,Donggyu Lee; Taekyung Lee; Jaewoong Choi; Myungjoo Kang,,,spigm2025.txt
-1,2025,paper,Scaffold Diffusion: Sparse Multi-Category Voxel Structure Generation with Discrete Diffusion,Justin Jung,,,spigm2025.txt
-1,2025,paper,Divergence Minimization Preference Optimization for Diffusion Model Alignment,Binxu Li; Minkai Xu; Meihua Dang; Stefano Ermon,,,spigm2025.txt
-1,2025,paper,moPPIt-v3: Motif-Specific Peptides Generated via Multi-Objective-Guided Discrete Flow Matching,Tong Chen; Zachary Quinn; Yinuo Zhang; Pranam Chatterjee,,,spigm2025.txt
-1,2025,paper,"Simple, Fast and Efficient Injective Manifold Density Estimation with Random Projections",Ahmad Ayaz Amin,,,spigm2025.txt
-1,2025,paper,Using maximal information auxiliary variables to improve synthetic data generation based on TabPFN foundation models,Elias Chaibub Neto,,,spigm2025.txt
-1,2025,paper,Scalable Bayesian Monte Carlo: fast uncertainty estimation beyond deep ensembles,Xinzhu Liang; Joseph Lukens; Brian Kirby; Thomas Searles; Sanjaya Lohani; Xin Qiu; Kody Law,,,spigm2025.txt
-1,2025,paper,STED and Consistency Scoring: A Framework for Evaluating LLM Structured Output Reliability,Guanghui Wang; Jinze Yu; Xing Zhang; Dayuan jiang; Yin Song; Peiyang He; Xuefeng Liu; Tomal Deb,,,spigm2025.txt
-1,2025,paper,Shaping Inductive Bias in Diffusion Models through Frequency-Based Noise Control,Thomas Jiralerspong; Berton Earnshaw; Jason Hartford; Yoshua Bengio; Luca Scimeca,,,spigm2025.txt
-1,2025,paper,An Information-Theoretic Discrete Poisson Diffusion Framework,Sagnik Bhattacharya; Abhiram Gorle; Ahsan Bilal; Amit Kumar Singh Yadav; Connor Ding; Tsachy Weissman,,,spigm2025.txt
-1,2025,paper,Effective Diffusion-free Score Matching for Exact Conditional Sampling,Thomas Wedenig; Robert Peharz,,,spigm2025.txt
-1,2025,paper,Partial Resolution: Optimal Multi-Draft Speculative Sampling in Near-Linear Time,Rahul Thomas; Arka Pal,,,spigm2025.txt
-1,2025,paper,Transformers as Unrolled Inference in Probabilistic Laplacian Eigenmaps,Aditya Ravuri; Neil Lawrence,,,spigm2025.txt
-1,2025,paper,Information-Guided Diffusion Sampling for Dataset Distillation,Linfeng Ye; Shayan Mohajer Hamidi; Guang Li; Takahiro Ogawa; Miki Haseyama; Konstantinos N Plataniotis,,,spigm2025.txt
-1,2025,paper,BP-Seg: A graphical model approach to unsupervised and non-contiguous text segmentation using belief propagation,Fengyi Li; Kayhan Behdin; Xiaofeng Wang; Ercan Yildiz; Natesh Pillai; Zhipeng Wang,,,spigm2025.txt
-1,2025,paper,Value Matching: Scalable and Gradient-Free Reward-Guided Flow Adaptation,Cristian Jensen; Luca Schaufelberger; Riccardo De Santi; Kjell Jorner; Andreas Krause,,,spigm2025.txt
-1,2025,paper,Diffusion Beats Autoregressive in Data-Constrained Settings,Mihir Prabhudesai; Mengning Wu; Amir Zadeh; Katerina Fragkiadaki; Deepak Pathak,,,spigm2025.txt
-1,2025,paper,Generative Actor-Critic,Aoyang Qin; Wei Wang; Deqian Kong; Ying Nian Wu; Song-Chun Zhu; Sirui Xie,,,spigm2025.txt
-1,2025,paper,Probabilistic Variational Contrastive Learning,Minoh Jeong; Seonho Kim; Alfred Hero,,,spigm2025.txt
-1,2025,paper,Inference-time Scaling of Diffusion Models through Classical Search,Xiangcheng Zhang; Haowei Lin; Haotian Ye; James Zou; Jianzhu Ma; Yitao Liang; Yilun Du,,,spigm2025.txt
-1,2025,paper,MMG: Mutual Information Estimation via the MMSE Gap in Diffusion,Longxuan Yu; Xing Shi; Xianghao Kong; Tong Jia; Greg Ver Steeg,,,spigm2025.txt
-1,2025,paper,Can We Estimate The Entropy Of Arbitrary Distributions Known Up To A Normalization Constant?,Safa Messaoud; Skander Charni; Elaa Bouazza; Ali Pourghasemi Fatideh; Halima Bensmail,,,spigm2025.txt
-1,2025,paper,GNN-Guided Block Selection in Gibbs MCMC,Benjamin Dayan; Bhaskar Mishra; Justin Svegliato; Stuart J Russell,,,spigm2025.txt
-1,2025,paper,Entropy-Guided Sampling of Flat Modes in Discrete Spaces,Pinaki Mohanty; Riddhiman Bhattacharya; Ruqi Zhang,,,spigm2025.txt
-1,2025,paper,Bayes-PD: Exploring a Sequence to Binding Bayesian Neural Network model trained on Phage Display data,AMIAUD--PLACHY Ilann; Oliver Bent; Sebastien Boyer,,,spigm2025.txt
-1,2025,paper,Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing,Davin Choo; Yuqi Pan; Tonghan Wang; Milind Tambe; Alastair van Heerden; Cheryl Johnson,,,spigm2025.txt
-1,2025,paper,Where the Score Lives: A Wavelet View of Diffusion,Emma Finn; Binxu Wang; Andy Keller; Demba Ba,,,spigm2025.txt
-1,2025,paper,VarDiU: A Variational Diffusive Upper Bound for One-Step Diffusion Distillation,Leyang Wang; Mingtian Zhang; Zijing Ou; David Barber,,,spigm2025.txt
-1,2025,paper,Trust Region Constrained Measure Transport in Path Space for Stochastic Optimal Control and Inference,Denis Blessing; Julius Berner; Lorenz Richter; Carles Domingo i Enrich; Yuanqi Du; Arash Vahdat; Gerhard Neumann,,,spigm2025.txt
-1,2025,paper,Probabilistic Image Generation with LLM Priors via Structured Rectified Flow,Mykola Vysotskyi; Zahar Kohut; Anna-Alina Bondarets; Taras Rumezhak,,,spigm2025.txt
-1,2025,paper,A Theory of Multi-Agent Generative Flow Networks,Leo Brunswic; Haozhi Wang; Shuang Luo; Jianye Hao; Amir Rasouli; Yinchuan Li,,,spigm2025.txt
-1,2025,paper,Improved Sampling from Masked Diffusion Models with Position Contrastive Guidance,Dhruvesh Patel; Tahira Naseem; Gaurav Pandey; Md Arafat Sultan; Andrew McCallum; Ramón Astudillo,,,spigm2025.txt
-1,2025,paper,Hold That Exit: Near Optimal Early-Exit Inference via Recall,Yuanyuan Yang; Ruimin Zhang; Jamie Morgenstern; Haifeng Xu,,,spigm2025.txt
-1,2025,paper,Beyond Linear Diffusions: Improved Representations for Rare Conditional Generative Modeling,Kulunu Dharmakeerthi; Yousef El-Laham; Henry Wong; Vamsi Potluru; Changhong He; Taosong He,,,spigm2025.txt
-1,2025,paper,Any-Order Flexible Length Masked Diffusion,Jaeyeon Kim; Lee Kit; Carles Domingo i Enrich; Yilun Du; Sham Kakade; Timothy Ngotiaoco; Sitan Chen; Michael Albergo,,,spigm2025.txt
-1,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,spigm2025.txt
-1,2025,paper,ImmUQBench: A Benchmark on Uncertainty Quantification of Protein Immunogenicity Prediction,Alif Bin Abdul Qayyum; Amir Hossein Rahmati; Xiaoning Qian; Byung-Jun Yoon,,,spigm2025.txt
-1,2025,paper,The Unwinnable Arms Race of AI Image Detection,Till Aczel; Lorenzo Vettor; Andreas Plesner; Roger Wattenhofer,,,spigm2025.txt
-1,2025,paper,Variational Deep Learning via Implicit Regularization,Jonathan Wenger; Beau Coker; Juraj Marusic; John Cunningham,,,spigm2025.txt
-1,2025,paper,Constrained Molecular Generation via Sequential Flow Model Fine-Tuning,Sven Gutjahr; Riccardo De Santi; Luca Schaufelberger; Kjell Jorner; Andreas Krause,,,spigm2025.txt
-1,2025,paper,Accelerating Diffusion Models in Offline RL via Reward-Aware Consistency Trajectory Distillation,Xintong Duan; Yutong He; Fahim Tajwar; Ruslan Salakhutdinov; Zico Kolter; Jeff Schneider,,,spigm2025.txt
-1,2025,paper,Zero-Variance Gradients for Variational Autoencoders,Zilei Shao; Anji Liu; Guy Van den Broeck,,,spigm2025.txt
-1,2025,paper,Token-Level Guided Discrete Diffusion for Membrane Protein Design,Shrey Goel; Peregrine Schray; Yinuo Zhang; Sophia Vincoff; Huong Kratochvil; Pranam Chatterjee,,,spigm2025.txt
-1,2025,paper,Improving Iterative Gaussian Processes via Warm Starting Sequential Posteriors,Alan Dong; Jihao Andreas Lin; José Miguel Hernández-Lobato,,,spigm2025.txt
-1,2025,paper,Graph Random Features for Scalable Gaussian Processes,Matthew Zhang; Jihao Andreas Lin; Krzysztof M Choromanski; Adrian Weller; Richard Turner; Isaac Reid,,,spigm2025.txt
-1,2025,paper,Leveraging Probabilistic Modeling for Robust End-to-End Autonomous Driving across Domains,Rajeev Yasarla; Shizhong Han; Hsin-Pai Cheng; Litian Liu; Shweta Mahajan; Apratim Bhattacharyya; Yunxiao Shi; Risheek Garrepalli; Herbert Cai; Fatih Porikli,,,spigm2025.txt
-1,2025,paper,Posterior Inference in Latent Space for Scalable Constrained Black-box Optimization,Kiyoung Om; Kyuil Sim; Taeyoung Yun; Hyeongyu Kang; Jinkyoo Park,,,spigm2025.txt
-1,2025,paper,An Optimal Algorithm for Marginalization in Bayesian Networks,Alina Yang; Bhaskar Mishra,,,spigm2025.txt
-1,2025,paper,Semantic Probabilistic Control of Language Models,Kareem Ahmed; Catarina Belém; Padhraic Smyth; Sameer Singh,,,spigm2025.txt
-1,2025,paper,Inference and Generating Method for Extremely Sparse Networks,Valentin Kilian; Benjamin Guedj; Francois Caron,,,spigm2025.txt
-1,2025,paper,Temporal Alignment Guidance: On-manifold Sampling in Diffusion Models,Youngrok Park; Hojung Jung; Sangmin Bae; Se-Young Yun,,,spigm2025.txt
-1,2025,paper,Cross-Lingual Multimodal Retrieval-Augmented Generation for Open Question Answering in Tamil and Yoruba,Kiran Raja; Mobareji Abejide; Arya Ram; Utkarsh Sharma; Benjamin Liu; Kevin Zhu,,,spigm2025.txt
-1,2025,paper,Multi-Objective Nanobody Design via Masked Discrete Diffusion with Simplex Refinement,Ruoxi Zhang; Pranam Chatterjee,,,spigm2025.txt
-1,2025,paper,Continuous-Token Diffusion for Speaker-Referenced TTS in Multimodal LLMs,Xinlu He; Harish Mallidi; JIA-HONG HUANG; Ashwin Bellur; M. Maruf; Chander Chandak; Venkatesh Ravichandran; Swayambhu Ray,,,spigm2025.txt
-1,2025,paper,Generalization of Diffusion Models Arises from a Regularized Representation Space,Zekai Zhang; Xiang Li; Xiao Li; Molei Tao; Qing Qu,,,spigm2025.txt
-1,2025,paper,Entangled Schrödinger Bridge Matching,Sophia Tang; Yinuo Zhang; Pranam Chatterjee,,,spigm2025.txt
-1,2025,paper,Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery,Jiyeon Kang; Songseong Kim; Chanhui Lee; Doyeong Hwang; Joanie Chung; Yunkyung Ko; Sumin Lee; Sungwoong Kim; Sungbin Lim,,,spigm2025.txt
-1,2025,paper,TwinTURBO: Semi-Supervised Fine-Tuning of Foundation Models via Mutual Information Decompositions for Downstream Task and Latent Spaces,Guillaume Quétant; Pavlo Molchanov; Slava Voloshynovskiy,,,spigm2025.txt
-1,2025,paper,Blind Inverse Problem Solving Made Easy by Text-to-Image Latent Diffusion,Michail Dontas; Yutong He; Naoki Murata; Yuki Mitsufuji; Zico Kolter; Ruslan Salakhutdinov,,,spigm2025.txt
-1,2025,paper,Slithering through Gaps: Capturing Discrete Isolated Modes via Logistic Bridging,Pinaki Mohanty; Ruqi Zhang,,,spigm2025.txt
-1,2025,paper,BioBO: Biology-informed Bayesian Optimization for Perturbation Design,Yanke Li; Tianyu Cui; Tommaso Mansi; Mangal Prakash; Rui Liao,,,spigm2025.txt
-1,2025,paper,On Fitting Flow Models with Large Sinkhorn Couplings,Alireza Mousavi-Hosseini; Stephen Zhang; Michal Klein; Marco Cuturi,,,spigm2025.txt
-1,2025,paper,Multimodal Bayesian Network for Robust Assessment of Casualty in Autonomous Triage,Szymon Rusiecki; Cecilia G Morales; Kimberly Elenberg; Leonard Weiss; Artur Dubrawski,,,spigm2025.txt
-1,2025,paper,SpectFlow: Long-term forecasting using flow matching with 89k parameters,Seyed Mohamad Moghadas; Adrian Munteanu,,,spigm2025.txt
-1,2025,paper,A Connection Between Score Matching and Local Intrinsic Dimension,Eric Yeats; Aaron Jacobson; Darryl Hannan; Yiran Jia; Tim Doster; Henry Kvinge; Scott Mahan,,,spigm2025.txt
-1,2025,paper,When rule learning breaks: Diffusion Fails to Learn Parity of Many Bits,Binxu Wang; Emma Finn; Bingbin Liu,,,spigm2025.txt
-1,2025,paper,GFlowNets for Learning Better Drug-Drug Interaction Representations,Azmine Toushik Wasi,,,spigm2025.txt
-1,2025,paper,Are We Really Learning the Score Function? Reinterpreting Diffusion Models Through Wasserstein Gradient Flow Matching,An Vuong; Michael McCann; Javier E. Santos; Yen Ting Lin,,,spigm2025.txt
-1,2025,paper,CoVAE: Consistency Training of Variational Autoencoders,Gianluigi Silvestri; Luca Ambrogioni,,,spigm2025.txt
-1,2025,paper,PolUQBench: A Benchmark Study on Uncertainty Quantification of Polymer Property Prediction,Alif Bin Abdul Qayyum; Byung-Jun Yoon,,,spigm2025.txt
-1,2025,paper,Insertion Language Models: Sequence Generation with Arbitrary-Position Insertions,Dhruvesh Patel; Aishwarya Sahoo; Avinash Amballa; Tahira Naseem; Tim G. J. Rudner; Andrew McCallum,,,spigm2025.txt
-1,2025,paper,GenUQ: Predictive Uncertainty Estimates via Generative Hyper-Networks,Tian Yen; Reese Jones; Ravi Patel,,,spigm2025.txt
-1,2025,paper,Robust Multi-task Modeling for Bayesian Optimization via In-Context Learning,Yucen Li; Samuel Daulton; Samuel Müller; Andrew Wilson; Eytan Bakshy,,,spigm2025.txt
-1,2025,paper,When Do LLMs Improve Bayesian Optimization? A Systematic Comparison Across Molecular and Protein Design,Mattias Akke; Soojung Yang; Jurģis Ruža; Jinyeop Song; Elton Pan; Rafael Gomez-Bombarelli,,,spigm2025.txt
-1,2025,paper,Self-Speculative Decoding in Any-Order and Any-Subset Autoregressive Models,Gabe Guo; Stefano Ermon,,,spigm2025.txt
-1,2025,paper,Failure Prediction Is a Better Performance Proxy for Early-Exit Networks Than Calibration,Piotr Kubaty; Filip Szatkowski; Metod Jazbec; Bartosz Wójcik,,,spigm2025.txt
-1,2025,paper,Neural Universal Scene Descriptors,Alejandro Escontrela; Shrinu Kushagra; Sjoerd van Steenkiste; Yulia Rubanova; Aleksander Holynski; Kelsey Allen; Kevin Murphy; Thomas Kipf,,,spigm2025.txt
-1,2025,paper,"Multi-scale Autoregressive Models are Laplacian, Discrete, and Latent Diffusion Models In Disguise",Steve Hong; Samuel Belkadi,,,spigm2025.txt
-1,2025,paper,ScooBDoob: Schrödinger Bridge with Doob’s h-Transform for Molecular Dynamics,Yinuo Zhang; Sophia Tang; Pranam Chatterjee,,,spigm2025.txt
-1,2025,paper,Score-based Idempotent Distillation of Diffusion Models,Shehtab Zaman; Chengyan Liu; Kenneth Chiu,,,spigm2025.txt
-1,2025,paper,Improving Generation Quality of Long-Tailed Diffusion via Disentangled Latent Representations,Esther Rodriguez; Monica Welfert; Samuel McDowell; Nathan Stromberg; Julian Camarena; Lalitha Sankar,,,spigm2025.txt
-1,2025,paper,Personalized English Amharic Medical Image Caption and Speech Generation for Visually Impaired Patients Using Vision Transformer Fused with LLM,Dawit Bogale; Vukosi Marivate; Tesfa Tegegne; Munir Awol,,,spigm2025.txt
-1,2025,paper,A Probabilistic Approach to Pose Synchronization for Multi-Reference Alignment with applications to wireless communication systems,Rob Romijnders; Gabriele Cesa; Christos Louizos; Kumar Pratik; Arash Behboodi,,,spigm2025.txt
-1,2025,paper,IAGA: Identity-Aware Gaussian Approximation for Efficient 3D Molecular Generation,Jingxiang Qu; Wenhan Gao; RUICHEN XU; Yi Liu,,,spigm2025.txt
-1,2025,paper,Efficient Flow Matching using Latent Variables,Anirban Samaddar; Yixuan Sun; Viktor Nilsson; Sandeep Madireddy,,,spigm2025.txt
-1,2025,paper,DenseMixer: Improving MoE Post-Training with Precise Router Gradient,Feng Yao; Junxia Cui; Ruohan Zhang; Liyuan Liu; Shibo Hao; Li Zhang; Chengyu Dong; Shuohang Wang; yelong shen; Jianfeng Gao; Jingbo Shang,,,spigm2025.txt
-1,2025,paper,State-Space Architectures for Scalable Diffusion-based 3D Molecule Generation,Adrita Das; Peiran Jiang; Dantong Zhu; Barnabas Poczos; Jose Lugo-Martinez,,,spigm2025.txt
-1,2025,paper,Entropy Is Not Enough: Uncertainty Quantification for LLMs fails under Aleatoric Uncertainty,Tim Tomov; Dominik Fuchsgruber; Tom Wollschläger; Stephan Günnemann,,,spigm2025.txt
-1,2025,paper,SpecAttn - Speculating Sparse Attention,Harsh Shah,,,spigm2025.txt
-1,2025,paper,Selective Underfitting in Diffusion Models,Kiwhan Song; Jaeyeon Kim; Sitan Chen; Yilun Du; Sham Kakade; Vincent Sitzmann,,,spigm2025.txt
-1,2025,paper,CoPE: A Lightweight Complex Positional Encoding,Avinash Amballa,,,spigm2025.txt
-1,2025,paper,Semantic Volume: Quantifying and Detecting both External and Internal Uncertainty in LLMs,Xiaomin Li; Zhou Yu; Ziji Zhang; Yingying Zhuang; Swair Shah; Narayanan Sadagopan; Anurag Beniwal,,,spigm2025.txt
-1,2025,paper,Myosotis: structured computation for attention like layer,Evgenii Egorov; Herbert Cai; Hanno Ackermann; Markus Nagel,,,spigm2025.txt
-1,2025,paper,Steering Pretrained Drafters during Speculative Decoding,Frédéric Berdoz; Peer Rheinboldt; Roger Wattenhofer,,,spigm2025.txt
-1,2025,paper,Is Sequence Information All You Need for Bayesian Optimization of Antibodies?,Sebastian Ober; Calvin McCarter; Aniruddh Raghu; Yucen Li; Alan Amin; Andrew Wilson; Hunter Elliott,,,spigm2025.txt
-1,2025,paper,FlowBack-Adjoint: Energy-Guided Conditional Flow-Matching for Protein Side-Chain Generation,Alexander Berlaga; Michael Jones; Andrew Ferguson,,,spigm2025.txt
-1,2025,paper,Tokenized Neural Fields: Structured Representations of Continuous Signals,Azmi Haider; Dan Rosenbaum,,,spigm2025.txt
-1,2025,paper,Value Gradient Guidance for Flow Matching Alignment,Zhen Liu; Tim Xiao; Carles Domingo i Enrich; Weiyang Liu; Dinghuai Zhang,,,spigm2025.txt
-1,2025,paper,Rethinking Direct Preference Optimization in Diffusion Models,Junyong Kang; Seohyun Lim; Kyungjune Baek; Hyunjung Shim,,,spigm2025.txt
-1,2025,paper,3-Model Speculative Decoding,Sanghyun Byun; Mohanad Odema; Jung Ick Guack; Baisub Lee; Jacob Song; Woo Seong Chung,,,spigm2025.txt
-1,2025,paper,Foundations of Top-$k$ Decoding for Language Models,Georgy Noarov; Soham Mallick; Tao Wang; Sunay Joshi; Yan Sun; Yangxinyu Xie; Mengxin Yu; Edgar Dobriban,,,spigm2025.txt
-1,2025,paper,Weighted Conditional Flow Matching,Sergio Calvo Ordoñez; Matthieu Meunier; Alvaro Cartea; Christoph Reisinger; Yarin Gal; José Miguel Hernández-Lobato,,,spigm2025.txt
-1,2025,paper,Learning Boltzmann Generators via Constrained Mass Transport,Christopher von Klitzing; Denis Blessing; Henrik Schopmans; Pascal Friederich; Gerhard Neumann,,,spigm2025.txt
-1,2025,paper,Towards Practical Multi-label Causal Discovery in High-Dimensional Event Sequences via One-Shot Graph Aggregation,Hugo Math; Rainer Lienhart,,,spigm2025.txt
-1,2025,session,Talks and panels,,,,spigm2025.txt
-1,2025,talk,Inception Inference: Nested Probabilistic Reasoning over Story Graphs from Text,Gokul Srinath Seetha Ram,Talks and panels,,spigm2025.txt
-1,2025,talk,From Entropy Rate to Redundancy: Information Dynamics in Large Language Models,Jessica Liang,Talks and panels,,spigm2025.txt
-1,2025,talk,Reconsidering Noise for Denoising Diffusion Probabilistic Models,Stephen Liang,Talks and panels,,spigm2025.txt
-1,2025,talk,Learning Velocity Prior-Guided Hamiltonian-Jacobi Flows with Unbalanced Optimal Transport,Amy Xiang Wang,Talks and panels,,spigm2025.txt
-1,2025,talk,Contrastive MIM: A Contrastive Mutual Information Framework for Unified Generative and Discriminative Representation Learning,Micha Livne,Talks and panels,,spigm2025.txt
-1,2025,talk,Learning to Iteratively Improve 3D Representation with 2D Generative Models,Titas Anciukevicius,Talks and panels,,spigm2025.txt
-1,2025,session,Organizers,,,,spigm2025.txt
-1,2025,talk,Organizing committee,Yuanqi Du (organizer); Dinghuai Zhang (organizer); Jiajun He (organizer); Heli Ben-Hamu (organizer); Francisco Vargas (organizer); Yunan Yang (organizer); Animashree Anandkumar (organizer); Arnaud Doucet (organizer); José Miguel Hernández-Lobato (organizer),Organizers,,spigm2025.txt
+1,2023,paper,Anomaly Detection in Networks via Score-Based Generative Models,Dmitrii Gavrilev; Evgeny Burnaev,,,spigm2023.txt
+1,2023,paper,Practical and Asymptotically Exact Conditional Sampling in Diffusion Models,Brian Trippe; Luhuan Wu; Christian Andersson Naesseth; David Blei; John Cunningham,,,spigm2023.txt
+1,2023,paper,Generative semi-supervised learning with a neural seq2seq noisy channel,Soroosh Mariooryad; Matt Shannon; Siyuan Ma; Tom Bagby; David Kao; Daisy Stanton; Eric Battenberg; RJ Skerry-Ryan,,,spigm2023.txt
+1,2023,paper,Benchmarking Bayesian Causal Discovery Methods for Downstream Treatment Effect Estimation,Chris Emezue; Alexandre Drouin; Tristan Deleu; Stefan Bauer; Yoshua Bengio,,,spigm2023.txt
+1,2023,paper,Conditional Graph Generation with Graph Principal Flow Network,Tianze Luo; Zhanfeng Mo; Sinno Jialin Pan,,,spigm2023.txt
+1,2023,paper,Deep Generative Clustering with Multimodal Variational Autoencoders,Emanuele Palumbo; Sonia Laguna; Daphné Chopard; Julia Vogt,,,spigm2023.txt
+1,2023,paper,Graph Neural Network Powered Bayesian Optimization for Large Molecular Spaces,Miles Wang-Henderson; Bartu Soyuer; Parnian Kassraie; Andreas Krause; Ilija Bogunovic,,,spigm2023.txt
+1,2023,paper,The Pairwise Prony Algorithm: Efficient Inference of Stochastic Block Models with Prescribed Subgraph Densities,Lee M Gunderson; Gecia Bravo-Hermsdorff; Peter Orbanz,,,spigm2023.txt
+1,2023,paper,Plug-and-Play Controllable Graph Generation with Diffusion Models,Kartik Sharma; Srijan Kumar; Rakshit Trivedi,,,spigm2023.txt
+1,2023,paper,Towards Modular Learning of Deep Causal Generative Models,Md Musfiqur Rahman; Murat Kocaoglu,,,spigm2023.txt
+1,2023,paper,Pretrained Language Models to Solve Graph Tasks in Natural Language,Frederik Wenkel; Guy Wolf; Boris Knyazev,,,spigm2023.txt
+1,2023,paper,A Generative Model for Text Control in Minecraft,Shalev Lifshitz; Keiran Paster; Harris Chan; Jimmy Ba; Sheila McIlraith,,,spigm2023.txt
+1,2023,paper,Visual Chain-of-Thought Diffusion Models,William Harvey; Frank Wood,,,spigm2023.txt
+1,2023,paper,Collapsed Inference for Bayesian Deep Learning,Zhe Zeng; Guy Van den Broeck,,,spigm2023.txt
+1,2023,paper,Your Diffusion Model is Secretly a Zero-Shot Classifier,Alexander Li; Mihir Prabhudesai; Shivam Duggal; Ellis Brown; Deepak Pathak,,,spigm2023.txt
+1,2023,paper,Test-time Adaptation with Diffusion Models,Mihir Prabhudesai; Tsung-Wei Ke; Alexander Li; Deepak Pathak; Katerina Fragkiadaki,,,spigm2023.txt
+1,2023,paper,Beyond Confidence: Reliable Models Should Also Consider Atypicality,Mert Yuksekgonul; Linjun Zhang; James Zou; Carlos Guestrin,,,spigm2023.txt
+1,2023,paper,Implications of kernel mismatch for OOD data,Beau Coker; Finale Doshi-Velez,,,spigm2023.txt
+1,2023,paper,Scaling Graphically Structured Diffusion Models,Christian Weilbach; William Harvey; Hamed Shirzad; Frank Wood,,,spigm2023.txt
+1,2023,paper,Diffusion map particle systems for generative modeling,Fengyi Li; Youssef Marzouk,,,spigm2023.txt
+1,2023,paper,C-Disentanglement: Discovering Causally-Independent Generative Factors under an Inductive Bias of Confounder,Xiaoyu Liu; Jiaxin Yuan; Bang An; Yuancheng Xu; Yifan Yang; Furong Huang,,,spigm2023.txt
+1,2023,paper,An Empirical Study of the Effectiveness of Using a Replay Buffer on Mode Discovery in GFlowNets,Nikhil Murali Vemgal; Elaine Lau; Doina Precup,,,spigm2023.txt
+1,2023,paper,Nonparametric posterior normalizing flows,Sinead A Williamson; Evan Ott,,,spigm2023.txt
+1,2023,paper,Decision Stacks: Flexible Reinforcement Learning via Modular Generative Models,Siyan Zhao; Aditya Grover,,,spigm2023.txt
+1,2023,paper,Diffusion Probabilistic Models Generalize when They Fail to Memorize,TaeHo Yoon; Joo Young Choi; Sehyun Kwon; Ernest Ryu,,,spigm2023.txt
+1,2023,paper,Solving Inverse Physics Problems with Score Matching,Benjamin Holzschuh; Simona Vegetti; Nils Thuerey,,,spigm2023.txt
+1,2023,paper,Attention as Implicit Structural Inference,Ryan Singh; Christopher Buckley,,,spigm2023.txt
+1,2023,paper,Prediction under Latent Subgroup Shifts with High-dimensional Observations,William Walker; Arthur Gretton; Maneesh Sahani,,,spigm2023.txt
+1,2023,paper,Joint Bayesian Inference of Graphical Structure and Parameters with a Single Generative Flow Network,Tristan Deleu; Mizu Nishikawa-Toomey; Jithendaraa Subramanian; Nikolay Malkin; Laurent Charlin; Yoshua Bengio,,,spigm2023.txt
+1,2023,paper,Diffusion Based Causal Representation Learning,Amir Mohammad Karimi Mamaghan; Francesco Quinzan; Andrea Dittadi; Stefan Bauer,,,spigm2023.txt
+1,2023,paper,Provable benefits of score matching,Chirag Pabbaraju; Dhruv Rohatgi; Anish Sevekari; Holden Lee; Ankur Moitra; Andrej Risteski,,,spigm2023.txt
+1,2023,paper,An Autoregressive Text-to-Graph Framework for Joint Entity and Relation Extraction,Urchade Zaratiana; Nadi Tomeh; Pierre Holat; Thierry Charnois,,,spigm2023.txt
+1,2023,paper,Nested Diffusion Processes for Anytime Image Generation,Noam Elata; Bahjat Kawar; Tomer Michaeli; Michael Elad,,,spigm2023.txt
+1,2023,paper,Training Diffusion Models with Reinforcement Learning,Kevin Black; Michael Janner; Yilun Du; Ilya Kostrikov; Sergey Levine,,,spigm2023.txt
+1,2023,paper,Generating Turn-Based Player Behavior via Experience from Demonstrations,Kuang-Da Wang; Wei-Yao Wang; Ping-Chun Hsieh; Wen-Chih Peng,,,spigm2023.txt
+1,2023,paper,Automatic Rao-Blackwellization for Sequential Monte Carlo with Belief Propagation,Waïss Azizian; Guillaume Baudart; Marc Lelarge,,,spigm2023.txt
+1,2023,paper,Collaborative Score Distillation for Consistent Visual Synthesis,Subin Kim; Kyungmin Lee; June Suk Choi; Jongheon Jeong; Kihyuk Sohn; Jinwoo Shin,,,spigm2023.txt
+1,2023,paper,Exploring Exchangeable Dataset Amortization for Bayesian Posterior Inference,Sarthak Mittal; Niels Bracher; Guillaume Lajoie; Priyank Jaini; Marcus Brubaker,,,spigm2023.txt
+1,2023,paper,Function Space Bayesian Pseudocoreset for Bayesian Neural Networks,Balhae Kim; Hyungi Lee; Juho Lee,,,spigm2023.txt
+1,2023,paper,"Beyond Intuition, a Framework for Applying GPs to Real-World Data",Kenza Tazi; Jihao Andreas Lin; ST John; Hong Ge; Richard E Turner; Ross Viljoen; Alex Gardner,,,spigm2023.txt
+1,2023,paper,Identifying Under-Reported Events in Networks with Spatial Latent Variable Models,Gabriel Agostini; Emma Pierson; Nikhil Garg,,,spigm2023.txt
+1,2023,paper,Generative Marginalization Models,Sulin Liu; Peter Ramadge; Ryan P. Adams,,,spigm2023.txt
+1,2023,paper,Early Exiting for Accelerated Inference in Diffusion Models,Taehong Moon; Moonseok Choi; EungGu Yun; Jongmin Yoon; Gayoung Lee; Juho Lee,,,spigm2023.txt
+1,2023,paper,MissDiff: Training Diffusion Models on Tabular Data with Missing Values,Yidong Ouyang; Liyan Xie; Chongxuan Li; Guang Cheng,,,spigm2023.txt
+1,2023,paper,Empirically Validating Conformal Prediction on Modern Vision Architectures Under Distribution Shift and Long-tailed Data,Kevin Kasa; Graham Taylor,,,spigm2023.txt
+1,2023,paper,CM-GAN: Stabilizing GAN Training with Consistency Models,Haoye Lu; Yiwei Lu; Dihong Jiang; Spencer Szabados; Sun Sun; Yaoliang Yu,,,spigm2023.txt
+1,2023,paper,Flow Matching for Scalable Simulation-Based Inference,Jonas Wildberger; Maximilian Dax; Simon Buchholz; Stephen R. Green; Jakob Macke; Bernhard Schölkopf,,,spigm2023.txt
+1,2023,paper,Learning Linear Causal Representations from Interventions under General Nonlinear Mixing,Simon Buchholz; Goutham Rajendran; Elan Rosenfeld; Bryon Aragam; Bernhard Schölkopf; Pradeep Ravikumar,,,spigm2023.txt
+1,2023,paper,Identifiability of Discretized Latent Coordinate Systems via Density Landmarks Detection,Vitória Barin-Pacela; Kartik Ahuja; Simon Lacoste-Julien; Pascal Vincent,,,spigm2023.txt
+1,2023,paper,Causal Discovery with Language Models as Imperfect Experts,Stephanie Long; Alex Piche; Valentina Zantedeschi; Tibor Schuster; Alexandre Drouin,,,spigm2023.txt
+1,2023,paper,HiGen: Hierarchical Graph Generative Networks,Mahdi Karami,,,spigm2023.txt
+1,2023,paper,Fast and Functional structured data generator,Alessandra Carbone; Aurélien Decelle; Lorenzo Rosset; Beatriz Seoane,,,spigm2023.txt
+1,2023,paper,Structured Neural Networks for Density Estimation,Asic Chen; Ruian Shi; Xiang Gao; Ricardo Baptista; Rahul G. Krishnan,,,spigm2023.txt
+1,2023,paper,Diffusion Generative Inverse Design,Marin Vlastelica; Tatiana Lopez-Guevara; Kelsey Allen; Peter Battaglia; Arnaud Doucet; Kimberly Stachenfeld,,,spigm2023.txt
+1,2023,paper,Tree Variational Autoencoders,Laura Manduchi; Moritz Vandenhirtz; Alain Ryser; Julia Vogt,,,spigm2023.txt
+1,2023,paper,Morse Neural Networks for Uncertainty Quantification,Benoit Dherin; Huiyi Hu; JIE REN; Michael Dusenberry; Balaji Lakshminarayanan,,,spigm2023.txt
+1,2023,paper,STable Permutation-based Framework for Table Generation in Sequence-to-Sequence Models,Michał Pietruszka; Michał Turski; Łukasz Borchmann; Tomasz Dwojak; Gabriela Pałka; Karolina Szyndler; Dawid Jurkiewicz; Łukasz Garncarek,,,spigm2023.txt
+1,2023,paper,Augmenting Control over Exploration Space in Molecular Dynamics Simulators to Streamline De Novo Analysis through Generative Control Policies,Paloma Gonzalez-Rojas; Gregory Rutledge,,,spigm2023.txt
+1,2023,paper,Neuro-Causal Factor Analysis,Alex Markham; Mingyu Liu; Bryon Aragam; Liam Solus,,,spigm2023.txt
+1,2023,paper,Autoregressive Diffusion Models with non-Uniform Generation Order,Filip Ekström Kelvinius; Fredrik Lindsten,,,spigm2023.txt
+1,2023,paper,Variational Point Encoding Deformation for Dental Modeling,Johan Ye; Thomas Ørkild; Peter Søndergard; Søren Hauberg,,,spigm2023.txt
+1,2023,paper,BayesDAG: Gradient-Based Posterior Sampling for Causal Discovery,Yashas Annadani; Nick Pawlowski; Joel Jennings; Stefan Bauer; Cheng Zhang; Wenbo Gong,,,spigm2023.txt
+1,2023,paper,"On the Equivalence of Consistency-Type Models: Consistency Models, Consistent Diffusion Models, and Fokker-Planck Regularization",Chieh-Hsin Lai; Yuhta Takida; Toshimitsu Uesaka; Naoki Murata; Yuki Mitsufuji; Stefano Ermon,,,spigm2023.txt
+1,2023,paper,Uncovering Latent Structure Using Random Partition Models,Thomas Sutter; Alain Ryser; Joram Liebeskind; Julia Vogt,,,spigm2023.txt
+1,2023,paper,Improving Training of Likelihood-based Generative Models with Gaussian Homotopy,Ba-Hien Tran; Giulio Franzese; Pietro Michiardi; Maurizio Filippone,,,spigm2023.txt
+1,2023,paper,Fit Like You Sample: Sample-Efficient Generalized Score Matching from Fast Mixing Markov Chains,Yilong Qin; Andrej Risteski,,,spigm2023.txt
+1,2023,paper,Lexinvariant Language Models,Qian Huang; Eric Zelikman; Sarah Chen; Yuhuai Wu; Greg Valiant; Percy Liang,,,spigm2023.txt
+1,2023,paper,BatchGFN: Generative Flow Networks for Batch Active Learning,Shreshth Malik; Salem Lahlou; Andrew Jesson; Moksh Jain; Nikolay Malkin; Tristan Deleu; Yoshua Bengio; Yarin Gal,,,spigm2023.txt
+1,2023,paper,Balanced Training of Energy-Based Models with Adaptive Flow Sampling,Louis Grenioux; Eric Moulines; Marylou Gabrié,,,spigm2023.txt
+1,2023,paper,PRODIGY: Enabling In-context Learning Over Graphs,Qian Huang; Hongyu Ren; Peng Chen; Gregor Kržmanc; Daniel Zeng; Percy Liang; Jure Leskovec,,,spigm2023.txt
+1,2023,paper,Dimensionality Reduction as Probabilistic Inference,Aditya Ravuri; Francisco Vargas; Vidhi Lalchand; Neil Lawrence,,,spigm2023.txt
+1,2023,paper,DiffMol: 3D Structured Molecule Generation with Discrete Denoising Diffusion Probabilistic Models,Weitong Zhang; Xiaoyun Wang; Justin Smith; Joe Eaton; Brad Rees; Quanquan Gu,,,spigm2023.txt
+1,2023,paper,Diffusion Probabilistic Models for Structured Node Classification,Hyosoon Jang; Seonghyun Park; Sangwoo Mo; Sungsoo Ahn,,,spigm2023.txt
+1,2023,paper,Large Dimensional Change Point Detection with FWER Control as Automatic Stopping,Jiacheng Zou; Yang Fan; Markus Pelger,,,spigm2023.txt
+1,2023,paper,Score-based Enhanced Sampling for Protein Molecular Dynamics,Jiarui Lu; Bozitao Zhong; Jian Tang,,,spigm2023.txt
+1,2023,paper,Geometric Constraints in Probabilistic Manifolds: A Bridge from Molecular Dynamics to Structured Diffusion Processes,Justin Diamond; Markus Lill,,,spigm2023.txt
+1,2023,paper,Reinforcement Learning-Driven Linker Design via Fast Attention-based Point Cloud Alignment,Rebecca Manuela Neeser; Mehmet Akdel; Daniel Kovtun; Luca Naef,,,spigm2023.txt
+1,2023,paper,AbODE: Ab initio antibody design using conjoined ODEs,Yogesh Verma; Markus Heinonen; Vikas Garg,,,spigm2023.txt
+1,2023,paper,Inferring Hierarchical Structure in Multi-Room Maze Environments,Daria de Tinguy; Toon Van de Maele; Tim Verbelen; Bart Dhoedt,,,spigm2023.txt
+1,2023,paper,Parallel Sampling of Diffusion Models,Andy Shih; Suneel Belkhale; Stefano Ermon; Dorsa Sadigh; Nima Anari,,,spigm2023.txt
+1,2023,paper,PITS: Variational Pitch Inference Without Fundamental Frequency for End-to-End Pitch-Controllable TTS,Junhyeok Lee; Wonbin Jung; Hyunjae Cho; Jaeyeon Kim; Jaehwan Kim,,,spigm2023.txt
+1,2023,paper,Regularized Data Programming with Automated Bayesian Prior Selection,Jacqueline Maasch; Hao Zhang; Qian Yang; Fei Wang; Volodymyr Kuleshov,,,spigm2023.txt
+1,2023,paper,On the Identifiability of Markov Switching Models,Carles Balsells-Rodas; Yixin Wang; Yingzhen Li,,,spigm2023.txt
+1,2023,paper,Optimizing protein fitness using Bi-level Gibbs sampling with Graph-based Smoothing,Andrew Kirjner; Jason Yim; Raman Samusevich; Tommi Jaakkola; Regina Barzilay; Ila R. Fiete,,,spigm2023.txt
+1,2023,paper,Robust and Scalable Bayesian Online Changepoint Detection,Matias Altamirano; Francois-Xavier Briol; Jeremias Knoblauch,,,spigm2023.txt
+1,2023,paper,GSURE-Based Diffusion Model Training with Corrupted Data,Bahjat Kawar; Noam Elata; Tomer Michaeli; Michael Elad,,,spigm2023.txt
+1,2023,paper,Hierarchical Graph Generation with $K^{2}$-trees,Yunhui Jang; Dongwoo Kim; Sungsoo Ahn,,,spigm2023.txt
+1,2023,paper,Bootstrapped Training of Score-Conditioned Generator for Offline Design of Biological Sequences,Minsu Kim; Federico Berto; Sungsoo Ahn; Jinkyoo Park,,,spigm2023.txt
+1,2023,paper,Thompson Sampling for Improved Exploration in GFlowNets,Jarrid Rector-Brooks; Kanika Madan; Moksh Jain; Maksym Korablyov; Chenghao Liu; Sarath Chandar; Nikolay Malkin; Yoshua Bengio,,,spigm2023.txt
+1,2023,paper,GFlowNets for Causal Discovery: an Overview,Dragos Cristian Manta; Edward Hu; Yoshua Bengio,,,spigm2023.txt
+1,2023,paper,Concept Algebra for Score-based Conditional Model,Zihao Wang; Lin Gui; Jeffrey Negrea; Victor Veitch,,,spigm2023.txt
+1,2023,paper,Diffusion Models with Grouped Latents for Interpretable Latent Space,Sangyun Lee; Gayoung Lee; Hyunsu Kim; Kim Junho; Youngjung Uh,,,spigm2023.txt
+1,2023,paper,Multilevel Control Functional,Kaiyu Li; Zhuo Sun,,,spigm2023.txt
+1,2023,paper,HINT: Hierarchical Coherent Networks For Constrained Probabilistic Forecasting,Kin Gutierrez; David Luo; Cristian Challu; Stefania La Vattiata; Max Mergenthaler Canseco; Artur Dubrawski,,,spigm2023.txt
+1,2023,session,Talks and panels,,,,spigm2023.txt
+1,2023,invited,Talk,Karen Ullrich,Talks and panels,,spigm2023.txt
+1,2023,invited,Talk,Tommi Jaakkola,Talks and panels,,spigm2023.txt
+1,2023,invited,Talk,Diederik Kingma,Talks and panels,,spigm2023.txt
+1,2023,invited,Talk,Ruqi Zhang,Talks and panels,,spigm2023.txt
+1,2023,invited,Talk,Stefano Ermon,Talks and panels,,spigm2023.txt
+1,2023,talk,The Local Inconsistency Resolution Algorithm,Oliver Richardson,Talks and panels,,spigm2023.txt
+1,2023,talk,Non-Normal Diffusion Models,Henry Li,Talks and panels,,spigm2023.txt
+1,2023,panel,Panel discussion,Chenlin Meng; Yang Song; Yilun Xu; Ricky T. Q. Chen; Charlotte Bunne; Arash Vahdat,Talks and panels,,spigm2023.txt
+1,2023,session,Organizers,,,,spigm2023.txt
+1,2023,talk,Organizing committee,Dinghuai Zhang (organizer); Yuanqi Du (organizer); Chenlin Meng (organizer); Shawn Tan (organizer); Yingzhen Li (organizer); Max Welling (organizer); Yoshua Bengio (organizer),Organizers,,spigm2023.txt
+2,2024,paper,Improving GFlowNets for Text-to-Image Diffusion Alignment,Dinghuai Zhang; Yizhe Zhang; Jiatao Gu; Ruixiang ZHANG; Joshua M Susskind; Navdeep Jaitly; Shuangfei Zhai,,,spigm2024.txt
+2,2024,paper,Lifted Residual Score Estimation,Tejas Jayashankar; Jongha Ryu; Xiangxiang Xu; Gregory Wornell,,,spigm2024.txt
+2,2024,paper,Zero-Shot Unsupervised and Text-Based Audio Editing Using DDPM Inversion,Hila Manor; Tomer Michaeli,,,spigm2024.txt
+2,2024,paper,Discrete Diffusion Posterior Sampling for Protein Design,Mert Cemri; Ajil Jalal; Kannan Ramchandran,,,spigm2024.txt
+2,2024,paper,SOLMformer - Incorporating Sequence and Observation Level Metadata for Categorical Time Series Modeling,Yamini Ananth; Gregory Benton; Jingxing Fang; Jerry Cheung; Xu Chu; Cong Yu,,,spigm2024.txt
+2,2024,paper,Improving Consistency Models with Generator-Induced Coupling,Thibaut Issenhuth; Ludovic Dos Santos; Jean-Yves Franceschi; alain rakotomamonjy,,,spigm2024.txt
+2,2024,paper,A Geometric View of Data Complexity: Efficient Local Intrinsic Dimension Estimation with Diffusion Models,Hamidreza Kamkari; Brendan Ross; Rasa Hosseinzadeh; Jesse Cresswell; Gabriel Loaiza-Ganem,,,spigm2024.txt
+2,2024,paper,Regularized KL-Divergence for Well-Defined Function-Space Variational Inference in Bayesian neural networks,Tristan Cinquin; Robert Bamler,,,spigm2024.txt
+2,2024,paper,All Roads Lead to Rome? Exploring Representational Similarities Between Latent Spaces of Generative Image Models,Charumathi Badrinath; Usha Bhalla; Alex Oesterling; Suraj Srinivas; Himabindu Lakkaraju,,,spigm2024.txt
+2,2024,paper,Bayesian Disease Progression Modeling That Captures And Accounts For Health Disparities,Erica Chiang; Ashley Beecy; Gabriel Sayer; Nir Uriel; Deborah Estrin; Nikhil Garg; Emma Pierson,,,spigm2024.txt
+2,2024,paper,Conformalized Credal Set Predictors,Alireza Javanmardi; David Stutz; Eyke Hüllermeier,,,spigm2024.txt
+2,2024,paper,Investigating Generalization Behaviours of Generative Flow Networks,Lazar Atanackovic; Emmanuel Bengio,,,spigm2024.txt
+2,2024,paper,Accelerating statistical inferences in astrophysics with Neural Networks and Hamiltonian Monte Carlo,Diego Gonzalez-Hernandez; Molly Wolfson; Joseph Hennawi,,,spigm2024.txt
+2,2024,paper,Teaching dark matter simulations to speak the halo language,Shivam Pandey; Francois Lanusse; Chirag Modi; Benjamin Wandelt,,,spigm2024.txt
+2,2024,paper,DiMViS: Diffusion-based Multi-View Synthesis,Giuseppe Di Giacomo; Giulio Franzese; Tania Cerquitelli; Carla Fabiana Chiasserini; Pietro Michiardi,,,spigm2024.txt
+2,2024,paper,Reliability Thresholds for the Bethe Free Energy Approximation,Harald Leisenberger; Christian Knoll; Franz Pernkopf,,,spigm2024.txt
+2,2024,paper,Policy Gradients for Optimal Parallel Tempering MCMC,Daniel Zhao; Natesh Pillai,,,spigm2024.txt
+2,2024,paper,Bidirectional Consistency Models,Liangchen Li; Jiajun He,,,spigm2024.txt
+2,2024,paper,Learnability of Parameter-Bounded Bayes Nets,Arnab Bhattacharyya; Davin Choo; Sutanu Gayen; Dimitrios Myrisiotis,,,spigm2024.txt
+2,2024,paper,Transformer Neural Autoregressive Flows,Massimiliano Patacchiola; Aliaksandra Shysheya; Katja Hofmann; Richard E Turner,,,spigm2024.txt
+2,2024,paper,Continual Deep Learning on the Edge via Stochastic Local Competition among Subnetworks,Theodoros Christophides; Kyriakos Tolias; Sotirios Chatzis,,,spigm2024.txt
+2,2024,paper,Rule-Enhanced Graph Learning,Ali; Abdolreza Mirzaei; Majjid Farhadi; Parmis Naddaf; Kiarash Zahirnia; Mohammad Salameh; Kevin Cannons; Richard Mar; Mingyi Wu; Oliver Schulte,,,spigm2024.txt
+2,2024,paper,Assessing the Viability of Generative Modeling in Simulated Astronomical Observations,Patrick Janulewicz; Laurence Perreault-Levasseur; Tracy Webb,,,spigm2024.txt
+2,2024,paper,Stein Variational Newton Neural Network Ensembles,Klemens Flöge; Muhammad Abdul Moeed; Vincent Fortuin,,,spigm2024.txt
+2,2024,paper,Diffusion Domain Expansion: Learning to Coordinate Pre-Trained Diffusion Models,Egor Lifar; Semyon Savkin; Timur Garipov; Shangyuan Tong; Tommi Jaakkola,,,spigm2024.txt
+2,2024,paper,Doob's Lagrangian: A Sample-Efficient Variational Approach to Transition Path Sampling,Yuanqi Du; Michael Plainer; Rob Brekelmans; Chenru Duan; Frank Noe; Carla Gomes; Alan Aspuru-Guzik; Kirill Neklyudov,,,spigm2024.txt
+2,2024,paper,Collective Variable Free Transition Path Sampling with Generative Flow Network,Kiyoung Seong; Seonghyun Park; SEONGHWAN KIM; Woo Youn Kim; Sungsoo Ahn,,,spigm2024.txt
+2,2024,paper,QGFN: Controllable Greediness with Action Values,Elaine Lau; Stephen Lu; Ling Pan; Doina Precup; Emmanuel Bengio,,,spigm2024.txt
+2,2024,paper,Energy-Free Guidance of Geometric Diffusion Models for 3D Molecule Inverse Design,Sanjay Nagaraj; Aksh Garg; Jiaqi Han; Minkai Xu; Stefano Ermon,,,spigm2024.txt
+2,2024,paper,Modelling Latent Dynamical Systems with Recognition-Parametrised Models,Samo Hromadka; Maneesh Sahani,,,spigm2024.txt
+2,2024,paper,Informed Meta-Learning,Katarzyna Kobalczyk; Mihaela van der Schaar,,,spigm2024.txt
+2,2024,paper,Neurosymbolic Markov Models,Lennert De Smet; Gabriele Venturato; Luc De Raedt; Giuseppe Marra,,,spigm2024.txt
+2,2024,paper,In-Context Learning with Topological Information for LLM-Based Knowledge Graph Completion,Udari Sehwag; Kassiani Papasotiriou; Jared Vann; Sumitra Ganesh,,,spigm2024.txt
+2,2024,paper,Glauber Generative Model: Discrete Diffusion Models via Binary Classification,Harshit Varma; Dheeraj Nagaraj; Karthikeyan Shanmugam,,,spigm2024.txt
+2,2024,paper,ProxyTune: Hyperparameter tuning through iteratively refined proxies,Agrin Hilmkil; Wenbo Gong; Nick Pawlowski; Cheng Zhang,,,spigm2024.txt
+2,2024,paper,Fast yet Safe: Early-Exiting with Risk Control,Metod Jazbec; Alexander Timans; Tin Hadži Veljković; Johann Sakmann; Dan Zhang; Christian Andersson Naesseth; Eric Nalisnick,,,spigm2024.txt
+2,2024,paper,Reliable Multivariate Deep Regression using Moment-Matching Prior Networks,Qingyi Pan; Ruqi Zhang,,,spigm2024.txt
+2,2024,paper,EigenVI: score-based variational inference with orthogonal function expansions,Diana Cai; Chirag Modi; Charles Margossian; Robert Gower; David Blei; Lawrence Saul,,,spigm2024.txt
+2,2024,paper,GLAD: Improving Latent Graph Generative Modeling with Simple Quantization,Van Khoa NGUYEN; Yoann Boget; Frantzeska Lavda; Alexandros Kalousis,,,spigm2024.txt
+2,2024,paper,Gradient-based Discrete Sampling with Automatic Cyclical Scheduling,Patrick Pynadath; Riddhiman Bhattacharya; Arun Narayanan Hariharan; Ruqi Zhang,,,spigm2024.txt
+2,2024,paper,Test-Time Adaptation with State-Space Models,Mona Schirmer; Dan Zhang; Eric Nalisnick,,,spigm2024.txt
+2,2024,paper,MONGOOSE: Path-wise Smooth Bayesian Optimisation via Meta-learning,Adam Yang; Laurence Aitchison; Henry Moss,,,spigm2024.txt
+2,2024,paper,Cross-modality Matching and Prediction of Perturbation Responses with Labeled Gromov-Wasserstein Optimal Transport,Jayoung Ryu; Romain Lopez; Charlotte Bunne; Luca Pinello; Aviv Regev,,,spigm2024.txt
+2,2024,paper,RNA-FrameFlow for de novo 3D RNA Backbone Design,Rishabh Anand; Chaitanya Joshi; Alex Morehead; Arian Jamasb; Charles Harris; Simon Mathis; Kieran Didi; Bryan Hooi; Pietro Lió,,,spigm2024.txt
+2,2024,paper,Variance reduction of diffusion model's gradients with Taylor approximation-based control variate,Paul Jeha; Will Grathwohl; Michael Andersen; Carl Henrik Ek; Jes Frellsen,,,spigm2024.txt
+2,2024,paper,von Mises Quasi-Processes for Bayesian Circular Regression,Yarden Cohen; Alexandre Wu Navarro; Jes Frellsen; Richard E Turner; Raziel Riemer; Ari Pakman,,,spigm2024.txt
+2,2024,paper,Hurdle Conjugate Priors for Scalable Tucker Decomposition,John Hood; Aaron Schein,,,spigm2024.txt
+2,2024,paper,Equivariant Flow Matching for Molecular Conformer Generation,Majdi Hassan; Nikhil Shenoy; Jungyoon Lee; Hannes Stärk; Stephan Thaler; Dominique Beaini,,,spigm2024.txt
+2,2024,paper,Many-to-many Image Generation with Auto-regressive Diffusion Models,Ying Shen; Yizhe Zhang; Shuangfei Zhai; Lifu Huang; Joshua M Susskind; Jiatao Gu,,,spigm2024.txt
+2,2024,paper,Aligned Diffusion Models for Retrosynthesis,Najwa Laabid; Severi Rissanen; Markus Heinonen; Arno Solin; Vikas Garg,,,spigm2024.txt
+2,2024,paper,Scaling the Vocabulary of Non-autoregressive Models for Efficient Generative Retrieval,Ravisri Valluri; Akash Kumar Mohankumar; Kushal Dave; Amit Singh; Jian Jiao; Manik Varma; Gaurav Sinha,,,spigm2024.txt
+2,2024,paper,Effective Bayesian Causal Inference via Structural Marginalisation and Autoregressive Orders,Christian Toth; Christian Knoll; Franz Pernkopf; Robert Peharz,,,spigm2024.txt
+2,2024,paper,Regression-Stratified Sampling for Optimized Algorithm Selection in Time-Constrained Tabular AutoML,Mehdi Bahrami; So Hasegawa; Lei Liu; Wei-Peng Chen,,,spigm2024.txt
+2,2024,paper,Structured Generations: Using Hierarchical Clusters to guide Diffusion Models,Jorge da Silva Gonçalves; Laura Manduchi; Moritz Vandenhirtz; Julia Vogt,,,spigm2024.txt
+2,2024,paper,Non-Parameteric Conformal Distributionally Robust Optimization,Yash Patel; Guyang Cao; Ambuj Tewari,,,spigm2024.txt
+2,2024,paper,The GAN is dead; long live the GAN! A Modern Baseline GAN,Yiwen Huang; Aaron Gokaslan; Volodymyr Kuleshov; James Tompkin,,,spigm2024.txt
+2,2024,paper,Regularized Distribution Matching Distillation for One-step Unpaired Image-to-Image Translation,Denis Rakitin; Ivan Shchekotov; Dmitry Vetrov,,,spigm2024.txt
+2,2024,paper,Generative Autoencoding of Dropout Patterns,Shunta Maeda,,,spigm2024.txt
+2,2024,paper,Recursive Introspection: Teaching LLM Agents How to Self-Improve,Yuxiao Qu; Tianjun Zhang; Naman Garg; Aviral Kumar,,,spigm2024.txt
+2,2024,paper,Slicedit: Zero-Shot Video Editing With Text-to-Image Diffusion Models Using Spatio-Temporal Slices,Nathaniel Cohen; Vladimir Kulikov; Matan Kleiner; Inbar Huberman-Spiegelglas; Tomer Michaeli,,,spigm2024.txt
+2,2024,paper,Transformers with Stochastic Competition for Tabular Data Modelling,Andreas Voskou; Charalambos Christoforou; Sotirios Chatzis,,,spigm2024.txt
+2,2024,paper,Learning Graph Neural Networks from Biased Outcome Data,Sidhika Balachandar; Shuvom Sadhuka; Bonnie Berger; Emma Pierson; Nikhil Garg,,,spigm2024.txt
+2,2024,paper,Pretrained deep models outperform GBDTs in Learning-To-Rank under label scarcity,Charlie Hou; Kiran Thekumparampil; Michael Shavlovsky; Giulia Fanti; Sujay Sanghavi,,,spigm2024.txt
+2,2024,paper,Denoising Diffusion Variational Inference: Diffusion Models as Expressive Variational Posteriors,Wasu Top Piriyakulkij; Yingheng Wang; Volodymyr Kuleshov,,,spigm2024.txt
+2,2024,paper,CADO: Cost-Aware Diffusion Solvers for Combinatorial Optimization through RL fine-tuning,Deunsol Yoon; Hyungseok Song; Kanghoon Lee; Woohyung Lim,,,spigm2024.txt
+2,2024,paper,On the Expressive Power of Tree-Structured Probabilistic Circuits,Lang Yin; Han Zhao,,,spigm2024.txt
+2,2024,paper,Variational Inference with Censored Gaussian Process Regressors,Andrea Karlova; Rishabh Kabra; Daniel Augusto de Souza; Brooks Paige,,,spigm2024.txt
+2,2024,paper,Amortized Probabilistic Detection of Communities in Graphs,Yueqi Wang; Yoonho Lee; Pallab Basu; Juho Lee; Yee-Whye Teh; Department of Statistics Liam Paninski; Ari Pakman,,,spigm2024.txt
+2,2024,paper,Quantifying Aleatoric and Epistemic Uncertainty: A Credal Approach,Paul Hofman; Yusuf Sale; Eyke Hüllermeier,,,spigm2024.txt
+2,2024,paper,Predictive Uncertainties Based on Proper Scoring Rules,Nikita Kotelevskii; Maxim Panov,,,spigm2024.txt
+2,2024,paper,Color Style Transfer with Modulated Flows,Maria Larchenko; Alexander Lobashev; Dmitry Guskov; Vladimir Palyulin,,,spigm2024.txt
+2,2024,paper,Conditional Common Entropy for Instrumental Variable Testing and Partial Identification,Ziwei Jiang; Murat Kocaoglu,,,spigm2024.txt
+2,2024,paper,Improving GFlowNets with Monte Carlo Tree Search,Nikita Morozov; Daniil Tiapkin; Sergey Samsonov; Alexey Naumov; Dmitry Vetrov,,,spigm2024.txt
+2,2024,paper,Identifying latent state transition in non-linear dynamical systems,Çağlar Hızlı; Cagatay Yildiz; Matthias Bethge; ST John; Pekka Marttinen,,,spigm2024.txt
+2,2024,paper,Cell Morphology-Guided Small Molecule Generation with GFlowNets,Stephen Lu; Ziqing Lu; Ehsan Hajiramezanali; Tommaso Biancalani; Yoshua Bengio; Gabriele Scalia; Michał Koziarski,,,spigm2024.txt
+2,2024,paper,Conditional Generative Models are Sufficient to Sample from Any Causal Effect Estimand,Md Musfiqur Rahman; Matt Jordan; Murat Kocaoglu,,,spigm2024.txt
+2,2024,paper,EBBS: An Ensemble with Bi-Level Beam Search for Zero-Shot Machine Translation,Yuqiao Wen; Behzad Shayegh; Chenyang Huang; Yanshuai Cao; Lili Mou,,,spigm2024.txt
+2,2024,paper,Simple and Effective Masked Diffusion Language Models,Subham Sekhar Sahoo; Marianne Arriola; Aaron Gokaslan; Edgar Marroquin; Alexander Rush; Yair Schiff; Justin Chiu; Volodymyr Kuleshov,,,spigm2024.txt
+2,2024,paper,Inferring Physiological Properties of Motor Neurons using Neural Posterior Estimation,Pranav Mamidanna; Dario Farina,,,spigm2024.txt
+2,2024,paper,Conditional Flow Matching for Time Series Modelling,Ella Tamir; Najwa Laabid; Markus Heinonen; Vikas Garg; Arno Solin,,,spigm2024.txt
+2,2024,paper,Accelerating NCE Convergence with Adaptive Normalizing Constant Computation,Anish Sevekari; Rishal Aggarwal; Maria Chikina; David Koes,,,spigm2024.txt
+2,2024,paper,Generative Design of Decision Tree Policies for Reinforcement Learning,Jacob Pettit; Chak Shing Lee; Jiachen Yang; Alex Ho; Daniel Faissol; Brenden Petersen; Mikel Landajuela,,,spigm2024.txt
+2,2024,paper,DiffusionBlend: Learning 3D Image Prior through Position-aware Diffusion Score Blending for 3D Computed Tomography Reconstruction,Bowen Song; Jason Hu; Zhaoxu Luo; Jeffrey Fessler; Liyue Shen,,,spigm2024.txt
+2,2024,paper,Learning Latent Graph Structures and their Uncertainty,Alessandro Manenti; Daniele Zambon; Cesare Alippi,,,spigm2024.txt
+2,2024,paper,Function Space Diversity for Uncertainty Prediction via Repulsive Last-Layer Ensembles,Sophie Steger; Christian Knoll; Bernhard Klein; Holger Fröning; Franz Pernkopf,,,spigm2024.txt
+2,2024,paper,Incorporating Stability Into Flow Matching,Christopher Iliffe Sprague; Arne Elofsson; Hossein Azizpour,,,spigm2024.txt
+2,2024,paper,Tuning-Free Alignment of Diffusion Models with Direct Noise Optimization,Zhiwei Tang; Jiangweizhi Peng; Jiasheng Tang; Mingyi Hong; Fan Wang; Tsung-Hui Chang,,,spigm2024.txt
+2,2024,paper,E-ProTran: Efficient Probabilistic Transformers for Forecasting,Batuhan Koyuncu; Tim N Bauerschmidt; Isabel Valera,,,spigm2024.txt
+2,2024,paper,Kaleido Diffusion: Improving Conditional Diffusion Models with Autoregressive Latent Modeling,Jiatao Gu; Ying Shen; Shuangfei Zhai; Yizhe Zhang; Navdeep Jaitly; Joshua M Susskind,,,spigm2024.txt
+2,2024,paper,SatDiffMoE: A Mixture of Estimation Method for Satellite Image Super-resolution with Latent Diffusion Models,Bowen Song; Zhaoxu Luo; Liyue Shen,,,spigm2024.txt
+2,2024,paper,Demystifying amortized causal discovery with transformers,Francesco Montagna; Max Cairney-Leeming; Dhanya Sridhar; Francesco Locatello,,,spigm2024.txt
+2,2024,paper,Diffusion-based Episodes Augmentation for Offline Multi-Agent Reinforcement Learning,Jihwan Oh; Sungnyun Kim; Gahee Kim; SeongHwan Kim; Se-Young Yun,,,spigm2024.txt
+2,2024,paper,"Analyzing GFlowNets: Stability, Expressiveness, and Assessment",Tiago Silva; Eliezer da Silva; Rodrigo Alves; Luiz Carvalho; Amauri Souza; Samuel Kaski; Vikas Garg; Diego Mesquita,,,spigm2024.txt
+2,2024,paper,Towards Dynamic Feature Acquisition on Medical Time Series by Maximizing Conditional Mutual Information,Fedor Sergeev; Paola Malsot; Gunnar Ratsch; Vincent Fortuin,,,spigm2024.txt
+2,2024,paper,Accelerating Best-of-N via Speculative Rejection,Ruiqi Zhang; Momin Haider; Ming Yin; Jiahao Qiu; Mengdi Wang; Peter Bartlett; Andrea Zanette,,,spigm2024.txt
+2,2024,paper,Reverse Transition Kernel: A Flexible Framework to Accelerate Diffusion Inference,Xunpeng Huang; Difan Zou; Hanze Dong; Yi Zhang; Yian Ma; Tong Zhang,,,spigm2024.txt
+2,2024,paper,Generative Fractional Diffusion Models,Gabriel Nobis; Maximilian Springenberg; Marco Aversa; Michael Detzel; Rembert Daems; Roderick Murray-Smith; Shinichi Nakajima; Sebastian Lapuschkin; Stefano Ermon; Tolga Birdal; Manfred Opper; Christoph Knochenhauer; Luis Oala; Wojciech Samek,,,spigm2024.txt
+2,2024,paper,Improving Flow Matching for Posterior Inference with Physics-based Controls,Benjamin Holzschuh; Nils Thuerey,,,spigm2024.txt
+2,2024,paper,Stochastic Concept Bottleneck Models,Moritz Vandenhirtz; Sonia Laguna; Ričards Marcinkevičs; Julia Vogt,,,spigm2024.txt
+2,2024,paper,Exact Soft Analytical Side-Channel Attacks using Tractable Circuits,Thomas Wedenig; Rishub Nagpal; Gaëtan Cassiers; Stefan Mangard; Robert Peharz,,,spigm2024.txt
+2,2024,paper,Amortized Active Causal Induction with Deep Reinforcement Learning,Yashas Annadani; Panagiotis Tigas; Stefan Bauer; Adam Foster,,,spigm2024.txt
+2,2024,paper,scTree: Discovering Cellular Hierarchies in the Presence of Batch Effects in scRNA-seq Data,Moritz Vandenhirtz; Florian Barkmann; Laura Manduchi; Valentina Boeva; Julia Vogt,,,spigm2024.txt
+2,2024,paper,Learning high-dimensional mixed models via amortized variational inference,Priscilla Ong; Manuel Haussmann; Harri Lähdesmäki,,,spigm2024.txt
+2,2024,paper,Stabilizing the Training of Consistency Models with Score Guidance,Jeongjun Lee; Jonggeon Park; Jongmin Yoon; Juho Lee,,,spigm2024.txt
+2,2024,paper,Diffusion Models with Group Equivariance,Haoye Lu; Spencer Szabados; Yaoliang Yu,,,spigm2024.txt
+2,2024,paper,Disentangled Representation Learning through Geometry Preservation with the Gromov-Monge Gap,Théo Uscidda; Luca Eyring; Karsten Roth; Fabian Theis; Zeynep Akata; Marco Cuturi,,,spigm2024.txt
+2,2024,paper,EVCL: Elastic Variational Continual Learning with Weight Consolidation,Hunar Batra; Ronald Clark,,,spigm2024.txt
+2,2024,paper,Benchmarking Uncertainty Disentanglement: Specialized Uncertainties for Specialized Tasks,Bálint Mucsányi; Michael Kirchhof; Seong Joon Oh,,,spigm2024.txt
+2,2024,paper,Upper Error Bounds for Score-Based Inverse Problem Solving in Imaging,Irina Dobrianski; Dominik Narnhofer; Thomas Pock,,,spigm2024.txt
+2,2024,paper,Conformal Prediction for Time Series with Transformer,Junghwan Lee; Chen Xu; Yao Xie,,,spigm2024.txt
+2,2024,paper,Fine-Tuning with Uncertainty-Aware Priors Makes Vision and Language Foundation Models More Reliable,Tim G. J. Rudner; Xiang Pan; Yucen Li; Ravid Shwartz-Ziv; Andrew Wilson,,,spigm2024.txt
+2,2024,paper,Bayesian Reward Models for LLM Alignment,Adam Yang; Maxime Robeyns; Thomas Coste; zhengxiang shi; Jun Wang; Haitham Bou Ammar; Laurence Aitchison,,,spigm2024.txt
+2,2024,paper,Transferable Reinforcement Learning via Generalized Occupancy Models,Chuning Zhu; Xinqi Wang; Tyler Han; Simon Du; Abhishek Gupta,,,spigm2024.txt
+2,2024,paper,Caduceus: Bi-Directional Equivariant Long-Range DNA Sequence Modeling,Yair Schiff; Chia Hsiang Kao; Aaron Gokaslan; Tri Dao; Albert Gu; Volodymyr Kuleshov,,,spigm2024.txt
+2,2024,paper,A Practical Diffusion Path for Sampling,Lemir Omar Chehab; Anna Korba,,,spigm2024.txt
+2,2024,paper,Neural Ratio Estimators Meet Distributional Shift and Mode Misspecification: A Cautionary Tale from Strong Gravitational Lensing,Andreas Filipp; Yashar Hezaveh; Laurence Perreault-Levasseur,,,spigm2024.txt
+2,2024,paper,Talk,Jia Jun Cheng Xian; Seyed Mohammad Sadegh Mahdavi; Renjie Liao; Oliver Schulte,,,spigm2024.txt
+2,2024,paper,Generative Classifiers Avoid Shortcut Solutions,Alexander Li; Ananya Kumar; Deepak Pathak,,,spigm2024.txt
+2,2024,session,Talks and panels,,,,spigm2024.txt
+2,2024,talk,On Conditional Sampling with Joint Flow Matching,Amy Xiang Wang,Talks and panels,,spigm2024.txt
+2,2024,session,Organizers,,,,spigm2024.txt
+2,2024,talk,Organizing committee,Dinghuai Zhang (organizer); Yuanqi Du (organizer); Guan-Horng Liu (organizer); Chenlin Meng (organizer); Ruiqi Gao (organizer); Max Welling (organizer); Yoshua Bengio (organizer),Organizers,,spigm2024.txt
+3,2025,paper,Ambient Diffusion Omni,Giannis Daras; Adrian Rodriguez-Munoz; Adam Klivans; Antonio Torralba; Constantinos Daskalakis,,,spigm2025.txt
+3,2025,paper,SLayR: Scene Layout Generation with Rectified Flow,Cameron Braunstein; Hevra Petekkaya; Jan Eric Lenssen; Mariya Toneva; Eddy Ilg,,,spigm2025.txt
+3,2025,paper,Enhancing Diffusion Model Guidance through Calibration and Regularization,Seyed Alireza Javid; Amirhossein Bagheri; Nuria Prelcic,,,spigm2025.txt
+3,2025,paper,A Multi-Method Interpretability Framework for Probing Cognitive Processing in Deep Neural Networks across Vision and Biomedical Domains,Harshini Suresha; Kavitha H,,,spigm2025.txt
+3,2025,paper,DDS-E-Sim: A Transformer-based Probabilistic Generative Framework for Simulating Error-Prone DNA Sequences for DNA Data Storage,Mst. Naznin; Swarup Sidhartho Mondol; Adnan Faruq; Debashmita Saha; Ahmed Rumi; A. B. M. Alim Al Islam,,,spigm2025.txt
+3,2025,paper,ISUM: Inverse Problem Solver via Unbalanced Optimal Transport Map,Donggyu Lee; Taekyung Lee; Jaewoong Choi; Myungjoo Kang,,,spigm2025.txt
+3,2025,paper,Scaffold Diffusion: Sparse Multi-Category Voxel Structure Generation with Discrete Diffusion,Justin Jung,,,spigm2025.txt
+3,2025,paper,Divergence Minimization Preference Optimization for Diffusion Model Alignment,Binxu Li; Minkai Xu; Meihua Dang; Stefano Ermon,,,spigm2025.txt
+3,2025,paper,moPPIt-v3: Motif-Specific Peptides Generated via Multi-Objective-Guided Discrete Flow Matching,Tong Chen; Zachary Quinn; Yinuo Zhang; Pranam Chatterjee,,,spigm2025.txt
+3,2025,paper,"Simple, Fast and Efficient Injective Manifold Density Estimation with Random Projections",Ahmad Ayaz Amin,,,spigm2025.txt
+3,2025,paper,Using maximal information auxiliary variables to improve synthetic data generation based on TabPFN foundation models,Elias Chaibub Neto,,,spigm2025.txt
+3,2025,paper,Scalable Bayesian Monte Carlo: fast uncertainty estimation beyond deep ensembles,Xinzhu Liang; Joseph Lukens; Brian Kirby; Thomas Searles; Sanjaya Lohani; Xin Qiu; Kody Law,,,spigm2025.txt
+3,2025,paper,STED and Consistency Scoring: A Framework for Evaluating LLM Structured Output Reliability,Guanghui Wang; Jinze Yu; Xing Zhang; Dayuan jiang; Yin Song; Peiyang He; Xuefeng Liu; Tomal Deb,,,spigm2025.txt
+3,2025,paper,Shaping Inductive Bias in Diffusion Models through Frequency-Based Noise Control,Thomas Jiralerspong; Berton Earnshaw; Jason Hartford; Yoshua Bengio; Luca Scimeca,,,spigm2025.txt
+3,2025,paper,An Information-Theoretic Discrete Poisson Diffusion Framework,Sagnik Bhattacharya; Abhiram Gorle; Ahsan Bilal; Amit Kumar Singh Yadav; Connor Ding; Tsachy Weissman,,,spigm2025.txt
+3,2025,paper,Effective Diffusion-free Score Matching for Exact Conditional Sampling,Thomas Wedenig; Robert Peharz,,,spigm2025.txt
+3,2025,paper,Partial Resolution: Optimal Multi-Draft Speculative Sampling in Near-Linear Time,Rahul Thomas; Arka Pal,,,spigm2025.txt
+3,2025,paper,Transformers as Unrolled Inference in Probabilistic Laplacian Eigenmaps,Aditya Ravuri; Neil Lawrence,,,spigm2025.txt
+3,2025,paper,Information-Guided Diffusion Sampling for Dataset Distillation,Linfeng Ye; Shayan Mohajer Hamidi; Guang Li; Takahiro Ogawa; Miki Haseyama; Konstantinos N Plataniotis,,,spigm2025.txt
+3,2025,paper,BP-Seg: A graphical model approach to unsupervised and non-contiguous text segmentation using belief propagation,Fengyi Li; Kayhan Behdin; Xiaofeng Wang; Ercan Yildiz; Natesh Pillai; Zhipeng Wang,,,spigm2025.txt
+3,2025,paper,Value Matching: Scalable and Gradient-Free Reward-Guided Flow Adaptation,Cristian P Jensen; Luca Schaufelberger; Riccardo De Santi; Kjell Jorner; Andreas Krause,,,spigm2025.txt
+3,2025,paper,Diffusion Beats Autoregressive in Data-Constrained Settings,Mihir Prabhudesai; Mengning Wu; Amir Zadeh; Katerina Fragkiadaki; Deepak Pathak,,,spigm2025.txt
+3,2025,paper,Generative Actor-Critic,Aoyang Qin; Wei Wang; Deqian Kong; Ying Nian Wu; Song-Chun Zhu; Sirui Xie,,,spigm2025.txt
+3,2025,paper,Probabilistic Variational Contrastive Learning,Minoh Jeong; Seonho Kim; Alfred Hero,,,spigm2025.txt
+3,2025,paper,Inference-time Scaling of Diffusion Models through Classical Search,Xiangcheng Zhang; Haowei Lin; Haotian Ye; James Zou; Jianzhu Ma; Yitao Liang; Yilun Du,,,spigm2025.txt
+3,2025,paper,MMG: Mutual Information Estimation via the MMSE Gap in Diffusion,Longxuan Yu; Xing Shi; Xianghao Kong; Tong Jia; Greg Ver Steeg,,,spigm2025.txt
+3,2025,paper,Can We Estimate The Entropy Of Arbitrary Distributions Known Up To A Normalization Constant?,Safa Messaoud; Skander Charni; Elaa Bouazza; Ali Pourghasemi Fatideh; Halima Bensmail,,,spigm2025.txt
+3,2025,paper,GNN-Guided Block Selection in Gibbs MCMC,Benjamin Dayan; Bhaskar Mishra; Justin Svegliato; Stuart J Russell,,,spigm2025.txt
+3,2025,paper,Entropy-Guided Sampling of Flat Modes in Discrete Spaces,Pinaki Mohanty; Riddhiman Bhattacharya; Ruqi Zhang,,,spigm2025.txt
+3,2025,paper,Bayes-PD: Exploring a Sequence to Binding Bayesian Neural Network model trained on Phage Display data,AMIAUD--PLACHY Ilann; Oliver Bent; Sebastien Boyer,,,spigm2025.txt
+3,2025,paper,Adaptive Frontier Exploration on Graphs with Applications to Network-Based Disease Testing,Davin Choo; Yuqi Pan; Tonghan Wang; Milind Tambe; Alastair van Heerden; Cheryl Johnson,,,spigm2025.txt
+3,2025,paper,Where the Score Lives: A Wavelet View of Diffusion,Emma Finn; Binxu Wang; Andy Keller; Demba Ba,,,spigm2025.txt
+3,2025,paper,VarDiU: A Variational Diffusive Upper Bound for One-Step Diffusion Distillation,Leyang Wang; Mingtian Zhang; Zijing Ou; David Barber,,,spigm2025.txt
+3,2025,paper,Trust Region Constrained Measure Transport in Path Space for Stochastic Optimal Control and Inference,Denis Blessing; Julius Berner; Lorenz Richter; Carles Domingo i Enrich; Yuanqi Du; Arash Vahdat; Gerhard Neumann,,,spigm2025.txt
+3,2025,paper,Probabilistic Image Generation with LLM Priors via Structured Rectified Flow,Mykola Vysotskyi; Zahar Kohut; Anna-Alina Bondarets; Taras Rumezhak,,,spigm2025.txt
+3,2025,paper,A Theory of Multi-Agent Generative Flow Networks,Leo Brunswic; Haozhi Wang; Shuang Luo; Jianye Hao; Amir Rasouli; Yinchuan Li,,,spigm2025.txt
+3,2025,paper,Improved Sampling from Masked Diffusion Models with Position Contrastive Guidance,Dhruvesh Patel; Tahira Naseem; Gaurav Pandey; Md Arafat Sultan; Andrew McCallum; Ramón Astudillo,,,spigm2025.txt
+3,2025,paper,Hold That Exit: Near Optimal Early-Exit Inference via Recall,Yuanyuan Yang; Ruimin Zhang; Jamie Morgenstern; Haifeng Xu,,,spigm2025.txt
+3,2025,paper,Beyond Linear Diffusions: Improved Representations for Rare Conditional Generative Modeling,Kulunu Dharmakeerthi; Yousef El-Laham; Henry Wong; Vamsi Potluru; Changhong He; Taosong He,,,spigm2025.txt
+3,2025,paper,Any-Order Flexible Length Masked Diffusion,Jaeyeon Kim; Lee Kit; Carles Domingo i Enrich; Yilun Du; Sham Kakade; Timothy Ngotiaoco; Sitan Chen; Michael Albergo,,,spigm2025.txt
+3,2025,paper,Probabilistic Soundness Guarantees in LLM Reasoning Chains,Weiqiu You; Anton Xue; Shreya Havaldar; Delip Rao; Helen Jin; Chris Callison-Burch; Eric Wong,,,spigm2025.txt
+3,2025,paper,ImmUQBench: A Benchmark on Uncertainty Quantification of Protein Immunogenicity Prediction,Alif Bin Abdul Qayyum; Amir Hossein Rahmati; Xiaoning Qian; Byung-Jun Yoon,,,spigm2025.txt
+3,2025,paper,The Unwinnable Arms Race of AI Image Detection,Till Aczel; Lorenzo Vettor; Andreas Plesner; Roger Wattenhofer,,,spigm2025.txt
+3,2025,paper,Variational Deep Learning via Implicit Regularization,Jonathan Wenger; Beau Coker; Juraj Marusic; John Cunningham,,,spigm2025.txt
+3,2025,paper,Constrained Molecular Generation via Sequential Flow Model Fine-Tuning,Sven Gutjahr; Riccardo De Santi; Luca Schaufelberger; Kjell Jorner; Andreas Krause,,,spigm2025.txt
+3,2025,paper,Accelerating Diffusion Models in Offline RL via Reward-Aware Consistency Trajectory Distillation,Xintong Duan; Yutong He; Fahim Tajwar; Ruslan Salakhutdinov; Zico Kolter; Jeff Schneider,,,spigm2025.txt
+3,2025,paper,Zero-Variance Gradients for Variational Autoencoders,Zilei Shao; Anji Liu; Guy Van den Broeck,,,spigm2025.txt
+3,2025,paper,Token-Level Guided Discrete Diffusion for Membrane Protein Design,Shrey Goel; Peregrine Schray; Yinuo Zhang; Sophia Vincoff; Huong Kratochvil; Pranam Chatterjee,,,spigm2025.txt
+3,2025,paper,Improving Iterative Gaussian Processes via Warm Starting Sequential Posteriors,Alan Dong; Jihao Andreas Lin; José Miguel Hernández-Lobato,,,spigm2025.txt
+3,2025,paper,Graph Random Features for Scalable Gaussian Processes,Matthew Zhang; Jihao Andreas Lin; Krzysztof M Choromanski; Adrian Weller; Richard E Turner; Isaac Reid,,,spigm2025.txt
+3,2025,paper,Leveraging Probabilistic Modeling for Robust End-to-End Autonomous Driving across Domains,Rajeev Yasarla; Shizhong Han; Hsin-Pai Cheng; Litian Liu; Shweta Mahajan; Apratim Bhattacharyya; Yunxiao Shi; Risheek Garrepalli; Herbert Cai; Fatih Porikli,,,spigm2025.txt
+3,2025,paper,Posterior Inference in Latent Space for Scalable Constrained Black-box Optimization,Kiyoung Om; Kyuil Sim; Taeyoung Yun; Hyeongyu Kang; Jinkyoo Park,,,spigm2025.txt
+3,2025,paper,An Optimal Algorithm for Marginalization in Bayesian Networks,Alina Yang; Bhaskar Mishra,,,spigm2025.txt
+3,2025,paper,Semantic Probabilistic Control of Language Models,Kareem Ahmed; Catarina Belém; Padhraic Smyth; Sameer Singh,,,spigm2025.txt
+3,2025,paper,Inference and Generating Method for Extremely Sparse Networks,Valentin Kilian; Benjamin Guedj; Francois Caron,,,spigm2025.txt
+3,2025,paper,Temporal Alignment Guidance: On-manifold Sampling in Diffusion Models,Youngrok Park; Hojung Jung; Sangmin Bae; Se-Young Yun,,,spigm2025.txt
+3,2025,paper,Cross-Lingual Multimodal Retrieval-Augmented Generation for Open Question Answering in Tamil and Yoruba,Kiran Raja; Mobareji Abejide; Arya Ram; Utkarsh Sharma; Benjamin Liu; Kevin Zhu,,,spigm2025.txt
+3,2025,paper,Multi-Objective Nanobody Design via Masked Discrete Diffusion with Simplex Refinement,Ruoxi Zhang; Pranam Chatterjee,,,spigm2025.txt
+3,2025,paper,Continuous-Token Diffusion for Speaker-Referenced TTS in Multimodal LLMs,Xinlu He; Harish Mallidi; JIA-HONG HUANG; Ashwin Bellur; M. Maruf; Chander Chandak; Venkatesh Ravichandran; Swayambhu Ray,,,spigm2025.txt
+3,2025,paper,Generalization of Diffusion Models Arises from a Regularized Representation Space,Zekai Zhang; Xiang Li; Xiao Li; Molei Tao; Qing Qu,,,spigm2025.txt
+3,2025,paper,Entangled Schrödinger Bridge Matching,Sophia Tang; Yinuo Zhang; Pranam Chatterjee,,,spigm2025.txt
+3,2025,paper,Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery,Jiyeon Kang; Songseong Kim; Chanhui Lee; Doyeong Hwang; Joanie Chung; Yunkyung Ko; Sumin Lee; Sungwoong Kim; Sungbin Lim,,,spigm2025.txt
+3,2025,paper,TwinTURBO: Semi-Supervised Fine-Tuning of Foundation Models via Mutual Information Decompositions for Downstream Task and Latent Spaces,Guillaume Quétant; Pavlo Molchanov; Slava Voloshynovskiy,,,spigm2025.txt
+3,2025,paper,Blind Inverse Problem Solving Made Easy by Text-to-Image Latent Diffusion,Michail Dontas; Yutong He; Naoki Murata; Yuki Mitsufuji; Zico Kolter; Ruslan Salakhutdinov,,,spigm2025.txt
+3,2025,paper,Slithering through Gaps: Capturing Discrete Isolated Modes via Logistic Bridging,Pinaki Mohanty; Ruqi Zhang,,,spigm2025.txt
+3,2025,paper,BioBO: Biology-informed Bayesian Optimization for Perturbation Design,Yanke Li; Tianyu Cui; Tommaso Mansi; Mangal Prakash; Rui Liao,,,spigm2025.txt
+3,2025,paper,On Fitting Flow Models with Large Sinkhorn Couplings,Alireza Mousavi-Hosseini; Stephen Zhang; Michal Klein; Marco Cuturi,,,spigm2025.txt
+3,2025,paper,Multimodal Bayesian Network for Robust Assessment of Casualty in Autonomous Triage,Szymon Rusiecki; Cecilia G Morales; Kimberly Elenberg; Leonard Weiss; Artur Dubrawski,,,spigm2025.txt
+3,2025,paper,SpectFlow: Long-term forecasting using flow matching with 89k parameters,Seyed Mohamad Moghadas; Adrian Munteanu,,,spigm2025.txt
+3,2025,paper,A Connection Between Score Matching and Local Intrinsic Dimension,Eric Yeats; Aaron Jacobson; Darryl Hannan; Yiran Jia; Tim Doster; Henry Kvinge; Scott Mahan,,,spigm2025.txt
+3,2025,paper,When rule learning breaks: Diffusion Fails to Learn Parity of Many Bits,Binxu Wang; Emma Finn; Bingbin Liu,,,spigm2025.txt
+3,2025,paper,GFlowNets for Learning Better Drug-Drug Interaction Representations,Azmine Toushik Wasi,,,spigm2025.txt
+3,2025,paper,Are We Really Learning the Score Function? Reinterpreting Diffusion Models Through Wasserstein Gradient Flow Matching,An Vuong; Michael McCann; Javier E. Santos; Yen Ting Lin,,,spigm2025.txt
+3,2025,paper,CoVAE: Consistency Training of Variational Autoencoders,Gianluigi Silvestri; Luca Ambrogioni,,,spigm2025.txt
+3,2025,paper,PolUQBench: A Benchmark Study on Uncertainty Quantification of Polymer Property Prediction,Alif Bin Abdul Qayyum; Byung-Jun Yoon,,,spigm2025.txt
+3,2025,paper,Insertion Language Models: Sequence Generation with Arbitrary-Position Insertions,Dhruvesh Patel; Aishwarya Sahoo; Avinash Amballa; Tahira Naseem; Tim G. J. Rudner; Andrew McCallum,,,spigm2025.txt
+3,2025,paper,GenUQ: Predictive Uncertainty Estimates via Generative Hyper-Networks,Tian Yen; Reese Jones; Ravi Patel,,,spigm2025.txt
+3,2025,paper,Robust Multi-task Modeling for Bayesian Optimization via In-Context Learning,Yucen Li; Samuel Daulton; Samuel Müller; Andrew Wilson; Eytan Bakshy,,,spigm2025.txt
+3,2025,paper,When Do LLMs Improve Bayesian Optimization? A Systematic Comparison Across Molecular and Protein Design,Mattias Akke; Soojung Yang; Jurģis Ruža; Jinyeop Song; Elton Pan; Rafael Gomez-Bombarelli,,,spigm2025.txt
+3,2025,paper,Self-Speculative Decoding in Any-Order and Any-Subset Autoregressive Models,Gabe Guo; Stefano Ermon,,,spigm2025.txt
+3,2025,paper,Failure Prediction Is a Better Performance Proxy for Early-Exit Networks Than Calibration,Piotr Kubaty; Filip Szatkowski; Metod Jazbec; Bartosz Wójcik,,,spigm2025.txt
+3,2025,paper,Neural Universal Scene Descriptors,Alejandro Escontrela; Shrinu Kushagra; Sjoerd van Steenkiste; Yulia Rubanova; Aleksander Holynski; Kelsey Allen; Kevin Murphy; Thomas Kipf,,,spigm2025.txt
+3,2025,paper,"Multi-scale Autoregressive Models are Laplacian, Discrete, and Latent Diffusion Models In Disguise",Steve Hong; Samuel Belkadi,,,spigm2025.txt
+3,2025,paper,ScooBDoob: Schrödinger Bridge with Doob’s h-Transform for Molecular Dynamics,Yinuo Zhang; Sophia Tang; Pranam Chatterjee,,,spigm2025.txt
+3,2025,paper,Score-based Idempotent Distillation of Diffusion Models,Shehtab Zaman; Chengyan Liu; Kenneth Chiu,,,spigm2025.txt
+3,2025,paper,Improving Generation Quality of Long-Tailed Diffusion via Disentangled Latent Representations,Esther Rodriguez; Monica Welfert; Samuel McDowell; Nathan Stromberg; Julian Camarena; Lalitha Sankar,,,spigm2025.txt
+3,2025,paper,Personalized English Amharic Medical Image Caption and Speech Generation for Visually Impaired Patients Using Vision Transformer Fused with LLM,Dawit Bogale; Vukosi Marivate; Tesfa Tegegne; Munir Awol,,,spigm2025.txt
+3,2025,paper,A Probabilistic Approach to Pose Synchronization for Multi-Reference Alignment with applications to wireless communication systems,Rob Romijnders; Gabriele Cesa; Christos Louizos; Kumar Pratik; Arash Behboodi,,,spigm2025.txt
+3,2025,paper,IAGA: Identity-Aware Gaussian Approximation for Efficient 3D Molecular Generation,Jingxiang Qu; Wenhan Gao; RUICHEN XU; Yi Liu,,,spigm2025.txt
+3,2025,paper,Efficient Flow Matching using Latent Variables,Anirban Samaddar; Yixuan Sun; Viktor Nilsson; Sandeep Madireddy,,,spigm2025.txt
+3,2025,paper,DenseMixer: Improving MoE Post-Training with Precise Router Gradient,Feng Yao; Junxia Cui; Ruohan Zhang; Liyuan Liu; Shibo Hao; Li Zhang; Chengyu Dong; Shuohang Wang; yelong shen; Jianfeng Gao; Jingbo Shang,,,spigm2025.txt
+3,2025,paper,State-Space Architectures for Scalable Diffusion-based 3D Molecule Generation,Adrita Das; Peiran Jiang; Dantong Zhu; Barnabas Poczos; Jose Lugo-Martinez,,,spigm2025.txt
+3,2025,paper,Entropy Is Not Enough: Uncertainty Quantification for LLMs fails under Aleatoric Uncertainty,Tim Tomov; Dominik Fuchsgruber; Tom Wollschläger; Stephan Günnemann,,,spigm2025.txt
+3,2025,paper,SpecAttn - Speculating Sparse Attention,Harsh Shah,,,spigm2025.txt
+3,2025,paper,Selective Underfitting in Diffusion Models,Kiwhan Song; Jaeyeon Kim; Sitan Chen; Yilun Du; Sham Kakade; Vincent Sitzmann,,,spigm2025.txt
+3,2025,paper,CoPE: A Lightweight Complex Positional Encoding,Avinash Amballa,,,spigm2025.txt
+3,2025,paper,Semantic Volume: Quantifying and Detecting both External and Internal Uncertainty in LLMs,Xiaomin Li; Zhou Yu; Ziji Zhang; Yingying Zhuang; Swair Shah; Narayanan Sadagopan; Anurag Beniwal,,,spigm2025.txt
+3,2025,paper,Myosotis: structured computation for attention like layer,Evgenii Egorov; Herbert Cai; Hanno Ackermann; Markus Nagel,,,spigm2025.txt
+3,2025,paper,Steering Pretrained Drafters during Speculative Decoding,Frédéric Berdoz; Peer Rheinboldt; Roger Wattenhofer,,,spigm2025.txt
+3,2025,paper,Is Sequence Information All You Need for Bayesian Optimization of Antibodies?,Sebastian Ober; Calvin McCarter; Aniruddh Raghu; Yucen Li; Alan Amin; Andrew Wilson; Hunter Elliott,,,spigm2025.txt
+3,2025,paper,FlowBack-Adjoint: Energy-Guided Conditional Flow-Matching for Protein Side-Chain Generation,Alexander Berlaga; Michael Jones; Andrew Ferguson,,,spigm2025.txt
+3,2025,paper,Tokenized Neural Fields: Structured Representations of Continuous Signals,Azmi Haider; Dan Rosenbaum,,,spigm2025.txt
+3,2025,paper,Value Gradient Guidance for Flow Matching Alignment,Zhen Liu; Tim Xiao; Carles Domingo i Enrich; Weiyang Liu; Dinghuai Zhang,,,spigm2025.txt
+3,2025,paper,Rethinking Direct Preference Optimization in Diffusion Models,Junyong Kang; Seohyun Lim; Kyungjune Baek; Hyunjung Shim,,,spigm2025.txt
+3,2025,paper,3-Model Speculative Decoding,Sanghyun Byun; Mohanad Odema; Jung Ick Guack; Baisub Lee; Jacob Song; Woo Seong Chung,,,spigm2025.txt
+3,2025,paper,Foundations of Top-$k$ Decoding for Language Models,Georgy Noarov; Soham Mallick; Tao Wang; Sunay Joshi; Yan Sun; Yangxinyu Xie; Mengxin Yu; Edgar Dobriban,,,spigm2025.txt
+3,2025,paper,Weighted Conditional Flow Matching,Sergio Calvo Ordoñez; Matthieu Meunier; Alvaro Cartea; Christoph Reisinger; Yarin Gal; José Miguel Hernández-Lobato,,,spigm2025.txt
+3,2025,paper,Learning Boltzmann Generators via Constrained Mass Transport,Christopher von Klitzing; Denis Blessing; Henrik Schopmans; Pascal Friederich; Gerhard Neumann,,,spigm2025.txt
+3,2025,paper,Towards Practical Multi-label Causal Discovery in High-Dimensional Event Sequences via One-Shot Graph Aggregation,Hugo Math; Rainer Lienhart,,,spigm2025.txt
+3,2025,session,Talks and panels,,,,spigm2025.txt
+3,2025,talk,Inception Inference: Nested Probabilistic Reasoning over Story Graphs from Text,Gokul Srinath Seetha Ram,Talks and panels,,spigm2025.txt
+3,2025,talk,From Entropy Rate to Redundancy: Information Dynamics in Large Language Models,Jessica Liang,Talks and panels,,spigm2025.txt
+3,2025,talk,Reconsidering Noise for Denoising Diffusion Probabilistic Models,Stephen Liang,Talks and panels,,spigm2025.txt
+3,2025,talk,Learning Velocity Prior-Guided Hamiltonian-Jacobi Flows with Unbalanced Optimal Transport,Amy Xiang Wang,Talks and panels,,spigm2025.txt
+3,2025,talk,Contrastive MIM: A Contrastive Mutual Information Framework for Unified Generative and Discriminative Representation Learning,Micha Livne,Talks and panels,,spigm2025.txt
+3,2025,talk,Learning to Iteratively Improve 3D Representation with 2D Generative Models,Titas Anciukevicius,Talks and panels,,spigm2025.txt
+3,2025,session,Organizers,,,,spigm2025.txt
+3,2025,talk,Organizing committee,Yuanqi Du (organizer); Dinghuai Zhang (organizer); Jiajun He (organizer); Heli Ben-Hamu (organizer); Francisco Vargas (organizer); Yunan Yang (organizer); Animashree Anandkumar (organizer); Arnaud Doucet (organizer); José Miguel Hernández-Lobato (organizer),Organizers,,spigm2025.txt
+4,2026,paper,Position: Benchmark Method-Comparisons Are Posterior Identifiability Problems,Zezheng Lin; Jinhao Gan,,,spigm2026.txt
+4,2026,paper,When Does a Low-Rank Bayesian Neural Network Certify Its Deterministic Center?,Mame Diarra Toure; David A Stephens,,,spigm2026.txt
+4,2026,paper,Edge-aware FlexAttention Network for Efficient Graph Generation,Vincent Jung; Alba Carballo-Castro; Yiming Qin; Lonneke van der Plas; Pascal Frossard,,,spigm2026.txt
+4,2026,paper,Scaling with Recursion in Masked Discrete Diffusion Models,Alba Carballo-Castro; Julianna Piskorz; Paulius Rauba; Mihaela van der Schaar; Pascal Frossard,,,spigm2026.txt
+4,2026,paper,Learning Shortest Paths with Generative Flow Networks,Nikita Morozov; Ian Maksimov; Daniil Tiapkin; Sergey Samsonov,,,spigm2026.txt
+4,2026,paper,Limit Order Book Forecasting with Conditional Diffusion Models,Junyu Chen; Franklin Liu; Moshu Xu; Lijian Yang,,,spigm2026.txt
+4,2026,paper,Rao-Blackwellized Score Matching on Manifolds,Divit Rawal,,,spigm2026.txt
+4,2026,paper,Fixed-Point Distillation of Flow Matching Models,Paul Jeha; Heiner Kremer; Fabian Falck; Jannes Gladrow,,,spigm2026.txt
+4,2026,paper,Federated Learning with Energy-Based Structured Probabilistic Inference,Daniil Kirilenko; dario fenoglio; Martin Gjoreski; Marc Langheinrich,,,spigm2026.txt
+4,2026,paper,ReCache: Learning Budget-Aware Caching Schedules for Diffusion Models via REINFORCE,Mishan Aliev; Eva Neudachina; Ilya Bykov; Aleksandr Oganov; Kirill Struminsky; Aibek Alanov; Denis Rakitin,,,spigm2026.txt
+4,2026,paper,Flow Map Denoisers: Traversing the Distortion-Perception Plane for Inverse Problems,Nicolas M Zilberstein; Morteza Mardani; Santiago Segarra,,,spigm2026.txt
+4,2026,paper,Amortised Inference through One-Step Implicit Sampling,Vincent Pauline; Kirill Tamogashev; Arran Carter; Sanghyeok Choi; Stefan Bauer; Esmeralda S. Whitammer,,,spigm2026.txt
+4,2026,paper,AMIGO: Adapters Meet Information Geometry,Artsiom Patarusau; Vladimir Bogachev; Kamil Garifullin; Aibek Alanov; Denis Rakitin; Maxim Rakhuba,,,spigm2026.txt
+4,2026,paper,Residual-Space Evolutionary Optimization via Flow-based Generative Models,Zhuo Cao; Lena Krieger; Fernanda Nader; Xuan Zhao; Hanno Scharr; Ira Assent,,,spigm2026.txt
+4,2026,paper,Inverting Foundation Models of Brain Function with Simulation-Based Inference,Niels Bracher; Xavier Intes; Stefan Radev,,,spigm2026.txt
+4,2026,paper,Applying Splat Regression Models to Particle Density Control in Radiance Fields,Quan Tran Hong; Long Nguyen-Chi; Binh T. Nguyen,,,spigm2026.txt
+4,2026,paper,Systematic Study of Grid Adaptation Strategies in Kolmogorov–Arnold Networks,Meshv Patel; Anupam Priamvada,,,spigm2026.txt
+4,2026,paper,"Plan, Don’t Pose: Long Composite Motion Generation with Text-Aligned BFM",Nikolay Shvetsov; Maksim Bobrin; Nazar Buzun; Dmitry V. Dylov,,,spigm2026.txt
+4,2026,paper,Inverse-Confidence Sampling for Continuous Diffusion Language Models,Andrei Rekesh; Jarrid Rector-Brooks; Chenghao Liu,,,spigm2026.txt
+4,2026,paper,Finetuning Generative Models to Match Feature Distributions,Nathaniel Diamant; Brian Trippe,,,spigm2026.txt
+4,2026,paper,OrthoBO: Orthogonal Bayesian Hyperparameter Optimization,Maresa Schröder; Pascal Janetzky; Michael Klar; Stefan Feuerriegel,,,spigm2026.txt
+4,2026,paper,Understanding and Accelerating the Training of Masked Diffusion Language Models,Chunsan Hong; Sanghyun Lee; Chieh-Hsin Lai; Satoshi Hayakawa; Yuhta Takida; Yuki Mitsufuji; Seungryong Kim; Jong Chul YE,,,spigm2026.txt
+4,2026,paper,DELTA-TTS: Adapting Autoregressive Model into a Diffusion Language Model for Text-to-Speech,Junwon Moon; Seungbeom Kim; Yejin Lee; Hoseong Ahn; Sewoong Park; Heeseung Kim; Kyuhong Shim,,,spigm2026.txt
+4,2026,paper,Contour Monte Carlo: Sampling via Energy Level Sets,Varun Jain; Hong Ge,,,spigm2026.txt
+4,2026,paper,Just Add More Capacitors: Eliminating Flux Leakage in Electrostatic Field Matching,Daniil Shlenskii; S. I Manukhov; Alexander Kolesov; Alexander Varlamov; Nazar Buzun; V.V. Palyulin; Aleksandr Korotin,,,spigm2026.txt
+4,2026,paper,Context Over Content: Exposing Evaluation Faking in Automated Judges,Manan Gupta; Inderjeet J Nair; Lu Wang; Dhruv Kumar,,,spigm2026.txt
+4,2026,paper,Tensor-Train Joint Modeling for Few-Step Discrete Diffusion,Byoungkwon Kim; Minhyuk Sung,,,spigm2026.txt
+4,2026,paper,Single-Step Initialization for Exploratory Parallel Rollouts in Diffusion LLMs,Dongjae Jeon; Bumjun Kim; Mingyu Kim; Albert No,,,spigm2026.txt
+4,2026,paper,Categorical Drifting Models,Floor Eijkelboom; Nabil Iqbal; Max Welling; Jan-Willem van de Meent,,,spigm2026.txt
+4,2026,paper,SD-KDE: Accelerating SD-KDE with Tensor Cores,Elliot L Epstein; Rajat Vadiraj Dwaraknath; John Winnicki,,,spigm2026.txt
+4,2026,paper,"How Deep Are Deep GPs, Really? A Sharp Threshold and a Non-Gaussian Limit for Compositional GPs",Mark Kozdoba; Shie Mannor,,,spigm2026.txt
+4,2026,paper,Language Models Need Sleep,Sangyun Lee; Sean McLeish; Tom Goldstein; Giulia Fanti,,,spigm2026.txt
+4,2026,paper,Nonparametric Distribution Matching for Self-Supervised Whole-Slide Image Condensation,Duong M Nguyen; Nghia Hoang; Hang T Nguyen; Thanh T Huynh; Phi Le Nguyen; Minh Do,,,spigm2026.txt
+4,2026,paper,Diffusion Accelerants: Towards Augmenting Molecular Dynamics with Learned Measure Transport,Bowen Jing; Zehua Wang; Paul Gutkovich; Peter Holderrieth; Tommi Jaakkola,,,spigm2026.txt
+4,2026,paper,Reweighted ALPS: Non-Asymptotic Guarantees for Multimodal Sampling with Warm Starts,Matheau Santana-Gijzen; Holden Lee,,,spigm2026.txt
+4,2026,paper,Solving Integer Linear Programming with Parallel Tempering,Kyuil Sim; Sanghyeok Choi; Jinkyoo Park,,,spigm2026.txt
+4,2026,paper,Enhanced Diffusion Sampling: Efficient Rare Event Sampling and Free Energy Calculation with Diffusion Models,Yu Xie; Ludwig Winkler; Lixin Sun; Sarah Lewis; Adam Foster; Jose Jimenez-Luna; Tim Hempel; Michael Gastegger; Yaoyi Chen; Iryna Zaporozhets; Cecilia Clementi; Christopher M Bishop; Frank Noe,,,spigm2026.txt
+4,2026,paper,"Perfect Recall, Parallel Efficiency: Interleaved DeepSeek Sparse Attention for Million-Token-Context Decoding",Yifan Guo; Wei Cui; Peng CHENG,,,spigm2026.txt
+4,2026,paper,Scalable Deep Basis Kernel Gaussian Processes,Yunqin Zhu; Henry Yuchi; Yao Xie,,,spigm2026.txt
+4,2026,paper,PairIT: Autoregressive Transformers for Low-Data Molecule Optimization,Hannah Lawrence; Bodhi Vani; Ji Won Park; Natasa Tagasovska; Samuel Stanton; Andrew Watkins; Michael Maser; Ewa M. Nowara,,,spigm2026.txt
+4,2026,paper,Integrating Causal DAGs in Deep RL: Activating Minimal Markovian States with Multi-Order Exposure,Jiamin Xu; Jacqueline Maasch; Kyra Gan,,,spigm2026.txt
+4,2026,paper,Frontier Language Models Struggle to Copy: Text Can Be Better Viewed in 2D,Haodong Wen; Yiran Zhang; Yingfa Chen; Kaifeng Lyu,,,spigm2026.txt
+4,2026,paper,Leveraging Generative Mode-Seeking for Precision Matrix Estimation,Keshav Goyal; suraj yadav,,,spigm2026.txt
+4,2026,paper,Bridging the Gap Between AI Predictions and Chemical Conventions: Template-Guided Reranking for Accurate Reagent Set Suggestion,Nahyeon Kim; Yousung Jung,,,spigm2026.txt
+4,2026,paper,The Confidence Shortcut: A Reasoning Failure Mode of Masked Diffusion Models,Dueun Kim; Albert No,,,spigm2026.txt
+4,2026,paper,Variance Reduction for Expectations with Diffusion Teachers,Jesse Bettencourt; Xindi Wu; Matan Atzmon; James Lucas; Jonathan Lorraine,,,spigm2026.txt
+4,2026,paper,Your GFlowNet Secretly Learns an Optimal Transport Plan,Ian Maksimov; Nikita Morozov; Denis Belomestny; Sergey Samsonov,,,spigm2026.txt
+4,2026,paper,Deep Generative Models for Phylogenetic Inference with Complex Evolutionary Processes,Alan Amin; Ethan Baron; Andrew Wilson,,,spigm2026.txt
+4,2026,paper,Fast-dLLM++: Fr\'{e}chet Profile Decoding for Faster Diffusion LLM Inference,Siva Rajesh Kasa; Yasong Dai; Sumit Negi; HONGDONG LI,,,spigm2026.txt
+4,2026,paper,Flow Matching on General Manifolds via Pulling Back Geodesic Convex Latent Manifolds,Neil He; Ge Liu,,,spigm2026.txt
+4,2026,paper,Learning Manifold Data with Flow Matching,Sophia Pi; Mingcheng Lu; Jerry Yao-Chieh Hu; Maojiang Su; Weimin Wu; Han Liu,,,spigm2026.txt
+4,2026,paper,Inverse problems with diffusion models: MAP estimation via mode-seeking loss,Sai Bharath Chandra Gutha; Ricardo Vinuesa; Hossein Azizpour,,,spigm2026.txt
+4,2026,paper,Discrete Langevin-Inspired Posterior Sampling,Sattwik Basu; Chaitanya Amballa; Jorge V Sampedro; Romit Roy Choudhury,,,spigm2026.txt
+4,2026,paper,Structured Inference with Large Language Gibbs,Sanghyeok Choi; Henry Gouk; Esmeralda S. Whitammer,,,spigm2026.txt
+4,2026,paper,Contrastive Distribution Matching for Amortized Sequential Monte Carlo in Discrete Diffusion,Jaihoon Kim; Taehoon Yoon; Prin Phunyaphibarn; Seungjun Kim; Morteza Mardani; Minhyuk Sung,,,spigm2026.txt
+4,2026,paper,Probabilistic Sequence Generation Guided by Intensity-Duration Extreme Profiles,Kanxuan He; Hongshan Guo,,,spigm2026.txt
+4,2026,paper,Few-Step Boltzmann Generators via Scalable Likelihood Flow Maps,RuiKang OuYang; Hanlin Yu; Xinyue Ai; Yutong He; Nicholas Boffi; Pradeep Ravikumar; José Miguel Hernández-Lobato; Max Simchowitz; Benjamin K Miller; Lemir Omar Chehab,,,spigm2026.txt
+4,2026,paper,When are likely answers right? On Sequence Probability and Correctness in LLMs,Johannes Zenn; Jonas Geiping,,,spigm2026.txt
+4,2026,paper,Stable and Near-Reversible Diffusion ODE Solvers for Image Editing,Barbora Barancikova; Daniil Shmelev; Cristopher Salvi,,,spigm2026.txt
+4,2026,paper,PI-LNO: Physics-Informed Latent Neural Operator for Coupled HJB-KFE Equilibria,Brandon Yee; Anqi P Li; Pairie Koh,,,spigm2026.txt
+4,2026,paper,Fixed-Point Masked Generative Modeling,Andrea Miele; Yiming Qin; Alba Carballo-Castro; Justin Deschenaux; Pascal Frossard,,,spigm2026.txt
+4,2026,paper,Wasserstein Residuals: Learning Gradient Flows from Population Dynamics,Markus Heinonen; Yair Shenfeld; Ricardo Baptista; Daniel Waxman; Dmitry Batenkov; Tim Cooijmans; Elias Bingham,,,spigm2026.txt
+4,2026,paper,How to Train Your Latent Diffusion Language Model Jointly With the Latent Space,Viacheslav Meshchaninov; Alexander Shabalin; Egor Chimbulatov; Nikita Gushchin; Ilya Koziev; Aleksandr Korotin; Dmitry Vetrov,,,spigm2026.txt
+4,2026,paper,Random-Projection Tree Stein Variational Gradient Descent,Shishuo Guo; Xiaoyuan Cheng; Xing Liu; Ziang Niu; Zonghao Chen; Xu Liu; Zhuo Sun,,,spigm2026.txt
+4,2026,paper,"The Model Knows, the Decoder Finds: Future Value Guided Particle Power Sampling",Tu Nguyen; Matthieu Zimmer; Rasul Tutunov; Xiaotong Ji; Haitham Bou Ammar,,,spigm2026.txt
+4,2026,paper,Reward Score Matching: Unifying Reward-based Fine-tuning for Flow and Diffusion Models,Jeongjae Lee; Jinho Chang; Jeongsol Kim; Jong Chul YE,,,spigm2026.txt
+4,2026,paper,TILT: Test-Time Reward Alignment via Distribution Tilting for Compositional Generation,Debottam Dutta; Jaehoon Hahm; Jianchong Chen; Romit Roy Choudhury,,,spigm2026.txt
+4,2026,paper,Learned Relay Representations for Forward-Thinking Discrete Diffusion Models,Benjamin Rozonoyer; Jacopo Minniti; Dhruvesh Patel; Neil Band; Joey Bose; Tim G. J. Rudner; Andrew McCallum,,,spigm2026.txt
+4,2026,paper,Implicit Neural Representations of Individual Behavior,Andrew Kang; Priya Narasimhan,,,spigm2026.txt
+4,2026,paper,Breaking the Factorization Barrier in Diffusion Language Models,Ian Li; Zilei Shao; Benjie Wang; Rose Yu; Guy Van den Broeck; Anji Liu,,,spigm2026.txt
+4,2026,paper,Benchmarks as Random Variables—Modeling Overdispersion in LLM Evaluation,Michal Buran; Václav Čadek,,,spigm2026.txt
+4,2026,paper,LangFlow: Continuous Diffusion Rivals Discrete in Language Modeling,Yuxin Chen; Chumeng Liang; Hangke Sui; Ruihan Guo; Chaoran Cheng; Jiaxuan You; Ge Liu,,,spigm2026.txt
+4,2026,paper,Hacking Generative Perplexity: Why Unconditional Text Evaluation Needs Distributional Metrics,Antonio Franca; Alexander Tong,,,spigm2026.txt
+4,2026,paper,FairOpt-PFN: Amortized Counterfactual Fairness with Optimal Fair Targets,Enes Hasani; Jake Robertson; Frank Hutter,,,spigm2026.txt
+4,2026,paper,Compositional Energy-Based Inference-Time Scaling for Multi-Scale Microstructure Generation,Chengxi Zhang; Yu Yao; Zhenting Qi; Yilun Du; Ju Li,,,spigm2026.txt
+4,2026,paper,Self-Supervised Variational Priors for Robust Bayesian Inference,Erik Englesson; Iaroslav Melekhov; Kannala Juho; Hossein Azizpour,,,spigm2026.txt
+4,2026,paper,Irregularities of Latent Space Geometry in Diffusion Models,Alexander Lobashev; Dmitry Guskov; Victor Kawasaki-Borruat; Maria Larchenko,,,spigm2026.txt
+4,2026,paper,Frequency-Forcing: From Scaling-as-Time to Soft Frequency Guidance,Weitao Du,,,spigm2026.txt
+4,2026,paper,Stop the Sampler! Classifier-Based Adaptive Stopping for Sampling Kernels,Kirill Korolev; Nikita Morozov; Stepan Pavlenko; Esmeralda S. Whitammer; Sergey Samsonov,,,spigm2026.txt
+4,2026,paper,Gene-Embedding Perturbation Operators for Zero-Shot and Transferable Prediction of Transcriptional Responses,Bryan Cheng; Austin Jin; Jasper Zhang,,,spigm2026.txt
+4,2026,paper,PRISM-SLAM: Probabilistic Ray-Grounded Inference for Scale-aware Metric SLAM,Eunsoo Im; Gyeong-gwan Lee; Junghun Suh,,,spigm2026.txt
+4,2026,paper,End-to-End Identifiable and Consistent Recurrent Switching Dynamical Systems,Carles Balsells-Rodas; Zhengrui Xiang; Xavier Sumba; Yingzhen Li,,,spigm2026.txt
+4,2026,paper,BIRDGen: Multimodal Conditional Inference of Latent Unbiased Species Distributions,Richard Y Zhu; Cathy Hou; Katherine McPhie,,,spigm2026.txt
+4,2026,paper,Boosting Inference with Guided Reasoning: Stochastic Exploration for Recursive Models,Andrew Corbett; Archit Sood; Anna Tzatzopoulou; Sai-Aakash Ramesh; Tim Dodwell,,,spigm2026.txt
+4,2026,paper,WarmPrior: Straightening Flow-Matching Policies with Temporal Priors,Sinjae Kang; Chanyoung Kim; Kaixin Wang; Li Zhao; Kimin Lee,,,spigm2026.txt
+4,2026,paper,Scale Dependent Data Duplication,Joshua Kazdan; Noam Levi; Rylan Schaeffer; Jessica Chudnovsky; Abhay Puri; Bo He; Mehmet Donmez; Sanmi Koyejo; David Donoho,,,spigm2026.txt
+4,2026,paper,Size- and Dispersion-Corrected Two-Level Softmax Sampling,Walid Bendada; Guillaume Salha-Galvan,,,spigm2026.txt
+4,2026,paper,TAPS: Task Aware Proposal Distributions for Speculative Sampling,Mohamad Zbib; Mohamad Bazzi; Ammar Mohanna; Hasan Hammoud; Bernard Ghanem,,,spigm2026.txt
+4,2026,paper,Structured Coupling for Flow Matching,Xavier Sumba; Carles Balsells-Rodas; Yingzhen Li,,,spigm2026.txt
+4,2026,paper,GAP3D: Generative Alignment of VLM Latents to Patch-Level Embeddings for 3D Generation,Polytimi Anna Gkotsi; Andrii Zadaianchuk; Mohammad Mahdi Derakhshani,,,spigm2026.txt
+4,2026,paper,Calibrating Promptable Concept Segmentation via Paraphrase Consistency,Severyn Shykula; Zakhar Kohut; Mykola Vysotskyi; Dmytro Khamula; Taras Rumezhak; Volodymyr Karpiv,,,spigm2026.txt
+4,2026,paper,Branching Diffusion for Point Processes in Time and Space,Chao Yang; Wenjie Shen; Shuang Li,,,spigm2026.txt
+4,2026,paper,Uncertainty Quantification for LLM Agents via Semantic Abstraction Trajectories,Nikita Kazeev; Andrey Ustyuzhanin,,,spigm2026.txt
+4,2026,paper,Improving Conformal Prediction Sets Through Semantic Neighborhood Diffusion,Jeppe B Weikop; Matias Yuan; Rasmus Tirsgaard,,,spigm2026.txt
+4,2026,paper,U-Former ODE: Fast Probabilistic Forecasting of Irregular Time Series,Ilya Kuleshov; Alexander Marusov; Alexey Zaytsev,,,spigm2026.txt
+4,2026,paper,SASC: Soft-Averaged Self-Consistency to Improve Chain-of-Thought Reasoning in Instruct-LLMs,Ruban V Pandian; Alliot Nagle; Hyeji Kim,,,spigm2026.txt
+4,2026,paper,Analytic interdomain memory for efficient online HiPPO-SVGP,Zhaodong Guo; Naoki Kiyohara; Wenlong Chen; Harrison B Zhu; Yingzhen Li,,,spigm2026.txt
+4,2026,paper,A Unified View of Score-Based and Drifting Models,Chieh-Hsin Lai; Bac Nguyen; Naoki Murata; Yuhta Takida; Toshimitsu Uesaka; Yuki Mitsufuji; Stefano Ermon; Molei Tao,,,spigm2026.txt
+4,2026,paper,STARFlow2: Bridging Language Models and Normalizing Flows for Unified Multimodal Generation,Ying Shen; Tianrong Chen; Yuan Gao; Yizhe Zhang; Yuyang Wang; Miguel Angel Bautista Martin; Shuangfei Zhai; Joshua M Susskind; Jiatao Gu,,,spigm2026.txt
+4,2026,paper,When Inference-Time Reward Steering Hacks the Reward,Ulrik Unneberg; Shiyi Wang,,,spigm2026.txt
+4,2026,paper,Inter-Trajectory Importance Sampling Improves Diffusion Samplers,Lukas Gruber; Sandeep Suresh Cranganore; Sepp Hochreiter; Sebastian Lehner,,,spigm2026.txt
+4,2026,paper,Strong Stochastic Flow Maps,Sam McCallum; Zander Blasingame; Timothy Herschell; Niklas Rindtorff; Alexander Tong; James Foster,,,spigm2026.txt
+4,2026,paper,Probabilistic Chain-of-Thought: Sequential Bayesian Inference over Latent Reasoning Correctness,Suriya Dev Saravanakumar; Ezra Wesenie; Kishore Nuthalapati; Laksh Patel,,,spigm2026.txt
+4,2026,paper,Forecasting Motion in the Wild,Neerja Thakkar; Shiry Ginosar; Jacob C Walker; Jitendra Malik; Joao Carreira; Carl Doersch,,,spigm2026.txt
+4,2026,paper,Noise Scheduling as Information-Guided Allocation in Diffusion Training,Gabriel Raya; Bac Nguyen; Georgios Batzolis; Yuhta Takida; Dejan Stancevic; Naoki Murata; Chieh-Hsin Lai; Yuki Mitsufuji; Luca Ambrogioni,,,spigm2026.txt
+4,2026,paper,Reward-Aligning Few-Step Flow Models with Integrated Regularizers,Peter Potaptchik; Samuel Howard; Michael Albergo,,,spigm2026.txt
+4,2026,paper,Generative Modeling via Kernelized Stochastic Interpolants,Florentin Coeurdoux; Etienne Lempereur; Nathanaël Cuvelle--Magar; Stéphane Mallat; Eric Vanden-Eijnden,,,spigm2026.txt
+4,2026,paper,On Calibration of Modern Language Models,Avery Ma; Lorne Schell; Vin Bhaskara; Leila Pishdad,,,spigm2026.txt
+4,2026,paper,Alignment-Dependent Inference in Small Language Models via Budgeted Marginalization over Contextual Priors,Alexis Hu; Yilun Du,,,spigm2026.txt
+4,2026,paper,Scalable Inference-Time Steering in Molecular Design with Multimodal Meta Flow Maps,Ulrik Unneberg; Shiyi Wang; Dinko Franceschi; Boris Kozinsky; Ellen Zhong; Michael Albergo,,,spigm2026.txt
+4,2026,paper,MIRROR: Multisensory Implicit Rejection-sampled RObotic policy,Amisha Bhaskar; Pratap Tokekar; Stefano Di Cairano; Alexander Schperberg,,,spigm2026.txt
+4,2026,paper,Learn from Your Mistakes: Self-Correcting Masked Diffusion Models,Yair Schiff; Omer Belhasin; Roy Uziel; Guanghan Wang; Marianne Arriola; Gilad Turok; Ran Zilberstein; Michael Elad; Volodymyr Kuleshov,,,spigm2026.txt
+4,2026,paper,CFG-OEC: Classifier Free Guidance with Orthogonal Error Correction,Nakgyu Yang; Yechan Lee; SooJean Han,,,spigm2026.txt
+4,2026,paper,Federated Sampling of Molecular Conformers via Compositional Flows,Dennis Grinwald; Philipp Wiesner; Shinichi Nakajima,,,spigm2026.txt
+4,2026,paper,Decision-Aware Training for Sample-Based Generative Models,Kornelius Raeth; Nicole Ludwig,,,spigm2026.txt
+4,2026,paper,TUBE: Tangent Upper Bound on Evidence for Discrete Diffusion Language Models,Arseny Ivanov; Sergei Kholkin; Vladislav Gromadskii; Grigoriy Ksenofontov; Ivan Oseledets; Aleksandr Korotin,,,spigm2026.txt
+4,2026,paper,Synthesizability-Aware Materials Generation with Target Properties via Reinforcement Learning,Duc D Dang; Junwu Chen; Philippe Schwaller,,,spigm2026.txt
+4,2026,paper,Scalable Differentially Private Data Compression via Diffusion and Stochastic Codes,Gergely Flamich; Öykü S Güner; Yanxiao Liu; Deniz Gunduz,,,spigm2026.txt
+4,2026,paper,Your Autoregressive Model Already Knows the Causal Graph,Hugo Math; Rainer Lienhart,,,spigm2026.txt
+4,2026,paper,On the Difficulty of Feature Unlearning in Tabular Diffusion Models,Jeroen Galjaard; Chaoyi Zhu; Robert Birke; Pin-Yu Chen; Lydia Y. Chen,,,spigm2026.txt
+4,2026,paper,MIST: Mutual Information Estimation via Supervised Training,German Gritsai; Megan Richards; Maxime Méloux; Kyunghyun Cho; Maxime Peyrard,,,spigm2026.txt
+4,2026,paper,Variance-Tilted Diffusion Models for Diverse Sampling,Iskander Azangulov; Leo Zhang; Kianoosh Ashouritaklimi,,,spigm2026.txt
+4,2026,paper,Scalable Bayesian Monte Carlo: fast uncertainty estimation beyond deep ensembles,Xinzhu Liang; Joseph Lukens; Sanjaya Lohani; Thomas A Searles; Brian T Kirby; Xin Qiu; Kody Law,,,spigm2026.txt
+4,2026,paper,Registers Matter for Pixel-space Diffusion Transformers,Nikita Starodubcev; Ilia Sudakov; Ilya Drobyshevskiy; Artem Babenko; Dmitry Baranchuk,,,spigm2026.txt
+4,2026,paper,Gaussian Particle Flows for Unsupervised Topology Optimization,Wilhelm F Berghammer; Eric Volkmann; Sebastian Lehner,,,spigm2026.txt
+4,2026,paper,Compositional Flow Matching with Factored Velocity Fields,Avery H Ryoo; Dane Malenfant; Matthew Perich; Guillaume Lajoie,,,spigm2026.txt
+4,2026,paper,Anchoring Aleatoric Uncertainty: A Four-Term Decomposition of Predictive Risk at the Bayes-Optimal Predictor,Minghao Li; Junjie Qiu; Weishi Shi,,,spigm2026.txt
+4,2026,paper,Measuring and Reducing Train--Inference Mismatch in Discrete Diffusion Language Models,Julien Coquet; Tiago Pimentel; Dimitri von Rütte; Yuhui Ding; Thomas Hofmann,,,spigm2026.txt
+4,2026,paper,Proximal Policy Optimization for Amortized Discrete Sampling,Anna Zykova-Myzina; Timofei Gritsaev; Daniil Tiapkin; Nikita Morozov,,,spigm2026.txt
+4,2026,paper,Deep Heteroskedastic Regression: Post-Hoc Variance Estimation from Latent Representations,Mikkel Jordahn; Jonas Vestergaard Jensen; James Harrison; Michael Andersen; Mikkel Schmidt,,,spigm2026.txt
+4,2026,paper,Flow Matching for Reaction Pathway Generation,Ping Tuo; Jiale Chen; Ju Li,,,spigm2026.txt
+4,2026,paper,ABC: Any-Subset Autoregression via Non-Markovian Diffusion Bridges in Continuous Time and Space,Gabe Guo; Thanawat Sornwanee; Lutong Hao; Elon Litman; Stefano Ermon; Jose Blanchet,,,spigm2026.txt
+4,2026,paper,Effective Test-Time Scaling of Discrete Diffusion through Iterative Refinement,Sanghyun Lee; Sunwoo Kim; Seungryong Kim; Jongho Park; Dongmin Park,,,spigm2026.txt
+4,2026,paper,DLLM-JEPA: Joint Embedding Predictive Architectures for Masked Diffusion Language Models,Sangdae Nam,,,spigm2026.txt
+4,2026,paper,CIRCUS: Circuit Consensus under Uncertainty via Stability Ensembles,Swapnil Parekh,,,spigm2026.txt
+4,2026,paper,STARS: Synchronous Token Alignment for Robust Supervision in Large Language Models,Mohammad Atif Quamar; Mohammad Areeb; Mikhail Kuznetsov; Muslum O Ozmen; Z. Berkay Celik,,,spigm2026.txt
+4,2026,paper,Faster Inference for Conditional Masked Diffusion Language Models by Knowledge Distillation of Guidance and Trajectory,Tejomay Kishor Padole; Suyash P Awate; Pushpak Bhattacharyya,,,spigm2026.txt
+4,2026,paper,Context-Aware Neural SDEs for Robust Irregular Time-Series Classification,YongKyung Oh; Alex Bui,,,spigm2026.txt
+4,2026,paper,Structuring The Future: Diffusion LLM Speculative Decoding via Calibrated Draft Graphs,Sudhanshu Agrawal; Risheek Garrepalli; Raghavv Goel; Christopher Lott; Fatih Porikli; Mingu Lee,,,spigm2026.txt
+4,2026,paper,Active Flow Expansion for Out-of-Distribution Discovery: from Theory to Molecules,Riccardo De Santi; Bruce D Lee; Cristian P Jensen; Kimon Protopapas; Sophia Tang; Chenghao Liu; Pranam Chatterjee; Yisong Yue; Andreas Krause,,,spigm2026.txt
+4,2026,paper,Conditional Unbalanced Optimal Transport Maps: An Outlier-Robust Framework for Conditional Generative Modeling,Jiwoo Yoon; KYUMIN CHOI; Jaewoong Choi,,,spigm2026.txt
+4,2026,paper,Learning path splines via Acceleration Matching,Giovanni Conforti; Bartolo Dazzini; Alain Oliviero Durmus; Aram-Alexandre Pooladian,,,spigm2026.txt
+4,2026,paper,Multilingual Synthetic Scanpaths: Cross-Language Generalization for Gaze Generation,Ivan Stebakov; Ilya Pershin,,,spigm2026.txt
+4,2026,paper,Reconsidering Positional Supervision in Masked Diffusion Language Model Training,Mengyu Ye; Keito Kudo; Ryosuke Takahashi; Jun Suzuki,,,spigm2026.txt
+4,2026,paper,Path-independent Flow Matching for Multi-parameter Generative Dynamics,Francisco Téllez; Amirhossein Zamani; philippe Martin; Shuang Ni; Guy Wolf; Eugene Belilovsky; Sina Sanjari; Yanlei Zhang,,,spigm2026.txt
+4,2026,paper,Electrostatic Models for Score Matching,Laura Appleby; Diana Cai; Lawrence Saul; Daniel Lee,,,spigm2026.txt
+4,2026,paper,A Structural View of Query Misspecification in Causal Foundation Models,Junha Ham; Deokgyu Kim; Doeun Kim; Serjin Kim; Sanghack Lee,,,spigm2026.txt
+4,2026,paper,Re-evaluating Confidence Remasking in Masked Diffusion Language Models,Stipe Frković; Metod Jazbec; Dan Zhang; Christian Andersson Naesseth; Ilija Bogunovic; Eric Nalisnick,,,spigm2026.txt
+4,2026,paper,DualDrift: Combining Forward and Reverse Drifts for One-Step Generative Modeling,Hojung Jung; Juhyeong Kim; Jaehyun Kwak; Boryeong Cho; Junhyeok Yang; Youngrok Park; Sangmin Bae; Se-Young Yun,,,spigm2026.txt
+4,2026,paper,Signal from Structure: Exploiting Submodular Upper Bounds in Generative Flow Networks,Alexandre Larouche; Audrey Durand,,,spigm2026.txt
+4,2026,paper,Factored Score Matching on Graphical Models: Exact Computation on Trees and Convergent Approximation on Loopy Graphs,Kaustubh Bukkapatnam; Siddharth Karuturi,,,spigm2026.txt
+4,2026,paper,GRIFDIR: Graph Resolution-Invariant FEM Diffusion Models in Function Spaces over Irregular Domains,James Rowbottom; Elizabeth Baker; Nick Huang; Ben Adcock; Carola-Bibiane Schönlieb; Alexander Denker,,,spigm2026.txt
+4,2026,paper,Diagnosing LLM Judge Reliability: Conformal Prediction Sets and Transitivity Violations,Manan Gupta; Dhruv Kumar,,,spigm2026.txt
+4,2026,paper,Structural Support Certificates for Graph-Query Inference in Mechanism Posteriors,Max Ruiz Luyten; Mihaela van der Schaar,,,spigm2026.txt
+4,2026,paper,Parallel Tempering Initial Sampling in Inference-Time Reward Alignment,Myeongjun Oh; Gwangho Kim; Sungyoon Lee,,,spigm2026.txt
+4,2026,paper,Pi-E-Flow: Uncertainty-Guided Flow Distillation for Autoregressive Video Generation,Yong-Hyun Park; Hansheng Chen; Chaoqi Luo; Kaifan Yu; Jiatao Gu,,,spigm2026.txt
+4,2026,paper,Learning Adapter Rank via Symmetry Breaking,Cooper Doyle; Andy Hu; Rebecca Chan; Anna Leontjeva,,,spigm2026.txt
+4,2026,paper,$\psi$DAG: Projected Stochastic Approximation Iteration for Linear DAG Structure Learning,Klea Ziu; Slavomir Hanzely; Loka Li; Kun Zhang; Martin Takac; Dmitry Kamzolov,,,spigm2026.txt
+4,2026,paper,Model-Free Assessment of Simulator Fidelity via Quantile Curves,Yu-Shiou Willy Lin; Kaizheng Wang; Garud Iyengar,,,spigm2026.txt
+4,2026,paper,Uniform Diffusion Models Revisited: Leave-One-Out Denoiser and Absorbing State Reformulation,Samson Gourevitch; Yazid Janati; Dario Shariatian; Umut Simsekli; Eric Moulines; Eric Xing; Alain Oliviero Durmus,,,spigm2026.txt
+4,2026,paper,"A Tale of Two Temperatures: Simple, Efficient, and Diverse Sampling from Diffusion Language Models",Theo X. Olausson; Metod Jazbec; Xi Wang; Armando Solar-Lezama; Christian Andersson Naesseth; Stephan Mandt; Eric Nalisnick,,,spigm2026.txt
+4,2026,paper,Wasserstein Gradient Flows and Forward-Only Diffusion Are Not Enough for Multimodal Sampling,Pratik Khandagale; Daniel McBride; Cristina Garcia-Cardona; Yen Ting Lin,,,spigm2026.txt
+4,2026,paper,Unlocking the Duality between Flow and Field Matching,Daniil Shlenskii; Alexander Varlamov; Nazar Buzun; Aleksandr Korotin,,,spigm2026.txt
+4,2026,paper,A Born Machine Approach to Controllable Text Generation with Language Models,Sihan Wang; Di Luo,,,spigm2026.txt
+4,2026,paper,Exact Posterior Score Estimation for Solving Linear Inverse Problems,Abbas Mammadov; Ozgur Kara; Kaan Oktay; Iskander Azangulov; Adil Kaan Akan; Hyungjin Chung; James Rehg; Yee-Whye Teh,,,spigm2026.txt
+4,2026,paper,Generalised Latent Slice Sampling,Kirill Tamogashev; Sanghyeok Choi; Arran Carter; Víctor Elvira; alix; Esmeralda S. Whitammer,,,spigm2026.txt
+4,2026,paper,SALSA: State Augmentation via Learned Selective Attention,Joel Manu; Frederick Hoffman; Krithik Ramesh,,,spigm2026.txt
+4,2026,paper,How to Spend Your Oracle Budget: Practical Guidance for Protein Structure Foundation Models,Aleksandra Kalisz; Jack Simons; Krisztina Sinkovics; Noam Ghenassia; Shikha Surana; Henry Moss; Paul Duckworth,,,spigm2026.txt
+4,2026,paper,Time-Annealed Perturbation Sampling: Diverse Generation for Diffusion Language Models,Jingxuan Wu; Zhenglin Wan; Yuzhe YANG; Yiqiao Huang; Chubin Zhang; Xingrui Yu; Ivor Tsang; Yang You,,,spigm2026.txt
+4,2026,paper,Evolutionary Curriculum Learning for Biological Sequence Modeling,Richard Y Zhu; Kento Nishi,,,spigm2026.txt
+4,2026,paper,Fisher-constrained flow matching for transferable free energy estimation,Rohin Maganti; Rahul Maganti,,,spigm2026.txt
+4,2026,paper,Order-Agnostic Decoding for Sample-Efficient RNA Inverse Folding,Antonia Panescu; Shujun He; Yixuan He; ZHITAO YING,,,spigm2026.txt
+4,2026,paper,Internal Data Repetition Destroys Language Models,Jessica Chudnovsky; Joshua Kazdan; Noam Levi; Rylan Schaeffer; Yegor Denisov-Blanch; Sanmi Koyejo; David Donoho,,,spigm2026.txt
+4,2026,paper,Diffusion Gaussian Processes,Gloria Sun; Julien Horwood; Jihao Andreas Lin; José Miguel Hernández-Lobato,,,spigm2026.txt
+4,2026,paper,Uncertainty Estimation for Molecular Diffusion Models,Paul Seij; Christian Andersson Naesseth; Stephan Mandt; Metod Jazbec,,,spigm2026.txt
+4,2026,paper,End-to-End Context Compression at Scale,Ang Li; Sean McLeish; Haozhe Chen; Nimit Kalra; Zaiqian Chen; Artem Gazizov; Venkata A Morisetty; Bhavya Kailkhura; Harshitha Menon; Zhuang Liu; Brian Bartoldson; Tom Goldstein; Sanae Lotfi; Micah Goldblum; Pavel Izmailov,,,spigm2026.txt
+4,2026,paper,FM-DeepRV: Deep Learning for Bayesian Inference with Flow Matching,Makkunda Sharma; Jhonathan Navott; Daniel Jenson; Elizaveta Semenova; Seth Flaxman,,,spigm2026.txt
+4,2026,paper,Direct Flow Neural Processes: Efficient Sampling via Flow Step Amortization,Azmi Haider; Dan Rosenbaum,,,spigm2026.txt
+4,2026,paper,Talk,Manoj Saravanan; Rohit Kumar Salla,,,spigm2026.txt
+4,2026,paper,A Mean-Field Framework for Inference-Time Distributional Control of Diffusion Models,Samuel Howard; Nikolas Nüsken,,,spigm2026.txt
+4,2026,paper,Towards Closing the Autoregressive Gap in Language Modeling via Entropy-Gated Continuous Bitstream Diffusion,Georgios Batzolis; Mark Girolami; Luca Ambrogioni,,,spigm2026.txt
+4,2026,paper,Aligning Few-Step Generative Model via Amortizing Sample-Based Variational Inference,Jaewoo Lee; Hyeon-gyu Kang; Dohyun Kim; Kyuil Sim; Woocheol Shin; Minsu Kim; Taeyoung Yun; Jeongjae Lee; Sanghyeok Choi; Tabitha Edith Lee; Jong Chul YE; Jinkyoo Park,,,spigm2026.txt
+4,2026,paper,Normalizing Trajectory Models,Jiatao Gu; Tianrong Chen; Ying Shen; David Berthelot; Shuangfei Zhai; Joshua M Susskind,,,spigm2026.txt
+4,2026,paper,Prior-Informed Flow Matching for Graph Reconstruction,Haoming Chen; Nicolas M Zilberstein; Santiago Segarra,,,spigm2026.txt
+4,2026,paper,Efficient One-to-many Domain Translation via Diffusive Entropic Optimal Transport,David Vaneev; Ivan Shchekotov; Denis Rakitin; Dmitry Vetrov,,,spigm2026.txt
+4,2026,paper,Kernel-Gradient Drifting Models,Maria Esteban-Casadevall; Jorge Carrasco-Pollo; Max Welling; Jan-Willem van de Meent; Erik Bekkers; Floor Eijkelboom,,,spigm2026.txt
+4,2026,paper,DODO: Discrete OCR Diffusion Models,Sean Man; Gilad Deutch; Roy Ganz; Roi Ronen; Shahar Tsiper; Shai Mazor; Niv Nayman,,,spigm2026.txt
+4,2026,paper,Time-Correlated Video Bridge Matching,Viacheslav Vasilev; Arseny Ivanov; Nikita Gushchin; Maria Kovaleva; Aleksandr Korotin,,,spigm2026.txt
+4,2026,paper,DUEL: Exact Likelihood for Masked Diffusion via Deterministic Unmasking,Gilad Turok; Yair Schiff; Chris De Sa; Volodymyr Kuleshov,,,spigm2026.txt
+4,2026,paper,Expanding Flow Maps,Sophia Tang; Pranam Chatterjee,,,spigm2026.txt
+4,2026,paper,DVD: Discrete Voxel Diffusion for 3D Generation and Editing,Zhengrui Xiang; Jiaqi Wu; Fupeng Sun; Heliang Zheng; Yingzhen Li,,,spigm2026.txt
+4,2026,paper,Neuro-Symbolic ODE Discovery with Latent Grammar Flow,Karin Yu; Eleni Chatzi; Georgios Kissas,,,spigm2026.txt
+4,2026,paper,Conditional Random Fields for Structured Representation Learning from Pretrained Features,Daniil Kirilenko; dario fenoglio; Martin Gjoreski; Marc Langheinrich,,,spigm2026.txt
+4,2026,paper,RDDMPI: Residual Denoising Diffusion Model for Probabilistic Multivariate Time Series Imputation,Ramiro V Jara; David Chapman; Adam Meyers,,,spigm2026.txt
+4,2026,paper,"Holistic Latent Diffusion Acceleration: Unifying Spatial, Temporal, and Architectural Efficiency",Ruyi An; Xin Yuan; Xixi Hu; Yeqing Li; Eugene Ie; Hongliang Fei; Mingyuan Zhou; Keyang Xu,,,spigm2026.txt
+4,2026,paper,Latent-Augmented Discrete Diffusion Models,Dario Shariatian; Alain Oliviero Durmus; Umut Simsekli; Stefano Peluchetti,,,spigm2026.txt
+4,2026,paper,Hyperbolic Latent Geometry for Tree-Structured Prototype Networks: A Local-vs-Global Trade-off,Luca Grossmann; Peter Flo,,,spigm2026.txt
+4,2026,paper,Position: Multi-Agent LLM Simulation as Approximate Posterior Inference Demands a Probabilistic Calibration Standard,Zezheng Lin; Fengming Liu,,,spigm2026.txt
+4,2026,session,Talks and panels,,,,spigm2026.txt
+4,2026,talk,Extracting Local Manifold Geometry from Pretrained Diffusion Models in One Inverse Step,Gordei Verbii,Talks and panels,,spigm2026.txt
+4,2026,talk,ORBIT: Counterfactual Proposal Inference for Prompt-Free 3D Brain Tumor Segmentation,Jaelyn S Liang,Talks and panels,,spigm2026.txt
+4,2026,talk,Learning to Shift Numeric Predictive Densities for Uncertainty-Aware LLM Agents,Miguel de Campos,Talks and panels,,spigm2026.txt
+4,2026,talk,Readout Times Are Not Solver Nodes: A Two-Mesh API for Generative ODE Surrogates,Patrick Reichherzer,Talks and panels,,spigm2026.txt
+4,2026,talk,SpatialNP: Gridded Transformer Neural Processes for Probabilistic Spatial Proteomics in Multiplexed Tissue Imaging,Juho Kim,Talks and panels,,spigm2026.txt
+4,2026,talk,Savitar: Curve-Aware Interaction-Structured Kernels for Low-Budget Bayesian Optimization in Rare-Winner Combinatorial Spaces,Ishan Gonehal,Talks and panels,,spigm2026.txt
+4,2026,talk,Isokinetic Flow Matching for Pathwise Straightening,Tauhid Khan,Talks and panels,,spigm2026.txt
+4,2026,talk,Provably Stable Neural Dynamics via Koopman Operator Certificates,Aryan Dadwal,Talks and panels,,spigm2026.txt
+4,2026,talk,Topological Control of Optimization Dynamics on Evolving Manifolds,Xingrui Gu,Talks and panels,,spigm2026.txt
+4,2026,talk,MCD-RRG: Time-Varying Multimodal Fusion and Residual Retrieval Guidance for Conditional Diffusion,Junjie Zhang,Talks and panels,,spigm2026.txt
+4,2026,talk,A Generative Model for Extremely Sparse Edge-Exchangeable Networks,Valentin Kilian,Talks and panels,,spigm2026.txt
+4,2026,talk,Conditional Inference Mismatch in Structured Diffusion Language Models,Matevz Matjasec,Talks and panels,,spigm2026.txt
+4,2026,session,Organizers,,,,spigm2026.txt
+4,2026,talk,Organizing committee,Jiajun He (organizer); Luhuan Wu (organizer),Organizers,,spigm2026.txt

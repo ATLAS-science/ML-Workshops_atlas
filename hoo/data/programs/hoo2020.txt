@@ -1,0 +1,20 @@
+# HOO 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5737 (read 2026-12-23)
+Step-size Adaptation Using Exponentiated Gradient Updates | Ehsan Amid {Ehsan Amid Dblpbecxfhfe}; Rohan Anil {Rohan Anil Dblpbicxbidd}; Christopher Fifty {Christopher Fifty Dblpcdgxejgf}; Manfred K. Warmuth {Manfred K. Warmuth Dblpwxmanfredkwarmuth}
+@session Talks and panels |
+@talk Fast linear convergence of randomized BFGS | Peter Richtarik {Peter Richtarik Dblpgcxiaab}
+@talk Second Order Strikes Back - Globally convergent Newton methods for ill-conditioned generalized self-concordant Losses | Francis Bach {Francis Bach Dblpbxfrancisrbach}
+@talk A Second-Order Optimization Algorithm for Solving Problems Involving Group Sparse Regularization | Daniel Robinson {Daniel Robinson Dblpbixgfhh}
+@talk Ridge Riding: Finding diverse solutions by following eigenvectors of the Hessian | Jack Parker-Holder {Jack Parker-Holder Dblpcdhxjhjd}
+@talk PyHessian: Neural Networks Through the Lens of the Hessian | Amir Gholaminejad {Amir Gholaminejad Dblpbfaxgdad}
+@talk Dimensionality reduction techniques for large-scale optimization problems | Coralia Cartis {Coralia Cartis Dblphaxiadg}
+@talk MomentumRNN: Integrating Momentum into Recurrent Neural Networks | Minh Nguyen {Minh Nguyen Dblpidxcidd}
+@talk Competitive Mirror Descent | Florian Schäfer {Florian Schäfer Dblpdjxjcadyb}
+@talk Large scale deep learning: new trends and optimization challenges | Boris Ginsburg {Boris Ginsburg Dblpfdxdbda}
+@talk ML Models in Production | Jonathan Hseu {Jonathan Hseu Dblpafxdaji}
+@talk Shifting the DL industry to 2nd order methods | Andres Rodriguez
+@talk Statistical Adaptive Stochastic Gradient Methods | Lin Xiao
+@talk Weighted Optimization: better generalization by smoother interpolation | Rachel Ward {Rachel Ward Dblpdgexgjef}
+@talk Degree of Approximation and Overhead of Computing Curvature, Information, and Noise Matrices | Rio Yokota {Rio Yokota Dblpgbxhebd}
+@session Organizers |
+@talk Organizing committee | Albert S Berahas {Albert Berahas Dblpbfexbeje} [organizer]; Amir Gholaminejad {Amir Gholaminejad Dblpbfaxgdad} [organizer]; Anastasios Kyrillidis {Anastasios Kyrillidis Dblpfdxjihj} [organizer]; Michael Mahoney {Michael Mahoney Dblpbecxgefj} [organizer]; Fred Roosta {Fred Roosta Dblpbddxigda} [organizer]

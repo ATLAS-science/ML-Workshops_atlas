@@ -1,0 +1,33 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,session,Organizers,,,,xc2013.txt
+1,2013,talk,Organizing committee,Manik Varma (organizer); John Langford (organizer),Organizers,,xc2013.txt
+2,2015,session,Organizers,,,,xc2015.txt
+2,2015,talk,Organizing committee,Manik Varma (organizer); Moustapha M Cisse (organizer),Organizers,,xc2015.txt
+3,2016,paper,Distributed Optimization of Multi-Class SVMs,Maximilian Alber; Julian Zimmert; Ürün Dogan; Marius Kloft,,,xc2016.txt
+3,2016,paper,DiSMEC - Distributed Sparse Machines for Extreme Multi-label Classification,Rohit Babbar; Bernhard Schölkopf,,,xc2016.txt
+3,2016,paper,Log-time and Log-space Extreme Classification,Kalina Jasinska-Kobus; Nikos Karampatziakis,,,xc2016.txt
+3,2016,paper,Regret Bounds for Non-decomposable Metrics with Missing Labels,Prateek Jain; Nagarajan Natarajan,,,xc2016.txt
+3,2016,paper,Efficient softmax approximation for GPUs,Edouard Grave; Armand Joulin; Moustapha Cisse; David Grangier; Hervé Jégou,,,xc2016.txt
+3,2016,paper,Pointer Sentinel Mixture Models,Stephen Merity; Caiming Xiong; James Bradbury; Richard Socher,,,xc2016.txt
+3,2016,paper,A Simple but Tough-to-Beat Baseline for Sentence Embeddings,Sanjeev Arora; Yingyu Liang; Tengyu Ma,,,xc2016.txt
+3,2016,session,Organizers,,,,xc2016.txt
+3,2016,talk,Organizing committee,Moustapha Cisse (organizer); Manik Varma (organizer); Samy Bengio (organizer),Organizers,,xc2016.txt
+4,2017,session,Organizers,,,,xc2017.txt
+4,2017,talk,Organizing committee,Manik Varma (organizer); Marius Kloft (organizer); Krzysztof Dembczynski (organizer),Organizers,,xc2017.txt
+5,2020,paper,Online probabilistic label trees,Marek Wydmuch; Kalina Jasinska-Kobus; Devanathan Thiruvenkatachari; Krzysztof Dembczynski,,,xc2020.txt
+5,2020,paper,Heteroskedastic and Imbalanced Deep Learning with Adaptive Regularization,Kaidi Cao; Yining Chen; Junwei Lu; Nikos Aréchiga; Adrien Gaidon; Tengyu Ma,,,xc2020.txt
+5,2020,session,Talks and panels,,,,xc2020.txt
+5,2020,invited,DeepXML: A Framework for Deep Extreme Multi-label Learning,Manik Varma,Talks and panels,,xc2020.txt
+5,2020,invited,Historical perspective on extreme classification in language modeling,Tomas Mikolov,Talks and panels,,xc2020.txt
+5,2020,invited,Extreme Classification with Logarithmic-depth Streaming Multi-label Decision Trees,Maryam Majzoubi,Talks and panels,,xc2020.txt
+5,2020,invited,Contextual Memory Trees,Alina Beygelzimer,Talks and panels,,xc2020.txt
+5,2020,invited,Multi-Output Prediction: Theory and Practice,Inderjit Dhillon,Talks and panels,,xc2020.txt
+5,2020,invited,Efficient continuous-action contextual bandits via reduction to extreme multiclass classification,Chicheng Zhang,Talks and panels,,xc2020.txt
+5,2020,invited,Generalizing to Novel Tasks in the Low-Data Regime,Jure Leskovec,Talks and panels,,xc2020.txt
+5,2020,talk,Unbiased Estimates of Decomposable Losses for Extreme Classification With Missing Labels,Erik Schultheis,Talks and panels,,xc2020.txt
+5,2020,talk,Visualizing Classification Structure in Large-Scale Classifiers,Bilal Alsallakh,Talks and panels,,xc2020.txt
+5,2020,talk,Generalizing across (in)visible spectrum,Ruchit Rawal,Talks and panels,,xc2020.txt
+5,2020,talk,Extreme Regression for Ranking & Recommendation,Yashoteja Prabhu,Talks and panels,,xc2020.txt
+5,2020,panel,Panel discussion,Krzysztof Dembczynski; Prateek Jain; Alina Beygelzimer; Inderjit Dhillon; Anna Choromanska; Maryam Majzoubi; Yashoteja Prabhu; John Langford,Talks and panels,,xc2020.txt
+5,2020,session,Organizers,,,,xc2020.txt
+5,2020,talk,Organizing committee,Anna Choromanska (organizer); John Langford (organizer); Maryam Majzoubi (organizer); Yashoteja Prabhu (organizer),Organizers,,xc2020.txt

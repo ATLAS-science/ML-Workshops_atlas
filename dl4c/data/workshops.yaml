@@ -14,3 +14,4 @@
 - {n: 2, year: 2023, dates: "May 1-5, 2023", place: "Kigali, Rwanda", web: "https://iclr.cc/virtual/2023/workshop/12826", program: "dl4c2023.txt", checked: true, host: iclr}
 - {n: 3, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/virtual/2025/workshop/23976", program: "dl4c2025iclr.txt", checked: true, host: iclr}
 - {n: 4, year: 2025, dates: "November 30 - December 7, 2025", place: "San Diego, CA, USA, and Mexico City, Mexico", web: "https://neurips.cc/virtual/2025/workshop/109562", program: "dl4c2025neurips.txt", checked: true, host: neurips}
+- {n: 5, year: 2026, dates: "July 6-11, 2026", place: "Seoul, South Korea", web: "https://icml.cc/virtual/2026/workshop/54074", program: "dl4c2026.txt", checked: true, host: icml}

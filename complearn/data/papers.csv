@@ -43,3 +43,146 @@ edition,year,kind,title,people,session,track,programme
 1,2024,talk,Crafting Global Optimizers to Reasoning Tasks via Algebraic Objects in Neural Nets,Yuandong Tian,Talks and panels,,complearn2024.txt
 1,2024,session,Organizers,,,,complearn2024.txt
 1,2024,talk,Organizing committee,Ying Wei (organizer); Jonathan Richard Schwarz (organizer); Yilun Du (organizer); Laurent Charlin (organizer); Mengye Ren (organizer); Matthias Bethge (organizer),Organizers,,complearn2024.txt
+2,2026,paper,VASAE: Naming SAE Dictionary Directions with Vocabulary-Aligned Anchoring,Kairui Zhang; Ziwen Yu; Zahraa S Abdallah; Martha Lewis,,,complearn2026.txt
+2,2026,paper,IGG: A Benchmark for Interactive GUI Grounding under Visibility Constraints,Kyeongseon Kim; Jiyeon Son; Tae-Hyun Oh,,,complearn2026.txt
+2,2026,paper,Grad Detect: Gradient-Based Hallucination Detection in LLMs,Anand Kamat; Brent Werness; Daniel Blake,,,complearn2026.txt
+2,2026,paper,THEIA: Learning Complete Kleene Three-Valued Logic in a Pure-Neural Modular Architecture,Augustus Haoyang Li,,,complearn2026.txt
+2,2026,paper,Visual Counterfactual Explanations with Compositional Generative Models,Daniil Kirilenko; dario fenoglio; Martin Gjoreski; Marc Langheinrich,,,complearn2026.txt
+2,2026,paper,When Do Multi-Agent Systems Outperform? Analysing the Learning Efficiency of Agentic Systems,Junwei Su; Chuan Wu,,,complearn2026.txt
+2,2026,paper,CaMeLs Can Use Computers Too: System-level Security for Computer Use Agents,Hanna Foerster; Tom Blanchard; Kristina Nikolić; Ilia Shumailov; Cheng Zhang; Robert Mullins; Nicolas Papernot; Florian Tramer; Aaron Zhao,,,complearn2026.txt
+2,2026,paper,Safety Cost of Steering Vectors Is Separable and Reducible,Yuxiao Li; Gjergji Kasneci,,,complearn2026.txt
+2,2026,paper,"Ask, Don’t Judge: Binary Questions for Interpretable LLM Evaluation and Self-Improvement",Sangwoo Cho; Kushal Chawla; Pengshan Cai; Zefang Liu; Chenyang Zhu; Austin Zhang; Sambit Sahu,,,complearn2026.txt
+2,2026,paper,"Universality, Composition Generalization, and Algorithm Emulation All In-Context",Jerry Yao-Chieh Hu; Hong-Yu Chen; Po-Chiao Lin; Maojiang Su; Han Liu,,,complearn2026.txt
+2,2026,paper,COGITAO: A Procedural and Object-Centric Framework to Evaluate Compositional and Systematic Generalization,Yassine Taoudi-Benchekroun; Klim Troyan; Pascal J. Sager; Stefan Gerber; Lukas Tuggener; Thilo Stadelmann; Benjamin F. Grewe,,,complearn2026.txt
+2,2026,paper,FormalImG: Evaluating Structural Compositional Generalization for T2I Models,Hong-Jie You; Jie-Jing Shao; Xiao-Wen Yang; Zhi-Fan Wu; Lin-Han Jia; Lan-Zhe Guo; Yu-Feng Li,,,complearn2026.txt
+2,2026,paper,When Does Disentanglement Enable Compositional Generalization? A Transfer Bound and Its Empirical Validation,Rishi Ashish Shah; Shivaay Dhondiyal; Sarthak Pandey,,,complearn2026.txt
+2,2026,paper,Struct-to-Reason: Enhancing Video Understanding of Vision-Language Models by Decoupling Perception and Reasoning via Structured Summary,Hengyu Liu; Chenxin LI; Wenbo Hu; Zhiqin Yang; Yuxin Chen; Ying Shan; Brandon Y Feng,,,complearn2026.txt
+2,2026,paper,CUA-Skill: Developing Computer Using Agents with a Skill Framework,Tianyi Chen; Yinheng Li; Michael Solodko; Sen Wang; Nan Jiang; Junheng Hao; Tingyuan Cui; Jongwoo Ko; Sara Abdali; Suzhen Zheng; Pashmina Cameron; Justin Wagle; Kazuhito Koishida,,,complearn2026.txt
+2,2026,paper,Entropy-Aware GUI Grounding: From Failure Analysis to Improved Localization,Chengxin Liu; Yebin Moon; Tae-Hyun Oh,,,complearn2026.txt
+2,2026,paper,Causal Cartographer: From Mapping to Reasoning Over Counterfactual Worlds,Gael Gendron; Jože M Rožanec; Michael Witbrock; Gillian Dobbie,,,complearn2026.txt
+2,2026,paper,Compositional Skill Chaining and Policy Blending for Hard Exploration in the BRIO Labyrinth Game,Young-Min Kim; Bo-Yeong Kang,,,complearn2026.txt
+2,2026,paper,CB-Orchestrator: Adaptive Workflow Optimization for LLM Agents via Contextual Bandits,Jiahang Sun; Zhiwei Shang; Zhipiao Liu; Hongwei Yang; XIE GUOQING; Shuang Qiu; Zhongxiang Dai,,,complearn2026.txt
+2,2026,paper,Compositional Failure in Audio-Visual LLMs: Late-Layer Prior Dominance Under Cross-modal Conflict,Adarsh Sudheer; David Li; Omar El-Banna; Ishaan Kodarapu; Arjun Bahuguna; Vasu Sharma,,,complearn2026.txt
+2,2026,paper,"Large Language Models Can Follow Instructions, But Not Many at Once: Phase Transitions in Compositional Constraint Satisfaction",Mariya I. Vasileva,,,complearn2026.txt
+2,2026,paper,The Theory and Practice of MAP Inference over Non-Convex Constraints,Leander Kurscheidt; Gabriele Masina; Roberto Sebastiani; Antonio Vergari,,,complearn2026.txt
+2,2026,paper,Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video LLMs,Jongseo Lee; Hyuntak Lee; Sunghun Kim; Sooa Kim; Jihoon Chung; Jinwoo Choi,,,complearn2026.txt
+2,2026,paper,Compositional Self-Improvement,Changho Shin; Daiwei Chen; John Cooper; Brenden Lake; Frederic Sala; Ramya Vinayak,,,complearn2026.txt
+2,2026,paper,Explaining is Harder Than Predicting Alone: Evaluating Concept-based Explanations of MLLMs as ICL Visual Classifiers,Carmen Quiles Ramírez; Leticia L Rodriguez; Nicolas Martorell; Natalia Díaz-Rodríguez,,,complearn2026.txt
+2,2026,paper,Gating Enables Curvature: A Geometric Expressivity Gap in Attention,Satwik Bathula; Anand Joshi,,,complearn2026.txt
+2,2026,paper,LGPro: Language-Guided Prototype Discovery for Compositional Zero-Shot Learning,Anna-Alina Bondarets; Taras Rumezhak; Volodymyr Karpiv,,,complearn2026.txt
+2,2026,paper,Preference Instability in Reward Models: Detection and Mitigation via Sparse Autoencoders,Shunchang Liu; Xin Chen; Belen Martin Urcelay; Francesco Croce,,,complearn2026.txt
+2,2026,paper,Talk,Ward Gauderis; Thomas Dooms; Steven T Homer; Kola Ayonrinde; Geraint Wiggins,,,complearn2026.txt
+2,2026,paper,CMAG: Concept-Scaffolded Retrieval for Marketplace Avatar Generation,Rajeev Goel; Jason Ding; Phani H Wajjala; Pavan Turaga; Tejaswi Gowda; Krishna C Garikipati,,,complearn2026.txt
+2,2026,paper,Compositional Neuro-Symbolic Reasoning,Anugyan Das; Omkar Ghugarkar; Vishvesh Bhat; Asad Aali,,,complearn2026.txt
+2,2026,paper,Fusion is the New Mutation: Bandit-Guided Evolution on Workflow Graphs,Zhiwei Shang; Jiahang Sun; Mingrong Gong; Mingze Kong; Zikun Qu; Pingchen Lu; Junhao Dong; Zhipiao Liu; Hongwei Yang; XIE GUOQING; Yao Shu; Zhongxiang Dai,,,complearn2026.txt
+2,2026,paper,Attractor Inversion: A Geometric Account of Adversarial Manipulation in Human Decision-Making,Leo Lorence George; Anushri Iyer; Abhishek Bakshi; Pavan Kulkarni,,,complearn2026.txt
+2,2026,paper,Operads for compositional reasoning in LLMs,Nathaniel Bottman; Kyle Richardson,,,complearn2026.txt
+2,2026,paper,Compositional Agentic Formulation Search for Open-Vocabulary Audio-Visual Event Localization,Beomkwon Cho; Sunchan Park; Kyeongbo Kong,,,complearn2026.txt
+2,2026,paper,Concepts in Motion: Temporal Concept Bottleneck Model for Interpretable Video Classification,Patrick Knab; Sascha Marton; Philipp J Schubert; Drago A Guggiana Nilo; Christian Bartelt,,,complearn2026.txt
+2,2026,paper,Dissociating Decodability and Causal Use in Bracket-Sequence Transformers,Aryan Sharma; Cutter Dawes; Shivam Raval,,,complearn2026.txt
+2,2026,paper,Emergent Social Intelligence Risks in Generative Multi-Agent Systems,Yue Huang; Yu Jiang; Wenjie Wang; Haomin Zhuang; Xiaonan Luo; Yuchen Ma; Zhangchen Xu; Zichen Chen; Nuno Moniz; Zinan Lin; Pin-Yu Chen; Nitesh Chawla; Nouha Dziri; Huan Sun; Xiangliang Zhang,,,complearn2026.txt
+2,2026,paper,CompFlow: Composing Velocity Fields for Multi-Condition Generation,Luca Miglior; Vincenzo Gervasi; Davide Bacciu,,,complearn2026.txt
+2,2026,paper,Circuit Modularity Predicts Compositional Generalization: Theory and Evidence from Transformers,Kaustubh Bukkapatnam; Siddharth Karuturi,,,complearn2026.txt
+2,2026,paper,Actionable Interpretability Must Be Defined in Terms of Symmetries: A Compositional Probabilistic Approach,Pietro Barbiero; Mateo Espinosa Zarlenga; Francesco Giannini; Alberto Termine; Filippo Bonchi; Mateja Jamnik; Giuseppe Marra,,,complearn2026.txt
+2,2026,paper,Chain-of-Thought Gradient Descent,Hong-Yu Chen; Venkat Ganti; Jerry Yao-Chieh Hu; Hude Liu; Han Liu,,,complearn2026.txt
+2,2026,paper,When Do Diffusion Models learn to Generate Multiple Objects?,Yujin Jeong; Arnas Uselis; Iro Laina; Seong Joon Oh; Anna Rohrbach,,,complearn2026.txt
+2,2026,paper,"When Does Composition Compose? A PAC-Theoretic Framework for Compositional Faithfulness, Safety Certificates, and Training Dynamics",Siddharth Karuturi; Kaustubh Bukkapatnam; Tanush A Shastry,,,complearn2026.txt
+2,2026,paper,MultiVulnBench: A Large-Scale Benchmark for Count Bias in LLM-Based Multi-Vulnerability Detection,Manan Gupta; Chinmay Pushkar; Sanchit Kabra; Dhruv Kumar; Jagat S Challa,,,complearn2026.txt
+2,2026,paper,Adaptive Minds: Empowering Agents with LoRA-as-Tools,Pavan C Shekar; Aswanth Krishnan,,,complearn2026.txt
+2,2026,paper,MAVEN: Improving Generalization in Agentic Tool Calling,Omkar Ghugarkar; Vishvesh Bhat; Muhammad Ahmed Mohsin; Asad Aali,,,complearn2026.txt
+2,2026,paper,Reasoning with Neologisms: Can Soft Tokens Learn Composable Reasoning Skills Without Forgetting?,Antonin Berthon; Mihaela van der Schaar,,,complearn2026.txt
+2,2026,paper,MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation,Jinsoo Yoo; Rajarshi Saha; Tao Yu; Shaowei Zhu; Wei Tang; Youngsuk Park,,,complearn2026.txt
+2,2026,paper,TAME the BALROG: Task-Adaptive Modular Evolution framework for Game Agents,Aleksandra Pasieka; Dominika Woszczyk; Antoine Cully; Borja G León,,,complearn2026.txt
+2,2026,paper,When to Re-Plan: Subgoal Persistence in Hierarchical Latent Reasoning,Ayushi Chadha,,,complearn2026.txt
+2,2026,paper,"Reasoning Phases Are Continuous, Not Discrete: Evidence from Switching Linear Dynamical Systems Applied to Chain-of-Thought Residual Streams",Manan Gupta; Dhruv Kumar,,,complearn2026.txt
+2,2026,paper,DPMI: A Principled Index for Neural Polysemanticity via Dirichlet Process Mixture Modeling,Manan Gupta; Dhruv Kumar,,,complearn2026.txt
+2,2026,paper,Evolutionary System Prompt Learning for Reinforcement Learning in LLMs,Lunjun Zhang; Ryan Chen; Bradly Stadie,,,complearn2026.txt
+2,2026,paper,Sparse Memory Finetuning as a Low-Forgetting Alternative to LoRA and Full Finetuning,Prakhar Gupta; Garv Shah; Satyam Goyal; Anirudh Kanchi,,,complearn2026.txt
+2,2026,paper,Causal-JEPA: Learning World Models through Object-Level Latent Masking,Heejeong Nam; Quentin Le Lidec; Lucas Maes; Yann LeCun; Randall Balestriero,,,complearn2026.txt
+2,2026,paper,Toward Compositional Latent Action Interfaces for Generalizable Agents,Heejeong Nam; Chandradithya S Jonnalagadda; Harshit Aggarwal; Eric Xu,,,complearn2026.txt
+2,2026,paper,"Logit Grafting: The Post-Training Delta is Sparse, Portable, and Powerful",Apurv Verma; Binh-Nguyen Nguyen; Hai Phan; Lingxiao Wang,,,complearn2026.txt
+2,2026,paper,What makes the whole? Probing Attribute-Level Compositionality in LLM Judges,Savita Bhat; Vasudeva Varma,,,complearn2026.txt
+2,2026,paper,Policy Transfer for Hierarchical Goal-Conditioned Reinforcement Learning,Usman Islam; Zhixun Chen; Stefanos Leonardos; Matteo Leonetti; Yali Du,,,complearn2026.txt
+2,2026,paper,Tracking Training Phases in Compositional Learning with Task-Agnostic Measures,Niclas Dern; Selma Mazioud; Jakob Heiss; Avrajit Ghosh; Curtis J McDonald; Gabriel Clara; Bin Yu,,,complearn2026.txt
+2,2026,paper,Unsupervised Decomposition with Recombination-Consistent Diffusion Models,Archer Wang; Emile Anand; Yilun Du; Marin Soljačić,,,complearn2026.txt
+2,2026,paper,Improving the Compositionality of Triplet-Based Neural Algorithmic Reasoners,Stjepan Požgaj; Dobrik Georgiev; Marin Šilić; Goran Delac; Klemo Vladimir,,,complearn2026.txt
+2,2026,paper,Biregular Sparse Initialization Shifts the Rate and Shape of Compositional Escape in Sequential Arithmetic Curricula,Clément Castellon; Arindam Biswas,,,complearn2026.txt
+2,2026,paper,"Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",Nicole Ching; Ayushi Mehrotra,,,complearn2026.txt
+2,2026,paper,Compositional Underdetermination in AI Agents: When Behavioral Success Is Not Compositional Evidence,Aviral Srivastava; Sourav Panda,,,complearn2026.txt
+2,2026,paper,Code-enabled language models can outperform reasoning models on diverse tasks,Cedegao Zhang; Cédric Colas; Gabriel Poesia; Josh Tenenbaum; Jacob Andreas,,,complearn2026.txt
+2,2026,paper,Do Thinking Tokens Help with Safety?,Narutatsu Ri; Abhishek Panigrahi; Sanjeev Arora,,,complearn2026.txt
+2,2026,paper,Reflection Anchors for Interpretable Compositional Visual Reasoning in Multimodal Reinforcement Learning,Xuan Gong; Hanbo Huang; Hao Zheng; Yiran Zhang; Wenbin Dai; Weishu Zhao; Shiyu Liang,,,complearn2026.txt
+2,2026,paper,How does RL Post-training Induce Skill Composition? A Case Study on Countdown,Simon Park; Simran Kaur; Sanjeev Arora,,,complearn2026.txt
+2,2026,paper,Dual-Resolution Recursive Energy: Certified Contract–Expand Inference for Sequential Decision Making,Haozhou Gao; ZENG JIARUI; Wendi Ren; Yanwen Liu; Shuang Li,,,complearn2026.txt
+2,2026,paper,On the Role of Learned Alignment Matrices in LatentMAS,Spursh Deshpande; Wenhao Lu,,,complearn2026.txt
+2,2026,paper,Compositional Adversarial Training for Robust Visual Watermarking,Anirudh Satheesh; Michael-Andrei Panaitescu-Liess; Andrew Y Xu; Georgios Milis; Heng Huang; Zikui Cai; Furong Huang,,,complearn2026.txt
+2,2026,paper,Installing and Obstructing Heuristics: Learning Dynamics in Nim,Leo Villani; Sultan Daniels; Ijin Yu; Anant Sahai,,,complearn2026.txt
+2,2026,paper,"Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw",Zijun Wang; Haoqin Tu; Letian Zhang; Hardy Chen; Juncheng Wu; Xiangyan Liu; Zhenlong Yuan; Tianyu Pang; Michael Q Shieh; Fengze Liu; Zeyu Zheng; Huaxiu Yao; Yuyin Zhou; Cihang Xie,,,complearn2026.txt
+2,2026,paper,Retrieval is Enough: Training-Free Interpretability with a Tool-Using Agent,Sriram Balasubramanian; Soheil Feizi,,,complearn2026.txt
+2,2026,paper,Don't Trust Stubborn Neighbors: A Security Framework for Agentic Networks,Samira Abedini; Sina Mavali; Lea Schönherr; Martin Pawelczyk; Rebekka Burkholz,,,complearn2026.txt
+2,2026,paper,A Theory of Atomic Features and Four Testable Predictions,Kenny Peng; Jon Kleinberg; Nikhil Garg,,,complearn2026.txt
+2,2026,paper,Irreducible Supervision Enables Compositional Generalization in Post-Training,Ellen Ma; Nikhil Anand,,,complearn2026.txt
+2,2026,paper,Meaning Representations as Variational Quantum Circuits,Tilen G Limbäck-Stokin; Tanishka Birdavade; Kin I Lo; Mehrnoosh Sadrzadeh,,,complearn2026.txt
+2,2026,paper,Not Just RLHF: Why Alignment Alone Won't Fix Multi-Agent Sycophancy,Adarsh Kumarappan; Ananya Mujoo,,,complearn2026.txt
+2,2026,paper,Learning to Theorize the World from Observation,Doojin Baek; Gyubin Lee; Junyeob Baek; Hosung Lee; Sungjin Ahn,,,complearn2026.txt
+2,2026,paper,Where’s the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions,Nicole H. Ma; Nick Rui,,,complearn2026.txt
+2,2026,paper,RL Post-Training Builds Compositional Reasoning Strategies,Azwar Abdulsalam; Nishil Patel; Andrew Saxe,,,complearn2026.txt
+2,2026,paper,Compositional Consistency-Guided Decoding for Three-Way Logical Question Answering,Tianyi Huang; Ming Ren Hou; Jiaheng Su; Yutong Zhang; Ziling Zhang,,,complearn2026.txt
+2,2026,paper,Compositional Investigation: Why Reasoning Enables Tool-Using Agents to Fix What They Diagnose,Dhatri C; Tadisetty S Yashwanth,,,complearn2026.txt
+2,2026,paper,Reasoning as State Transition: A Representational Analysis of Reasoning Evolution in Large Language Models,Siyuan Zhang; Jialian Li; Yichi Zhang; Xiao Yang; Yinpeng Dong; Hang Su,,,complearn2026.txt
+2,2026,paper,Adaptive Recurrence as Algorithmic Time for Length Generalization in Addition,Imran Ibrahimli; Jae Hee Lee; Stefan Wermter,,,complearn2026.txt
+2,2026,paper,Direction-Conditioned Policies via Compositional Subgoal Scoring for Online Goal-Conditioned Reinforcement Learning,Swaminathan S K; Damiya Gondha; Theyanesh Eswaramoorthy Rajahkrishnan; Aritra Hazra,,,complearn2026.txt
+2,2026,paper,What Do Latent Agents Actually Represent? Interpreting Hidden-State Communication in Multi-Agent Systems,Wenhao Lu; Spursh Deshpande,,,complearn2026.txt
+2,2026,paper,Additive Relational Bindings in Transformers: What Sparse Autoencoders Miss,Sebastian Hönig; Kushal Jain; Su Ji Park; Bart Bussmann; Patrick Leask,,,complearn2026.txt
+2,2026,paper,Separable Representations of Task Complexity and Deliberation in Reasoning Language Models,Xuan-Quang Nguyen; Hieu Vu; Dung Viet Nguyen; Hai T Luu; Linh D Tran; Tan Nguyen,,,complearn2026.txt
+2,2026,paper,Playing Devil’s Advocate: Off-the-Shelf Persona Vectors Rival Targeted Steering for Sycophancy,Ishaan Kelkar; Nebras Alam; Vikram Kakaria; Madhur Panwar; Vasu Sharma; Maheep Chaudhary,,,complearn2026.txt
+2,2026,paper,A mathematical theory of balancing relational generalization and memorization,Luke Cheng; Samuel Lippl,,,complearn2026.txt
+2,2026,paper,Measuring the Limits of Continual Learning for LLMs,Nimit Kalra; Narutatsu Ri; Zerzar Bukhari; Ang Li; Sanae Lotfi; Liam Fowl; Micah Goldblum,,,complearn2026.txt
+2,2026,paper,Learning What’s Missing: Failure-Driven Skill Discovery via Predicate Bridges,Yanwen Liu; Wendi Ren; Haozhou Gao; Shuang Li,,,complearn2026.txt
+2,2026,paper,Emergent Compositional Skills in Mixture-of-Experts VLAs,Shlok Shah; Rhiaan Jhaveri; Tharun Kumar Tiruppali Kalidoss; Chirayu Nimonkar; Ishaan Javali; Dhruv Ileshkumar Shah,,,complearn2026.txt
+2,2026,paper,Dimensionality Controls When Modularity Helps in Continual Learning,Kathrin Korte; Christian M Adriano; Joachim W Pedersen; Eleni Nisioti; Sebastian Risi,,,complearn2026.txt
+2,2026,paper,Spatial Compositional Counterfactuals in Concept Bottleneck Models,Ran Eisenberg; Ofir Lindenbaum,,,complearn2026.txt
+2,2026,paper,Mitigating Over-Personalization in Language Models via Structured Memory,Abdal Hakeem Hannoon; Andrew Zhao; Mihir Narayan; Sharvin Goyal; Ivaxi Sheth,,,complearn2026.txt
+2,2026,paper,Circuit Oracle: Automating Attribution Graph Analysis via Natural-Language Queries,Hong Kiat Tan; Shariar Kabir; Swastik Agrawal; Sai V Reddy Chereddy; Sriram Balasubramanian,,,complearn2026.txt
+2,2026,paper,Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DeCompBench,Vikhyath Kothamasu; Virginia Smith; Chhavi Yadav,,,complearn2026.txt
+2,2026,paper,Beyond Safe Data: Pretraining-Stage Alignment with Regular Safety Reflection,Jinhan Li; Kexian Tang; Yihan Xu; Zhuorui Ye; Kaifeng Lyu,,,complearn2026.txt
+2,2026,paper,Structure over Pixels: Learning Variable-Length Visual Programs,Piotr Wyrwiński; Kacper Dobek; Krzysztof Krawiec,,,complearn2026.txt
+2,2026,paper,ClinSeekAgent: Automating Multi-modal Evidence Seeking for Agentic Clinical Reasoning,Juncheng Wu; Letian Zhang; Yuhan Wang; Haoqin Tu; Hardy Chen; Zijun Wang; Cihang Xie; Yuyin Zhou,,,complearn2026.txt
+2,2026,paper,Language Elicits Emergent Symbol Processing in Vision Foundation Models,Jung-Chun Liu; Naihao Deng; Joyce Chai,,,complearn2026.txt
+2,2026,paper,CLIP Models Generalize Less Than Compositional Benchmarks Suggest,Shuman Peng; Arnas Uselis; Darina Koishigarina; Martin Ester; Seong Joon Oh,,,complearn2026.txt
+2,2026,paper,Compositional by Design: Background-Invariant Representations via Linear Additivity in VLMs,Youssef Ashraf Ahmed Mamdouh Zaazou; Mark Thomas,,,complearn2026.txt
+2,2026,paper,Atomic Chess Reveals Compositional Reasoning Failures in LLMs,Ryan Co; Karthik R Konuganti,,,complearn2026.txt
+2,2026,paper,HINT: Task Demonstrations for Hierarchical Inference in Abstract Reasoning,Nirlipta Pande; Georg Niess; Julian Gutheil; Roman Kern; Robert Legenstein; Robert Peharz,,,complearn2026.txt
+2,2026,paper,How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?,Nikhil Garg; Jon Kleinberg; Kenny Peng,,,complearn2026.txt
+2,2026,paper,Count Me If You Can: Geometric Failure Modes in Language Model Counting,Nicholas Bai; Ayushi Mehrotra,,,complearn2026.txt
+2,2026,paper,Fixed-Point Reasoning: Stable and Adaptive Deep Looped Models,Sajad Movahedi; Shlomo L Feigin; Vera Milovanović; Alexander Theus; Thomas Hofmann; Valentina Boeva; T. Konstantin Rusch; Antonio Orvieto,,,complearn2026.txt
+2,2026,paper,Sample Complexity of Scientific Discovery: PAC Learnability of Compositional Function Trees,Şuayp Talha Kocabay; Talha Rüzgar Akkuş; Kerem Yalçın,,,complearn2026.txt
+2,2026,paper,Introspective Coupling: LMs Explain Themselves Better Than Training Targets,Carl Guo; Laura Ruis; Jacob Andreas; Belinda Li,,,complearn2026.txt
+2,2026,paper,The Spurious Composition Problem: Conditional Independence as a Necessary and Sufficient Condition for Systematic Generalization,Siddharth Karuturi; Kaustubh Bukkapatnam; Soham Batra; Laksh Patel; Tanush A Shastry,,,complearn2026.txt
+2,2026,paper,MoTVLA: A Vision-Language-Action Model with Unified Fast-Slow Reasoning,Wenhui Huang; Changhe Chen; Han Qi; Chen Lv; Yilun Du; Heng Yang,,,complearn2026.txt
+2,2026,paper,"Stop Probing, Start Coding: Why Linear Probes and Sparse Autoencoders Fail at Compositional Generalisation",Vitória Barin-Pacela; Shruti Joshi; Isabela Camacho; Simon Lacoste-Julien; David Klindt,,,complearn2026.txt
+2,2026,paper,Compositional Skill Acquisition in Agentic Pipelines via Reinforcement Learning and Knowledge Distillation,Akshaykumar Hegde; Tadisetty S Yashwanth,,,complearn2026.txt
+2,2026,paper,Multi-Agent Systems are Mixtures of Experts: Who Becomes an Influencer?,Franka Bause; Jonas Niederle; Martin Pawelczyk; Rebekka Burkholz,,,complearn2026.txt
+2,2026,session,Talks and panels,,,,complearn2026.txt
+2,2026,talk,Understanding and Improving Reasoning in Large Reasoning Models,Nouha Dziri,Talks and panels,,complearn2026.txt
+2,2026,talk,Generative Computing and the Future of AI Software Development,David Cox,Talks and panels,,complearn2026.txt
+2,2026,talk,Compositional Reasoning for Natural Language Comprehension and Grounding Leveraging Neuro-Symbolic AI,Parisa Kordjamshidi,Talks and panels,,complearn2026.txt
+2,2026,talk,Interpretability by Design: Why We Should Build Models We Can Understand,Aya Ismail,Talks and panels,,complearn2026.txt
+2,2026,talk,A Compositional Calculus for Semantic Synergy in Language Model Embeddings,Abel Jansma,Talks and panels,,complearn2026.txt
+2,2026,talk,Compositional Skill Execution in LLM Multi-Agent Systems: A Comparative Study of Collaboration Architectures for Long-Horizon Tasks,Mihyang Kim,Talks and panels,,complearn2026.txt
+2,2026,talk,Compositional Evolutionary Probing of LLM Safety Alignment,Ashish Baghel,Talks and panels,,complearn2026.txt
+2,2026,talk,Successor Re-grounding Audits Compositional Rollout Mismatch in Neuro-Symbolic Search,Miroslav Lžičař,Talks and panels,,complearn2026.txt
+2,2026,talk,Talk,Rundong Yang,Talks and panels,,complearn2026.txt
+2,2026,talk,In-Context Learning Amplifies a Latent Compositional Circuit,Melissa Wessel,Talks and panels,,complearn2026.txt
+2,2026,talk,"Nouns, Not Modifiers: OpenVLA Parses Objects but Fails at Spatial Composition",Jin Yoo,Talks and panels,,complearn2026.txt
+2,2026,talk,Evolution of Cooperation in LLM Societies : A Multi-Lingual Examination,Kriti Mahajan,Talks and panels,,complearn2026.txt
+2,2026,talk,The Compositional Generalization Gap in Named Entity Recognition: Static Benchmarks Overestimate Transferable Performance,Varun Kotte,Talks and panels,,complearn2026.txt
+2,2026,talk,Reasoning with LLMs: Challenges and Opportunities,Samy Bengio,Talks and panels,,complearn2026.txt
+2,2026,talk,Discovering Interpretable Cognitive Models from Animal and Human Behavior,Noemi Elteto,Talks and panels,,complearn2026.txt
+2,2026,talk,Mechanistic interpretability to interpret scientific data,Francesco Locatello,Talks and panels,,complearn2026.txt
+2,2026,talk,Unsafe Only in Combination: Interaction-Barrier Shielding for Tool-Using LLM Agents,Rishabh Bhattacharya,Talks and panels,,complearn2026.txt
+2,2026,talk,Noise-Tolerant Verification of Compositional Boolean Recovery,Pranay Jha,Talks and panels,,complearn2026.txt
+2,2026,talk,Learning Compositional Tasks via Trigger Compositions: Using Scratchpads as Pre-Answer Workspaces,Heejin Choi,Talks and panels,,complearn2026.txt
+2,2026,panel,Panel discussion,Wenya Wang; Francesco Locatello; Noemi Elteto; Parisa Kordjamshidi; Noam Brown; Aya Ismail,Talks and panels,,complearn2026.txt
+2,2026,session,Organizers,,,,complearn2026.txt
+2,2026,talk,Organizing committee,Giacomo Camposampiero (organizer); Pietro Barbiero (organizer),Organizers,,complearn2026.txt

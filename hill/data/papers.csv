@@ -1,79 +1,129 @@
 edition,year,kind,title,people,session,track,programme
-1,2022,paper,Modeling Semantic Correlation and Hierarchy for Real-world Wildlife Recognition,Dong-Jin Kim; Zhongqi Miao; Yunhui Guo; Stella Yu; Kyle Landolt; Mark Koneff; Travis Harrison,,,hill2022.txt
-1,2022,paper,Making Your First Choice: To Address Cold Start Problem in Vision Active Learning,Liangyu Chen; Yutong Bai; Siyu Huang; Yongyi Lu; Bihan Wen; Alan Yuille; Zongwei Zhou,,,hill2022.txt
-1,2022,paper,Rewards Encoding Environment Dynamics Improves Preference-based Reinforcement Learning,Katherine Metcalf; Miguel Sarabia; Barry-John Theobald,,,hill2022.txt
-1,2022,paper,(When) Are Contrastive Explanations of Reinforcement Learning Helpful?,Sanjana Narayanan; Isaac Lage; Finale Doshi-Velez,,,hill2022.txt
-1,2022,paper,Human Interventions in Concept Graph Networks,Lucie Charlotte Magister; Pietro Barbiero; Dmitry Kazhdan; Federico Siciliano; Gabriele Ciravegna; Fabrizio Silvestri; Mateja Jamnik; Pietro Lió,,,hill2022.txt
-1,2022,paper,Continually Learned Pavlovian Signalling Without Forgetting for Human-in-the-Loop Robotic Control,Adam Parker; Michael Dawson; Patrick M Pilarski,,,hill2022.txt
-1,2022,paper,MultiViz: Towards Visualizing and Understanding Multimodal Models,Paul Pu Liang; Gunjan Chhablani; Nihal Jain; Zihao Deng; Xingbo Wang; Louis-Philippe Morency; Ruslan Salakhutdinov,,,hill2022.txt
-1,2022,paper,Environment Design for Inverse Reinforcement Learning,Thomas Kleine Buening; Christos Dimitrakakis,,,hill2022.txt
-1,2022,paper,Improving Named Entity Recognition in Telephone Conversations via Effective Active Learning with Human in the Loop,Md Tahmid Rahman Laskar; Cheng Chen; Xue-Yong Fu; Shashi Bhushan,,,hill2022.txt
-1,2022,paper,Interactive Medical Image Segmentation with Self-Adaptive Confidence Calibration,Wenhao Li; Chuyun Shen; Qisen Xu; Bin Hu; Haibin Cai; Fengping Zhu; Yuxin Li; Xiangfeng Wang,,,hill2022.txt
-1,2022,paper,Generating Personalized Counterfactual Interventions for Algorithmic Recourse by Eliciting User Preferences,Giovanni De Toni; Paolo Viappiani; Bruno Lepri; Andrea Passerini,,,hill2022.txt
-1,2022,paper,Description2Font: Font Generation via Style Description,Pan Wang; Xun Zhang; Peter Childs; Kunpyo Lee; Stephen Jia WANG,,,hill2022.txt
-1,2022,paper,Nano: Nested Human-in-the-Loop Reward Learning for Controlling Distribution of Generated Text,Xiang Fan; Paul Pu Liang; Ruslan Salakhutdinov; Louis-Philippe Morency,,,hill2022.txt
-1,2022,paper,Towards Informed Design and Validation Assistance in Computer Games Using Imitation Learning,Alessandro Sestini; Carl Joakim Bergdahl; Konrad Tollmar; Andrew Bagdanov; Linus Gisslén,,,hill2022.txt
-1,2022,paper,Identifying Spurious Correlations and Correcting them with an Explanation-based Learning,Misgina Tsighe Hagos; Kathleen Curran; Brian Mac Namee,,,hill2022.txt
-1,2022,paper,"I pick you choose"": Joint human-algorithm decision making in multi-armed bandits",Kate Donahue; Sreenivas Gollapudi; Kostas Kollias,,,hill2022.txt
-1,2022,paper,Active metric learning and classification using similarity queries,Namrata Nadagouda; Austin Xu; Mark Davenport,,,hill2022.txt
-1,2022,paper,Efficient Preference-Based Reinforcement Learning Using Learned Dynamics Models,Yi Liu; Gaurav Datta; Ellen Novoseller; Daniel Brown,,,hill2022.txt
-1,2022,paper,Utilizing supervised models to infer consensus labels and their quality from data with multiple annotators,Hui Wen Goh; Ulyana Tkachenko; Jonas Mueller,,,hill2022.txt
-1,2022,paper,Active-Learning-as-a-Service: An Automatic and Efficient MLOps System for Data-Centric AI,Yizheng Huang; Huaizheng Zhang; Yuanming Li; Chiew Tong Lau; Yang You,,,hill2022.txt
-1,2022,paper,Feasible and Desirable Counterfactual Generation by Preserving Human Defined Constraints,Homayun Afrabandpey; Michael Spranger,,,hill2022.txt
-1,2022,paper,Leveraging Human Features at Test-Time,Isaac Lage; Sonali Parbhoo; Finale Doshi-Velez,,,hill2022.txt
-1,2022,paper,OpenAL: Evaluation and Interpretation of Active Learning Strategies,William JONAS; Alexandre Abraham; Léo Dreyfus-Schmidt,,,hill2022.txt
-1,2022,paper,IAdet: Simplest human-in-the-loop object detection,Franco Marchesoni-Acland; Gabriele Facciolo,,,hill2022.txt
-1,2022,paper,Towards customizable reinforcement learning agents: Enabling preference specification through online vocabulary expansion,Utkarsh Soni; Sarath Sreedharan; Mudit Verma; Lin Guan; Matthew Marquez; Subbarao Kambhampati,,,hill2022.txt
-1,2022,paper,Knowledge-driven Active Learning,Gabriele Ciravegna; Frederic Precioso; Marco Gori,,,hill2022.txt
-1,2022,paper,Enabling Learning as a Joint Task via Paraphrasing,Pallavi Koppol; Russell Wong; Henny Admoni; Reid Simmons,,,hill2022.txt
-1,2022,paper,Symbol Guided Hindsight Priors for Reward Learning from Human Preferences,Mudit Verma; Katherine Metcalf,,,hill2022.txt
-1,2022,paper,Assistance with large language models,Dmitrii Krasheninnikov; Egor Krasheninnikov; David Krueger,,,hill2022.txt
-1,2022,paper,Mapping of Financial Services datasets using Human-in-the-Loop,SHUBHI ASTHANA; Ruchi Mahindru,,,hill2022.txt
-1,2022,paper,Batch Active Learning from the Perspective of Sparse Approximation,Maohao Shen; Yibo Jacky Zhang; Bowen Jiang; Sanmi Koyejo,,,hill2022.txt
-1,2022,paper,Contextual Visual Feature Learning for Zero-Shot Recognition of Human-Object Interactions,Tsung-Wei Ke; Dong-Jin Kim; Stella Yu; Liang Gou; Liu Ren,,,hill2022.txt
-1,2022,paper,TASSAL: Task-Aware Semi-Supervised Active Learning,Erick Chandra; Ramesh Manuvinakurike; Saurav Sahay; Sahisnu Mazumder; Ranganath Krishnan; Jane Yung-jen Hsu,,,hill2022.txt
-1,2022,paper,Offline Robot Reinforcement Learning with Uncertainty-Guided Human Expert Sampling,Ashish Kumar; Ilya Kuzovkin,,,hill2022.txt
-1,2022,paper,Advice Conformance Verification by Reinforcement Learning agents for Human-in-the-Loop,Mudit Verma; Ayush Kharkwal; Subbarao Kambhampati,,,hill2022.txt
-1,2022,paper,A Simple Framework for Active Learning to Rank,Qingzhong Wang; Haifang Li; Haoyi Xiong; Wen Wang; Jiang Bian; Yu Lu; Shuaiqiang Wang; zhicong cheng; Dawei Yin; Dejing Dou,,,hill2022.txt
-1,2022,paper,Learning from Data through Human-Machine Collaboration,Sara Pido; Pietro Crovari; Pietro Pinoli,,,hill2022.txt
-1,2022,paper,Consistent Training via Energy-Based GFlowNets for Modeling Discrete Joint Distributions,Chanakya Ekbote; Moksh Jain; Payel Das; Yoshua Bengio,,,hill2022.txt
-1,2022,paper,Relative Behavioral Attributes: Filling the Gap between Symbolic Goal Specification and Reward Learning from Human Preferences,Lin Guan; Karthik Valmeekam; Subbarao Kambhampati,,,hill2022.txt
-1,2022,paper,Neural-Symbolic Recursive Machine for Systematic Generalization,Qing Li; Yixin Zhu; Yitao Liang; Ying Nian Wu; Song-Chun Zhu; Siyuan Huang,,,hill2022.txt
-1,2022,paper,A Comparative Survey of Deep Active Learning,Xueying Zhan; Qingzhong Wang; Kuan-Hao Huang; Haoyi Xiong; Dejing Dou; Antoni Chan,,,hill2022.txt
-1,2022,paper,Improving the Strength of Human-Like Models in Chess,Saumik Narayanan; Kassa Korley; Chien-Ju Ho; Siddhartha Sen,,,hill2022.txt
-1,2022,paper,Fast Adaptation via Human Diagnosis of Task Distribution Shift,Andi Peng; Mark Ho; Aviv Netanyahu; Julie A Shah; Pulkit Agrawal,,,hill2022.txt
-1,2022,paper,Participatory Systems for Personalized Prediction,Hailey James; Berk Ustun; Chirag Nagpal; Katherine Heller,,,hill2022.txt
-1,2022,paper,Digital Human Interactive Recommendation Decision-Making Based on Reinforcement Learning,Junwu Xiong; Xiaoyun Feng; YunZhou Shi; James Zhang; Zhongzhou Zhao; Wei Zhou,,,hill2022.txt
-1,2022,paper,Can Calibration Improve Sample Prioritization?,Ganesh Tata; Gautham Krishna Gudur; Gopinath Chennupati; Mohammad Emtiyaz Khan,,,hill2022.txt
-1,2022,paper,Conformal Prediction for Resource Prioritisation in Predicting Rare and Dangerous Outcomes,Varun Babbar; Umang Bhatt; Miri Zilka; Adrian Weller,,,hill2022.txt
-1,2022,paper,A Proposal For An Interactive Parliamentary Debate Adjudication System,Priya Pitre; Omkar Joshi,,,hill2022.txt
-1,2022,paper,ArgAnalysis35K - A large scale dataset for Argument Quality Detection,Omkar Joshi; Priya Pitre; Dr. Mrs. Yashodhara V. Haribhakta,,,hill2022.txt
-1,2022,paper,Temporal Logic Imitation: Learning Plan-Satisficing Motion Policies from Demonstrations,Felix Yanwei Wang; Nadia Figueroa; Shen Li; Ankit Shah; Julie A Shah,,,hill2022.txt
-1,2022,paper,Exploratory Training: When Trainers Learn,Rajesh Shrestha; Omeed Habibelahian; Arash Termehchy; Papotti Paolo,,,hill2022.txt
-1,2022,paper,Online Continual Learning from Imbalanced Data with Kullback-Leibler-loss based replay buffer updates,Sotirios Nikoloutsopoulos; Iordanis Koutsopoulos; Michalis Titsias,,,hill2022.txt
-1,2022,paper,Interactive Concept Bottleneck Models,Kushal Chauhan; Rishabh Tiwari; Jan Freyberg; Pradeep Shenoy; Krishnamurthy Dvijotham,,,hill2022.txt
-1,2022,paper,Achieving Diversity and Relevancy in Zero-Shot Recommender Systems for Human Evaluations,Tiancheng Yu; Yifei Ma; Anoop Deoras,,,hill2022.txt
-1,2022,paper,Differentiable User Models,Alex Hämäläinen; Mustafa Mert Çelikok; Samuel Kaski,,,hill2022.txt
-1,2022,paper,Time-Efficient Reward Learning via Visually Assisted Cluster Ranking,David Zhang; Micah Carroll; Andreea Bobu; Anca Dragan,,,hill2022.txt
-1,2022,paper,Optimal Behavior Prior: Data-Efficient Human Models for Improved Human-AI Collaboration,Mesut Yang; Micah Carroll; Anca Dragan,,,hill2022.txt
-1,2022,paper,Learning Topological Representation of Sensor Network with Persistent Homology in HCI Systems,Yan Yan; Cheng-Dong Li; Jing Xiong; Lei Wang,,,hill2022.txt
-1,2022,paper,On the Ramifications of Human Label Uncertainty,Chen Zhou; Mohit Prabhushankar; Ghassan AlRegib,,,hill2022.txt
-1,2022,paper,A Study of Human-Robot Handover through Human-Human Object Transfer,Charlotte Morissette; Bobak Baghi; Francois Hogan; Gregory Dudek,,,hill2022.txt
-1,2022,paper,PyTAIL - Interactive and Incremental Learning of NLP Models with Human in the Loop for Online Data,Shubhanshu Mishra; Jana Diesner,,,hill2022.txt
-1,2022,session,Talks and panels,,,,hill2022.txt
-1,2022,talk,Interactive Imitation Learning in Robotics,Jens Kober,Talks and panels,,hill2022.txt
-1,2022,talk,What to learn from humans?,Danica Kragic,Talks and panels,,hill2022.txt
-1,2022,talk,Human in the Loop Learning for Robot Navigation and Task Learning from Implicit Human Feedback,Peter Stone,Talks and panels,,hill2022.txt
-1,2022,talk,Language models and interactive decision-making,Igor Mordatch,Talks and panels,,hill2022.txt
-1,2022,talk,Collaborative AI for assisting virtual laboratories,Samuel Kaski,Talks and panels,,hill2022.txt
-1,2022,talk,Let’s Give Domain Experts a Choice by Creating Many Approximately-Optimal Machine Learning Models,Cynthia Rudin,Talks and panels,,hill2022.txt
-1,2022,talk,Mixed-Reality Human-in-the-Loop Learning: Opportunities and Challenges,Dan Bohus,Talks and panels,,hill2022.txt
-1,2022,talk,Human and Machine Learning for Assistive and Rehabilitation Robots,Brenna Argall,Talks and panels,,hill2022.txt
-1,2022,talk,Aligning Humans and Robots: Active Elicitation of Informative and Compatible Queries,Dorsa Sadigh,Talks and panels,,hill2022.txt
-1,2022,talk,"Imitation, Innovation and Caregiving in Children and AI",Alison Gopnik,Talks and panels,,hill2022.txt
-1,2022,talk,Identifying the Context Shift between Test Benchmarks and Production Data,Matt Groh,Talks and panels,,hill2022.txt
-1,2022,talk,Minimizing Annotation Effort via Spectral Sampling,Ariadna Quattoni,Talks and panels,,hill2022.txt
-1,2022,talk,End-user-centered Interactive Explanatory Relational Learning with Inductive Logic Programming,Oliver Deane,Talks and panels,,hill2022.txt
-1,2022,panel,Panel Discussion,Cynthia Rudin; Dan Bohus; Brenna Argall; Alison Gopnik; Igor Mordatch; Samuel Kaski,Talks and panels,,hill2022.txt
-1,2022,session,Organizers,,,,hill2022.txt
-1,2022,talk,Organizing committee,Shanghang Zhang (organizer); Hao Dong (organizer); Wei Pan (organizer); Pradeep Ravikumar (organizer); Vittorio Ferrari (organizer); Fisher Yu (organizer); Xin Wang (organizer); Zihan Ding (organizer),Organizers,,hill2022.txt
+1,2019,session,Talks and panels,,,,hill2019.txt
+1,2019,invited,Talk,James Philbin,Talks and panels,,hill2019.txt
+1,2019,invited,Talk,Sanja Fidler,Talks and panels,,hill2019.txt
+1,2019,invited,Talk,Bryan Catanzaro,Talks and panels,,hill2019.txt
+1,2019,invited,Talk,Yisong Yue,Talks and panels,,hill2019.txt
+1,2019,invited,Talk,Vittorio Ferrari,Talks and panels,,hill2019.txt
+1,2019,invited,Interpretability Invited Discussion: California's Senate Bill 10 (SB 10) on Pretrial Release and Detention with,Solon Barocas; Peter Eckersley,Talks and panels,,hill2019.txt
+1,2019,session,Organizers,,,,hill2019.txt
+1,2019,talk,Organizing committee,Xin Wang (organizer); Fisher Yu (organizer); Shanghang Zhang (organizer); Joseph Gonzalez (organizer); Yangqing Jia (organizer); Sarah Bird (organizer); Kush Varshney (organizer); Been Kim (organizer); Adrian Weller (organizer),Organizers,,hill2019.txt
+2,2020,session,Talks and panels,,,,hill2020.txt
+2,2020,invited,Prof. Tom Griffiths from Princeton University,Thomas Griffiths,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Christian Lebiere,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Richard Zemel,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Kalesha Bullard,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Anca Dragan,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Sergey Levine,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Wenwu Zhu,Talks and panels,,hill2020.txt
+2,2020,invited,Talk,Chelsea Finn,Talks and panels,,hill2020.txt
+2,2020,session,Organizers,,,,hill2020.txt
+2,2020,talk,Organizing committee,Shanghang Zhang (organizer); Xin Wang (organizer); Fisher Yu (organizer); Jiajun Wu (organizer); Trevor Darrell (organizer),Organizers,,hill2020.txt
+3,2021,paper,PreferenceNet: Encoding Human Preferences in Auction Design,Neehar Peri; Michael Curry; Samuel Dooley; John P Dickerson,,,hill2021.txt
+3,2021,paper,IADA: Iterative Adversarial Data Augmentation Using Formal Verification and Expert Guidance,Ruixuan Liu; Changliu Liu,,,hill2021.txt
+3,2021,paper,Machine Teaching with Generative Models for Human Learning,Michael Doron; Hussein Mozannar; David Sontag; Juan Caicedo,,,hill2021.txt
+3,2021,paper,Differentiable Learning Under Triage,Nastaran Okati; Abir De; Manuel Gomez-Rodriguez,,,hill2021.txt
+3,2021,paper,High Frequency EEG Artifact Detection with Uncertainty via Early Exit Paradigm,Lorena Qendro; Alex Campbell; Pietro Lió; Cecilia Mascolo,,,hill2021.txt
+3,2021,paper,Improving Human Decision-Making with Machine Learning,Hamsa Bastani; Osbert Bastani; Wichinpong Sinchaisri,,,hill2021.txt
+3,2021,paper,Learning by Watching: Physical Imitation of Manipulation Skills from Human Videos,Haoyu Xiong; Yun-Chun Chen; Homanga Bharadhwaj; Samrath Sinha; Animesh Garg,,,hill2021.txt
+3,2021,paper,To Trust or Not to Trust a Regressor: Estimating and Explaining Trustworthiness of Regression Predictions,Kim de Bie; Ana Lucic; Hinda Haned,,,hill2021.txt
+3,2021,paper,Interpretable Machine Learning: Moving From Mythos to Diagnostics,Valerie Chen; Jeffrey Li; Joon Kim; Gregory Plumb; Ameet Talwalkar,,,hill2021.txt
+3,2021,paper,Shared Interest: Large-Scale Visual Analysis of Model Behavior by Measuring Human-AI Alignment,Angie Boggust; Benjamin Hoover; Arvind Satyanarayan; Hendrik Strobelt,,,hill2021.txt
+3,2021,paper,CF-GNNExplainer: Counterfactual Explanations for Graph Neural Networks,Ana Lucic; Maartje ter Hoeve; Gabriele Tolomei; Maarten de Rijke; Fabrizio Silvestri,,,hill2021.txt
+3,2021,paper,Personalizing Pretrained Models,Mina Khan; Advait Rane; Pattie Maes,,,hill2021.txt
+3,2021,paper,"Convergence of a Human-in-the-Loop Policy-Gradient Algorithm With Eligibility Trace Under Reward, Policy, and Advantage Feedback",Ishaan Shah; David Halpern; Michael L. Littman; Kavosh Asadi,,,hill2021.txt
+3,2021,paper,Effect of Combination of HBM and Certainty Sampling onWorkload of Semi-Automated Grey Literature Screening,JINGHUI LU; Brian Mac Namee,,,hill2021.txt
+3,2021,paper,A Simple Baseline for Batch Active Learning with Stochastic Acquisition Functions,Andreas Kirsch; Sebastian Farquhar; Yarin Gal,,,hill2021.txt
+3,2021,paper,Active Learning under Pool Set Distribution Shift and Noisy Data,Andreas Kirsch; Tom Rainforth; Yarin Gal,,,hill2021.txt
+3,2021,paper,Explaining Reinforcement Learning Policies through Counterfactual Trajectories,Julius Frost; Olivia Watkins; Eric Weiner; Pieter Abbeel; Trevor Darrell; Bryan Plummer; Kate Saenko,,,hill2021.txt
+3,2021,paper,Differentially Private Active Learning with Latent Space Optimization,Senching Cheung; Xiaoqing Zhu; Herb Wildfeuer; Chongruo Wu; Wai-tian Tan,,,hill2021.txt
+3,2021,paper,Explicable Policy Search via Preference-Based Learning under Human Biases,Ze Gong; Yu Zhang,,,hill2021.txt
+3,2021,paper,Of Moments and Matching: A Game-Theoretic Framework for Closing the Imitation Gap,Gokul Swamy; Sanjiban Choudhury; James Bagnell; Steven Wu,,,hill2021.txt
+3,2021,paper,On The State of Data In Computer Vision: Human Annotations Remain Indispensable for Developing Deep Learning Models,Zeyad Emam; Sasha Harrison; Felix Lau; Ah Young Kim,,,hill2021.txt
+3,2021,paper,ToM2C: Target-oriented Multi-agent Communication and Cooperation with Theory of Mind,Yuanfei Wang; Fangwei Zhong; Jing Xu; Yizhou Wang,,,hill2021.txt
+3,2021,paper,Accelerating the Convergence of Human-in-the-Loop Reinforcement Learning with Counterfactual Explanations,Jakob Karalus; Felix Lindner,,,hill2021.txt
+3,2021,paper,Mitigating Sampling Bias and Improving Robustness in Active Learning,Ranganath Krishnan; Alok Sinha; Nilesh Ahuja; Mahesh Subedar; Omesh Tickoo; Ravi Iyer,,,hill2021.txt
+3,2021,paper,GCExplainer: Human-in-the-Loop Concept-based Explanations for Graph Neural Networks,Lucie Charlotte Magister; Dmitry Kazhdan; Vikash Singh; Pietro Lió,,,hill2021.txt
+3,2021,session,Talks and panels,,,,hill2021.txt
+3,2021,talk,Less is more: An Empirical Analysis of Model Compression for Dialogue,Ahmed Baruwa,Talks and panels,,hill2021.txt
+3,2021,talk,Interpretable Video Transformers in Imitation Learning of Human Driving,Andrew Dai,Talks and panels,,hill2021.txt
+3,2021,session,Organizers,,,,hill2021.txt
+3,2021,talk,Organizing committee,Trevor Darrell (organizer); Xin Wang (organizer); Li Erran Li (organizer); Fisher Yu (organizer); Zeynep Akata (organizer); Wenwu Zhu (organizer); Pradeep Ravikumar (organizer); Shiji Zhou (organizer); Shanghang Zhang (organizer); Kalesha Bullard (organizer),Organizers,,hill2021.txt
+4,2022,paper,Modeling Semantic Correlation and Hierarchy for Real-world Wildlife Recognition,Dong-Jin Kim; Zhongqi Miao; Yunhui Guo; Stella Yu; Kyle Landolt; Mark Koneff; Travis Harrison,,,hill2022.txt
+4,2022,paper,Making Your First Choice: To Address Cold Start Problem in Vision Active Learning,Liangyu Chen; Yutong Bai; Siyu Huang; Yongyi Lu; Bihan Wen; Alan Yuille; Zongwei Zhou,,,hill2022.txt
+4,2022,paper,Rewards Encoding Environment Dynamics Improves Preference-based Reinforcement Learning,Katherine Metcalf; Miguel Sarabia; Barry-John Theobald,,,hill2022.txt
+4,2022,paper,(When) Are Contrastive Explanations of Reinforcement Learning Helpful?,Sanjana Narayanan; Isaac Lage; Finale Doshi-Velez,,,hill2022.txt
+4,2022,paper,Human Interventions in Concept Graph Networks,Lucie Charlotte Magister; Pietro Barbiero; Dmitry Kazhdan; Federico Siciliano; Gabriele Ciravegna; Fabrizio Silvestri; Mateja Jamnik; Pietro Lió,,,hill2022.txt
+4,2022,paper,Continually Learned Pavlovian Signalling Without Forgetting for Human-in-the-Loop Robotic Control,Adam Parker; Michael Dawson; Patrick M Pilarski,,,hill2022.txt
+4,2022,paper,MultiViz: Towards Visualizing and Understanding Multimodal Models,Paul Pu Liang; Gunjan Chhablani; Nihal Jain; Zihao Deng; Xingbo Wang; Louis-Philippe Morency; Ruslan Salakhutdinov,,,hill2022.txt
+4,2022,paper,Environment Design for Inverse Reinforcement Learning,Thomas Kleine Buening; Christos Dimitrakakis,,,hill2022.txt
+4,2022,paper,Improving Named Entity Recognition in Telephone Conversations via Effective Active Learning with Human in the Loop,Md Tahmid Rahman Laskar; Cheng Chen; Xue-Yong Fu; Shashi Bhushan,,,hill2022.txt
+4,2022,paper,Interactive Medical Image Segmentation with Self-Adaptive Confidence Calibration,Wenhao Li; Chuyun Shen; Qisen Xu; Bin Hu; Haibin Cai; Fengping Zhu; Yuxin Li; Xiangfeng Wang,,,hill2022.txt
+4,2022,paper,Generating Personalized Counterfactual Interventions for Algorithmic Recourse by Eliciting User Preferences,Giovanni De Toni; Paolo Viappiani; Bruno Lepri; Andrea Passerini,,,hill2022.txt
+4,2022,paper,Description2Font: Font Generation via Style Description,Pan Wang; Xun Zhang; Peter Childs; Kunpyo Lee; Stephen Jia WANG,,,hill2022.txt
+4,2022,paper,Nano: Nested Human-in-the-Loop Reward Learning for Controlling Distribution of Generated Text,Xiang Fan; Paul Pu Liang; Ruslan Salakhutdinov; Louis-Philippe Morency,,,hill2022.txt
+4,2022,paper,Towards Informed Design and Validation Assistance in Computer Games Using Imitation Learning,Alessandro Sestini; Carl Joakim Bergdahl; Konrad Tollmar; Andrew Bagdanov; Linus Gisslén,,,hill2022.txt
+4,2022,paper,Identifying Spurious Correlations and Correcting them with an Explanation-based Learning,Misgina Tsighe Hagos; Kathleen Curran; Brian Mac Namee,,,hill2022.txt
+4,2022,paper,"I pick you choose"": Joint human-algorithm decision making in multi-armed bandits",Kate Donahue; Sreenivas Gollapudi; Kostas Kollias,,,hill2022.txt
+4,2022,paper,Active metric learning and classification using similarity queries,Namrata Nadagouda; Austin Xu; Mark Davenport,,,hill2022.txt
+4,2022,paper,Efficient Preference-Based Reinforcement Learning Using Learned Dynamics Models,Yi Liu; Gaurav Datta; Ellen Novoseller; Daniel Brown,,,hill2022.txt
+4,2022,paper,Utilizing supervised models to infer consensus labels and their quality from data with multiple annotators,Hui Wen Goh; Ulyana Tkachenko; Jonas Mueller,,,hill2022.txt
+4,2022,paper,Active-Learning-as-a-Service: An Automatic and Efficient MLOps System for Data-Centric AI,Yizheng Huang; Huaizheng Zhang; Yuanming Li; Chiew Tong Lau; Yang You,,,hill2022.txt
+4,2022,paper,Feasible and Desirable Counterfactual Generation by Preserving Human Defined Constraints,Homayun Afrabandpey; Michael Spranger,,,hill2022.txt
+4,2022,paper,Leveraging Human Features at Test-Time,Isaac Lage; Sonali Parbhoo; Finale Doshi-Velez,,,hill2022.txt
+4,2022,paper,OpenAL: Evaluation and Interpretation of Active Learning Strategies,William JONAS; Alexandre Abraham; Léo Dreyfus-Schmidt,,,hill2022.txt
+4,2022,paper,IAdet: Simplest human-in-the-loop object detection,Franco Marchesoni-Acland; Gabriele Facciolo,,,hill2022.txt
+4,2022,paper,Towards customizable reinforcement learning agents: Enabling preference specification through online vocabulary expansion,Utkarsh Soni; Sarath Sreedharan; Mudit Verma; Lin Guan; Matthew Marquez; Subbarao Kambhampati,,,hill2022.txt
+4,2022,paper,Knowledge-driven Active Learning,Gabriele Ciravegna; Frederic Precioso; Marco Gori,,,hill2022.txt
+4,2022,paper,Enabling Learning as a Joint Task via Paraphrasing,Pallavi Koppol; Russell Wong; Henny Admoni; Reid Simmons,,,hill2022.txt
+4,2022,paper,Symbol Guided Hindsight Priors for Reward Learning from Human Preferences,Mudit Verma; Katherine Metcalf,,,hill2022.txt
+4,2022,paper,Assistance with large language models,Dmitrii Krasheninnikov; Egor Krasheninnikov; David Krueger,,,hill2022.txt
+4,2022,paper,Mapping of Financial Services datasets using Human-in-the-Loop,SHUBHI ASTHANA; Ruchi Mahindru,,,hill2022.txt
+4,2022,paper,Batch Active Learning from the Perspective of Sparse Approximation,Maohao Shen; Yibo Jacky Zhang; Bowen Jiang; Sanmi Koyejo,,,hill2022.txt
+4,2022,paper,Contextual Visual Feature Learning for Zero-Shot Recognition of Human-Object Interactions,Tsung-Wei Ke; Dong-Jin Kim; Stella Yu; Liang Gou; Liu Ren,,,hill2022.txt
+4,2022,paper,TASSAL: Task-Aware Semi-Supervised Active Learning,Erick Chandra; Ramesh Manuvinakurike; Saurav Sahay; Sahisnu Mazumder; Ranganath Krishnan; Jane Yung-jen Hsu,,,hill2022.txt
+4,2022,paper,Offline Robot Reinforcement Learning with Uncertainty-Guided Human Expert Sampling,Ashish Kumar; Ilya Kuzovkin,,,hill2022.txt
+4,2022,paper,Advice Conformance Verification by Reinforcement Learning agents for Human-in-the-Loop,Mudit Verma; Ayush Kharkwal; Subbarao Kambhampati,,,hill2022.txt
+4,2022,paper,A Simple Framework for Active Learning to Rank,Qingzhong Wang; Haifang Li; Haoyi Xiong; Wen Wang; Jiang Bian; Yu Lu; Shuaiqiang Wang; zhicong cheng; Dawei Yin; Dejing Dou,,,hill2022.txt
+4,2022,paper,Learning from Data through Human-Machine Collaboration,Sara Pido; Pietro Crovari; Pietro Pinoli,,,hill2022.txt
+4,2022,paper,Consistent Training via Energy-Based GFlowNets for Modeling Discrete Joint Distributions,Chanakya Ekbote; Moksh Jain; Payel Das; Yoshua Bengio,,,hill2022.txt
+4,2022,paper,Relative Behavioral Attributes: Filling the Gap between Symbolic Goal Specification and Reward Learning from Human Preferences,Lin Guan; Karthik Valmeekam; Subbarao Kambhampati,,,hill2022.txt
+4,2022,paper,Neural-Symbolic Recursive Machine for Systematic Generalization,Qing Li; Yixin Zhu; Yitao Liang; Ying Nian Wu; Song-Chun Zhu; Siyuan Huang,,,hill2022.txt
+4,2022,paper,A Comparative Survey of Deep Active Learning,Xueying Zhan; Qingzhong Wang; Kuan-Hao Huang; Haoyi Xiong; Dejing Dou; Antoni Chan,,,hill2022.txt
+4,2022,paper,Improving the Strength of Human-Like Models in Chess,Saumik Narayanan; Kassa Korley; Chien-Ju Ho; Siddhartha Sen,,,hill2022.txt
+4,2022,paper,Fast Adaptation via Human Diagnosis of Task Distribution Shift,Andi Peng; Mark Ho; Aviv Netanyahu; Julie A Shah; Pulkit Agrawal,,,hill2022.txt
+4,2022,paper,Participatory Systems for Personalized Prediction,Hailey James; Berk Ustun; Chirag Nagpal; Katherine Heller,,,hill2022.txt
+4,2022,paper,Digital Human Interactive Recommendation Decision-Making Based on Reinforcement Learning,Junwu Xiong; Xiaoyun Feng; YunZhou Shi; James Zhang; Zhongzhou Zhao; Wei Zhou,,,hill2022.txt
+4,2022,paper,Can Calibration Improve Sample Prioritization?,Ganesh Tata; Gautham Krishna Gudur; Gopinath Chennupati; Mohammad Emtiyaz Khan,,,hill2022.txt
+4,2022,paper,Conformal Prediction for Resource Prioritisation in Predicting Rare and Dangerous Outcomes,Varun Babbar; Umang Bhatt; Miri Zilka; Adrian Weller,,,hill2022.txt
+4,2022,paper,A Proposal For An Interactive Parliamentary Debate Adjudication System,Priya Pitre; Omkar Joshi,,,hill2022.txt
+4,2022,paper,ArgAnalysis35K - A large scale dataset for Argument Quality Detection,Omkar Joshi; Priya Pitre; Dr. Mrs. Yashodhara V. Haribhakta,,,hill2022.txt
+4,2022,paper,Temporal Logic Imitation: Learning Plan-Satisficing Motion Policies from Demonstrations,Felix Yanwei Wang; Nadia Figueroa; Shen Li; Ankit Shah; Julie A Shah,,,hill2022.txt
+4,2022,paper,Exploratory Training: When Trainers Learn,Rajesh Shrestha; Omeed Habibelahian; Arash Termehchy; Papotti Paolo,,,hill2022.txt
+4,2022,paper,Online Continual Learning from Imbalanced Data with Kullback-Leibler-loss based replay buffer updates,Sotirios Nikoloutsopoulos; Iordanis Koutsopoulos; Michalis Titsias,,,hill2022.txt
+4,2022,paper,Interactive Concept Bottleneck Models,Kushal Chauhan; Rishabh Tiwari; Jan Freyberg; Pradeep Shenoy; Krishnamurthy Dvijotham,,,hill2022.txt
+4,2022,paper,Achieving Diversity and Relevancy in Zero-Shot Recommender Systems for Human Evaluations,Tiancheng Yu; Yifei Ma; Anoop Deoras,,,hill2022.txt
+4,2022,paper,Differentiable User Models,Alex Hämäläinen; Mustafa Mert Çelikok; Samuel Kaski,,,hill2022.txt
+4,2022,paper,Time-Efficient Reward Learning via Visually Assisted Cluster Ranking,David Zhang; Micah Carroll; Andreea Bobu; Anca Dragan,,,hill2022.txt
+4,2022,paper,Optimal Behavior Prior: Data-Efficient Human Models for Improved Human-AI Collaboration,Mesut Yang; Micah Carroll; Anca Dragan,,,hill2022.txt
+4,2022,paper,Learning Topological Representation of Sensor Network with Persistent Homology in HCI Systems,Yan Yan; Cheng-Dong Li; Jing Xiong; Lei Wang,,,hill2022.txt
+4,2022,paper,On the Ramifications of Human Label Uncertainty,Chen Zhou; Mohit Prabhushankar; Ghassan AlRegib,,,hill2022.txt
+4,2022,paper,A Study of Human-Robot Handover through Human-Human Object Transfer,Charlotte Morissette; Bobak Baghi; Francois Hogan; Gregory Dudek,,,hill2022.txt
+4,2022,paper,PyTAIL - Interactive and Incremental Learning of NLP Models with Human in the Loop for Online Data,Shubhanshu Mishra; Jana Diesner,,,hill2022.txt
+4,2022,session,Talks and panels,,,,hill2022.txt
+4,2022,talk,Interactive Imitation Learning in Robotics,Jens Kober,Talks and panels,,hill2022.txt
+4,2022,talk,What to learn from humans?,Danica Kragic,Talks and panels,,hill2022.txt
+4,2022,talk,Human in the Loop Learning for Robot Navigation and Task Learning from Implicit Human Feedback,Peter Stone,Talks and panels,,hill2022.txt
+4,2022,talk,Language models and interactive decision-making,Igor Mordatch,Talks and panels,,hill2022.txt
+4,2022,talk,Collaborative AI for assisting virtual laboratories,Samuel Kaski,Talks and panels,,hill2022.txt
+4,2022,talk,Let’s Give Domain Experts a Choice by Creating Many Approximately-Optimal Machine Learning Models,Cynthia Rudin,Talks and panels,,hill2022.txt
+4,2022,talk,Mixed-Reality Human-in-the-Loop Learning: Opportunities and Challenges,Dan Bohus,Talks and panels,,hill2022.txt
+4,2022,talk,Human and Machine Learning for Assistive and Rehabilitation Robots,Brenna Argall,Talks and panels,,hill2022.txt
+4,2022,talk,Aligning Humans and Robots: Active Elicitation of Informative and Compatible Queries,Dorsa Sadigh,Talks and panels,,hill2022.txt
+4,2022,talk,"Imitation, Innovation and Caregiving in Children and AI",Alison Gopnik,Talks and panels,,hill2022.txt
+4,2022,talk,Identifying the Context Shift between Test Benchmarks and Production Data,Matt Groh,Talks and panels,,hill2022.txt
+4,2022,talk,Minimizing Annotation Effort via Spectral Sampling,Ariadna Quattoni,Talks and panels,,hill2022.txt
+4,2022,talk,End-user-centered Interactive Explanatory Relational Learning with Inductive Logic Programming,Oliver Deane,Talks and panels,,hill2022.txt
+4,2022,panel,Panel Discussion,Cynthia Rudin; Dan Bohus; Brenna Argall; Alison Gopnik; Igor Mordatch; Samuel Kaski,Talks and panels,,hill2022.txt
+4,2022,session,Organizers,,,,hill2022.txt
+4,2022,talk,Organizing committee,Shanghang Zhang (organizer); Hao Dong (organizer); Wei Pan (organizer); Pradeep Ravikumar (organizer); Vittorio Ferrari (organizer); Fisher Yu (organizer); Xin Wang (organizer); Zihan Ding (organizer),Organizers,,hill2022.txt

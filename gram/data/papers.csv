@@ -1,101 +1,194 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Towards Text-Line Segmentation of Historical Documents Using Graph Neural Networks,Kartik Chincholikar; Kaushik Gopalan; Mihir Hasabnis,,,gram2026.txt
-1,2026,paper,Learning Compact Representations via Intrinsic Dimension Regularization,Laksh Patel; Kaustubh S. Bukkapatnam; Soham Batra,,,gram2026.txt
-1,2026,paper,The Geometrical and Topological Signature of Transformers,Asif Khan,,,gram2026.txt
-1,2026,paper,Learning in Transformers under Spectral Constraints,Md Rifat Arefin; Ravid Shwartz-Ziv; Ernie Chang; Chinnadhurai Sankar; Rylan Conway; Aristide Baratin; Adithya Sagar; Patrick Huber,,,gram2026.txt
-1,2026,paper,On Closed-Form Couplings,Tobias Höppe; Stefan Bauer; Qiang Liu; Andrea Dittadi; Kirill Neklyudov,,,gram2026.txt
-1,2026,paper,A Graph-Theoretical View of Space Folding via the Motzkin–Straus Framework,Michal Lewandowski; Bernhard Heinzl; Roman Rainer; Bernhard Nessler; Bernhard A. Moser,,,gram2026.txt
-1,2026,paper,k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS,Jonas De Schouwer; Haitz Sáez de Ocáriz Borde; Xiaowen Dong,,,gram2026.txt
-1,2026,paper,Algebraic priors for approximately equivariant networks,Riccardo Ali; Pietro Lio; Jamie Vicary,,,gram2026.txt
-1,2026,paper,Laplacian Flows for Policy Learning from Experience,Xingrui Gu; Chuyi Jiang,,,gram2026.txt
-1,2026,paper,mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations,Yongyi Yang; Jianyang Gao,,,gram2026.txt
-1,2026,paper,Adaptive Symmetry Discovery for Dynamical System Identification,Behrooz Tahmasebi; Melanie Weber,,,gram2026.txt
-1,2026,paper,Random but Right: A Geometric Explanation for Efficient LLM Training,Sahar Rajabi; Nayeema Nonta; Sirisha Rambhatla,,,gram2026.txt
-1,2026,paper,On the Geometry of Analogical Reasoning in Latent Space,Oleg Dats,,,gram2026.txt
-1,2026,paper,Latent Equivariant Operators for Robust Object Recognition: Promises and Challenges,Minh T. Dinh; Stephane Deny,,,gram2026.txt
-1,2026,paper,TopoPointPWC: Manifold Topology-Aware Point Cloud Registration via Persistent Homology,Dongxun Jiang; Zhizhuo Yu; Jiyang Wu; Beichen Yang,,,gram2026.txt
-1,2026,paper,Conformal Coordinate Frames for Disentanglement,Edmond Cunningham,,,gram2026.txt
-1,2026,paper,Beyond Co-occurence: A Study of Early-stage Semantic Geometry in Next-Token Prediction,Yize Zhao; Isabel Papadimitriou; Christos Thrampoulidis,,,gram2026.txt
-1,2026,paper,Fréchet Regression on the Bures-Wasserstein Manifold,Duc Toan Nguyen; Cesar A Uribe,,,gram2026.txt
-1,2026,paper,Solvaformer: Minimizing Geometric Redundancy for Scalable Solubility Prediction,Jonathan Broadbent; Michael Bailey; Mingxuan Li; Abhishek Paul; Louis de Lescure; Paul Chauvin; Lorenzo Kogler Anele; Yasser Jangjou; Sven Jager,,,gram2026.txt
-1,2026,paper,Mutual Information and Task-Relevant Latent Dimensionality,Paarth Gulati; Eslam Abdelaleem; Audrey Sederberg; Ilya Nemenman,,,gram2026.txt
-1,2026,paper,Sharpness-Aware Pretraining Mitigates Catastrophic Forgetting,Ishaan Watts; Catherine Li; Sachin Goyal; Jacob Mitchell Springer; Aditi Raghunathan,,,gram2026.txt
-1,2026,paper,"Mix Early, Forget Less: Data Mixing During Pretraining Builds Resistance to Forgetting",Lawrence Feng; Gaurav Rohit Ghosal; Jacob Mitchell Springer; Ziqian Zhong; Aditi Raghunathan,,,gram2026.txt
-1,2026,paper,Riemannian Metric Matching for Scalable Geometric Modelling of Distributions,Jacob Bamberger; Adam Gosztolai; Pierre Vandergheynst; Michael M. Bronstein; Iolo Jones,,,gram2026.txt
-1,2026,paper,Physics-Aligned Decoding (PAD) for Discrete Protein Structure Representations,Mhd Hussein Murtada; Zacharias Faidon Brotzakis; Michele Vendruscolo,,,gram2026.txt
-1,2026,paper,On the necessity of learnable sheaf laplacians,Ferran Hernandez Caralt; Mar Gonzàlez I Català; Adrián Bazaga; Pietro Lio,,,gram2026.txt
-1,2026,paper,Autoregressive Frontier Expansion: Growing Trees with Graph Machine Learning,Umer Gupta; Saku Peltonen; Martin Ritzert,,,gram2026.txt
-1,2026,paper,"Semantic-Anchored, Class Variance-Optimized Clustering for Robust Semi-Supervised Few-Shot Learning",Souvik Maji; Rhythm Baghel; Pratik Mazumder,,,gram2026.txt
-1,2026,paper,Hyperbolic Geometry of Reasoning: Probing LLM Hidden States,Arnav Raj,,,gram2026.txt
-1,2026,paper,The Affine Divergence: Aligning Activation Updates Beyond Normalisation,George Bird,,,gram2026.txt
-1,2026,paper,Spatio-Spectral Sequence Processing,Nikita Kostin; Simon Geisler; Arthur Kosmala; Stephan Günnemann,,,gram2026.txt
-1,2026,paper,Tensor-SAE: Structured Sparse Autoencoders for Interpretable and Efficient Image Representations,Tanush Ajay Shastry; Soham Batra; Laksh Patel; Aarav Lala; Andrew Bae; Siddharth Karuturi; Mithil Shah; Neel N Shanbhag,,,gram2026.txt
-1,2026,paper,Manifold Generalization Provably Proceeds Memorization in Diffusion Models,Zebang Shen; Ya-Ping Hsieh; Niao He,,,gram2026.txt
-1,2026,paper,Pawsterior: Variational Flow Matching for Structured Simulation-Based Inference,Jorge Carrasco-Pollo; Floor Eijkelboom; Jan-Willem van de Meent,,,gram2026.txt
-1,2026,paper,Scale Continuity in Graph Learning: Going beyond spectral methods,Christian Koke; Bastian Rieck; Michael M. Bronstein; Daniel Cremers,,,gram2026.txt
-1,2026,paper,"DO CORESETS, PRUNING, AND QUANTIZATION PRESERVE NEURAL NETWORK REPRESENTATIONS?",Tushar Shinde; Avinash Kumar Sharma,,,gram2026.txt
-1,2026,paper,"Symmetry, Gauss-Newton, and Whitening in Neural Network Optimization",Vedanth M. Nilabh; Robin Walters,,,gram2026.txt
-1,2026,paper,ProCLIP: Product Space Multimodal Contrastive Alignment,Jiakai Chen; Hangke Sui,,,gram2026.txt
-1,2026,paper,Geometry-Grounded Flow Matching on Compact Manifolds,Ali Baheri,,,gram2026.txt
-1,2026,paper,On the Expressive Power of Mixed-Curvature Representations in Product Manifolds,Haitz Sáez de Ocáriz Borde,,,gram2026.txt
-1,2026,paper,Geometric Inductive Biases for Diffusion-Based Graph Generation,Florian Grötschla; Saku Peltonen; Anisha Mohamed Sahabdeen; Roger Wattenhofer,,,gram2026.txt
-1,2026,paper,InertialAR: Autoregressive 3D Molecule Generation with Inertial Frames,Haorui Li; weitao Du; Yuqiang Li; Hongyu Guo; Shengchao Liu,,,gram2026.txt
-1,2026,paper,LIGHT CONES FOR VISION: SIMPLE CAUSAL PRIORS FOR VISUAL HIERARCHY,Manglam Kartik; Neel Tushar Shah,,,gram2026.txt
-1,2026,paper,Towards a Geometric Theory of Fairness: Detecting Mode Collapse on the Grassmannian Manifold,Beatriz Cardoso Nascimento; Marcos M. Raimundo,,,gram2026.txt
-1,2026,paper,INTRINSIC DIMENSION DYNAMICS IN ACTIVE LEARNING: A GEOMETRIC DIAGNOSTIC OF ACQUISITION BEHAVIOR,Poojith thummala; Mohamed Abdelrazek,,,gram2026.txt
-1,2026,paper,ADAPTIVEMIXGNN: Local Adaptive Inductive Bias for Heterophilic Node Classification,Miguel Alcocer Pérez; Javier Muñoz de Torres; Álvaro Morán Lorente,,,gram2026.txt
-1,2026,paper,Neurodiversity Meets Colors: Does Position Awareness Destroy Generalization in Brain Graph Learning?,Matheo Angelo Pereira Dantas; Caterina Graziani; Leo Sampaio Ferraz Ribeiro; Andre Carlos Ponce de Leon Ferreira De Carvalho,,,gram2026.txt
-1,2026,paper,Improving LLM Predictions via Inter-Layer Structural Encoders,Tom Ulanovski; Eyal Blyachman; Maya Bechler-Speicher,,,gram2026.txt
-1,2026,paper,DiScoFormer: Plug-In Density and Score Estimation with Transformers,Vasily Ilin; Petr Sushko,,,gram2026.txt
-1,2026,paper,E$(n)$-Equivariant Spherical Decision Surfaces,Pavlo Melnyk; Michael Felsberg; Kostas Daniilidis,,,gram2026.txt
-1,2026,paper,Generalized Reduction to the Isotropy for Flexible Equivariant Neural Fields,Alejandro García-Castellanos; Gijs Bellaard; Remco Duits; Daniel Pelt; Erik J Bekkers,,,gram2026.txt
-1,2026,paper,Data-Adaptive Relaxed Equivariant Networks for Symmetry Breaking,Yuxuan Chen; Robin Walters,,,gram2026.txt
-1,2026,paper,A universal compression theory for lottery ticket hypothesis and neural scaling laws,Hong-Yi Wang; Di Luo; Isaac L. Chuang; Tomaso Poggio; Liu Ziyin,,,gram2026.txt
-1,2026,paper,Hyperbolic Curvature as an Inductive Bias for Latent Space Flow Matching,Federica Valeau; Maria Esteban-Casadevall; Erik J Bekkers,,,gram2026.txt
-1,2026,paper,A Geometric Perspective on the Difficulties of Learning GNN-based SAT Solvers,Geri Skenderi,,,gram2026.txt
-1,2026,paper,Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching,Ka-Hei Hui; Arianna Rampini; Pradyumna Reddy; Mehdi Safaee; Aditya Sanghi; Pradeep Kumar Jayaraman,,,gram2026.txt
-1,2026,paper,Balancing Symmetry and Efficiency in Graph Flow Matching,Benjamin Honoré; Alba Carballo-Castro; Yiming QIN; Pascal Frossard,,,gram2026.txt
-1,2026,paper,Metric multi-dimensional scaling for longitudinal data embeddings in pharmacometrics,Mohamed Tarek; Lucas Matheus Silva Pereira,,,gram2026.txt
-1,2026,paper,Sparse Concept Anchoring for Interpretable and Controllable Neural Representations,Sandy Fraser; Patryk Wielopolski,,,gram2026.txt
-1,2026,paper,Towards Scalable Persistence-Based Topological Optimization,Abderrahim Bendahi; Alexandre Duplessis; Arnaud Fickinger,,,gram2026.txt
-1,2026,paper,Weak-SIGReg: Covariance Regularization for Stable Deep Learning,Habibullah Akbar,,,gram2026.txt
-1,2026,paper,Rigid Invariant Sliced Wasserstein via Independent Embeddings,Zakk Heile; Peilin He; Jayson Tran; Ruiling Wang; Shrikant Chand,,,gram2026.txt
-1,2026,paper,TPR-Attention for Combinatorial Generalization,Melisa Civelekoğlu; Isabeau Prémont-Schwarz,,,gram2026.txt
-1,2026,paper,Topological Invariance and Breakdown in Learning,Yongyi Yang; Tomaso Poggio; Isaac L. Chuang; Liu Ziyin,,,gram2026.txt
-1,2026,paper,The Geometry of Spectral Gradient Descent: Layerwise Criteria for SignSGD vs SpecSGD,Laura Gomezjurado Gonzalez; Mahdi Ghaznavi; Hiroki Naganuma; Ioannis Mitliagkas,,,gram2026.txt
-1,2026,paper,Geometry-Driven Diverse and Transferable Visual Attacks on Multimodal LLMs,Xu Zhang; Ziqing Hu; Shuo Han; Ren Wang,,,gram2026.txt
-1,2026,paper,CLERF: Contrastive LEaRning for Full-Range Head Pose Estimation,Ting-Ruen Wei; Huei-Chung Hu; Haowei Liu; Xuyang Wu; Yi Fang; Hsin-Tai Wu,,,gram2026.txt
-1,2026,paper,Platonic Transformers: A Solid Choice for Equivariance,Mohammad Mohaiminul Islam; Rishabh Anand; David R Wessels; Friso de Kruiff; Thijs P. Kuipers; Rex Ying; Clara I. Sánchez; Sharvaree Vadgama; Georg Bökman; Erik J Bekkers,,,gram2026.txt
-1,2026,paper,Scalable Message Passing Neural Networks: No Need for Attention in Large Graph Representation Learning,Haitz Sáez de Ocáriz Borde; Artem Lukoianov; Anastasis Kratsios; Michael M. Bronstein; Xiaowen Dong,,,gram2026.txt
-1,2026,paper,GSVD for Geometry-Grounded Dataset Comparison: An Alignment Angle Is All You Need,Eduarda de Souza Marques; Arthur Sobrinho Ferreira da Rocha; Joao Paixao; Heudson Mirandola; Daniel Sadoc Menasche,,,gram2026.txt
-1,2026,paper,Categorical Trace Loop Networks for Gauge-Randomized Holonomy Regression,Yoshihiro Maruyama,,,gram2026.txt
-1,2026,paper,Beyond Linearity in Attention Projections: The Case for Nonlinear Queries,Marko Karbevski,,,gram2026.txt
-1,2026,paper,On the Fisher Geometry of Diffusion Models' Latent Space,Maria Esteban-Casadevall; Rafal Karczewski; Alison Pouplin; Søren Hauberg; Erik J Bekkers,,,gram2026.txt
-1,2026,paper,Orthogonal Self-Attention,Leo Zhang; James Martens,,,gram2026.txt
-1,2026,paper,Poisson-Induced Potentials for Contractive representations,Guillermo Ricardo Moreno Carrillo,,,gram2026.txt
-1,2026,paper,"RECYCLE NET: CYCLE-AWARE, FEATURE-FREE GNN FOR COMMUNITY DETECTION",Caleb Fernandes; Behnaz Moradijamei,,,gram2026.txt
-1,2026,paper,From Leads to Latents: Attention-Driven Masked Autoencoder for ECG Time Series,Samuel Ruiperez-Campillo; Moritz Vandenhirtz; Simon Böhi; Sonia Laguna; Irene Cannistraci; Andrea Agostini; Ece Ozkan; Thomas M. Sutter; Julia E Vogt,,,gram2026.txt
-1,2026,paper,Effective Resistance Rewiring: A Simple Topological Correction for Over-Squashing,Bertran Miquel-Oliver; Manel Gil-Sorribes; Victor Guallar; Alexis Molina,,,gram2026.txt
-1,2026,paper,Adaptive Quasimetric Mapping : Principled Topological Abstraction for Robust Offline Goal-Conditioned Navigation,Anthony Kobanda; Waris Radji; Odalric-Ambrym Maillard; Rémy Portelas,,,gram2026.txt
-1,2026,paper,Lift me up: the impact of liftings on hypergraph neural networks,Marco Montagna; Simone Scardapane; Lev Telyatnikov,,,gram2026.txt
-1,2026,paper,Can Graph Foundation Models Generalize Over Architecture?,Benjamin Gutteridge; Michael M. Bronstein; Xiaowen Dong,,,gram2026.txt
-1,2026,paper,Flow curvature explains failed SDE drift estimation under sparse sampling,Dimitra Maoutsa,,,gram2026.txt
-1,2026,paper,Embedding Compression via Spherical Coordinates,Han Xiao,,,gram2026.txt
-1,2026,paper,Operator-Consistent Graph Neural Networks for Learning Diffusion Dynamics on Irregular Meshes,Yuelian Li; Andrew Rushing Hands,,,gram2026.txt
-1,2026,paper,BeyondMath: AI for Physics and Engineering & Competition Announcements,Gavin Seegoolam; Julian Suk,,,gram2026.txt
-1,2026,paper,Single-Token Features as Extreme Monosemanticity: Compositional Transition and Geometric Signatures in SAE Feature Space,Seonglae Cho; Kleyton da Costa; Zekun Wu; Ilham Wicaksono; Rishi Kalra; Adriano Koshiyama,,,gram2026.txt
-1,2026,paper,Advancing Optimal Subset Oracle via Learning Relaxation of Neural Set Functions,Yongquan Shi; Zijing Ou; Shiping Wang; Yatao Bian,,,gram2026.txt
-1,2026,session,Talks and panels,,,,gram2026.txt
-1,2026,invited,"Keynote by Kathlén Kohn: ""Parameter symmetries, singularities, and group equivariance",Kathlén Kohn,Talks and panels,,gram2026.txt
-1,2026,invited,A Geometric View of Deep Generative Models,Gabriel Loaiza-Ganem,Talks and panels,,gram2026.txt
-1,2026,invited,From Geometry to Topology: The Shape of Learning,Anthea Monod,Talks and panels,,gram2026.txt
-1,2026,invited,Graph Foundational Models,Maya Bechler-Speicher,Talks and panels,,gram2026.txt
-1,2026,invited,Flow Map Language Models,Nicholas Boffi,Talks and panels,,gram2026.txt
-1,2026,talk,"Algebraic priors for approximately equivariant networks"" by Riccardo Ali, Pietro Lio, Jamie Vicary",Riccardo Ali,Talks and panels,,gram2026.txt
-1,2026,talk,"The Geometry of Spectral Gradient Descent: Layerwise Criteria for SignSGD vs SpecSGD"" by Laura Gomezjurado Gonzalez, Mahdi Ghaznavi, Hiroki Naganuma, Ioannis Mitliagkas",Laura Gomezjurado Gonzalez,Talks and panels,,gram2026.txt
-1,2026,talk,"mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations"" by Yongyi Yang, Jianyang Gao",Yongyi Yang,Talks and panels,,gram2026.txt
-1,2026,talk,"Riemannian Metric Matching for Scalable Geometric Modelling of Distributions"" by Jacob Bamberger, Adam Gosztolai, Pierre Vandergheynst, Michael M. Bronstein, Iolo Jones",Jacob Bamberger,Talks and panels,,gram2026.txt
-1,2026,talk,New Theory (TBA),Christian Shewmake,Talks and panels,,gram2026.txt
-1,2026,panel,Panel Discussion,Kathlén Kohn; Max Welling; Michael M. Bronstein; Alexander Tong; Gabriel Loaiza-Ganem; Aditi Krishnapriyan,Talks and panels,,gram2026.txt
-1,2026,session,Organizers,,,,gram2026.txt
-1,2026,talk,Organizing committee,Alison Pouplin (organizer); Sharvaree Vadgama (organizer); Sékou-Oumar Kaba (organizer); Manuel Lecha (organizer); Jakub Tomczak (organizer); Robin Walters (organizer); Stefanie Jegelka (organizer); Erik J Bekkers (organizer),Organizers,,gram2026.txt
+1,2024,paper,Probabilistic World Modeling with Asymmetric Distance Measure,Meng Song,,,gram2024.txt
+1,2024,paper,Competition track announcement,Guillermo Bernárdez Gil; Lev Telyatnikov,,,gram2024.txt
+1,2024,paper,RIO-CPD: A Riemannian Geometric Method for Correlation-aware Online Change Point Detection,Chengyuan Deng; Zhengzhang Chen; Xujiang Zhao; Haoyu Wang; Junxiang Wang; Haifeng Chen; Jie Gao,,,gram2024.txt
+1,2024,paper,On the Matter of Embeddings Dispersion on Hyperspheres,Evgeniia Tokarchuk; Hua Chang Bakker; Vlad Niculae,,,gram2024.txt
+1,2024,paper,Consistency models with learned idempotent boundary conditions,Gianluigi Silvestri; Luca Ambrogioni,,,gram2024.txt
+1,2024,paper,Manifold-Constrained Nucleus-Level Denoising Diffusion Model for Structure-Based Drug Design,Shengchao Liu; Divin Yan; weitao Du; Weiyang Liu; Hongyu Guo; Christian Borgs; Jennifer Chayes; Anima Anandkumar,,,gram2024.txt
+1,2024,paper,InfoNCE: Identifying the Gap Between Theory and Practice,Evgenia Rusak; Patrik Reizinger; Attila Juhos; Oliver Bringmann; Roland S. Zimmermann; Wieland Brendel,,,gram2024.txt
+1,2024,paper,A Geometric Framework for Understanding Memorization in Generative Models,Brendan Ross; Hamidreza Kamkari; Zhaoyan Liu; Tongzi Wu; George Stein; Gabriel Loaiza-Ganem; Jesse Cresswell,,,gram2024.txt
+1,2024,paper,Stitching Manifolds: Leveraging Interaction to Compose Object Representations into Scenes,Hamza Keurti; Bernhard Schölkopf; Pau Vilimelis Aceituno; Benjamin F. Grewe,,,gram2024.txt
+1,2024,paper,Transferability for Graph Convolutional Networks,Christian Koke; Abhishek Saroha; Yuesong Shen; Marvin Eisenberger; Michael M. Bronstein; Daniel Cremers,,,gram2024.txt
+1,2024,paper,Energy-based Hopfield Boosting for Out-of-Distribution Detection,Claus Hofmann; Simon Schmid; Bernhard Lehner; Daniel Klotz; Sepp Hochreiter,,,gram2024.txt
+1,2024,paper,Latent functional maps,Marco Fumero; Marco Pegoraro; Valentino Maiorca; Francesco Locatello; Emanuele Rodola,,,gram2024.txt
+1,2024,paper,Geometry-informed Neural Networks,Arturs Berzins; Andreas Radler; Sebastian Sanokowski; Sepp Hochreiter; Johannes Brandstetter,,,gram2024.txt
+1,2024,paper,Bias-inducing geometries: exactly solvable data model with fairness implications,Stefano Mannelli; Federica Gerace; Negar Rostamzadeh; Luca Saglietti,,,gram2024.txt
+1,2024,paper,Dirac--Bianconi Graph Neural Networks - Enabling long-range graph predictions,Christian Nauck; Rohan Gorantla; Michael Lindner; Konstantin Schürholt; Antonia Mey; Frank Hellmann,,,gram2024.txt
+1,2024,paper,GLAudio Listens to the Sound of the Graph,Aurelio Sulser; Johann Wenckstern; Clara Kümpel,,,gram2024.txt
+1,2024,paper,An Equivariant Flow Matching Framework for Learning Molecular Crystallization,Shengchao Liu; Divin Yan; Hongyu Guo; Anima Anandkumar,,,gram2024.txt
+1,2024,paper,(Deep) Generative Geodesics,Beomsu Kim; Michael Puthawala; Jong Chul YE; EMANUELE SANSONE,,,gram2024.txt
+1,2024,paper,Lift Your Molecules: Molecular Graph Generation in Latent Euclidean Space,Mohamed Amine Ketata; Nicholas Gao; Johanna Sommer; Tom Wollschläger; Stephan Günnemann,,,gram2024.txt
+1,2024,paper,Aligned Diffusion Models for Retrosynthesis,Severi Rissanen; Najwa Laabid; Markus Heinonen; Arno Solin; Vikas Garg,,,gram2024.txt
+1,2024,paper,Meta Flow Matching: Integrating Vector Fields on the Wasserstein Manifold,Lazar Atanackovic; Xi Zhang; Brandon Amos; Mathieu Blanchette; Leo J Lee; Yoshua Bengio; Alexander Tong; Kirill Neklyudov,,,gram2024.txt
+1,2024,paper,Relaxed Equivariant Graph Neural Networks,Elyssa Hofgard; Rui Wang; Robin Walters; Tess Smidt,,,gram2024.txt
+1,2024,paper,Theoretical Analyses of Hyperparameter Selection in Graph-Based Semi-Supervised Learning,Ally Yalei Du; Eric Huang; Dravyansh Sharma,,,gram2024.txt
+1,2024,paper,Geometric Wireless Simulation with Equivariant Transformers,Thomas Hehn; Markus Peschl; Tribhuvanesh Orekondy; Arash Behboodi; Johann Brehmer,,,gram2024.txt
+1,2024,paper,Bundle Neural Networks for message diffusion on graphs,Jacob Bamberger; Federico Barbero; Xiaowen Dong; Michael M. Bronstein,,,gram2024.txt
+1,2024,paper,A Theoretical Formulation of Many-body Message Passing Neural Networks,Jiatong Han,,,gram2024.txt
+1,2024,paper,On The Local Geometry of Deep Generative Manifolds,Ahmed Imtiaz Humayun; Ibtihel Amara; Candice Schumann; Golnoosh Farnadi; Negar Rostamzadeh; Mohammad Havaei,,,gram2024.txt
+1,2024,paper,Geometry Aware Deep Learning for Integrated Closed-shell and Open-shell Systems,Beom Seok Kang; Vignesh Bhethanabotla; Mohammadamin Tavakoli; William Goddard; Anima Anandkumar,,,gram2024.txt
+1,2024,paper,Lorentzian Residual Neural Networks,Neil He; Yang; ZHITAO YING,,,gram2024.txt
+1,2024,paper,All Roads Lead to Rome? Exploring Representational Similarities Between Latent Spaces of Generative Image Models,Charumathi Badrinath; Usha Bhalla; Alex Oesterling; Suraj Srinivas; Himabindu Lakkaraju,,,gram2024.txt
+1,2024,paper,Geometric algebra transformers for large 3D meshes via cross-attention,Julian Suk; Pim de Haan; Baris Imre; Jelmer Wolterink,,,gram2024.txt
+1,2024,paper,CoordConformer: Heterogenous EEG datasets decoding using Transformers,Sharat Patil; Robin Tibor Schirrmeister; Frank Hutter; Tonio Ball,,,gram2024.txt
+1,2024,paper,Unsupervised Ground Metric Learning with Tree Wasserstein Distance,Kira Düsterwald; Makoto Yamada,,,gram2024.txt
+1,2024,paper,Revisiting Random Walks for Learning on Graphs,Jinwoo Kim; Olga Zaghen; Ayhan Suleymanzade; Youngmin Ryou; Seunghoon Hong,,,gram2024.txt
+1,2024,paper,SINR: Equivariant Neural Vector Fields,David Ruhe; Patrick Forré,,,gram2024.txt
+1,2024,paper,Temporal Graph Rewiring with Expander Graphs,Katarina Petrović; Shenyang Huang; Farimah Poursafaei; Petar Velickovic,,,gram2024.txt
+1,2024,paper,Towards General Geometries for Embedding Knowledge Graphs,Samuel Matthiesen; Tino Paulsen; Sebastian Mair,,,gram2024.txt
+1,2024,paper,Path Complex Neural Network for Molecular Property Prediction,Longlong Li; Xiang LIU; Guanghui Wang; Yu Guang Wang; Kelin Xia,,,gram2024.txt
+1,2024,paper,Multivector Neurons: Better and Faster O(n)-Equivariant Clifford GNNs,Cong Liu; David Ruhe; Patrick Forré,,,gram2024.txt
+1,2024,paper,Geometry-Aware Autoencoders for Metric Learning and Generative Modeling on Data Manifolds,Xingzhi Sun; Danqi Liao; Kincaid Macdonald; Yanlei Zhang; Guillaume Huguet; Guy Wolf; Ian Adelstein; Tim G. J. Rudner; Smita Krishnaswamy,,,gram2024.txt
+1,2024,paper,Geometry Fidelity for Spherical Images,Anders Christensen; Nooshin Mojab; Khushman Patel; Karan Ahuja; Zeynep Akata; Ole Winther; Mar Gonzalez-Franco; Andrea Colaco,,,gram2024.txt
+1,2024,paper,Learning Diffeomorphic Lyapunov Functions from Data,Samuel Tesfazgi; Leonhard Sprandl; Sandra Hirche,,,gram2024.txt
+1,2024,paper,UHCone: Universal Hyperbolic Cone For Implicit Hierarchical Learning,Yang; Jiahong Liu; Irwin King; ZHITAO YING,,,gram2024.txt
+1,2024,paper,Gaussian Process-Based Representation Learning via Timeseries Symmetries,Petar Bevanda; Max Beier; Armin Lederer; Alexandre Capone; Stefan Sosnowski; Sandra Hirche,,,gram2024.txt
+1,2024,paper,Scalable Local Intrinsic Dimension Estimation with Diffusion Models,Hamidreza Kamkari; Brendan Ross; Rasa Hosseinzadeh; Jesse Cresswell; Gabriel Loaiza-Ganem,,,gram2024.txt
+1,2024,paper,Mixed-Curvature Decision Trees and Random Forests,Philippe Chlenski; Quentin Chu; Itsik Pe'er,,,gram2024.txt
+1,2024,paper,Decomposed Linear Dynamical Systems (dLDS) for identifying the latent dynamics underlying high-dimensional time-series,Noga Mudrik; Yenho Chen; Eva Yezerets; Christopher Rozell; Adam Charles,,,gram2024.txt
+1,2024,paper,What Makes a Machine Learning Task a Good Candidate for an Equivariant Network?,Scott Mahan; Davis Brown; Tim Doster; Henry Kvinge,,,gram2024.txt
+1,2024,paper,Permutation Tree Invariant Neural Architectures,Johannes Urban; Sebastian Tschiatschek; Nils M. Kriege,,,gram2024.txt
+1,2024,paper,Constructing gauge-invariant neural networks for scientific applications,Emmanouil Theodosis; Demba Ba; Nima Dehmamy,,,gram2024.txt
+1,2024,paper,Improving Equivariant Networks with Probabilistic Symmetry Breaking,Hannah Lawrence; Vasco Portilheiro; Yan Zhang; Sékou-Oumar Kaba,,,gram2024.txt
+1,2024,paper,Understanding Hallucinations in Diffusion Models through Mode Interpolation,Sumukh K Aithal; Pratyush Maini; Zachary Lipton,,,gram2024.txt
+1,2024,paper,The Price of Freedom: Exploring Tradeoffs between Expressivity and Computational Efficiency in Equivariant Tensor Products,YuQing Xie; Ameya Daigavane; Mit Kotak; Tess Smidt,,,gram2024.txt
+1,2024,paper,Learning symmetries via weight-sharing with doubly stochastic tensors,Putri van der Linden; Alejandro García Castellanos; Sharvaree Vadgama; Thijs P. Kuipers; Erik J Bekkers,,,gram2024.txt
+1,2024,paper,Variational Inference Failures Under Model Symmetries: Permutation Invariant Posteriors for Bayesian Neural Networks,Yoav Gelberg; Tycho F. A. van der Ouderaa; Mark van der Wilk; Yarin Gal,,,gram2024.txt
+1,2024,paper,Decoder ensembling for learned latent geometries,Stas Syrota; Pablo Moreno-Muñoz; Søren Hauberg,,,gram2024.txt
+1,2024,paper,Strongly Isomorphic Neural Optimal Transport Across Incomparable Spaces,Athina Sotiropoulou; David Alvarez-Melis,,,gram2024.txt
+1,2024,paper,Dirac–Bianconi Graph Neural Networks – Enabling Non-Diffusive Long-Range Graph Predictions,Christian Nauck; Rohan Gorantla; Michael Lindner; Konstantin Schürholt; Antonia S. J. S. Mey; Frank Hellmann,,,gram2024.txt
+1,2024,paper,A Coding-Theoretic Analysis of Hyperspherical Prototypical Learning Geometry,Martin Lindström; Borja Rodríguez-Gálvez; Ragnar Thobaben; Mikael Skoglund,,,gram2024.txt
+1,2024,paper,Stability Analysis of Equivariant Convolutional Representations Through The Lens of Equivariant Multi-layered CKNs,Soutrik Roy Chowdhury,,,gram2024.txt
+1,2024,paper,Alignment of MPNNs and Graph Transformers,Bao Nguyen; Anjana Yodaiken; Petar Velickovic,,,gram2024.txt
+1,2024,paper,SE(3)-Hyena Operator for Scalable Equivariant Learning,Artem Moskalev; Mangal Prakash; Rui Liao; Tommaso Mansi,,,gram2024.txt
+1,2024,paper,Metric Learning for Clifford Group Equivariant Neural Networks,Riccardo Ali; Paulina Kulyte; Haitz Sáez de Ocáriz Borde; Pietro Lio,,,gram2024.txt
+1,2024,paper,Equivariant vs. Invariant Layers: A Comparison of Backbone and Pooling for Point Cloud Classification,Abihith Kothapalli; Ashkan Shahbazi; Xinran Liu; Robert Sheng; Soheil Kolouri,,,gram2024.txt
+1,2024,paper,Invertible Temper Modeling using Normalizing Flows and the Effects of Structure Preserving Loss,Sylvia Howland; Keerti Sahithi Kappagantula; Henry Kvinge; Tegan Emerson,,,gram2024.txt
+1,2024,paper,Graph Convolutional Networks for Learning Laplace-Beltrami Operators,Yingying Wu; Roger Fu; Richard Peng; Qifeng Chen,,,gram2024.txt
+1,2024,paper,Adaptive Sampling for Continuous Group Equivariant Neural Networks,Berfin Inal; Gabriele Cesa,,,gram2024.txt
+1,2024,paper,The Geometry of Diffusion Models: Tubular Neighbourhoods and Singularities,Kotaro Sakamoto; Ryosuke Sakamoto; Masato Tanabe; Masatomo Akagawa; Yusuke Hayashi; Manato Yaguchi; Masahiro Suzuki; Yutaka Matsuo,,,gram2024.txt
+1,2024,paper,Leveraging Topological Guidance for Improved Knowledge Distillation,Eun Som Jeon; Rahul Khurana; Aishani Pathak; Pavan Turaga,,,gram2024.txt
+1,2024,paper,Commute-Time-Optimised Graphs for GNNs,Igor Sterner; Shiye Su; Petar Velickovic,,,gram2024.txt
+1,2024,paper,The NGT200 Dataset: Geometric Multi-View Isolated Sign Recognition,Oline Ranum; David R Wessels; Gomer Otterspeer; Erik J Bekkers; Floris Roelofsen; Jari I. Andersen,,,gram2024.txt
+1,2024,paper,A Simple and Expressive Graph Neural Network Based Method for Structural Link Representation,Veronica Lachi; Francesco Ferrini; Antonio Longa; Bruno Lepri; Andrea Passerini,,,gram2024.txt
+1,2024,paper,Topology-Informed Graph Transformer,Yun Young Choi; Sun Woo Park; Minho Lee; Youngho Woo,,,gram2024.txt
+1,2024,paper,ICML Topological Deep Learning Challenge 2024: Beyond the Graph Domain,Guillermo Bernárdez Gil; Lev Telyatnikov; Marco Montagna; Federica Baccini; Mathilde Papillon; Miquel Ferriol-Galmés; Mustafa Hajij; Theodore Papamarkou; Maria Sofia Bucarelli; Olga Zaghen; Johan Mathe; Audun Myers; Scott Mahan; Hansen Lillemark; Sharvaree Vadgama; Erik J Bekkers; Tim Doster; Tegan Emerson; Henry Kvinge; Katrina Agate; Nesreen K. Ahmed; Pengfei Bai; Michael Banf; Claudio Battiloro; Maxim Beketov; Paul Bogdan; Martin Carrasco; Andrea Cavallo; Yun Young Choi; George Dasoulas; Matous Elphick; Giordan Escalona; Dominik Filipiak; Halley Fritze; Thomas Gebhart; Manel Gil-Sorribes; Salvish Goomanee; Victor Guallar; Liliya Imasheva; Andrei Irimia; Hongwei Jin; Graham Johnson; Nikos Kanakaris; Boshko Koloski; Veljko Kovac; Manuel Lecha; Minho Lee; Pierrick Leroy; Theodore Long; German Magai; Alvaro Martinez; Marissa Masden; Sebastian Meznar; Bertran Miquel-Oliver; Alexis Molina; Alexander Nikitin; Marco Nurisso; Matt Piekenbrock; Yu Qin; Patryk Rygiel; Alessandro Salatiello; Max Schattauer; Pavel Snopov; Julian Suk; Valentina Sánchez; Mauricio Tec; Francesco Vaccarino; Jonas Verhellen; Frédéric Wantiez; Alexander Weers; Patrik Zajec; Blaz Skrlj; Nina Miolane,,,gram2024.txt
+1,2024,paper,E(n) Equivariant Message Passing Cellular Networks,Veljko Kovac; Erik J Bekkers; Pietro Lio; Floor Eijkelboom,,,gram2024.txt
+1,2024,paper,Self-supervised detection of perfect and partial input-dependent symmetries,Alonso Urbano; David W. Romero,,,gram2024.txt
+1,2024,paper,On Fairly Comparing Group Equivariant Networks,Lucas Roos; Steve Kroon,,,gram2024.txt
+1,2024,paper,Joint Diffusion Processes as an Inductive Bias in Sheaf Neural Networks,Ferran Hernandez Caralt; Guillermo Bernárdez Gil; Iulia Duta; Pietro Lio; Eduard Alarcón-Cot,,,gram2024.txt
+1,2024,paper,Asynchrony Invariance Loss Functions for Graph Neural Networks,Pablo Monteagudo-Lago; Arielle Rosinski; Andrew Joseph Dudzik; Petar Velickovic,,,gram2024.txt
+1,2024,paper,SCENE-Net V2: Interpretable Multiclass 3D Scene Understanding with Geometric Priors,Diogo Lavado; Cláudia Soares; Alessandra Micheletti,,,gram2024.txt
+1,2024,paper,Topological and Dynamical Representations for Radio Frequency Signal Classification,Audum Meyers; Tim Doster; Colin C. Olson; Tegan Emerson,,,gram2024.txt
+1,2024,paper,3D Shape Completion with Test-Time Training,Michael Schopf-Kuester; Zorah Lähner; Michael Moeller,,,gram2024.txt
+1,2024,paper,Sheaf Diffusion Goes Nonlinear: Enhancing GNNs with Adaptive Sheaf Laplacians,Olga Zaghen; Antonio Longa; Steve Azzolin; Lev Telyatnikov; Andrea Passerini; Pietro Lio,,,gram2024.txt
+1,2024,session,Talks and panels,,,,gram2024.txt
+1,2024,invited,The Platonic Representation Hypothesis,Phillip Isola,Talks and panels,,gram2024.txt
+1,2024,invited,Generalization in diffusion models arises from geometry-adaptive harmonic representations,Zahra Kadkhodaie,Talks and panels,,gram2024.txt
+1,2024,invited,"Simulation Free Generative Models for Protein Structures, Single-Cell RNA, DNA sequences and Beyond!",Joey Bose,Talks and panels,,gram2024.txt
+1,2024,invited,"Beyond Euclid: An Illustrated Guide to Modern Machine Learning with Geometric, Topological, and Algebraic Structures",Nina Miolane,Talks and panels,,gram2024.txt
+1,2024,invited,Automatic Symmetry Discovery from Data,Rose Yu,Talks and panels,,gram2024.txt
+1,2024,talk,Approximate natural gradient in Gaussian processes with non-log-concave likelihoods,Marcelo Hartmann,Talks and panels,,gram2024.txt
+1,2024,panel,Panel discussion,Joey Bose; Rianne van den Berg; Max Welling; Phillip Isola; Zahra Kadkhodaie,Talks and panels,,gram2024.txt
+1,2024,session,Organizers,,,,gram2024.txt
+1,2024,talk,Organizing committee,Sharvaree Vadgama (organizer); Erik J Bekkers (organizer); Alison Pouplin (organizer); Robin Walters (organizer); Hannah Lawrence (organizer); Sékou-Oumar Kaba (organizer); Jakub Tomczak (organizer); Tegan Emerson (organizer); Henry Kvinge (organizer); Stefanie Jegelka (organizer),Organizers,,gram2024.txt
+2,2026,paper,Towards Text-Line Segmentation of Historical Documents Using Graph Neural Networks,Kartik Chincholikar; Kaushik Gopalan; Mihir Hasabnis,,,gram2026.txt
+2,2026,paper,Learning Compact Representations via Intrinsic Dimension Regularization,Laksh Patel; Kaustubh S. Bukkapatnam; Soham Batra,,,gram2026.txt
+2,2026,paper,The Geometrical and Topological Signature of Transformers,Asif Khan,,,gram2026.txt
+2,2026,paper,Learning in Transformers under Spectral Constraints,Md Rifat Arefin; Ravid Shwartz-Ziv; Ernie Chang; Chinnadhurai Sankar; Rylan Conway; Aristide Baratin; Adithya Sagar; Patrick Huber,,,gram2026.txt
+2,2026,paper,On Closed-Form Couplings,Tobias Höppe; Stefan Bauer; Qiang Liu; Andrea Dittadi; Kirill Neklyudov,,,gram2026.txt
+2,2026,paper,A Graph-Theoretical View of Space Folding via the Motzkin–Straus Framework,Michal Lewandowski; Bernhard Heinzl; Roman Rainer; Bernhard Nessler; Bernhard A. Moser,,,gram2026.txt
+2,2026,paper,k-Maximum Inner Product Attention for Graph Transformers and the Expressive Power of GraphGPS,Jonas De Schouwer; Haitz Sáez de Ocáriz Borde; Xiaowen Dong,,,gram2026.txt
+2,2026,paper,Algebraic priors for approximately equivariant networks,Riccardo Ali; Pietro Lio; Jamie Vicary,,,gram2026.txt
+2,2026,paper,Laplacian Flows for Policy Learning from Experience,Xingrui Gu; Chuyi Jiang,,,gram2026.txt
+2,2026,paper,mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations,Yongyi Yang; Jianyang Gao,,,gram2026.txt
+2,2026,paper,Adaptive Symmetry Discovery for Dynamical System Identification,Behrooz Tahmasebi; Melanie Weber,,,gram2026.txt
+2,2026,paper,Random but Right: A Geometric Explanation for Efficient LLM Training,Sahar Rajabi; Nayeema Nonta; Sirisha Rambhatla,,,gram2026.txt
+2,2026,paper,On the Geometry of Analogical Reasoning in Latent Space,Oleg Dats,,,gram2026.txt
+2,2026,paper,Latent Equivariant Operators for Robust Object Recognition: Promises and Challenges,Minh T. Dinh; Stephane Deny,,,gram2026.txt
+2,2026,paper,TopoPointPWC: Manifold Topology-Aware Point Cloud Registration via Persistent Homology,Dongxun Jiang; Zhizhuo Yu; Jiyang Wu; Beichen Yang,,,gram2026.txt
+2,2026,paper,Conformal Coordinate Frames for Disentanglement,Edmond Cunningham,,,gram2026.txt
+2,2026,paper,Beyond Co-occurence: A Study of Early-stage Semantic Geometry in Next-Token Prediction,Yize Zhao; Isabel Papadimitriou; Christos Thrampoulidis,,,gram2026.txt
+2,2026,paper,Fréchet Regression on the Bures-Wasserstein Manifold,Duc Toan Nguyen; Cesar A Uribe,,,gram2026.txt
+2,2026,paper,Solvaformer: Minimizing Geometric Redundancy for Scalable Solubility Prediction,Jonathan Broadbent; Michael Bailey; Mingxuan Li; Abhishek Paul; Louis de Lescure; Paul Chauvin; Lorenzo Kogler Anele; Yasser Jangjou; Sven Jager,,,gram2026.txt
+2,2026,paper,Mutual Information and Task-Relevant Latent Dimensionality,Paarth Gulati; Eslam Abdelaleem; Audrey Sederberg; Ilya Nemenman,,,gram2026.txt
+2,2026,paper,Sharpness-Aware Pretraining Mitigates Catastrophic Forgetting,Ishaan Watts; Catherine Li; Sachin Goyal; Jacob Mitchell Springer; Aditi Raghunathan,,,gram2026.txt
+2,2026,paper,"Mix Early, Forget Less: Data Mixing During Pretraining Builds Resistance to Forgetting",Lawrence Feng; Gaurav Rohit Ghosal; Jacob Mitchell Springer; Ziqian Zhong; Aditi Raghunathan,,,gram2026.txt
+2,2026,paper,Riemannian Metric Matching for Scalable Geometric Modelling of Distributions,Jacob Bamberger; Adam Gosztolai; Pierre Vandergheynst; Michael M. Bronstein; Iolo Jones,,,gram2026.txt
+2,2026,paper,Physics-Aligned Decoding (PAD) for Discrete Protein Structure Representations,Mhd Hussein Murtada; Zacharias Faidon Brotzakis; Michele Vendruscolo,,,gram2026.txt
+2,2026,paper,On the necessity of learnable sheaf laplacians,Ferran Hernandez Caralt; Mar Gonzàlez I Català; Adrián Bazaga; Pietro Lio,,,gram2026.txt
+2,2026,paper,Autoregressive Frontier Expansion: Growing Trees with Graph Machine Learning,Umer Gupta; Saku Peltonen; Martin Ritzert,,,gram2026.txt
+2,2026,paper,"Semantic-Anchored, Class Variance-Optimized Clustering for Robust Semi-Supervised Few-Shot Learning",Souvik Maji; Rhythm Baghel; Pratik Mazumder,,,gram2026.txt
+2,2026,paper,Hyperbolic Geometry of Reasoning: Probing LLM Hidden States,Arnav Raj,,,gram2026.txt
+2,2026,paper,The Affine Divergence: Aligning Activation Updates Beyond Normalisation,George Bird,,,gram2026.txt
+2,2026,paper,Spatio-Spectral Sequence Processing,Nikita Kostin; Simon Geisler; Arthur Kosmala; Stephan Günnemann,,,gram2026.txt
+2,2026,paper,Tensor-SAE: Structured Sparse Autoencoders for Interpretable and Efficient Image Representations,Tanush Ajay Shastry; Soham Batra; Laksh Patel; Aarav Lala; Andrew Bae; Siddharth Karuturi; Mithil Shah; Neel N Shanbhag,,,gram2026.txt
+2,2026,paper,Manifold Generalization Provably Proceeds Memorization in Diffusion Models,Zebang Shen; Ya-Ping Hsieh; Niao He,,,gram2026.txt
+2,2026,paper,Pawsterior: Variational Flow Matching for Structured Simulation-Based Inference,Jorge Carrasco-Pollo; Floor Eijkelboom; Jan-Willem van de Meent,,,gram2026.txt
+2,2026,paper,Scale Continuity in Graph Learning: Going beyond spectral methods,Christian Koke; Bastian Rieck; Michael M. Bronstein; Daniel Cremers,,,gram2026.txt
+2,2026,paper,"DO CORESETS, PRUNING, AND QUANTIZATION PRESERVE NEURAL NETWORK REPRESENTATIONS?",Tushar Shinde; Avinash Kumar Sharma,,,gram2026.txt
+2,2026,paper,"Symmetry, Gauss-Newton, and Whitening in Neural Network Optimization",Vedanth M. Nilabh; Robin Walters,,,gram2026.txt
+2,2026,paper,ProCLIP: Product Space Multimodal Contrastive Alignment,Jiakai Chen; Hangke Sui,,,gram2026.txt
+2,2026,paper,Geometry-Grounded Flow Matching on Compact Manifolds,Ali Baheri,,,gram2026.txt
+2,2026,paper,On the Expressive Power of Mixed-Curvature Representations in Product Manifolds,Haitz Sáez de Ocáriz Borde,,,gram2026.txt
+2,2026,paper,Geometric Inductive Biases for Diffusion-Based Graph Generation,Florian Grötschla; Saku Peltonen; Anisha Mohamed Sahabdeen; Roger Wattenhofer,,,gram2026.txt
+2,2026,paper,InertialAR: Autoregressive 3D Molecule Generation with Inertial Frames,Haorui Li; weitao Du; Yuqiang Li; Hongyu Guo; Shengchao Liu,,,gram2026.txt
+2,2026,paper,LIGHT CONES FOR VISION: SIMPLE CAUSAL PRIORS FOR VISUAL HIERARCHY,Manglam Kartik; Neel Tushar Shah,,,gram2026.txt
+2,2026,paper,Towards a Geometric Theory of Fairness: Detecting Mode Collapse on the Grassmannian Manifold,Beatriz Cardoso Nascimento; Marcos M. Raimundo,,,gram2026.txt
+2,2026,paper,INTRINSIC DIMENSION DYNAMICS IN ACTIVE LEARNING: A GEOMETRIC DIAGNOSTIC OF ACQUISITION BEHAVIOR,Poojith thummala; Mohamed Abdelrazek,,,gram2026.txt
+2,2026,paper,ADAPTIVEMIXGNN: Local Adaptive Inductive Bias for Heterophilic Node Classification,Miguel Alcocer Pérez; Javier Muñoz de Torres; Álvaro Morán Lorente,,,gram2026.txt
+2,2026,paper,Neurodiversity Meets Colors: Does Position Awareness Destroy Generalization in Brain Graph Learning?,Matheo Angelo Pereira Dantas; Caterina Graziani; Leo Sampaio Ferraz Ribeiro; Andre Carlos Ponce de Leon Ferreira De Carvalho,,,gram2026.txt
+2,2026,paper,Improving LLM Predictions via Inter-Layer Structural Encoders,Tom Ulanovski; Eyal Blyachman; Maya Bechler-Speicher,,,gram2026.txt
+2,2026,paper,DiScoFormer: Plug-In Density and Score Estimation with Transformers,Vasily Ilin; Petr Sushko,,,gram2026.txt
+2,2026,paper,E$(n)$-Equivariant Spherical Decision Surfaces,Pavlo Melnyk; Michael Felsberg; Kostas Daniilidis,,,gram2026.txt
+2,2026,paper,Generalized Reduction to the Isotropy for Flexible Equivariant Neural Fields,Alejandro García Castellanos; Gijs Bellaard; Remco Duits; Daniel Pelt; Erik J Bekkers,,,gram2026.txt
+2,2026,paper,Data-Adaptive Relaxed Equivariant Networks for Symmetry Breaking,Yuxuan Chen; Robin Walters,,,gram2026.txt
+2,2026,paper,A universal compression theory for lottery ticket hypothesis and neural scaling laws,Hong-Yi Wang; Di Luo; Isaac L. Chuang; Tomaso Poggio; Liu Ziyin,,,gram2026.txt
+2,2026,paper,Hyperbolic Curvature as an Inductive Bias for Latent Space Flow Matching,Federica Valeau; Maria Esteban-Casadevall; Erik J Bekkers,,,gram2026.txt
+2,2026,paper,A Geometric Perspective on the Difficulties of Learning GNN-based SAT Solvers,Geri Skenderi,,,gram2026.txt
+2,2026,paper,Eq-WaLa: Equivariant Augmentation and Regularization for Wavelet Latent Flow Matching,Ka-Hei Hui; Arianna Rampini; Pradyumna Reddy; Mehdi Safaee; Aditya Sanghi; Pradeep Kumar Jayaraman,,,gram2026.txt
+2,2026,paper,Balancing Symmetry and Efficiency in Graph Flow Matching,Benjamin Honoré; Alba Carballo-Castro; Yiming QIN; Pascal Frossard,,,gram2026.txt
+2,2026,paper,Metric multi-dimensional scaling for longitudinal data embeddings in pharmacometrics,Mohamed Tarek; Lucas Matheus Silva Pereira,,,gram2026.txt
+2,2026,paper,Sparse Concept Anchoring for Interpretable and Controllable Neural Representations,Sandy Fraser; Patryk Wielopolski,,,gram2026.txt
+2,2026,paper,Towards Scalable Persistence-Based Topological Optimization,Abderrahim Bendahi; Alexandre Duplessis; Arnaud Fickinger,,,gram2026.txt
+2,2026,paper,Weak-SIGReg: Covariance Regularization for Stable Deep Learning,Habibullah Akbar,,,gram2026.txt
+2,2026,paper,Rigid Invariant Sliced Wasserstein via Independent Embeddings,Zakk Heile; Peilin He; Jayson Tran; Ruiling Wang; Shrikant Chand,,,gram2026.txt
+2,2026,paper,TPR-Attention for Combinatorial Generalization,Melisa Civelekoğlu; Isabeau Prémont-Schwarz,,,gram2026.txt
+2,2026,paper,Topological Invariance and Breakdown in Learning,Yongyi Yang; Tomaso Poggio; Isaac L. Chuang; Liu Ziyin,,,gram2026.txt
+2,2026,paper,The Geometry of Spectral Gradient Descent: Layerwise Criteria for SignSGD vs SpecSGD,Laura Gomezjurado Gonzalez; Mahdi Ghaznavi; Hiroki Naganuma; Ioannis Mitliagkas,,,gram2026.txt
+2,2026,paper,Geometry-Driven Diverse and Transferable Visual Attacks on Multimodal LLMs,Xu Zhang; Ziqing Hu; Shuo Han; Ren Wang,,,gram2026.txt
+2,2026,paper,CLERF: Contrastive LEaRning for Full-Range Head Pose Estimation,Ting-Ruen Wei; Huei-Chung Hu; Haowei Liu; Xuyang Wu; Yi Fang; Hsin-Tai Wu,,,gram2026.txt
+2,2026,paper,Platonic Transformers: A Solid Choice for Equivariance,Mohammad Mohaiminul Islam; Rishabh Anand; David R Wessels; Friso de Kruiff; Thijs P. Kuipers; ZHITAO YING; Clara I. Sánchez; Sharvaree Vadgama; Georg Bökman; Erik J Bekkers,,,gram2026.txt
+2,2026,paper,Scalable Message Passing Neural Networks: No Need for Attention in Large Graph Representation Learning,Haitz Sáez de Ocáriz Borde; Artem Lukoianov; Anastasis Kratsios; Michael M. Bronstein; Xiaowen Dong,,,gram2026.txt
+2,2026,paper,GSVD for Geometry-Grounded Dataset Comparison: An Alignment Angle Is All You Need,Eduarda de Souza Marques; Arthur Sobrinho Ferreira da Rocha; Joao Paixao; Heudson Mirandola; Daniel Sadoc Menasche,,,gram2026.txt
+2,2026,paper,Categorical Trace Loop Networks for Gauge-Randomized Holonomy Regression,Yoshihiro Maruyama,,,gram2026.txt
+2,2026,paper,Beyond Linearity in Attention Projections: The Case for Nonlinear Queries,Marko Karbevski,,,gram2026.txt
+2,2026,paper,On the Fisher Geometry of Diffusion Models' Latent Space,Maria Esteban-Casadevall; Rafal Karczewski; Alison Pouplin; Søren Hauberg; Erik J Bekkers,,,gram2026.txt
+2,2026,paper,Orthogonal Self-Attention,Leo Zhang; James Martens,,,gram2026.txt
+2,2026,paper,Poisson-Induced Potentials for Contractive representations,Guillermo Ricardo Moreno Carrillo,,,gram2026.txt
+2,2026,paper,"RECYCLE NET: CYCLE-AWARE, FEATURE-FREE GNN FOR COMMUNITY DETECTION",Caleb Fernandes; Behnaz Moradijamei,,,gram2026.txt
+2,2026,paper,From Leads to Latents: Attention-Driven Masked Autoencoder for ECG Time Series,Samuel Ruiperez-Campillo; Moritz Vandenhirtz; Simon Böhi; Sonia Laguna; Irene Cannistraci; Andrea Agostini; Ece Ozkan; Thomas M. Sutter; Julia E Vogt,,,gram2026.txt
+2,2026,paper,Effective Resistance Rewiring: A Simple Topological Correction for Over-Squashing,Bertran Miquel-Oliver; Manel Gil-Sorribes; Victor Guallar; Alexis Molina,,,gram2026.txt
+2,2026,paper,Adaptive Quasimetric Mapping : Principled Topological Abstraction for Robust Offline Goal-Conditioned Navigation,Anthony Kobanda; Waris Radji; Odalric-Ambrym Maillard; Rémy Portelas,,,gram2026.txt
+2,2026,paper,Lift me up: the impact of liftings on hypergraph neural networks,Marco Montagna; Simone Scardapane; Lev Telyatnikov,,,gram2026.txt
+2,2026,paper,Can Graph Foundation Models Generalize Over Architecture?,Benjamin Gutteridge; Michael M. Bronstein; Xiaowen Dong,,,gram2026.txt
+2,2026,paper,Flow curvature explains failed SDE drift estimation under sparse sampling,Dimitra Maoutsa,,,gram2026.txt
+2,2026,paper,Embedding Compression via Spherical Coordinates,Han Xiao,,,gram2026.txt
+2,2026,paper,Operator-Consistent Graph Neural Networks for Learning Diffusion Dynamics on Irregular Meshes,Yuelian Li; Andrew Rushing Hands,,,gram2026.txt
+2,2026,paper,BeyondMath: AI for Physics and Engineering & Competition Announcements,Gavin Seegoolam; Julian Suk,,,gram2026.txt
+2,2026,paper,Single-Token Features as Extreme Monosemanticity: Compositional Transition and Geometric Signatures in SAE Feature Space,Seonglae Cho; Kleyton da Costa; Zekun Wu; Ilham Wicaksono; Rishi Kalra; Adriano Koshiyama,,,gram2026.txt
+2,2026,paper,Advancing Optimal Subset Oracle via Learning Relaxation of Neural Set Functions,Yongquan Shi; Zijing Ou; Shiping Wang; Yatao Bian,,,gram2026.txt
+2,2026,session,Talks and panels,,,,gram2026.txt
+2,2026,invited,"Keynote by Kathlén Kohn: ""Parameter symmetries, singularities, and group equivariance",Kathlén Kohn,Talks and panels,,gram2026.txt
+2,2026,invited,A Geometric View of Deep Generative Models,Gabriel Loaiza-Ganem,Talks and panels,,gram2026.txt
+2,2026,invited,From Geometry to Topology: The Shape of Learning,Anthea Monod,Talks and panels,,gram2026.txt
+2,2026,invited,Graph Foundational Models,Maya Bechler-Speicher,Talks and panels,,gram2026.txt
+2,2026,invited,Flow Map Language Models,Nicholas Boffi,Talks and panels,,gram2026.txt
+2,2026,talk,"Algebraic priors for approximately equivariant networks"" by Riccardo Ali, Pietro Lio, Jamie Vicary",Riccardo Ali,Talks and panels,,gram2026.txt
+2,2026,talk,"The Geometry of Spectral Gradient Descent: Layerwise Criteria for SignSGD vs SpecSGD"" by Laura Gomezjurado Gonzalez, Mahdi Ghaznavi, Hiroki Naganuma, Ioannis Mitliagkas",Laura Gomezjurado Gonzalez,Talks and panels,,gram2026.txt
+2,2026,talk,"mHC-lite: You Don't Need 20 Sinkhorn-Knopp Iterations"" by Yongyi Yang, Jianyang Gao",Yongyi Yang,Talks and panels,,gram2026.txt
+2,2026,talk,"Riemannian Metric Matching for Scalable Geometric Modelling of Distributions"" by Jacob Bamberger, Adam Gosztolai, Pierre Vandergheynst, Michael M. Bronstein, Iolo Jones",Jacob Bamberger,Talks and panels,,gram2026.txt
+2,2026,talk,New Theory (TBA),Christian Shewmake,Talks and panels,,gram2026.txt
+2,2026,panel,Panel Discussion,Kathlén Kohn; Max Welling; Michael M. Bronstein; Alexander Tong; Gabriel Loaiza-Ganem; Aditi Krishnapriyan,Talks and panels,,gram2026.txt
+2,2026,session,Organizers,,,,gram2026.txt
+2,2026,talk,Organizing committee,Alison Pouplin (organizer); Sharvaree Vadgama (organizer); Sékou-Oumar Kaba (organizer); Manuel Lecha (organizer); Jakub Tomczak (organizer); Robin Walters (organizer); Stefanie Jegelka (organizer); Erik J Bekkers (organizer),Organizers,,gram2026.txt

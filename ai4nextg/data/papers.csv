@@ -24,7 +24,7 @@ edition,year,kind,title,people,session,track,programme
 1,2025,paper,Federated learning over physical channels: adaptive algorithms with near-optimal guarantees,Rui Zhang; Wenlong Mou,,,ai4nextg2025.txt
 1,2025,paper,ConTwin: Contrastive Learning for Robust Digital Twin CSI Prediction,Sagnik Bhattacharya; Abhiram Gorle; John Cioffi,,,ai4nextg2025.txt
 1,2025,paper,Position: There Is No Ground Truth -- Rethinking Evaluation in AI-Driven Channel Prediction,Abhiram Gorle; John Cioffi,,,ai4nextg2025.txt
-1,2025,paper,Through the telecom lens: Are all training samples important?,Shruti Bothe; Illyyne Saffar; Aurélie Boisbunon; Hasan Farooq; Julien Forgeat; Moin Chowdhury,,,ai4nextg2025.txt
+1,2025,paper,Through the telecom lens: Are all training samples important?,Shruti Bothe; Illyyne Saffar; Aurelie Boisbunon; Hasan Farooq; Julien Forgeat; Moin Chowdhury,,,ai4nextg2025.txt
 1,2025,paper,Constrained Network Slice Assignment via Large Language Models,Sagar Sudhakara; Pankaj Rajak,,,ai4nextg2025.txt
 1,2025,paper,Mixture-of-Experts for Multi-Task Semantic Communications with CSI-Free Multiple Access,sujin kook; Jihong Park; Seong-Lyun Kim; Seung-Woo Ko,,,ai4nextg2025.txt
 1,2025,paper,Constrained Multi-Agent Reinforcement Learning for Task Offloading in Wireless Edge Networks,Andrea Fox; Francesco De Pellegrini; Eitan Altman,,,ai4nextg2025.txt
@@ -63,3 +63,40 @@ edition,year,kind,title,people,session,track,programme
 1,2025,talk,A Compression Algorithm for Distributed LMMs with Different Information Fusion Techniques,Eren Balevi,Talks and panels,,ai4nextg2025.txt
 1,2025,session,Organizers,,,,ai4nextg2025.txt
 1,2025,talk,Organizing committee,Cong Shen (organizer); Christopher Brinton (organizer); Gauri Joshi (organizer); Hyeji Kim (organizer); Osvaldo Simeone (organizer); Shiqiang Wang (organizer); Taesang Yoo (organizer); Jun Zhang (organizer),Organizers,,ai4nextg2025.txt
+2,2026,paper,Toward Reliable Intrusion Monitoring for O-RAN Based Networks with Conformal False Alarm Control,Joohong Rheey; Hyunggon Park,,,ai4nextg2026.txt
+2,2026,paper,Value Decomposition Fails in Anti-Coordination: A Systematic MARL Comparison for Dynamic Spectrum Access in Dense 6G Networks,Aayam Bansal; Raghav Agarwal; Ishaan Gangwani,,,ai4nextg2026.txt
+2,2026,paper,PilotWiMAE: Wireless Channel Pilots Are All You Need,Berkay Guler; Giovanni Geraci; Hamid Jafarkhani,,,ai4nextg2026.txt
+2,2026,paper,Graph-Localized Offline Federated Multi-Agent Reinforcement Learning for Wireless Networks,O. Tansel Baydas; Ayse Sila Okcu; Ozgur B Akan,,,ai4nextg2026.txt
+2,2026,paper,Beyond Exact-Match: Semantic Authentication for AI-Native Wireless Systems,Sang Kim; Anders Host-Madsen,,,ai4nextg2026.txt
+2,2026,paper,Capacity-Aware Federated Offline Reinforcement Learning for Resource-Heterogeneous Edge Clients,Seungchan Yu; Kyungjae Lee; Jungchan Cho; Jungwoo Lee,,,ai4nextg2026.txt
+2,2026,paper,Against the Monolithic Wireless World Model: Why NextG Needs Composable and Agentic Intelligence,Aladin Djuhera; Farhan Ahmed; Vlad C Andrei; Swanand Kadhe; Alecio Binotto; Haris Gacanin; Holger Boche,,,ai4nextg2026.txt
+2,2026,paper,MambaCSP: Hybrid-Attention State Space Models for Hardware-Efficient Channel State Prediction,Aladin Djuhera; Haris Gacanin; Holger Boche,,,ai4nextg2026.txt
+2,2026,paper,Distribution-Free Adaptive Modulation and Coding via Online Conformal Inference under Non-Stationary Fading,Soham Batra; Siddharth Karuturi; Kaustubh Bukkapatnam; Laksh Patel; Tanush A Shastry; Matthew Park,,,ai4nextg2026.txt
+2,2026,paper,Structured Masked Diffusion for Joint Multiuser Decoding,Taekyun Lee; Jiyoung Yun; Jeffrey Andrews; Hyeji Kim,,,ai4nextg2026.txt
+2,2026,paper,A Tale of Two Learning Algorithms: Multiple Stream Random Walk and Asynchronous Gossip,Peyman Gholami; Hulya Seferoglu,,,ai4nextg2026.txt
+2,2026,paper,Self-Explaining Reinforcement Learning for Mobile Network Resource Allocation,Konrad Nowosadko; Franco Ruggeri; Ahmad Terra,,,ai4nextg2026.txt
+2,2026,paper,Towards Edge-deployable Telecom Intelligence with Efficient Small Language Models,Somin Im; Heewon Park; Minhae Kwon,,,ai4nextg2026.txt
+2,2026,paper,Sample-Efficient Self-Interference Cancellation for In-Band Full Duplex Radios via In-Context Learning,Rushabha Balaji; Abhiram Kadiyala; Danijela Cabric; Suhas Diggavi,,,ai4nextg2026.txt
+2,2026,paper,"Certified Characterization of Privacy, Participation, and Convergence in Over-the-Air Federated Learning",Ayse Sila Okcu; O. Tansel Baydas; Ozgur B Akan,,,ai4nextg2026.txt
+2,2026,paper,Conformal Semantic Communication: Distribution-Free Task-Level Coverage Guarantees for Goal-Oriented Transmission Under Channel Shift,Soham Batra; Siddharth Karuturi; Kaustubh Bukkapatnam; Laksh Patel; Tanush A Shastry; Matthew Park,,,ai4nextg2026.txt
+2,2026,paper,Inductive Latent Context Persistence: Closing the Post-Handover Cold Start in 6G Radio Access Networks,Anubhab Banerjee; Daniyal Amir Awan,,,ai4nextg2026.txt
+2,2026,paper,PAW: Parallel-Wavelet Attention for Lightweight Asymmetric Semantic Image Communication in 6G Space Networks,Ziyang MENG; Yuheng Zhang; Lu Lu; Jianhua He,,,ai4nextg2026.txt
+2,2026,paper,Deep Reinforcement Learning-based Multi-Target Tracking and Association in Cooperative Millimeter-Wave ISAC Systems,Tongkai LI; Weifeng Zhu; Shuowen Zhang; Jiannong Cao; Shuguang Cui; Liang Liu,,,ai4nextg2026.txt
+2,2026,paper,Beyond Type-II: Site-Specific Subspace Inference for Efficient CSI Feedback,Cheng-Jie Zhao; Zhaolin Wang; Zongyao Zhao; Yuanwei Liu,,,ai4nextg2026.txt
+2,2026,paper,Domain Adaptation Under Wireless Network Constraints: When Does It Become Green?,Illyyne Saffar; Aurelie Boisbunon; Shruti Bothe,,,ai4nextg2026.txt
+2,2026,paper,Interpretable and Privacy-Preserving Federated Learning via Subspace Representations,JaeIn Lee; Jungwoo Lee,,,ai4nextg2026.txt
+2,2026,paper,Video Generation Empowered Long-Term Radio Map Prediction in UAV-Assisted Communication,LIN ZHU; Weifeng Zhu; Shuowen Zhang; Liang Liu,,,ai4nextg2026.txt
+2,2026,paper,"Intent-Driven 6G Service Orchestration: Grounded Translation, Validation, and Decomposition",Jean Martins; Leonid Mokrushin; Marin Orlić; AMARDEEP KUMAR,,,ai4nextg2026.txt
+2,2026,paper,Efficient Graph Attention-based Learning for Traffic Prediction and Uncertainty-Aware Anomaly Detection in AI-driven O-RAN,Tzu-Herng Wang; Lan-Huong Nguyen; Ren-Hung Hwang; Van-Linh Nguyen,,,ai4nextg2026.txt
+2,2026,paper,Learning to Offload with Low Regret under Asymmetric Misclassification Costs,Umang Agarwal; Vinay Sutar; Sharayu Moharir,,,ai4nextg2026.txt
+2,2026,paper,Risk-Calibrated Semantic Transmission for Communication-Efficient Heterogeneous Collaborative Inference,Byeonghyeon Park; Joonhyuk Kang,,,ai4nextg2026.txt
+2,2026,paper,Normalization-Free Knowledge Distillation for Variable-Bit CSI Feedback in Massive MIMO,Eunju Seo; Woojun Kim; Dongjin Ji,,,ai4nextg2026.txt
+2,2026,session,Talks and panels,,,,ai4nextg2026.txt
+2,2026,invited,"Keynote speak: Danijela Cabric - Integrating Intelligence into Wireless Systems: Learning for Spectrum Awareness, Spatial Prediction, and Robustness to Hardware Impairments",Danijela Cabric,Talks and panels,,ai4nextg2026.txt
+2,2026,invited,Keynote speak: Sebastian Cammerer - Wireless Research at the Speed of Inference,Sebastian Cammerer,Talks and panels,,ai4nextg2026.txt
+2,2026,invited,Keynote speak: Chris Brinton - Learning over the Air: Taming the Impact of Channel Impairments,Christopher Brinton,Talks and panels,,ai4nextg2026.txt
+2,2026,invited,Keynote speak: Min Jang - Co-Designing AI and Wireless: Toward Intelligent 6G System,Min Jang,Talks and panels,,ai4nextg2026.txt
+2,2026,invited,Keynote speak: Bob Friday - TBD,Bob Friday,Talks and panels,,ai4nextg2026.txt
+2,2026,invited,Keynote speak: Taesang Yoo - TBD,Taesang Yoo,Talks and panels,,ai4nextg2026.txt
+2,2026,session,Organizers,,,,ai4nextg2026.txt
+2,2026,talk,Organizing committee,Cong Shen (organizer); Yang Li (organizer),Organizers,,ai4nextg2026.txt

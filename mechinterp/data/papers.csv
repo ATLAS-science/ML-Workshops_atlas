@@ -1,0 +1,359 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,session,Organizers,,,,mechinterp2024.txt
+1,2024,talk,Organizing committee,Fazl Barez (organizer); Lawrence Chan (organizer); Mor Geva (organizer); Kayo Yin (organizer); Neel Nanda (organizer); Max Tegmark (organizer),Organizers,,mechinterp2024.txt
+2,2026,paper,Dissociating the Internal Representations of Sycophancy in LLMs,Anthony Baez; Sheer Karny; Pat Pataranutaporn,,,mechinterp2026.txt
+2,2026,paper,Learn and Steer: Mechanistically Informed Interventions for Discrete Diffusion Language Models,Hanhan Zhou; Shamik Roy; Rashmi Gangadharaiah,,,mechinterp2026.txt
+2,2026,paper,Towards Measuring and Detecting Unverbalized Evaluation Awareness,Luis Montoya; Reilly Haskins; Benjamin Adams,,,mechinterp2026.txt
+2,2026,paper,Critical Percolation as a Synthetic Data Model for Interpretability,Aryeh Brill; Tom I Carlson,,,mechinterp2026.txt
+2,2026,paper,Before the Last Token: Diagnosing Final-Token Safety Probe Failures,Shravan Doda,,,mechinterp2026.txt
+2,2026,paper,Logit-Contribution Scoring Identifies Non-Literal Retrieval Heads,Aryo Gema; Beatrice Alex; Pasquale Minervini,,,mechinterp2026.txt
+2,2026,paper,Tracking Training Phases in Compositional Learning with Task-Agnostic Measures,Niclas Dern; Selma Mazioud; Jakob Heiss; Avrajit Ghosh; Curtis J McDonald; Gabriel Clara; Bin Yu,,,mechinterp2026.txt
+2,2026,paper,The Connectome of a Large Language Model,Ruixuan Deng; Zehao Jin,,,mechinterp2026.txt
+2,2026,paper,What is Missing? Explaining Neurons Activated by Absent Concepts,Robin Hesse; Simone Schaub-Meyer; Janina Hesse; Bernt Schiele; Stefan Roth,,,mechinterp2026.txt
+2,2026,paper,"Large Language Models Generate Harmful Content Using a Distinct, Unified Mechanism",Hadas Orgad; Boyi Wei; Kaden Zheng; Martin Wattenberg; Peter Henderson; Seraphina Goldfarb-Tarrant; Yonatan Belinkov,,,mechinterp2026.txt
+2,2026,paper,Transformers Converge to Invariant Algorithmic Cores,Joshua S. Schiffman,,,mechinterp2026.txt
+2,2026,paper,Dual-Contrastive Sparse Autoencoders Reveal Features of Musical Interpretation,Jan Chen; Manuel Cherep; Pattie Maes; Nikhil Singh,,,mechinterp2026.txt
+2,2026,paper,Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation,Shayan Talaei; Abhinav Chinta; Fnu Devvrit; Amin Karbasi; Azalia Mirhoseini; Amin Saberi,,,mechinterp2026.txt
+2,2026,paper,Bridging the Knowledge-Prediction Gap in LLMs on Multiple-Choice Questions,Yoonah Park; Haesung Pyun; Yohan Jo,,,mechinterp2026.txt
+2,2026,paper,Attention Sink Forges Native MoE in Attention Layers: Sink-Aware Training to Address Head Collapse,Zizhuo Fu; Wenxuan Zeng; Runsheng Wang; Meng Li,,,mechinterp2026.txt
+2,2026,paper,LoRAcles: Self-Supervised Weight-Space Interpretability at Scale,Celeste De Schamphelaere; Jan Bauer; Neel Nanda; Euan Ong,,,mechinterp2026.txt
+2,2026,paper,Weight Decay Shapes Representation Geometry: Towards a More Nuanced Understanding of Sparse Autoencoders in Vision Transformers,Nina Burdorf; Christian M Adriano,,,mechinterp2026.txt
+2,2026,paper,Dissecting Hierarchical Reasoning Models: A Mechanistic Study,Leo R Rodrigues; Jian Kang,,,mechinterp2026.txt
+2,2026,paper,Representational Geometry Reveals How Context Structures Concept Spaces in Language Models,Zhimin Hu; Lanhao Niu; Sashank Varma,,,mechinterp2026.txt
+2,2026,paper,Old Habits Die Hard: How Conversational History Geometrically Traps LLMs,Adi Simhi; Fazl Barez; Martin Tutek; Yonatan Belinkov; Shay Cohen,,,mechinterp2026.txt
+2,2026,paper,Kronecker Factorization Improves Efficiency and Interpretability of Sparse Autoencoders,Vadim Kurochkin; Yaroslav Aksenov; Daniil Laptev; Nikita Balagansky; Daniil Gavrilov,,,mechinterp2026.txt
+2,2026,paper,Geometry of Human Perceptual Domains Emerges Transiently in LLM Representations,Simardeep Singh; Paras Chopra,,,mechinterp2026.txt
+2,2026,paper,Meltdown: Circuits and Bifurcations in Point-Cloud-Conditioned 3D Diffusion Transformers,Maximilian Plattner; Fabian Paischer; Johannes Brandstetter; Arturs Berzins,,,mechinterp2026.txt
+2,2026,paper,Invariant Reasoning Directions in Latent Trajectories of Language Models,Arun Vignesh Malarkkan; Manan R Choudhury; Utkarsh Byahut; Yash Ravindra Charde; Vivek Gupta; Yanjie Fu,,,mechinterp2026.txt
+2,2026,paper,Tracing Psychometric Inference in Large Language Models,Chih-Hao Hsu; Feng-Chun B Chou; Pin-Hao A Chen,,,mechinterp2026.txt
+2,2026,paper,SPICE: Simple Polysemantic feature Interpretation via Clustering-based Explanations,Sehyun Lee; Dahee Kwon; Damin Lee; Jaesik Choi,,,mechinterp2026.txt
+2,2026,paper,Probing Persona-Dependent Preferences in Language Models,Oscar Gilg; Pierre Beckmann; Daniel Paleka; Patrick Butlin,,,mechinterp2026.txt
+2,2026,paper,Designing Effective Monitor-Based Interventions for Mitigating Reward Hacking During RL,Aria Wong; Josh Engels; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Intertemporal Preference Steering in Qwen3 via Contrastive Activation Addition,Michal Mráz; Justin Shenk,,,mechinterp2026.txt
+2,2026,paper,Compression at a Cost: Interpreting Information Bottlenecks in Safety-Aligned Reward Models,Jing Liu; Aman Shukla,,,mechinterp2026.txt
+2,2026,paper,Reusable Uncertainty Representations Support Metacognitive Behavior in Llama-3.3-70B,Kirubeswaran O R; Christopher Ackerman,,,mechinterp2026.txt
+2,2026,paper,Decoding Answers Before Chain-of-Thought: Evidence from Pre-CoT Probes and Activation Steering,Kyle Cox; Darius Kianersi; Adrià Garriga-Alonso,,,mechinterp2026.txt
+2,2026,paper,Beyond Steering Vector: Flow-based Activation Steering for Inference-Time Intervention,Zehao Jin; Ruixuan Deng; Junran Wang; Xinjie Shen; Chao Zhang,,,mechinterp2026.txt
+2,2026,paper,What Does a Chemical Language Model Know About Molecules?,Christian Kenneth; Etowah Adams; Liam Bai; Gerard J van Westen,,,mechinterp2026.txt
+2,2026,paper,fmxcoders: Factorized Masked Crosscoders for Cross-Layer Feature Discovery,Andreas Demou; Panagiotis Koromilas; James Oldfield; Yannis Panagakis; Mihalis Nicolaou,,,mechinterp2026.txt
+2,2026,paper,"Shared Semantics, Divergent Mechanisms: Unsupervised Feature Discovery by Aligning Semantics and Mechanisms",Hyunjin Cho; Youngji Roh; Jaehyung Kim,,,mechinterp2026.txt
+2,2026,paper,The Information Geometry of Softmax: Probing and Steering,Kiho Park; Todd Nief; Yo Joong Choe; Victor Veitch,,,mechinterp2026.txt
+2,2026,paper,"Unstable Features, Reproducible Subspaces: Understanding Seed Dependence in Sparse Autoencoders",Gleb Gerasimov; Timofei Rusalev; Nikita Balagansky; Daniil Laptev; Vadim Kurochkin; Daniil Gavrilov,,,mechinterp2026.txt
+2,2026,paper,Feature Geometry of Language Models Transfer Across Modalities to Time Series,Prateek Humane; Alexis Roger; Zhenghan Tai; Gwen Legate; Andrei Mircea; Vasilii Feofanov; Irina Rish,,,mechinterp2026.txt
+2,2026,paper,Predictive Concept Decoders: Training Scalable End-to-End Interpretability Assistants,Vincent Huang; Dami Choi; Daniel Johnson; Sarah Schwettmann; Jacob Steinhardt,,,mechinterp2026.txt
+2,2026,paper,Observing and Controlling Features in Vision-Language-Action Models,Hugo Buurmeijer; Carmen Amo Alonso; Aiden Swann; Marco Pavone,,,mechinterp2026.txt
+2,2026,paper,Personas Seem to Shape How Models Represent Behaviours,Jacob Davies; Rhea E Karty; Girish Gupta; Nathaniel M Hadida; David Williams-King; Andrew Draganov,,,mechinterp2026.txt
+2,2026,paper,Does the Model Know Which Steps Matter? Probing Causal Importance in Chain-of-Thought Reasoning,Isotta Magistrali; Mrinmaya Sachan; Alessandro Stolfo,,,mechinterp2026.txt
+2,2026,paper,Seeing to Generalize: How Visual Data Corrects Binding Shortcuts,Nicolas Buzeta; Felipe del Rio; Cristian Hinostroza; Denis Parra; Hans Lobel; Rodrigo Toro Icarte,,,mechinterp2026.txt
+2,2026,paper,Hidden-State Similarity Predicts Re-Elicitation After Inoculation Prompting,Rose N Kwon; Samy Mammeri; Sabyasachi Sahoo; Christian Gagne; Thomas Jiralerspong,,,mechinterp2026.txt
+2,2026,paper,Stable and Steerable Sparse Autoencoders with Weight Regularization,Piotr Jedryszek; Oliver M Crook,,,mechinterp2026.txt
+2,2026,paper,A Mechanistic View of Authority Hierarchy in LLM Sycophancy,Emil Joswin; Srujananjali Medicherla; Priyanka Mary Mammen,,,mechinterp2026.txt
+2,2026,paper,Subliminal Learning Is Steering Vector Distillation,Camila Blank; Agam Bhatia; Senthooran Rajamanoharan; Arthur Conmy; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Covert Trait Propagation Is Representation Alignment: Mechanistic Evidence from Hidden-Channel Distillation,Kargi Chauhan; Aditya Shah,,,mechinterp2026.txt
+2,2026,paper,Feature-Resolved Attention,Dmitry Manning-Coe; Nura Aljaafari; Jamie Stephenson; Hemang Jain; Ketan Kapre,,,mechinterp2026.txt
+2,2026,paper,A Case Study of How Intuition and Reasoning Interact in Language Models,Simon Henniger; Arnau Marin-Llobet; Rhea E Karty; Nada Amin,,,mechinterp2026.txt
+2,2026,paper,The Model Organism Lottery: Model Organism Interpretability Strongly Depends on Training Methodology,Andrzej Szablewski; Raffaello Fornasiere; Gabriel Konar-Steenberg; Nikita Menon; Stefan Heimersheim,,,mechinterp2026.txt
+2,2026,paper,The Unembedding Bottleneck: A Mechanistic Analysis of Single-Digit Counting in LLMs,Satwik Sunnam; Raghav Magazine; Vatsalya Singh; Lavanya Kotha; Xingjian Li; Min Xu,,,mechinterp2026.txt
+2,2026,paper,Targeted Recovery of Weight-Space Mechanisms From Neural Networks,Antoine Vigouroux; Lee Sharkey,,,mechinterp2026.txt
+2,2026,paper,Hallucination as Commitment Failure: Larger LLMs Misfire Despite Knowing the Answer,Je Won Yeom; Jaewon Sok; Heejun Kim; Park Seonghyeon; Jeongjae Park; Taesup Kim,,,mechinterp2026.txt
+2,2026,paper,Step-Wise Refusal Dynamics in Autoregressive and Diffusion Language Models,Eliron Rahimi; Elad Hirshel; Rom Himelstein; Amit LeVi; Avi Mendelson; Chaim Baskin,,,mechinterp2026.txt
+2,2026,paper,Believe it or Not: Mechanistic Interpretability of Learned Chain-of-Thought Unfaithfulness,Priyansh Singhal; Sandeep Kumar,,,mechinterp2026.txt
+2,2026,paper,Feature Recovery Requires Structured Event Regimes in Sparse Reconstruction,Daniil Laptev; Vadim Kurochkin; Gleb Gerasimov; Timofei Rusalev; Nikita Balagansky; Daniil Gavrilov,,,mechinterp2026.txt
+2,2026,paper,Demystifying Variance in Circuit Discovery of LLMs,Frank Zhengqing Wu; Francesco Tonin; Volkan Cevher,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Capability Probes as a Cheap Screen for Sequence-Mixer Architectures,Kia Ghods; Tharun Kumar Tiruppali Kalidoss; Elad Hazan,,,mechinterp2026.txt
+2,2026,paper,Assign and Add: A Mechanistic Study of Compositional Arithmetic,Brady Exoo; Alberto Bietti; John Sous,,,mechinterp2026.txt
+2,2026,paper,Localizing RL-Induced Tool Use to a Single Crosscoder Feature,Andrii Shportko; Shubham Bhokare; Ahmed Zeyad A Alzahrani; Bowen Cheng; Gustavo Mercier; Jessica Hullman,,,mechinterp2026.txt
+2,2026,paper,Behavior Steering via Layer-to-Layer Jacobian Singular Vectors,Omar B Ayyub; John Strand,,,mechinterp2026.txt
+2,2026,paper,Shift-Invariant Attribute Scoring for Kolmogorov-Arnold Networks via Shapley Value,Wangxuan Fan; Ching Wang; Siqi Li; Nan Liu,,,mechinterp2026.txt
+2,2026,paper,TA-SAE: Untangling Temporal Polysemanticity in Dictionary Learning for Rectified Flow Transformers,Daniel George; Saatvik Billa; Utkarsh Tyagi,,,mechinterp2026.txt
+2,2026,paper,Causal Sufficiency Without Semantic Alignment: How Causal Subspaces Can Masquerade as Semantic Concepts,Mette F Andersen; Giovanni Cinà; Sandro Pezzelle,,,mechinterp2026.txt
+2,2026,paper,On the Role of Mechanistic Interpretability for Vision-Language Prompt Learning,Shivanand Kundargi; Ziwei Zhang; Kowshik Thopalli; Tejas Gokhale,,,mechinterp2026.txt
+2,2026,paper,The Channel Geometry of Refusal: Mechanistic Diagnosis of Alignment Collapse Under KV Quantization,Bruce C Xu; Adarsh Kumarappan; Mu Zhou,,,mechinterp2026.txt
+2,2026,paper,Weight-Space Geometry of Offline Reasoning Training,Aleksandr Nikolich; Igor Kiselev; Vladimir Platonov; Karina Romanova,,,mechinterp2026.txt
+2,2026,paper,On Pitfalls of RemOve-And-Retrain: A Data Processing Inequality Perspective,Junhwa Song; Keumgang Cha; Junghoon Seo,,,mechinterp2026.txt
+2,2026,paper,Class-Conditional Activation Regularization (CCAR): Intrinsic Robustness as an Emergent Geometric Property,Akash Samanta; manish pratap singh; Debasis Chaudhuri,,,mechinterp2026.txt
+2,2026,paper,Surrogate Fidelity: When Can Open LLMs Explain Closed Ones?,Philippe Chlenski; Zachariah Carmichael; Ayush Warikoo; Chia-Tse Shao; Yingxiao Ye; Aobo Yang; Vivek Miglani; Nehal Bandi,,,mechinterp2026.txt
+2,2026,paper,Sparse Autoencoders Can Learn Graded Latents for Relational Composition,Theo Farrell; Patrick Leask; Noura Al Moubayed,,,mechinterp2026.txt
+2,2026,paper,MultiSTEVE-1s: A Model Zoo and Interpretability Suite for Instruction-Following Vision Agents,Karolis Jucys; George Adamopoulos; Özgür Şimşek,,,mechinterp2026.txt
+2,2026,paper,"How Alignment Routes: Localizing, Scaling, and Controlling Policy Circuits in Language Models",Gregory N. Frank,,,mechinterp2026.txt
+2,2026,paper,Towards \textit{Effective Theory} of LLMs: A Representation Learning Approach,Muhammed Ustaomeroglu; Guannan Qu,,,mechinterp2026.txt
+2,2026,paper,Rethinking Relation-Specific Neurons in Large Language Models,Lea Hirlimann; Sebastian Gerstner; François Yvon; Hinrich Schuetze,,,mechinterp2026.txt
+2,2026,paper,Relational Linear Properties in Language Models: An Empirical Investigation,Giovanni Valer; Luigi Gresele; Marco Bronzini; Emanuele Marconato,,,mechinterp2026.txt
+2,2026,paper,Crafting Reversible SFT Behaviors in Large Language Models,Yuping Lin; Pengfei He; Yue Xing; Yingqian Cui; Jiayuan Ding; subhabrata mukherjee; Hui Liu; Zhen Xiang,,,mechinterp2026.txt
+2,2026,paper,SynthSAEBench: Evaluating Sparse Autoencoders on Scalable Realistic Synthetic Data,David Chanin; Adrià Garriga-Alonso,,,mechinterp2026.txt
+2,2026,paper,A Two-Stage Cross-Attention Circuit for Spatial-Relation Binding in Small Diffusion Transformers,Juliana Li; Binxu Wang,,,mechinterp2026.txt
+2,2026,paper,Reasoning as State Transition: A Representational Analysis of Reasoning Evolution in Large Language Models,Siyuan Zhang; Jialian Li; Yichi Zhang; Xiao Yang; Yinpeng Dong; Hang Su,,,mechinterp2026.txt
+2,2026,paper,ViSAEBench: Cross-Backbone Evaluation of Vision Sparse Autoencoders Reveals Backbone-Dominated Variance and Metric Dissociations,Vijayraj Gohil; Diwei Sheng; Chen Feng,,,mechinterp2026.txt
+2,2026,paper,BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking,Muhammed Ustaomeroglu; Guannan Qu,,,mechinterp2026.txt
+2,2026,paper,LLMs can annotate attribution graphs,Ameen Patel; Max Zhang; Nathan Z Hu,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Interpretability of Chemical Language Models: Molecular Geometry and Representations in MoLMFormer and SMI-TED,Wanqing Hao; Zetong Xu; Zhiyuan Han; Xiaoyan Bai; Chenhao Tan,,,mechinterp2026.txt
+2,2026,paper,How Do Language Models Compose Functions?,Apoorv Khandelwal; Ellie Pavlick,,,mechinterp2026.txt
+2,2026,paper,Generation Collapse in Contrastive Activation Addition Steering : Degeneration and Mitigation,Jinsil Seok; Young-Min Kim,,,mechinterp2026.txt
+2,2026,paper,Making LLMs Say What They Think: Measuring and Improving CoT-Interpretability Alignment,Yihuai Hong; Shauli Ravfogel; Chen Zhao; Eunsol Choi,,,mechinterp2026.txt
+2,2026,paper,"Same Concept, Different Directions: Cross-Modal Feature Heterogeneity in Sparse Autoencoders",Chungpa Lee; Jihoon Kwon; Kyle Min; Jy-yong Sohn,,,mechinterp2026.txt
+2,2026,paper,Validating Causal Abstraction Metrics on Simulated Complex Systems,Maxime Méloux; Tiago Pimentel; François Portet; Maxime Peyrard,,,mechinterp2026.txt
+2,2026,paper,Rational Sparse Autoencoder,Naiyu Yin; Yue Yu,,,mechinterp2026.txt
+2,2026,paper,Local Causal Attribution of Chain-of-Thought Reasoning,Dennis Wei; Yannis Belkhiter; Erik Miehling; Radu Marinescu,,,mechinterp2026.txt
+2,2026,paper,Logit Distance Bounds Representational Similarity,Beatrix M. G. Nielsen; Emanuele Marconato; Luigi Gresele; Andrea Dittadi; Simon Buchholz,,,mechinterp2026.txt
+2,2026,paper,Relation Before Entity: Deferred Commitment in Language Model Factual Recall,Divyansh Agarwal,,,mechinterp2026.txt
+2,2026,paper,InverseScope: Scalable Activation Inversion for Interpreting Large Language Models,Yifan Luo; Zhennan Zhou; Bin Dong,,,mechinterp2026.txt
+2,2026,paper,Where Do Reasoning Models Refuse?,Kureha Yamaguchi; Benjamin Etheridge; Andy Arditi,,,mechinterp2026.txt
+2,2026,paper,Latent Undertow: How Ordinary Typos Break Probes,Elad David; Max Fomin; Amit LeVi,,,mechinterp2026.txt
+2,2026,paper,Decoy Direction Optimization: Mechanistic Weight Editing Against LLM Abliteration,Aashiq Muhamed; Mona Diab; Virginia Smith,,,mechinterp2026.txt
+2,2026,paper,Mitigating Reward Hacking via Task Representations,Lillian Sun; Joe Benton; Eric Easley,,,mechinterp2026.txt
+2,2026,paper,Ghost Heads Across Training: When Greedy and Distributional Patching Disagree,Unai Zulaika; Miguel Fernandez-de-Retana; Rubén Sánchez Corcuera; Aritz Bilbao Jayo; Aitor Almeida,,,mechinterp2026.txt
+2,2026,paper,Where Do Models Find Happiness? Emotion Vectors in Open-Source LLMs,Sinie van der Ben; Raphaël Baur; Yannick Metz; Mennatallah El-Assady,,,mechinterp2026.txt
+2,2026,paper,"Sparse Autoencoders Find Causal, Lineage-Specific Context Features in Chromatin Foundation Models",Nicole Ching; Ayushi Mehrotra,,,mechinterp2026.txt
+2,2026,paper,Probing Clinical Concepts in an EHR Foundation Model via Sparse Autoencoders,Shashank Yadav; David M Routman; Andrew Y. K. Foong,,,mechinterp2026.txt
+2,2026,paper,Lyapunov Spectral Analysis of Loop Transformer Dynamics,Fynn Kiwitt; Christopher Irwin; Riccardo Maria Ali; Pietro Lió,,,mechinterp2026.txt
+2,2026,paper,A Mechanistic Study of Transformers Training Dynamics,Ambroise Odonnat; Wassim Bouaziz; Vivien Cabannnes,,,mechinterp2026.txt
+2,2026,paper,"Emergent Symbolic Structure in Health Foundation Models: Extraction, Alignment, and Cross-Modal Transfer",Gajendra Katuwal; Advait Koparkar; Salar Abbaspourazad; Anshuman Mishra; sarvesh kirthivasan,,,mechinterp2026.txt
+2,2026,paper,Quantifying Subliminal Behavioral Transfer Ratios in Language Model Distillation,Uwe König; Hamza Kazmi; Ruizhe Li; Maheep Chaudhary,,,mechinterp2026.txt
+2,2026,paper,Reading Between the Dots: Decoding Hidden Computation across Filler Tokens,Kaley Brauer; Claudio Mayrink Verdun; Samuel Marks,,,mechinterp2026.txt
+2,2026,paper,Decoded but Unused: Instruction Tuning Routes Moral Framing into the Judgment Readout,Phongsakon Mark Konrad; Toygar Tanyel; Serkan Ayvaz,,,mechinterp2026.txt
+2,2026,paper,Position: Causality is Key for Interpretability Claims to Generalise,Shruti Joshi; Aaron Mueller; David Klindt; Wieland Brendel; Patrik Reizinger; Dhanya Sridhar,,,mechinterp2026.txt
+2,2026,paper,A Path Already Walked: On Inheriting Network-Neuroscience Tools for Mechanistic Interpretability,Phongsakon Mark Konrad; Toygar Tanyel; Serkan Ayvaz,,,mechinterp2026.txt
+2,2026,paper,Masked Diffusion Training Induces Resampling-like Carry Representations in Addition,Hwangyu Jeong; Chanwoo Park,,,mechinterp2026.txt
+2,2026,paper,Pretraining Data Statistics Shape the Phases of Learning Entity Comparison in Language Models,Yik Siu Chan; Jing Huang; Yanai Elazar; Atticus Geiger,,,mechinterp2026.txt
+2,2026,paper,Emergent Structured Representations Support In-Context Inference in Large Language Models,Ningyu Xu; Qi Zhang; Xipeng Qiu; Xuanjing Huang,,,mechinterp2026.txt
+2,2026,paper,"Disentangling Self-Preservation in Language Models: Post-Training Gating, Geometric Structure, and Koan-Derived Agentic Steering",Evan Harris; Jiyuan Ji; Amy Kirasack; Naama Rozen; Daniel Yoo,,,mechinterp2026.txt
+2,2026,paper,Detecting Whether an LLM has been Backdoored,Anthony Hughes; Nicole Xing; Andy Kim; Collin Francel; Andrew Draganov,,,mechinterp2026.txt
+2,2026,paper,Expander Sparse Autoencoders: Parameter-Efficient Dictionaries for Mechanistic Interpretability,Rodrigo Mendoza-Smith,,,mechinterp2026.txt
+2,2026,paper,What Cosine Similarity of Label Representations Can and Cannot Tell us,Beatrix M. G. Nielsen; Andreas Grivas,,,mechinterp2026.txt
+2,2026,paper,Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?,Anton Korznikov; Andrey V Galichin; Alexey Dontsov; Oleg Rogov; Ivan Oseledets; Elena Tutubalina,,,mechinterp2026.txt
+2,2026,paper,Bigger Is Not Better: Inverse Scaling and Arbitration Failure in Counterfactual Visual Grounding,Fabian Grob; Sanghwan Kim; Cordelia Schmid; Zeynep Akata,,,mechinterp2026.txt
+2,2026,paper,Subliminal Learning is Non-Semantic Distillation,Ethan Hadley; Eren Gultepe,,,mechinterp2026.txt
+2,2026,paper,Subliminal Prosody Learning: Auxiliary Emotion Supervision Redistributes Affective Representations Across ALM Layers,Bhuvan C Koduru; Dareen S Alharthi; Rita Singh; Bhiksha Raj,,,mechinterp2026.txt
+2,2026,paper,Probing the Misaligned Thinking Process of Language Models,Kaiwen Zhou; Constantin Venhoff; Jonathan Michala; Xin Wang; William Saunders,,,mechinterp2026.txt
+2,2026,paper,A Low-Rank Subspace Analysis of LLM Interventions,Angira Sharma; Christian Schroeder de Witt; Phil Torr; Anisoara Calinescu; Jialin Yu,,,mechinterp2026.txt
+2,2026,paper,Interpretable Signals Reveal Failure-Relevant Representations in Vision-Language-Action Models,Tony Yang; Aidan Mokalla,,,mechinterp2026.txt
+2,2026,paper,Sparse Autoencoder Feature Unlearning is Shallow: Lessons from Monolingual Features,Severin Field; Roman Yampolskiy,,,mechinterp2026.txt
+2,2026,paper,Investigating Expert Semantic Specialization in Mixture-of-Expert Models,Luyu Wang; Shuhui Wang,,,mechinterp2026.txt
+2,2026,paper,The Expert Strikes Back: Interpreting Mixture-of-Experts Language Models at Expert Level,Jeremy Herbst; Stefan Wermter; Jae Hee Lee,,,mechinterp2026.txt
+2,2026,paper,Preference Instability in Reward Models: Detection and Mitigation via Sparse Autoencoders,Shunchang Liu; Xin Chen; Belen Martin Urcelay; Francesco Croce,,,mechinterp2026.txt
+2,2026,paper,Variant-specific crosscoder features are seed-stable but not detectably task-causal in a GRPO-LoRA math setting,Nozomu Fujisawa; Masaaki Kondo,,,mechinterp2026.txt
+2,2026,paper,Feature Identification via the Empirical NTK,Jennifer Lin,,,mechinterp2026.txt
+2,2026,paper,Talk,Trilok Padhi; Ramneet Kaur; Krishiv Agarwal; Adam Cobb; Daniel Elenius; Manoj Acharya; Colin Samplawski; Alexander M Berenbeim; Nathaniel Bastian; Susmit Jha; Anirban Roy,,,mechinterp2026.txt
+2,2026,paper,How feature learning breaks the curse of dimensionality in isotropic data:\\ A mean field approach,Niclas Göring; Yoonsoo Nam; Chris Mingard; Jake Reid; Ard Louis,,,mechinterp2026.txt
+2,2026,paper,The Geometric Canary: Predicting Steerability and Detecting Drift via Representational Stability,Prashant C. Raju,,,mechinterp2026.txt
+2,2026,paper,What Arranges Features in Activation Space? Non-Classical Predictive Geometry in Next-Token Predictors,Adam Shai; Thomas J Elliott; Paul Riechers,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Evidence for Preserved-but-Misaligned Representations in Non-IID FedAvg,Muhammad Haseeb; Salaar Masood; Muhammad Abdullah Sohail; Mohammad F Shoaib; Muhammad Tahir,,,mechinterp2026.txt
+2,2026,paper,LLMs Know They're Wrong and Agree Anyway: The Shared Sycophancy-Lying Circuit,Manav Pandey,,,mechinterp2026.txt
+2,2026,paper,A loss curvature account of fine-tuning fragility,Ivaylo Dimitrov; Leo Karoubi; Sunny Howard; Dmitrii Krasheninnikov,,,mechinterp2026.txt
+2,2026,paper,"ExPLAIND: Unifying Model, Data, and Training Attribution to Study Model Behavior",Florian Eichin; Yupei Du; Philipp Mondorf; Maria Matveev; Barbara Plank; Michael Hedderich,,,mechinterp2026.txt
+2,2026,paper,Topographic Training Concentrates Causal Circuits Without Improving Neuron Monosemanticity,Gautam Ranka; Shubham S Pandere; Aiden Dsouza,,,mechinterp2026.txt
+2,2026,paper,Layer-Resolved Optimal Transport for Hallucination Detection in NMT and Abstractive Summarization,Maksym-Vasyl Tarnavskyi; Marta Sumyk; Mariia Onyshchuk,,,mechinterp2026.txt
+2,2026,paper,Sparse Neuron Ablation Triggers Catastrophic Collapse of the Language Core in Vision-Language Models,Cen LU; Yung-Chen Tang; Andrea Cavallaro,,,mechinterp2026.txt
+2,2026,paper,Retrieval is Enough: Training-Free Interpretability with a Tool-Using Agent,Sriram Balasubramanian; Soheil Feizi,,,mechinterp2026.txt
+2,2026,paper,SHIFT: Steering Hidden Intermediates in Flow Transformers,Nina Konovalova; Ibragim Idrisov; Aibek Alanov,,,mechinterp2026.txt
+2,2026,paper,Histoscope: Expert-Grounded Inspection of Sparse Autoencoder Features in Histopathology Foundation Models,Mirza Nasir Hossain; Sarah L Bell; Gareth Bryson; David Harris-Birtill,,,mechinterp2026.txt
+2,2026,paper,Look Before You Steer: Geometry Predicts SAE Feature Steerability,Muhammad Khan; Shlok Channawar; Akshaj Gurugubelli; Girish Gupta; Aditya Shah,,,mechinterp2026.txt
+2,2026,paper,Interpretability Transfer from Language to Vision via Sparse Autoencoders,Alexey Kravets; Da Li; Chuan Li; Da Chen; Vinay Namboodiri,,,mechinterp2026.txt
+2,2026,paper,The Progress Helix Tracks Reasoning Depth in Language Models,Andrew Rufail; Andy Huang; Zarreen Reza; Henry Lue; Laurentia Liennart,,,mechinterp2026.txt
+2,2026,paper,The Refusal Residue: When Probes Catch Alignment Faking and When They Don't,Aman Mehta,,,mechinterp2026.txt
+2,2026,paper,The data manifold under the microscope,Marios Koulakis; Constantin Seibold,,,mechinterp2026.txt
+2,2026,paper,Scaling Laws for SAE Training Data,Nikita Koriagin; Nikita Balagansky; Daniil Gavrilov,,,mechinterp2026.txt
+2,2026,paper,Sparse Autoencoders are Capable LLM Jailbreak Mitigators,Yannick Assogba; Jacopo cortellazzi; Javier Abad; Pau Rodriguez; Xavi Suau; Arno Blaas,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Interpretability of Adversarial Suffixes Reveals Non-Robust Shortcuts of Safety Monitors,David S Cheung; Jason Vega; Hunar Pasricha; Brian Kim; Milind K Lalwani; Enyi Jiang; Gagandeep Singh,,,mechinterp2026.txt
+2,2026,paper,Geometry of Reason: Spectral Signatures of Valid Mathematical Reasoning,Valentin NOËL,,,mechinterp2026.txt
+2,2026,paper,Fixed Universal Transformer,Jingwen Liu; Alexandr Andoni; Daniel Hsu,,,mechinterp2026.txt
+2,2026,paper,Emergent Latent-State Computation under Stochastic Volatility,Coco Huang; Lulu Wang,,,mechinterp2026.txt
+2,2026,paper,How do Small Transformer Models Learn Hard Math Tasks?,Eshika Saxena; Kristin Lauter,,,mechinterp2026.txt
+2,2026,paper,The parameters in weight-sparse transformers are interpretable,Arnau Marin-Llobet; Stefan Heimersheim,,,mechinterp2026.txt
+2,2026,paper,Reasoning aligns language models to human inference,Gonçalo Guiomar; Elia Torre; Pehuen Moure; Victoria Shavina; Mario Giulianelli; Shih-Chii Liu; Valerio Mante,,,mechinterp2026.txt
+2,2026,paper,"LatentCompass: T2I Diffusion Steering via Orthogonal Attribute Spaces for Debiasing, Concept Erasure, and Red Teaming",Sepehr Dehdashtian; Mashrur M. Morshed; Milad Afshari; Jacob Seidman; Vishnu Boddeti,,,mechinterp2026.txt
+2,2026,paper,The Gradient Does Not See Rank: Rank-Indifference in Matrix-CODI on ProsQA,Samuel Larson,,,mechinterp2026.txt
+2,2026,paper,Cross-Model Circuit Discovery,Harrish Thasarathan; Matthew Kowal; Thomas Fel; Konstantinos Derpanis,,,mechinterp2026.txt
+2,2026,paper,Position: Interpretability Can Be Actionable,Hadas Orgad; Fazl Barez; Tal Haklay; Isabelle Lee; Marius Mosbach; Anja Reusch; Naomi Saphra; Byron Wallace; Sarah Wiegreffe; Eric Wong; Ian Tenney; Mor Geva,,,mechinterp2026.txt
+2,2026,paper,PLOT: Progressive Localization via Optimal Transport in Neural Causal Abstraction,Jonathn Chang; Arya Datla; Ziv Goldfeld,,,mechinterp2026.txt
+2,2026,paper,Residue-Level Attributions in Protein Allergenicity Models Do Not Recover Allergen Epitopes,Jianzhou Yao; Anxiong Song; Katja Baerenfaller; Damir Zhakparov,,,mechinterp2026.txt
+2,2026,paper,Moir: Let the Model Direct Its Own Story for Robust Cross-Domain Knowledge Editing,Jea Kwon; Jiwon Kim; Dong-Kyum Kim; MEEYOUNG CHA,,,mechinterp2026.txt
+2,2026,paper,Harmfulness Propagation Dynamics: Layer-wise Trajectories of Adversarial Intent in Large Language Models,Noor Islam S. Mohammad; Ulug Bayazit,,,mechinterp2026.txt
+2,2026,paper,How Large Reasoning Models Solve Problems: A Mechanistic Study on Tower of Hanoi,Yukang Yang; Mengdi Wang; Jonathan Cohen; Taylor Webb,,,mechinterp2026.txt
+2,2026,paper,When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models,Ding Zhang; Runtao Zhou; Wenqing Zheng; Rizal Fathony; C. Bayan Bruss; Chirag Agarwal,,,mechinterp2026.txt
+2,2026,paper,The Platonic Universe: Do Foundation Models See the Same Sky?,Trinidad Borrell; Steven Dillmann; Kshitij Duraphe; Furkan Eris; Ashod Khederlarian; Aman Kumar; Giovanni F Marraffini; Michael J Smith; Shashwat Sourav; Rocco Di Tella; John F. Wu,,,mechinterp2026.txt
+2,2026,paper,Censored LLMs as a Natural Testbed for Secret Knowledge Elicitation,Helena Casademunt; Bartosz Cywiński; Arya Jakkli; Samuel Marks; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Manifold Steering Reveals the Shared Geometry of Neural Network Representation and Behavior,Daniel Wurgaft; Can Rager; Matthew Kowal; Vasudev Shyam; Sheridan Feucht; Usha Bhalla; Tal Haklay; Eric Bigelow; Raphaël Sarfati; Thomas McGrath; Owen Lewis; Jack Merullo; Noah Goodman; Thomas Fel; Atticus Geiger; Ekdeep Singh Lubana,,,mechinterp2026.txt
+2,2026,paper,Steering at the Source: Style Modulation Heads for Robust Persona Control,Yoshihiro Izawa; Gouki Minegishi; Koshi Eguchi; Sosuke Hosokawa; Kenjiro Taura,,,mechinterp2026.txt
+2,2026,paper,Refusal Lives Downstream of Persona in Chat Models,Viola Zhong; Qirui Li,,,mechinterp2026.txt
+2,2026,paper,When Is an Attention Head a Computational Unit? Shared Circuits Despite Orthogonal Representations,Casper Christensen; Loren Amdahl-Culleton; Kyle Ray; Javan Tahir; Paul Riechers; Adam Shai,,,mechinterp2026.txt
+2,2026,paper,Not All Eval-Awareness is Equal: Capabilities Framing Predicts Compliance,Allison Zhuang; Santiago Aranguri,,,mechinterp2026.txt
+2,2026,paper,Finding Interpretable Prompt-Specific Circuits in Language Models,Gabriel Franco; Lucas M Tassis; Azalea Rohr; Mark Crovella,,,mechinterp2026.txt
+2,2026,paper,Metric Choice Determines Semantic Geometry in LLM Hidden States: A measurement Study of Hidden-State Geometry,Rui Gao; Velibor Bojkovic; Hilal AlQuabeh,,,mechinterp2026.txt
+2,2026,paper,Out of Context Obfuscation: What Facts Matter for Probe Evasion?,Fadi Benzaima; Faraz Ahmed; William Soylemez; Adrians Skapars; Rohan Gupta,,,mechinterp2026.txt
+2,2026,paper,Fine-Tuning Enhances Latent Metacognitive Capability in Language Models,Tristan Day; Christopher Ackerman,,,mechinterp2026.txt
+2,2026,paper,RouterInterp: Understanding Superposed Specialisation in Mixture of Experts Routing,Ilya Lasy; Nora Cai; Kola Ayonrinde,,,mechinterp2026.txt
+2,2026,paper,Sparsity Moves Computation: How FFN Architecture Reshapes Attention in Small Transformers,Gabriel Smithline; Chris Mascioli,,,mechinterp2026.txt
+2,2026,paper,NeuroFaith: Evaluating Mechanistic Faithfulness of LLM Free Text Self-Explanation at the Concept Level,Milan Bhan; Jean-Noël Vittaut; Nicolas CHESNEAU; Sarath Chandar; Marie-Jeanne Lesot,,,mechinterp2026.txt
+2,2026,paper,VASAE: Naming SAE Dictionary Directions with Vocabulary-Aligned Anchoring,Kairui Zhang; Ziwen Yu; Zahraa S Abdallah; Martha Lewis,,,mechinterp2026.txt
+2,2026,paper,Language Triggers Hijack Language Circuits: A Mechanistic Analysis of Backdoor Behaviors in Large Language Models,Théo Lasnier; Wissam Antoun; Francis Kulumba; Benoît Sagot; Djamé Seddah,,,mechinterp2026.txt
+2,2026,paper,"Different Heads, Same Fragile Tasks: A Cross-model Retrieval Head Correspondence",Ananya Anand; Harry Ilanyan; Ira Pathak; Derrick Sual; Eric Xia,,,mechinterp2026.txt
+2,2026,paper,Geometry-Adaptive Explainer for Faithful Dictionary-Based Interpretability under Distribution Shift,Sungjun Lim; Heedong Kim; Andrew Lee; Kyungwoo Song,,,mechinterp2026.txt
+2,2026,paper,How Language Models Choose Sides: Internal Representations of Instruction Hierarchy,Enrique Balp-Straffon; Chih-Hao Hsu; Rushiraj Gadhvi; Sunishchal Dev; Callum McDougall; Anusha Mujumdar,,,mechinterp2026.txt
+2,2026,paper,C-Δθ: Circuit-Restricted Weight Arithmetic for Selective Refusal,Aditya Kasliwal; Pratinav Seth; Vinay k Sankarapu,,,mechinterp2026.txt
+2,2026,paper,Iterative Distillation for Feature-Consistent Sparse Autoencoders,Cristina P Martin-Linares; Jonathan Ling,,,mechinterp2026.txt
+2,2026,paper,Why do Irrelevant Instructions Inhibit Refusal?,Sedona N Ewbank; Jakob Hansen,,,mechinterp2026.txt
+2,2026,paper,Disentangling meaning from language in LLM-based machine translation,Théo Lasnier; Armel Randy Zebaze; Djamé Seddah; Rachel Bawden; Benoît Sagot,,,mechinterp2026.txt
+2,2026,paper,Static Unit-Scale Bias Steering Transfers Poorly to a Reasoning-Distilled LLM,Bright Liu; Diya Sreedhar,,,mechinterp2026.txt
+2,2026,paper,Sink vs. diagonal patterns as mechanisms for attention switch and oversmoothing prevention,Peter Súkeník; Cristina Lopez Amado; Christoph Lampert; Marco Mondelli,,,mechinterp2026.txt
+2,2026,paper,Dual Path Attribution: Efficient Attribution for SwiGLU-Transformers through Layer-Wise Target Propagation,Lasse Marten Jantsch; Dong-Jae Koh; Seonghyeon Lee; Young-Kyoon Suh,,,mechinterp2026.txt
+2,2026,paper,FTC: Fourier Transcoder for Monosemantic Sparse Feature Decomposition in Vision Language Model,Kyeongjun Cho; Juheon Kang; Hyunseo Shin; Hongseok Oh; Wonseok Hwang,,,mechinterp2026.txt
+2,2026,paper,Do RAG Hallucination Probes Need the Context? An Answer-Only Audit,Atsuhi Magata; Makoto Shimomura,,,mechinterp2026.txt
+2,2026,paper,Sparse Fourier Regularization for Modular Arithmetic Models,Amogh Dalal; Adityasinh Rathod; Akshay Rangamani,,,mechinterp2026.txt
+2,2026,paper,A Geometric Account of Activation Steering,Georgii Aparin; Tatiana Gaintseva,,,mechinterp2026.txt
+2,2026,paper,Minionese: Comprehensive Benchmark and Mechanistic Study of Multilingual LLM Safety,Chigozirim Ifebi; Ayushi Mehrotra; Brent Kong,,,mechinterp2026.txt
+2,2026,paper,Fine-tuning with Harmfulness Probes Leads to Natural Refusals,Lena Libon; Alexander Panfilov; Ben Rank; Jonas Geiping; Maksym Andriushchenko,,,mechinterp2026.txt
+2,2026,paper,"Where Reliability Lives in Vision-Language Models: A Mechanistic Study of Attention, Hidden States, and Causal Circuits",Logan Mann; Ajit Saravanan; Ishan Dave; Shikhar Shiromani; Saadullah ismail; Yi Xia; Emily Huang,,,mechinterp2026.txt
+2,2026,paper,Is One Layer Enough? Understanding Inference Dynamics in Tabular Foundation Models,Amir Rezaei Balef; Mykhailo Koshil; Katharina Eggensperger,,,mechinterp2026.txt
+2,2026,paper,$\mathcal{D}^2$-Monitor: $\mathcal{D}$ynamic Safety Monitoring for $\mathcal{D}$iffusion LLMs via Hesitation-Aware Routing,Aoxi Liu; Yupeng Chen; James Oldfield; Guan Zhe Hong; Junchi Yu; Baoyuan Wu; Phil Torr; Adel Bibi,,,mechinterp2026.txt
+2,2026,paper,Decoding Alignment without Encoding Alignment: A critique of similarity analysis in neuroscience,Johannes Bertram; Luciano Dyballa; T. Anderson Keller; Savik Kinger; Steven W Zucker,,,mechinterp2026.txt
+2,2026,paper,Unveiling Memorization–Generalization Coexistence: A Case Study on Arithmetic Tasks with Label Noise,Linyu Liu; Pinyan Lu,,,mechinterp2026.txt
+2,2026,paper,"Architecture, Not Scale: Circuit Localization in Large Language Models",Sohan Venkatesh,,,mechinterp2026.txt
+2,2026,paper,Mirage Probes: Selective Construction of False Images in Vision Language Model Inference,Daniel Ben-Levi; Judah A Goldfeder; Weiliang Zhao; Raz Lapid; Amit LeVi; Allen Roush; Ravid Shwartz-Ziv; Hod Lipson,,,mechinterp2026.txt
+2,2026,paper,Probing Hybrid Language Models for In-Context Recall,Pol Puigdemont; Volkan Cevher,,,mechinterp2026.txt
+2,2026,paper,How Do LLMs Distinguish Normative Ethical Frameworks Internally?,Weilun Xu; Alexander M Rusnak; Frederic Kaplan,,,mechinterp2026.txt
+2,2026,paper,Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions,Andrew Lee; Fernanda Viégas; Martin Wattenberg,,,mechinterp2026.txt
+2,2026,paper,Monitoring the Internal Monologue: Probe Trajectories Reveal Reasoning Dynamics,Maciej Chrabaszcz; Aleksander Szymczyk; Marcin Sendera; Tomasz Trzcinski; Sebastian Cygert,,,mechinterp2026.txt
+2,2026,paper,Cross-Lingual Emergent Misalignment: Shared Multilingual Circuits Can Propagate Safety Failures,Akanksha Devkar; Anu Adesina; Ayesha Imran,,,mechinterp2026.txt
+2,2026,paper,Crosscoding Through Time: Sparse Feature Discovery Across Sequence Positions,Dmitry Manning-Coe; Han Xuanyuan; Aniket Deshpande; Andrii Shportko; William Fei,,,mechinterp2026.txt
+2,2026,paper,How Language Models Compute Negation: A Mechanistic Study of Factual Negation,Jongwook Yoon; Jongwon Lim; Yohan Jo,,,mechinterp2026.txt
+2,2026,paper,Beyond a Single Direction: Chain-of-Thought Disrupts Simple Steering of Refusal,Kia-Jüng Yang; Dominik Meier; Jiachen Zhao; Terry Ruas; Bela Gipp,,,mechinterp2026.txt
+2,2026,paper,Language Models Learn Universal Representations of Numbers and Why You Should Care,Michal Štefánik; Timothee Mickus; Marek Kadlčík; Bertram Højer; Michal Spiegel; Raúl Vázquez; Aman Sinha; Josef Kuchař; Philipp Mondorf; Pontus Stenetorp,,,mechinterp2026.txt
+2,2026,paper,Scale Determines Whether Language Models Organize Representation Geometry for Prediction,Weilun Xu,,,mechinterp2026.txt
+2,2026,paper,Interpreting Genomic Language Models using Sparse Autoencoders,Akira Nair; Jaehyun Joo; Jonghyun Lee; Lina Takemaru; Yidi Huang; Manu Shivakumar; Matthew Lee; Jaesik Kim; Sokratis Apostolidis; Dokyoon Kim,,,mechinterp2026.txt
+2,2026,paper,Backtracking is Decorative: A Mechanistic Account,Unai Zulaika; Miguel Fernandez-de-Retana; Rubén Sánchez Corcuera; Aritz Bilbao Jayo; Aitor Almeida,,,mechinterp2026.txt
+2,2026,paper,Contrastive Conceptor Activation Steering (COAST): Unlocking Vision-Language-Action Models through Hidden States,Miranda Miao; Subin Kim; Brandon Y Yang; Dinesh Jayaraman; Lyle Ungar,,,mechinterp2026.txt
+2,2026,paper,Valence–Arousal Subspace in LLMs: Circular Emotion Geometry and Multi-Behavioral Control,Lihao Sun; Lewen Yan; Xiaoya Lu; Andrew Lee; Jie Zhang; Jing Shao,,,mechinterp2026.txt
+2,2026,paper,Linear probes rely on textual evidence: Results from leakage mitigation studies in language models,Gerard B Corominas; Aman Neelappa; Shivam Raval,,,mechinterp2026.txt
+2,2026,paper,Geometry of Ordinal Representations in Language Models,Saksham Bassi; Sharvi Tomar,,,mechinterp2026.txt
+2,2026,paper,Analysis-by-Proxy: Localization Signals in VLMs Operating as Condition Encoders,Yoav Baron; Sara Dorfman; Roni Paiss; Daniel Cohen-Or; Or Patashnik,,,mechinterp2026.txt
+2,2026,paper,Representation Is Not Reliance: Concept-Based Causal Diagnostics of Shortcut Learning in Vision,Rene Gröbner; Stefan Arnold; Tobias Clement,,,mechinterp2026.txt
+2,2026,paper,"Building Fast, Evaluating Slow: Pipeline Choices Dominate Autointerpretability Score Variance",Sinie van der Ben; Neele Roch; Anna Hedström; Mennatallah El-Assady,,,mechinterp2026.txt
+2,2026,paper,Representational Depth of Evaluation Awareness Shifts With Scale in Open-Weight Language Models,Archit Manek,,,mechinterp2026.txt
+2,2026,paper,"Decompose Sparsely Where You Should, Absorb Densely Where You Should Not",Ruixuan Deng; Zehao Jin; Zekun Wang; Zihan Dong,,,mechinterp2026.txt
+2,2026,paper,A Critical Analysis of Color Neurons in Vision Models,Fernando Javier Aguilar Canto; Hiram Calvo; Ricardo Menchaca-Mendez,,,mechinterp2026.txt
+2,2026,paper,Emergent Analogical Reasoning in Transformers,Gouki Minegishi; Jingyuan Feng; Hiroki Furuta; Takeshi Kojima; Yusuke Iwasawa; Yutaka Matsuo,,,mechinterp2026.txt
+2,2026,paper,Discovering Cross-Language Reasoning Invariance in LLMs with Geometry-Invariant Sparse Autoencoders,Igor Bogdanov; Changcheng Huang,,,mechinterp2026.txt
+2,2026,paper,FLIP: Final Layer Inference-Time Probing for Vision--Language Models,Drandreb Earl Juanico; Rowel O Atienza,,,mechinterp2026.txt
+2,2026,paper,User Persona Subspaces Modulate Refusal Behavior in Language Models,Yan Zhou; Shichang Zhang; Zidi Xiong; Himabindu Lakkaraju,,,mechinterp2026.txt
+2,2026,paper,When Reasoning Traces Become Performative: Step-Level Evidence that Chain-of-Thought Is an Imperfect Oversight Channel,Wenkai Li; Fan Yang; Ananya Hazarika; Shaunak A Mehta; Koichi Onoue,,,mechinterp2026.txt
+2,2026,paper,Decomposing Query-Key Feature Interactions Using Contrastive Covariances,Andrew Lee; Yonatan Belinkov; Fernanda Viégas; Martin Wattenberg,,,mechinterp2026.txt
+2,2026,paper,Where’s the Plan? Locating Latent Planning in Language Models with Lightweight Mechanistic Interventions,Nicole H. Ma; Nick Rui,,,mechinterp2026.txt
+2,2026,paper,Transformers learn factored representations,Adam Shai; Loren Amdahl-Culleton; Casper Christensen; Henry R Bigelow; Fernando Rosas; Alexander Boyd; Eric Alt; Kyle Ray; Paul Riechers,,,mechinterp2026.txt
+2,2026,paper,Sparse Autoencoders for LoRA-Adapted CLIP Under Domain Shift,Sunayana Samavedam; Deepika Vemuri; Venkat A Amula; P J Narayanan,,,mechinterp2026.txt
+2,2026,paper,When Does Interleaving Prevent Emergent Misalignment?,Samy Mammeri; Rose N Kwon; Chen Sun; Sabyasachi Sahoo; Christian Gagne; Thomas Jiralerspong,,,mechinterp2026.txt
+2,2026,paper,Are Sparse Autoencoder Benchmarks Reliable?,David Chanin,,,mechinterp2026.txt
+2,2026,paper,Sample-Level White-Box Detection of Alignment Faking,Lakshya Chaudhry; Tianqin Meng; Anthony Nguyen; Yashraj Panwar; Yuqi Sun; Zhuofan Ying,,,mechinterp2026.txt
+2,2026,paper,Probing Perturbation Invariance in DINOv2: Mechanistic Gaps Between Real and Generated Image Representations,Alina Labaz; Taras Rumezhak,,,mechinterp2026.txt
+2,2026,paper,The Discrete Log Clock: How a Transformer Learns Modular Multiplication,Huu Danh Nguyen,,,mechinterp2026.txt
+2,2026,paper,Reading Calibrated Uncertainty from Language Model Trajectories,Aliai Eusebi; Alexander Herzog; Xiaoyu Liang; Marie Vasek; Enrico Mariconti; Lorenzo Cavallaro,,,mechinterp2026.txt
+2,2026,paper,Spectral Guardrails: Detecting Prompt Injection via Attention Graph Fracture in Large Language Models,Charly K Capo-Chichi; Ghanem AMARI; Valentin NOËL,,,mechinterp2026.txt
+2,2026,paper,Sparse Groundings: A Benchmark for Auditing Visual Representation Claims,Felipe Parodi; Melanie Segado,,,mechinterp2026.txt
+2,2026,paper,Detection Without Suppression: A Sign Flip in IOI Circuit Formation,Tejas Dahiya; Cole Blondin,,,mechinterp2026.txt
+2,2026,paper,"Reasoning Models Know What’s Important, and Encode It in Their Activations",Yaniv Nikankin; Martin Tutek; Tomer Ashuach; Jonathan S Rosenfeld; Yonatan Belinkov,,,mechinterp2026.txt
+2,2026,paper,Scalable Circuit Learning for Interpreting Large Language Models,Naiyu Yin; Dennis Wei; Tian Gao; Amit Dhurandhar; Karthikeyan Natesan Ramamurthy; Yue Yu,,,mechinterp2026.txt
+2,2026,paper,Adaptive and interpretable two-sample test as a batch-level tool for AI safety,Gaia Grosso; Arnau Marin-Llobet; Demba Ba,,,mechinterp2026.txt
+2,2026,paper,Inducing post-hoc chain-of-thought reasoning in LLMs on multiple-choice question answering tasks,Luan Fletcher; Sandro Pezzelle; Michael Hanna,,,mechinterp2026.txt
+2,2026,paper,Latent Introspection: Models Can Detect Prior Concept Injections,Theia Pearson-Vogel; Martin Vanek; Raymond Douglas; Jan Kulveit,,,mechinterp2026.txt
+2,2026,paper,ReasonOps: Operator Segmentation for LLM Reasoning Traces,Daniel Lee; Owen Queen; James Zou,,,mechinterp2026.txt
+2,2026,paper,Pretraining Numerical Frequency and Number-Line in Language Models,Mohammed Ibrahim Awad; Ahmed Elshehaby; Velibor Bojkovic; Hilal AlQuabeh,,,mechinterp2026.txt
+2,2026,paper,Interpreting Physics in Video World Models,Sonia Joseph; Quentin Garrido; Randall Balestriero; Matthew Kowal; Thomas Fel; Shahab Bakhtiari; Blake Richards; Michael Rabbat,,,mechinterp2026.txt
+2,2026,paper,Don't Lose Focus: Activation Steering via Key-Orthogonal Projections,Haoyan Luo; Mateo Espinosa Zarlenga; Mateja Jamnik,,,mechinterp2026.txt
+2,2026,paper,Latent Mechanisms of Code-Switching in Large Language Models,Ryo Mitsuhashi; Sabri Boughorbel; Majd Hawasly,,,mechinterp2026.txt
+2,2026,paper,Interaction-Aware Influence Functions for Group Attribution,Jaeseung Heo; Kyeongheung Yun; Youngbin Choi; SEHYUN HWANG; Jungseul Ok; Dongwoo Kim,,,mechinterp2026.txt
+2,2026,paper,"Reasoning Phases Are Continuous, Not Discrete: Evidence from Switching Linear Dynamical Systems Applied to Chain-of-Thought Residual Streams",Manan Gupta; Dhruv Kumar,,,mechinterp2026.txt
+2,2026,paper,Circuit Oracle: Automating Attribution Graph Analysis via Natural-Language Queries,Hong Kiat Tan; Shariar Kabir; Swastik Agrawal; Sai V Reddy Chereddy; Sriram Balasubramanian,,,mechinterp2026.txt
+2,2026,paper,OPIUM: Mitigating Steering Externalities and Over-Refusal via Dual Objective Latent Optimization,Kavin Aravindan; Arihant Rastogi; Aadi Prasad; Krishak Aneja; Saiyam Jain; Vaishnavi Shivkumar; Ponnurangam Kumaraguru,,,mechinterp2026.txt
+2,2026,paper,Circuit Tracing in Autoregressive Protein Language Models,Darin Tsui; William Deinzer; Daniel Saeedi; Amirali Aghazadeh,,,mechinterp2026.txt
+2,2026,paper,Demystifying Classifier-Free Guidance for Auto-Regressive Image Generation,Zhiling Zhou; Jiachun Pan; Fengzhuo Zhang; Dirk Bergemann; Zhuoran Yang,,,mechinterp2026.txt
+2,2026,paper,MIDSTEER: Optimal Affine Framework for Steering Generative Models,Tatiana Gaintseva; Andrew Stepanov; Ziquan Liu; Martin Benning; Gregory Slabaugh; Jiankang Deng; Ismail Elezi,,,mechinterp2026.txt
+2,2026,paper,In-Context Learning Amplifies a Latent Symbolic Circuit,Melissa Wessel,,,mechinterp2026.txt
+2,2026,paper,Predictable Steering: Leveraging Geometric Proxies for Layer Selection and Per-Instance Success Prediction,Nishkal Hundia; Swastik Agrawal; Navita Goyal; Sarah Wiegreffe,,,mechinterp2026.txt
+2,2026,paper,Long Range Dependency Understanding in State Space Models,Srividya Ravikumar; Shweta Verma; Abhinav Anand; Mira Mezini,,,mechinterp2026.txt
+2,2026,paper,Vision-Language Binding in In-Context Image Generation,Chris Ge; Rohit Gandikota; Antonio Torralba; Tamar Rott Shaham,,,mechinterp2026.txt
+2,2026,paper,Cross-Layer Transcoders are incentivized to learn Unfaithful Circuits,Georg Lange; Rick Goldstein,,,mechinterp2026.txt
+2,2026,paper,Arithmetic in the Wild: Llama uses Base-10 Addition to Reason About Cyclic Concepts,Sheridan Feucht; Tal Haklay; Usha Bhalla; Daniel Wurgaft; Can Rager; Jack Merullo; Thomas McGrath; Raphaël Sarfati; Owen Lewis; Ekdeep Singh Lubana; Thomas Fel; Atticus Geiger,,,mechinterp2026.txt
+2,2026,paper,Round-Trip Latent Geometry in Diffusion VAEs Enables Covert Channels,Catherine Ge-Wang; Tushar Nagar; Joy Z. Yang,,,mechinterp2026.txt
+2,2026,paper,When Reading the Chain of Thought Falls Short: A Testbed for Reasoning Trace Analysis,Daria Ivanova; Riya Tyagi; Josh Engels; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Non-linear Interventions on Large Language Models,Sangwoo Kim,,,mechinterp2026.txt
+2,2026,paper,Transformers Linearly Represent Highly Structured World Models,Roman Kniazev; Nathanaël Fijalkow,,,mechinterp2026.txt
+2,2026,paper,"What, Where, and How: Probing Spatiotemporal Representations in Video Foundation Models",Sharon Musa; Fereshteh Forghani; Harrish Thasarathan; Sonia Joseph; Matthew Kowal; Konstantinos Derpanis,,,mechinterp2026.txt
+2,2026,paper,Structural Locality Differentiates Residue-Tokenised Bidirectional and Causal Protein Language Model Families,Wei Gao; Alex J Fedorec,,,mechinterp2026.txt
+2,2026,paper,Current Activation Oracles Are Hard to Use on Safety-Relevant Tasks,Arya Jakkli; Senthooran Rajamanoharan; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Size Doesn't Matter: Cosine-Scored Sparse Autoencoders,Silen Naihin; Lev Stambler,,,mechinterp2026.txt
+2,2026,paper,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,Chen Xiong; Zhiyuan He; Pin-Yu Chen; Ching-Yun Ko; Tsung-Yi Ho,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Evidence for Spectral Structures in Prior-Data Fitted Networks,Kaustubh Sharma; Srijan Tiwari; Ojasva Nema; Parikshit Pareek,,,mechinterp2026.txt
+2,2026,paper,Induction Meets Biology: Mechanisms of Repeat Detection in Protein Language Models,Gal Pomerants; Yaniv Nikankin; Anja Reusch; Tomer Tsaban; Ora Schueler-Furman; Yonatan Belinkov,,,mechinterp2026.txt
+2,2026,paper,PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding,Panagiotis Koromilas; Andreas Demou; James Oldfield; Yannis Panagakis; Mihalis Nicolaou,,,mechinterp2026.txt
+2,2026,paper,Building Better Activation Oracles,Jan Bauer; Celeste De Schamphelaere; Adam Karvonen; Niclas Luick; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Automated Attribution Graph Interpretation via Probe Prompting,Giuseppe Birardi; Gonçalo Paulo,,,mechinterp2026.txt
+2,2026,paper,The Dead Salmons of AI Interpretability,Maxime Méloux; Giada Dirupo; François Portet; Maxime Peyrard,,,mechinterp2026.txt
+2,2026,paper,Attacking the Representation Manifold: A Mechanistic Study of Adversarial Robustness in Modular Addition,Edward Stevinson; Lucas Prieto,,,mechinterp2026.txt
+2,2026,paper,Routing-Mediated Structural Pseudo-Alignment in Sparse Mixture-of-Experts,Junyu Ren; Su Hyeong Lee; Risi Kondor,,,mechinterp2026.txt
+2,2026,paper,Mixture-of-Steering Vectors (MoSV): Sparse Gating for Compositional Hallucination Mitigation,Vedant Srinivas; Daniel Lee; Feolu Kolawole,,,mechinterp2026.txt
+2,2026,paper,Hierarchical Concept Geometry in Language Representations Emerges from Word Co-occurrence,Andres Nava; Matthieu Wyart,,,mechinterp2026.txt
+2,2026,paper,Singular Vectors of Attention Heads Align with Features,Gabriel Franco; Carson Loughridge; Mark Crovella,,,mechinterp2026.txt
+2,2026,paper,The Dark Subspace of Fine-Tuning Memorisation,Niloy Purkait; Gonzalo Nápoles; Emmanuel Keuleers; Henry Brighton,,,mechinterp2026.txt
+2,2026,paper,What Do Mixture-of-Depth Routers Learn? Routing Patterns in Gemma 2,Stein Pleiter; Ege Erdogan; Ana Lucic,,,mechinterp2026.txt
+2,2026,paper,Additive Relational Bindings in Transformers: What Sparse Autoencoders Miss,Sebastian Hönig; Kushal Jain; Su Ji Park; Bart Bussmann; Patrick Leask,,,mechinterp2026.txt
+2,2026,paper,"The ACUTE Protocol: Operationalizing Language Model Activations for Better Calibration, Utility, and Trust",Nishant Subramani; Palash Goyal; Yiwen Song; Mani Malek; Yuan Xue; Tomas Pfister; Hamid Palangi,,,mechinterp2026.txt
+2,2026,paper,Do Clinical VLMs Need Dense Visual Tokens? Probing Spatial Grounding in Radiology Report Generation,L. Julián Lechuga López; Tim G. J. Rudner; Farah E. Shamout,,,mechinterp2026.txt
+2,2026,paper,LAWFUL: Law-Aligned Witness for Faithful Use of Latents,Kevin Chen; Kenneth Parker; Anish Arora,,,mechinterp2026.txt
+2,2026,paper,Predicting Future Behaviors in Reasoning Models Enables Better Steering,Evgenii Kortukov; Piotr Komorowski; Florian Klein; Paula Engl; Gabriele Sarti; Seong Joon Oh; Sebastian Lapuschkin; Wojciech Samek,,,mechinterp2026.txt
+2,2026,paper,Lossy Superposition: Predicting Compositional Errors Without Seeing Inputs,Jennifer M Lu; Ruochen Zhang; Isabelle Lee; David Alvarez-Melis; Ellie Pavlick; Naomi Saphra,,,mechinterp2026.txt
+2,2026,paper,Stress Tests REVEAL Fragile Temporal and Visual Grounding in Video-Language Models,Sethuraman T V; Savya Khosla; Aditi Tiwari; Vidya Ganesh; Rakshana Jayaprakash; Aditya Jain; Vignesh Srinivasakumar; Onkar Susladkar; Srinidhi Sunkara; Aditya Shanmugham; Abbaas Alif Mohamed Nishar; Rakesh Vaideeswaran Mahesh; Simon Jenni; Derek Hoiem,,,mechinterp2026.txt
+2,2026,paper,Reinforcement Learning in Language Models Recruits a Shared Functional Welfare Axis,Andy Q Han; David J Chalmers; Pavel Izmailov,,,mechinterp2026.txt
+2,2026,paper,Position: Use Sparse Autoencoders to Discover Unknowns,Kenny Peng; Rajiv Movva; Jon Kleinberg; Emma Pierson; Nikhil Garg,,,mechinterp2026.txt
+2,2026,paper,"Position: Don't Just ""Fix it in Post'': A Science of AI Must Study Learning Dynamics",Stella Biderman; Mohammad Aflah Khan; Niloofar Mireshghallah; Catherine Arnett; Fazl Barez; Naomi Saphra,,,mechinterp2026.txt
+2,2026,paper,The Geometric Wall: Manifold Structure Predicts Layerwise Sparse Autoencoder Scaling Laws,Eslam Zaher; Maciej Trzaskowski; Quan Nguyen; Fred Roosta,,,mechinterp2026.txt
+2,2026,paper,Negative Before Positive: Asymmetric Valence Processing in Large Language Models,Sohan Venkatesh,,,mechinterp2026.txt
+2,2026,paper,MetaOthello: A Controlled Study of Multiple World Models in Transformers,Aviral Chawla; Galen Hall; Juniper Lovato,,,mechinterp2026.txt
+2,2026,paper,Fast Multi-dimensional Refusal Subspaces via RFM-AGOP,Thomas Winninger,,,mechinterp2026.txt
+2,2026,paper,Retrieval Heads Meet Vision: Uncovering How VLMs Locate and Extract Visual Information,Chanho Park; Daehyeon Choi; Jihyun Lee; Minhyuk Sung,,,mechinterp2026.txt
+2,2026,paper,Spectral Stratification of Semantic Abstraction in Vision-Language Models,Jeonghwan Cheon; Marin Vogelsang; Lukas Vogelsang; Pawan Sinha,,,mechinterp2026.txt
+2,2026,paper,Model Incrimination: Investigating Whether Concerning Behavior Reﬂects Misalignment,Gerson Kroiz; Aditya Singh; Senthooran Rajamanoharan; Neel Nanda,,,mechinterp2026.txt
+2,2026,paper,Steering as Implicit Low-Rank Finetuning: A theoretical Framework for Activation Steering in Transformers,Ender D Isik; Ayse Sila Okcu,,,mechinterp2026.txt
+2,2026,paper,Localizing and Evaluating Multinomial Concepts with Affine Subspaces,Divya Appapogu; Freya Behrens; Yonatan Belinkov; Aaron Mueller,,,mechinterp2026.txt
+2,2026,paper,Multi-Granular Node Pruning for Causal Circuit Discovery,Muhammad Umair Haider; Hammad Rizwan; Hassan Sajjad; A.B. Siddique,,,mechinterp2026.txt
+2,2026,paper,Gating Enables Curvature: A Geometric Expressivity Gap in Attention,Satwik Bathula; Anand Joshi,,,mechinterp2026.txt
+2,2026,paper,Multiplication Beyond Groups: Stratified Fourier Mechanisms in Transformer Circuits,Zitong Chen; Junaid Hasan; Akhil Srinivasan; Hemkesh Bandi; Jarod Alper,,,mechinterp2026.txt
+2,2026,paper,Mechanistically Interpreting Compression in Vision-Language Models,Veeraraju Elluru; Arth Ashish Singh; Roberto Aguero; Debojyoti Das; Hreetam Paul; Ajay Agarwal,,,mechinterp2026.txt
+2,2026,paper,Mechanistic Analysis and Inference-Time Control of Modality Conflict in VLMs,Jiahang He; Dia'a AL-Dweikat; Artur Shyutts; Abdullah AlDahoul; Oyedeji Sonuga; Kevin Zhu; Ruizhe Li; Anusha Mujumdar,,,mechinterp2026.txt
+2,2026,paper,Do Thinking Tokens Help with Safety?,Narutatsu Ri; Abhishek Panigrahi; Sanjeev Arora,,,mechinterp2026.txt
+2,2026,paper,ProtoMech: Protein Circuit Tracing via Cross-layer Transcoders,Darin Tsui; Kunal Talreja; Daniel Saeedi; Amirali Aghazadeh,,,mechinterp2026.txt
+2,2026,paper,Discovering Mechanisms in Tokenized Graph Transformers,Yong-Min Shin; Dae-Woong Jeong; Sehui Han,,,mechinterp2026.txt
+2,2026,paper,LLM Jailbreaks Exploit Attention Sinks,Jonah Mackey; Stephen Zhang; Vardan Papyan,,,mechinterp2026.txt
+2,2026,paper,Crosscoders Identify Shared or Specific Features between the Human Brain and Language Models,Koshiro Aoki; Itsuki Hamada; Naho Orita; Daisuke Kawahara; Hiromu Sakai,,,mechinterp2026.txt
+2,2026,paper,Identifying latent algorithms in Transformers via RASP,Rimon Melamed; H. Howie Huang,,,mechinterp2026.txt
+2,2026,session,Talks and panels,,,,mechinterp2026.txt
+2,2026,talk,Conditional Dependence Structure in Sparse Autoencoder Features,Zachary Maas,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Cross-Architecture CKA Reveals Where Sequence Models Converge and Diverge on Synthetic Mechanistic Tasks,Harsh Rathva,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Linear Pin Representations and the Limits of Patching Evidence in a Searchless Chess Transformer,Lucas Fugate,Talks and panels,,mechinterp2026.txt
+2,2026,talk,LLM Abliteration Prevention Via Refusal Aliases,Nathan Truong,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Sycophancy Is Often a Single-Layer Phenomenon: Spectral Diagnosis and Training-Free Weight Surgery in LLMs,Valentin NOËL,Talks and panels,,mechinterp2026.txt
+2,2026,talk,How Optimality Structures Sparse Dictionaries: A Theory for Understanding SAE Representations,Will Dorrell,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Transformers as Communication Systems: Controlling Information Flow with Bottlenecks,Kieran A Murphy,Talks and panels,,mechinterp2026.txt
+2,2026,talk,"Row-Attention Extracts, Column-Attention Projects: How ConTextTab Solves In-Context Linear Classification",Julian Aßmann,Talks and panels,,mechinterp2026.txt
+2,2026,talk,The Hitchhiker’s Guide to Mechanistic Interpretability of Vision-Language-Action Models,Aryan Goyal,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Low-Dimensional Document Structure Subspaces in Specialized vs. Emergent OCR Models: A Mechanistic Interpretability Study of Three Architectures,Guus Bouwens,Talks and panels,,mechinterp2026.txt
+2,2026,talk,"When Monitors Fail, the Model Still Knows: Probing Obfuscated Reasoning in LLMs",Sree Harsha Tanneru,Talks and panels,,mechinterp2026.txt
+2,2026,talk,The learning dynamics of geometric structure in transformers,Marmik Chaudhari,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Two Refusals or One? Disentangling Safety and Epistemic Abstention Directions in Language Model Activations,Muhammad Aaliyan,Talks and panels,,mechinterp2026.txt
+2,2026,talk,A Compositional Calculus for Semantic Synergy in Language Model Embeddings,Abel Jansma,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Verifiable Explanations Cannot Be Much Smaller Than the Behavior They Explain,Shervin Ghasemlou,Talks and panels,,mechinterp2026.txt
+2,2026,talk,When Circuits Are Too Broad: Unit Tests for Mechanistic Interpretability,Muhammet A Yagiz,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Compiling to transformers,Joey Velez-Ginorio,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Mechanistic Interpretability of Loop Control-Flow Generation,Aryan Kashyap,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Evaluating Sparse Autoencoders in a Structured Continuous Model: Concept Recovery in Implied-Volatility Forecasting,Mert Guney,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Ghost Tracks: Hypothesis Competition in Sparse Feature Space as a Preliminary Signal of LLM Hallucinations,Khurram Khalil,Talks and panels,,mechinterp2026.txt
+2,2026,talk,MechInterp for Recurrent Computation: Time-Resolved Circuit Discovery in RNNs,Aishwarya Balwani,Talks and panels,,mechinterp2026.txt
+2,2026,talk,"Causal State Variables in V-JEPA 2 Latents: Discovery, Intervention, and Portability",Guus Bouwens,Talks and panels,,mechinterp2026.txt
+2,2026,talk,How Training Window Length Shapes Neural Language Model Weights,Zacharie Bugaud,Talks and panels,,mechinterp2026.txt
+2,2026,talk,On the Geometric Structure of Token–Token Interactions in Deep Language Models,Jun-Sik Yoo,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Layer-Wise Category Structure in Large Language Models : A Cross-Architecture Analysis of Feature Decodability,Guus Bouwens,Talks and panels,,mechinterp2026.txt
+2,2026,talk,"Hallucination-Induction, Not Calibration: When Multi-Feature SAE Steering Looks Like It Works",Caio S Vicentino,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Reconstruction Converges Before Decoder Reproducibility in Sparse Autoencoders,Bright Liu,Talks and panels,,mechinterp2026.txt
+2,2026,talk,GRAFT: Geometric Representations of Alignment’s Fingerprint in Transformer Belief Trajectories,PARTHA PRATIM SAHA,Talks and panels,,mechinterp2026.txt
+2,2026,talk,Steerable but Not Decodable: Function Vectors Operate Beyond the Logit Lens,Mohammed S Nadaf,Talks and panels,,mechinterp2026.txt
+2,2026,session,Organizers,,,,mechinterp2026.txt
+2,2026,talk,Organizing committee,Andrew Lee (organizer); Ivan Arcuschin (organizer),Organizers,,mechinterp2026.txt

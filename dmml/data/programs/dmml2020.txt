@@ -1,0 +1,20 @@
+# DMML 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5738 (read 2026-12-23)
+Monitoring and explainability of models in production | Janis Klaise {Janis Klaise Dblpcafxcjfc}; Arnaud Van Looveren {Arnaud Van Looveren Dblpceexcfjb}; Clive Cox {Clive Cox Dblpcixeicc}; Giovanni Vacanti {Giovanni Vacanti Dblpcfjxbbgb}; Alexandru Coca {Alexandru Coca Dblpchaxddcj}
+Not Your Grandfather's Test Set: Reducing Labeling Effort for Testing | Begum Taskazan {Begum Taskazan Dblpchaxaeei}; Jirí Navrátil {Jirí Navrátil Dblpaaxgiayb}; Matthew Arnold {Matthew Arnold Dblphixgejf}; Anupama Murthi {Anupama Murthi Dblpcebxfeca}; Ganesh Venkataraman {Ganesh Venkataraman Dblpafxgjaj}; Benjamin Elder {Benjamin Elder Dblpcdexhfbb}
+Carbontracker: Tracking and Predicting the Carbon Footprint of Training Deep Learning Models | Lasse F. Wolff Anthony {Lasse F. Wolff Anthony Dblpchaxaabb}; Benjamin Kanding {Benjamin Kanding Dblpcgjxjjij}; Raghavendra Selvan {Raghavendra Selvan Dblpbidxjaeb}
+Serverless inferencing on Kubernetes | Clive Cox {Clive Cox Dblpcixeicc}; Dan Sun {Dan Sun Dblphexddhc}; Ellis Tarn {Ellis Tarn Dblpchaxccef}; Animesh Singh {Animesh Singh Dblpcffxgcde}; Rakesh Kelkar {Rakesh Kelkar Dblpchaxiebj}; David Goodwin {David Goodwin Dblpjhxfai}
+PareCO: Pareto-aware Channel Optimization for Slimmable Neural Networks | Ting-Wu Chin {Ting-Wu Chin Dblpbjjxigda}; Ari S. Morcos {Ari S. Morcos Dblpcbhxdhca}; Diana Marculescu {Diana Marculescu Dblpfjxchbf}
+Technology Readiness Levels for Machine Learning Systems | Alexander Lavin {Alexander Lavin Dblpbgdxbiai}; Ciarán M. Gilligan-Lee {Ciarán M. Gilligan-Lee Dblpcidxeibd}; Alessya Visnjic {Alessya Visnjic Dblpcidxefhh}; Siddha Ganju {Siddha Ganju Dblpbjjxcdde}; Dava J. Newman {Dava J. Newman Dblpffxgbeb}; Sujoy Ganguly {Sujoy Ganguly Dblpcchxeegf}; Danny Lange {Danny Lange Dblpcchxccdi}; Atilim Günes Baydin {Atilim Günes Baydin Dblpdhxdcfi}; Amit Sharma {Amit Sharma Dblphcxcfeayh}; Adam Gibson {Adam Gibson Dblpcidxejad}; Yarin Gal {Yarin Gal Dblpghxjahg}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}; Chris Mattmann {Chris Mattmann Dblpmxchrismattmann}; James Parr {James Parr Dblpchixcebb}
+@session Talks and panels |
+@talk Deploying Machine Learning Models in a Developing Country | Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh}
+@talk System-wide Monitoring Architectures with Explanations | Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei}
+@talk Bridging the gap between research and production in machine learning | Huyen Nguyen
+@talk Gradient-Based Monitoring of Learning Machines | Lang Liu {Lang Liu Dblpbfaxcgeb}
+@talk Do You Sign Your Model? | Omid Aramoon {Omid Aramoon Dblpcbexjjad}
+@talk Conservative Exploration in Bandits and Reinforcement Learning | Mohammad Ghavamzadeh {Mohammad Ghavamzadeh Dblpiixgdij}
+@talk Successful Data Science in Production Systems: It’s All About Assumptions | Nevena Lalic
+@panel Open Problems Panel | Alessandra Tosi {Alessandra Tosi Dblpbcjxibjb}; Nathan Korda {Nathan Korda Dblpijxbbegi}; Yuzhui Liu; Zhenwen Dai {Zhenwen Dai Dblphcxdjfe}; Alexander Lavin {Alexander Lavin Dblpbgdxbiai}; Erick Galinkin {Erick Galinkin Dblpcgixfhcd}; Camylle Lanteigne {Camylle Lanteigne Dblpcghxcddb}
+@panel Panel discussion | Neil Lawrence {Neil Lawrence Dblpcbixjhhh}; Mohammad Ghavamzadeh {Mohammad Ghavamzadeh Dblpiixgdij}; Leilani Gilpin {Leilani Gilpin Dblpcbfxiiei}; Huyen Nguyen; Ernest Mwebaze {Ernest Mwebaze Dblpcdxicjh}; Nevena Lalic
+@session Organizers |
+@talk Organizing committee | Alessandra Tosi {Alessandra Tosi Dblpbcjxibjb} [organizer]; Nathan Korda {Nathan Korda Dblpijxbbegi} [organizer]; Neil Lawrence {Neil Lawrence Dblpcbixjhhh} [organizer]

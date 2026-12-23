@@ -10,4 +10,8 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2024, dates: "May 7-11, 2024", place: "Vienna, Austria", web: "https://iclr.cc/virtual/2024/workshop/20587", program: "dmlr2024.txt", checked: true, host: iclr}
+- {n: 1, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/virtual/2021/workshop/21860", program: "dmlr2021.txt", checked: true, host: neurips}
+- {n: 2, year: 2022, dates: "July 17-23, 2022", place: "Baltimore, MD, USA", web: "https://icml.cc/virtual/2022/workshop/13477", program: "dmlr2022.txt", checked: true, host: icml}
+- {n: 3, year: 2023, dates: "July 23-29, 2023", place: "Honolulu, HI, USA", web: "https://icml.cc/virtual/2023/workshop/21492", program: "dmlr2023.txt", checked: true, host: icml}
+- {n: 4, year: 2024, dates: "May 7-11, 2024", place: "Vienna, Austria", web: "https://iclr.cc/virtual/2024/workshop/20587", program: "dmlr2024iclr.txt", checked: true, host: iclr}
+- {n: 5, year: 2024, dates: "July 21-27, 2024", place: "Vienna, Austria", web: "https://icml.cc/virtual/2024/workshop/29961", program: "dmlr2024icml.txt", checked: true, host: icml}

@@ -58,7 +58,7 @@ neuralcomp	Neural Compression	Neural Compression: From Information Theory to App
 haet	HAET	Hardware-Aware Efficient Training of Deep Learning Models	training networks faster and cheaper on real chips
 srml	SRML	Socially Responsible Machine Learning	programs that are fair, private, safe and open to explanation
 ai4abm	AI4ABM	AI for Agent-Based Modelling	simulations of many small actors, such as buyers or drivers, helped by learning
-dmlr	DMLR	Data-centric Machine Learning Research	better data instead of bigger networks
+dmlr	DMLR (DCAI, DataPerf)	Data-centric Machine Learning Research	better data instead of bigger networks
 r2fm	R2-FM	Reliable and Responsible Foundation Models	big general models that can be trusted
 fmwild	FM-Wild	Foundation Models in the Wild	big general models in real life, outside the laboratory
 gram	GRaM	Geometry-grounded Representation Learning and Generative Modeling	networks that respect shapes, turns and other laws of geometry
@@ -66,3 +66,19 @@ ttu	TTU (MAT, PUT)	Test-Time Updates	models that go on learning while they are b
 africanlp	AfricaNLP	Workshop on African Natural Language Processing	computers that read and speak African languages
 dlg4nlp	DLG4NLP	Deep Learning on Graphs for Natural Language Processing	texts drawn as networks of linked words
 aiwild	AIWILD	Agents in the Wild: Safety, Security, and Beyond	safety of programs that act alone
+mlretro	ML Retrospectives	ML Retrospectives, Surveys and Meta-Analyses	researchers look back at their own papers
+larel	LaReL	Language and Reinforcement Learning	learning to act with the help of words
+xc	Extreme Classification	Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces	choosing among millions of labels
+mechinterp	Mech Interp	Mechanistic Interpretability Workshop	taking a trained network apart to see how it computes its answers
+lm4plan	LM4Plan	Planning in the Era of Language Models	making plans of many steps with the help of language models
+tpdp	TPDP	Theory and Practice of Differential Privacy	answers about many people that give away nothing about any one of them
+eiml	EIML	Epistemic Intelligence in Machine Learning	machines that know what they do not know
+colorai	CoLoRAI	Connecting Low-Rank Representations in AI	big tables of numbers written as products of small ones
+bmaw	BMAW	Bayesian Modelling Applications Workshop	networks of probabilities at work on real problems
+evalml	Evaluation Methods	Workshop on Evaluation Methods for Machine Learning	how to measure fairly which learning method is better
+mml	MML	International Workshop on Machine Learning and Music	learning from music: who plays, which style, which chord comes next
+planlearn	PlanLearn	Planning to Learn Workshop	building a learning system out of several steps and choosing the steps by experience
+mlis	MLIS	Machine Learning for Interactive Systems	programs and robots that learn while they talk and work with people
+mud	MUD	International Workshop on Mining Urban Data	learning from the data of a city: traffic, sensors, messages of the citizens
+mlgraphs	MLG	International Workshop on Mining and Learning with Graphs	learning from data in the form of networks
+aaip	AAIP	Workshop on Approaches and Applications of Inductive Programming	writing a program from examples of what it must do

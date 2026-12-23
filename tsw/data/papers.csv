@@ -9,5 +9,20 @@ edition,year,kind,title,people,session,track,programme
 2,2016,paper,"Exploring and measuring non-linear correlations: Copulas, Lightspeed Transportation and Clustering",Gautier Marti; Sébastien Andler; Frank Nielsen; Philippe Donnat,,,tsw2016.txt
 2,2016,session,Organizers,,,,tsw2016.txt
 2,2016,talk,Organizing committee,Oren Anava (organizer); Marco Cuturi (organizer); Azadeh Khaleghi (organizer); Vitaly Kuznetsov (organizer); Alexander Rakhlin (organizer),Organizers,,tsw2016.txt
-3,2017,session,Organizers,,,,tsw2017.txt
-3,2017,talk,Organizing committee,Vitaly Kuznetsov (organizer); Oren Anava (organizer); Scott Yang (organizer); Azadeh Khaleghi (organizer),Organizers,,tsw2017.txt
+3,2017,session,Organizers,,,,tsw2017icml.txt
+3,2017,talk,Organizing committee,Vitaly Kuznetsov (organizer); Yan Liu (organizer); Scott Yang (organizer); Rose Yu (organizer),Organizers,,tsw2017icml.txt
+4,2017,session,Organizers,,,,tsw2017neurips.txt
+4,2017,talk,Organizing committee,Vitaly Kuznetsov (organizer); Oren Anava (organizer); Scott Yang (organizer); Azadeh Khaleghi (organizer),Organizers,,tsw2017neurips.txt
+5,2019,session,Organizers,,,,tsw2019.txt
+5,2019,talk,Organizing committee,Vitaly Kuznetsov (organizer); Scott Yang (organizer); Rose Yu (organizer); Cheng Tang (organizer); Yuyang Wang (organizer),Organizers,,tsw2019.txt
+6,2021,paper,JKOnet: Proximal Optimal Transport Modeling of Population Dynamics,Charlotte Bunne; Laetitia Meng-Papaxanthos; Andreas Krause; Marco Cuturi,,,tsw2021.txt
+6,2021,paper,PSA-GAN: Progressive Self Attention GANs for Synthetic Time Series,Paul Jeha; Michael Bohlke-Schneider; Pedro Mercado; Shubham Kapoor; Rajbir-Singh Nirwan; Valentin Flunkert; Jan Gasthaus; Tim Januschowski,,,tsw2021.txt
+6,2021,paper,Early Detection of COVID-19 Hotspots Using Spatio-Temporal Data,Shixiang Zhu; Alexander Bukharin; Liyan Xie; Khurram Yamin; Shihao Yang; Pinar Keskinocak; Yao Xie,,,tsw2021.txt
+6,2021,paper,Online Learning with Optimism and Delay,Genevieve Flaspohler; Francesco Orabona; Judah Cohen; Soukayna Mouatadid; Miruna Oprescu; Paulo Orenstein; Lester Mackey,,,tsw2021.txt
+6,2021,session,Talks and panels,,,,tsw2021.txt
+6,2021,talk,Time-series in healthcare: challenges and solutions,Mihaela van der Schaar,Talks and panels,,tsw2021.txt
+6,2021,talk,Quantifying causal influence in time series and beyond,Dominik Janzing,Talks and panels,,tsw2021.txt
+6,2021,talk,Talk,David Duvenaud,Talks and panels,,tsw2021.txt
+6,2021,talk,Ecological Inference using Constrained Kalman filters for the COVID-19 Pandemic,Brian Lim,Talks and panels,,tsw2021.txt
+6,2021,session,Organizers,,,,tsw2021.txt
+6,2021,talk,Organizing committee,Yian Ma (organizer); Ehi Nosakhare (organizer); Yuyang Wang (organizer); Scott Yang (organizer); Rose Yu (organizer),Organizers,,tsw2021.txt

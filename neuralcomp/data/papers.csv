@@ -8,3 +8,139 @@ edition,year,kind,title,people,session,track,programme
 1,2021,panel,Panel Discussion,Stephan Mandt,Talks and panels,,neuralcomp2021.txt
 1,2021,session,Organizers,,,,neuralcomp2021.txt
 1,2021,talk,Organizing committee,Stephan Mandt (organizer); Robert Bamler (organizer); Yingzhen Li (organizer); Christopher Schroers (organizer); Yang Yang (organizer); Max Welling (organizer); Taco Cohen (organizer),Organizers,,neuralcomp2021.txt
+2,2023,paper,Why Quantization Improves Generalization: NTK of Binary Weight Neural Network,Kaiqi Zhang; Ming Yin; Yu-Xiang Wang,,,neuralcomp2023.txt
+2,2023,paper,Diagnostically Lossless Compression of Medical Images,Rogier Van der Sluijs; Maya Varma; Jip Prince; Curtis Langlotz; Akshay Chaudhari,,,neuralcomp2023.txt
+2,2023,paper,Reconstruction Distortion of Learned Image Compression with Imperceptible Perturbations,Yang Sui; Zhuohang Li; Ding Ding; Xiang Pan; Xiaozhong Xu; Shan Liu; Zhenzhong Chen,,,neuralcomp2023.txt
+2,2023,paper,Transformers are Universal Predictors,Sourya Basu; Moulik Choraria; Lav Varshney,,,neuralcomp2023.txt
+2,2023,paper,Low Complexity Neural Network-Based In-loop Filtering with Decomposed Split Luma-Chroma Model for Video Compression,Tong Shao; Jay Shingala; Ajay Shyam; Peng Yin; Arjun Arora; Sean McCarthy,,,neuralcomp2023.txt
+2,2023,paper,Lossy Image Compression with Conditional Diffusion Model,Ruihan Yang; Stephan Mandt,,,neuralcomp2023.txt
+2,2023,paper,FusionToken: Enhancing Compression and Efficiency in Language Model Tokenization,Robert Kwiatkowski; Zijian Wang; Robert Giaquinto; Varun Kumar; Xiaofei Ma; Anoop Deoras; Bing Xiang; Ben Athiwaratkun,,,neuralcomp2023.txt
+2,2023,paper,Estimating the Rate-Distortion Function by Wasserstein Gradient Descent,Yibo Yang; Stephan Eckstein; Marcel Nutz; Stephan Mandt,,,neuralcomp2023.txt
+2,2023,paper,NNCodec: An Open Source Software Implementation of the Neural Network Coding ISO/IEC Standard,Daniel Becking; Paul Haase; Heiner Kirchhoffer; Karsten Müller; Wojciech Samek,,,neuralcomp2023.txt
+2,2023,paper,Minimal Random Code Learning with Mean-KL Parameterization,Jihao Andreas Lin; Gergely Flamich; Jose Miguel Hernandez-Lobato,,,neuralcomp2023.txt
+2,2023,paper,Slicing Mutual Information Generalization Bounds for Neural Networks,Kimia Nadjahi; Kristjan Greenewald; Rickard Gabrielsson; Justin Solomon,,,neuralcomp2023.txt
+2,2023,paper,Task-aware Distributed Source Coding under Dynamic Bandwidth,Po-han Li; Sravan Kumar Ankireddy; Ruihan Zhao; Hossein Nourkhiz Mahjoub; Ehsan Moradi Pari; Ufuk Topcu; Sandeep Chinchali; Hyeji Kim,,,neuralcomp2023.txt
+2,2023,paper,Text + Sketch: Image Compression at Ultra Low Rates,Eric Lei; Yigit Berkay Uslu; Hamed Hassani; Shirin Bidokhti,,,neuralcomp2023.txt
+2,2023,paper,On the Choice of Perception Loss Function for Learned Video Compression,Buu Phan; Sadaf Salehkalaibar; Jun Chen; Wei Yu; Ashish Khisti,,,neuralcomp2023.txt
+2,2023,paper,Designing Discontinuities,Ibtihal Ferwana; Suyong Park; Ting-Yi Wu; Lav Varshney,,,neuralcomp2023.txt
+2,2023,paper,"Neural Image Compression: Generalization, Robustness, and Spectral Biases",Kelsey Lieberman; James Diffenderfer; Charles Godfrey; Bhavya Kailkhura,,,neuralcomp2023.txt
+2,2023,paper,Siamese SIREN: Audio Compression with Implicit Neural Representations,Luca Lanzendörfer; Roger Wattenhofer,,,neuralcomp2023.txt
+2,2023,paper,ICE-Pick: Iterative Cost-Efficient Pruning for DNNs,Wenhao Hu; Perry Gibson; José Cano,,,neuralcomp2023.txt
+2,2023,paper,Learn From One Specialized Sub-Teacher: One-to-One Mapping for Feature-Based Knowledge Distillation,Khouloud Saadi; Jelena Mitrović; Michael Granitzer,,,neuralcomp2023.txt
+2,2023,paper,Entropy Coding of Unordered Data Structures,Julius Kunze; Daniel Severo; Giulio Zani; Jan-Willem van de Meent; James Townsend,,,neuralcomp2023.txt
+2,2023,paper,Autoencoding Implicit Neural Representations for Image Compression,Tuan Pham; Yibo Yang; Stephan Mandt,,,neuralcomp2023.txt
+2,2023,paper,Neural Network Optimization with Weight Evolution,Samir Belhaouari; Ashhadul Islam,,,neuralcomp2023.txt
+2,2023,paper,EntropyRank: Unsupervised Keyphrase Extraction via Side-Information Optimization for Language Model-based Text Compression,Alexander Tsvetkov; Alon Kipnis,,,neuralcomp2023.txt
+2,2023,paper,Revisiting Associative Compression: I Can't Believe It's Not Better,Winnie Xu; Matthew Muckley; Yann Dubois; Karen Ullrich,,,neuralcomp2023.txt
+2,2023,paper,Neural Image Compression with Quantization Rectifier,Wei Luo; Bo Chen,,,neuralcomp2023.txt
+2,2023,paper,Fast Autoregressive Bit Sequence Modeling for Lossless Compression,Hiroaki Akutsu; Ko Arai,,,neuralcomp2023.txt
+2,2023,paper,Lightweighted Sparse Autoencoder based on Explanable Contribution,Joohong Rheey; Hyunggon Park,,,neuralcomp2023.txt
+2,2023,paper,On the Maximum Mutual Information Capacity of Neural Architectures,Brandon J Foggo; Nanpeng Yu,,,neuralcomp2023.txt
+2,2023,paper,Neural Distributed Compressor Does Binning,Ezgi Ozyilkan; Jona Ballé; Elza Erkip,,,neuralcomp2023.txt
+2,2023,paper,Less-Energy-Usage Network with Batch Power Iteration,Hao Huang; Tapan Shah; Shinjae Yoo; Scott Evans,,,neuralcomp2023.txt
+2,2023,paper,MLIC$^{++}$: Linear Complexity Multi-Reference Entropy Modeling for Learned Image Compression,Wei Jiang; Ronggang Wang,,,neuralcomp2023.txt
+2,2023,paper,Making Text-Image Connection Formal and Practical,Carlos-Gustavo Salas-Flores; Dongmian Zou; Luyao Zhang,,,neuralcomp2023.txt
+2,2023,paper,Are Visual Recognition Models Robust to Image Compression?,João Maria Janeiro; Stanislav Frolov; Alaaeldin El-Nouby; Jakob Verbeek,,,neuralcomp2023.txt
+2,2023,session,Talks and panels,,,,neuralcomp2023.txt
+2,2023,talk,Practical Random Tree Generation using Spanning Trees: Entropy and Compression,Amirmohammad Farzaneh,Talks and panels,,neuralcomp2023.txt
+2,2023,session,Organizers,,,,neuralcomp2023.txt
+2,2023,talk,Organizing committee,Berivan Isik (organizer); Yibo Yang (organizer); Daniel Severo (organizer); Karen Ullrich (organizer); Robert Bamler (organizer); Stephan Mandt (organizer),Organizers,,neuralcomp2023.txt
+3,2024,paper,Neural Normalized Compression Distance and the Disconnect Between Compression and Classification,John Hurwitz; Charles K Nicholas; Edward Raff,,,neuralcomp2024.txt
+3,2024,paper,TAID: Temporally Adaptive Interpolated Distillation for Efficient Knowledge Transfer in Language Models,Makoto Shing; Kou Misaki; Han Bao; Sho Yokoi; Takuya Akiba,,,neuralcomp2024.txt
+3,2024,paper,Partially Frozen Random Networks Contain Compact Strong Lottery Tickets,Hikari Otsuka; Daiki Chijiwa; Ángel López García-Arias; Yasuyuki Okoshi; Kazushi Kawamura; Thiem Van Chu; Daichi Fujiki; Susumu Takeuchi; Masato Motomura,,,neuralcomp2024.txt
+3,2024,paper,Bridging the Gap between Diffusion Models and Universal Quantization for Image Compression,Lucas Relic; Roberto Azevedo; Yang Zhang; Markus Gross; Christopher Schroers,,,neuralcomp2024.txt
+3,2024,paper,"An Information Theory of Compute-Optimal Size Scaling, Emergence, and Plateaus in Language Models",Anuj Keshava Nayak; Lav Varshney,,,neuralcomp2024.txt
+3,2024,paper,Majority Kernels: An Approach to Leverage Big Model Dynamics for Efficient Small Model Training,Hanna Mazzawi; Pranjal Awasthi; Javier Gonzalvo; Srikumar Ramalingam,,,neuralcomp2024.txt
+3,2024,paper,On the Relationship Between Model Training Dynamics and Early Pruning Periods,Elvis Nunez; Stefano Soatto,,,neuralcomp2024.txt
+3,2024,paper,Sample compression unleashed : New generalization bounds for real valued losses,Mathieu Bazinet; Valentina Zantedeschi; Pascal Germain,,,neuralcomp2024.txt
+3,2024,paper,Latent Probabilistic Dataset Distillation with Theoretical Guarantees,Progyan Das; Anirban Dasgupta; Shrutimoy Das,,,neuralcomp2024.txt
+3,2024,paper,Accelerating Memory-Efficient LLM Training and Fine-Tuning via Tracking the Gradient Subspace,Sahar Rajabi; Sirisha Rambhatla,,,neuralcomp2024.txt
+3,2024,paper,Breaking Smoothness: The Struggles of Neural Compressors with Discontinuous Mappings,Ezgi Ozyilkan; Sourbh Bhadane; Aaron Wagner; Elza Erkip,,,neuralcomp2024.txt
+3,2024,paper,LiteVAR: Compressing Visual Autoregressive Modelling with Efficient Attention and Quantization,Rui Xie; Tianchen Zhao; Zhihang Yuan; Rui Wan; Wenxi Gao; Zhenhua Zhu; Xuefei Ning; Yu Wang,,,neuralcomp2024.txt
+3,2024,paper,Empirical Upper Bounds for Unstructured Sparsity in Compute-Efficient Language Modeling,Esha Singh; Shane Bergsma; Nolan Dey; Joel Hestness; Gavia Gray,,,neuralcomp2024.txt
+3,2024,paper,Prechastic Coding: An Alternative Approach to Neural Network Description Lengths,Paris Flood; Pietro Lió,,,neuralcomp2024.txt
+3,2024,paper,Learnable Fourier-based Activations for Implicit Signal Representations,Parsa Adi; Ali Mehrabian,,,neuralcomp2024.txt
+3,2024,paper,Layer-wise Compression for Variation Inequalities,Anh Duc Nguyen; Ilia Markov; Ali Ramezani-Kebrya; Kimon Antonakopoulos; Dan Alistarh; Volkan Cevher,,,neuralcomp2024.txt
+3,2024,paper,Adapting Language Models via Token Alignment,Zhili Feng; Tanya Marwah; Lester Mackey; David Alvarez-Melis; Nicolo Fusi,,,neuralcomp2024.txt
+3,2024,paper,Getting free Bits Back from Rotational Symmetries in LLMs,Jiajun He; Gergely Flamich; Jose Miguel Hernandez-Lobato,,,neuralcomp2024.txt
+3,2024,paper,FinerCut: Finer-grained Interpretable Layer Pruning for Large Language Models,Yang Zhang; Yawei Li; Xinpeng Wang; Qianli Shen; Barbara Plank; Bernd Bischl; Mina Rezaei; Kenji Kawaguchi,,,neuralcomp2024.txt
+3,2024,paper,Distillation of Discrete Diffusion through Dimensional Correlations,Satoshi Hayakawa; Yuhta Takida; Masaaki Imaizumi; Hiromi Wakaki; Yuki Mitsufuji,,,neuralcomp2024.txt
+3,2024,paper,LSH-E Tells You What To Discard: An Adaptive Locality-Sensitive Strategy for KV Cache Compression,Tahseen Rabbani; Minghui Liu; Tony O Halloran; Ananth Sankaralingam; Mary-Anne Hartley; Furong Huang,,,neuralcomp2024.txt
+3,2024,paper,SEED: Accelerating Reasoning Tree Construction via Scheduled Speculative Decoding,Zhenglin Wang; Jialong Wu; Yilong Lai; Congzhi Zhang; Deyu Zhou,,,neuralcomp2024.txt
+3,2024,paper,Neural Compression for Multispectral Satellite Images,Woojin Cho; Steve Immanuel; Junhyuk Heo; Darongsae Kwon,,,neuralcomp2024.txt
+3,2024,paper,AdaQuantLM: LLM Quantization with Adaptive Bit-Widths,Shuangyi Chen; Ashish Khisti,,,neuralcomp2024.txt
+3,2024,paper,The Rate-Distortion-Perception Trade-Off with Algorithmic Realism,Yassine Hamdi; Aaron Wagner; Deniz Gunduz,,,neuralcomp2024.txt
+3,2024,paper,FV-NeRV: Neural Compression for Free Viewpoint Videos,Takuya Fujihashi; Sorachi Kato; Toshiaki Koike-Akino,,,neuralcomp2024.txt
+3,2024,paper,Efficient Vocabulary Compression for Low-Resource Language Models,Sreeram Vennam; Anish Joishy; Ponnurangam Kumaraguru,,,neuralcomp2024.txt
+3,2024,paper,QIANets: Quantum-Integrated Adaptive Networks for Reduced Latency and Improved Inference Times in CNN Models,Zhumazhan Balapanov; Edward Magongo; Vanessa Matvei; Olivia Holmberg; Kevin Zhu; Jonathan Pei,,,neuralcomp2024.txt
+3,2024,paper,Interpretability as Compression: Reconsidering SAE Explanations of Neural Activations,Kola Ayonrinde; Michael Pearce; Lee Sharkey,,,neuralcomp2024.txt
+3,2024,paper,BinaryDM: Accurate Weight Binarization for Efficient Diffusion Models,Xingyu Zheng; Xianglong Liu; Haotong Qin; Xudong Ma; Mingyuan Zhang; Haojie Hao; Jiakai Wang; Zixiang Zhao; Jinyang Guo; Michele Magno,,,neuralcomp2024.txt
+3,2024,paper,Copula-based Estimation of Continuous Sources for a Class of Constrained Rate-Distortion Functions,Giuseppe Serra; Photios Stavrou; Marios Kountouris,,,neuralcomp2024.txt
+3,2024,paper,LORC: Low-Rank Compression for LLMs KV Cache with a Progressive Compression Strategy,Rongzhi Zhang; Kuan Wang; Liyuan Liu; Shuohang Wang; Hao Cheng; Chao Zhang; yelong shen,,,neuralcomp2024.txt
+3,2024,paper,Self-Data Distillation for Recovering Quality in Pruned Large Language Models,Vithursan Thangarasa; Ganesh Venkatesh; Nish Sinnadurai; Sean Lie,,,neuralcomp2024.txt
+3,2024,paper,SNeRV: Scalable Neural Representations for Video Coding,Yiying Wei; Hadi Amirpour; Christian Timmerer,,,neuralcomp2024.txt
+3,2024,paper,Communication Compression for Tensor Parallel LLM Inference,Jan Hansen-Palmus; Alok Verma; Michael Truong Le,,,neuralcomp2024.txt
+3,2024,paper,How Many Does It Take to Prune a Network: Comparing One-Shot vs. Iterative Pruning Regimes,Tomasz Wojnar; Mikołaj Janusz; Yawei Li; Kamil Adamczewski,,,neuralcomp2024.txt
+3,2024,paper,Perception Loss Function Adaptive to Rate for Learned Video Compression,Sadaf Salehkalaibar; Truong Buu Phan; João Atz Dick; Ashish Khisti; Jun Chen; Wei Yu,,,neuralcomp2024.txt
+3,2024,paper,Randomly Pivoted V-optimal Design: Fast Data Selection under Low Intrinsic Dimension,Yijun Dong; Xiang Pan; Viet Hoang Phan; Qi Lei,,,neuralcomp2024.txt
+3,2024,paper,MAPLE: Memory-Aware Predict and Load for Efficient LLM Inference,Zhenyu Liu; Zhemin Zhang; Zirui Zhang; Yanyuan Qin; Jiayi Luo; Zhenyu Gu; Liu Liu,,,neuralcomp2024.txt
+3,2024,paper,Mind the Gap Between Synthetic and Real: Probing Transfer Capabilities of Stable Diffusion Images,Leonhard Hennicke; Christian Medeiros Adriano; Holger Giese; Jan Koehler; Lukas Schott,,,neuralcomp2024.txt
+3,2024,paper,Graph Transformation Augmentation for Contrastive Learning of Graph-Level Representation: An Initial Exploration,Tianchao Li; Yulong Pei,,,neuralcomp2024.txt
+3,2024,paper,Interactions Across Blocks in PTQ,Khasmamad Shabanovi; Lukas Wiest; Thomas Pfeil; Vladimir Golkov; Daniel Cremers,,,neuralcomp2024.txt
+3,2024,paper,Sustainable AI: Efficient Pruning of Large Language Models in Resource-Limited Environments,Ashhadul Islam; Samir Brahim Belhaouari; Amine Bermak,,,neuralcomp2024.txt
+3,2024,paper,Compressing Recurrent Neural Networks for FPGA-accelerated Implementation in Fluorescence Lifetime Imaging,Ismail Erbas; Vikas Pandey; Aporva Amarnath; Naigang Wang; Karthik Swaminathan; Stefan Radev; Xavier Intes,,,neuralcomp2024.txt
+3,2024,paper,Shrinking the Size of Extreme Multi-Label Classification,Marco Bornstein; Tahseen Rabbani; Brian Gravelle; Furong Huang,,,neuralcomp2024.txt
+3,2024,paper,M2M-TAG: Training-Free Many-to-Many Token Aggregation for Vision Transformer Acceleration,Fanhu Zeng; Deli Yu,,,neuralcomp2024.txt
+3,2024,paper,Unifying Subsampling Pattern Variations for Compressed Sensing MRI with Neural Operators,Armeet Jatyani; Jiayun (Peter) Wang; Zihui Wu; Miguel Liu-Schiaffini; Bahareh Tolooshams; Animashree Anandkumar,,,neuralcomp2024.txt
+3,2024,paper,Conditional Hallucinations for Image Compression,Till Aczel; Roger Wattenhofer,,,neuralcomp2024.txt
+3,2024,paper,LLM Compression with Neural Architecture Search,Rhea Sukthanker; Benedikt Staffler; Frank Hutter; Aaron Klein,,,neuralcomp2024.txt
+3,2024,paper,Integration of Large Vision Models in Driver Monitoring Systems: Compressing and Distilling for Real-Time Automotive Applications,Georgios Markos Chatziloizos; Andrea Ancora; Andrew Comport; barat christian,,,neuralcomp2024.txt
+3,2024,paper,Formalizing Limits of Knowledge Distillation Using Partial Information Decomposition,Pasan Dissanayake; Faisal Hamman; Barproda Halder; Ilia Sucholutsky; Qiuyi (Richard) Zhang; Sanghamitra Dutta,,,neuralcomp2024.txt
+3,2024,paper,Does Representation Matter? Exploring Intermediate Layers in Large Language Models,Oscar Skean; Md Rifat Arefin; Ravid Shwartz-Ziv,,,neuralcomp2024.txt
+3,2024,paper,VRVQ: Variable Bitrate Residual Vector Quantization for Audio Compression,Yunkee Chae; Woosung Choi; Yuhta Takida; Junghyun Koo; Yukara Ikemiya; Zhi Zhong; Kin Wai Cheuk; Marco Martínez-Ramírez; Kyogu Lee; Wei-Hsiang Liao; Yuki Mitsufuji,,,neuralcomp2024.txt
+3,2024,paper,CDQuant: Greedy Coordinate Descent for Accurate LLM Quantization,Pranav Nair; Arun Suggala,,,neuralcomp2024.txt
+3,2024,paper,A Theory for Compressibility of Graph Transformers for Transductive Learning,Hamed Shirzad; Honghao Lin; Ameya Velingker; Balaji Venkatachalam; David Woodruff; Danica J. Sutherland,,,neuralcomp2024.txt
+3,2024,paper,MCUCoder: Adaptive Bitrate Learned Video Compression for IoT Devices,Ali Hojjat; Janek Haberer; Olaf Landsiedel,,,neuralcomp2024.txt
+3,2024,paper,Weight-Sharing Method for Upsampling Layer from Feature Embedding Recursive Block,Jinwoo Hyun; YunKyong Hyon; Mira Lee; Sunju Lee; Taeyoung Ha; Young Rock KIM,,,neuralcomp2024.txt
+3,2024,paper,Vector Quantization with Sorting Transformation,Hongzhi Wang; Tanveer Syeda-Mahmood,,,neuralcomp2024.txt
+3,2024,paper,The Trichromatic Strong Lottery Ticket Hypothesis: Neural Compression With Three Primary Supermasks,Ángel López García-Arias; Yasuyuki Okoshi; Hikari Otsuka; Daiki Chijiwa; Yasuhiro Fujiwara; Susumu Takeuchi; Masato Motomura,,,neuralcomp2024.txt
+3,2024,paper,EXAQ: Exponent Aware Quantization For LLMs Acceleration,Moran Shkolnik; Maxim Fishman; Brian Chmiel; Hilla Ben-Yaacov; Ron Banner; Kfir Yehuda Levy,,,neuralcomp2024.txt
+3,2024,paper,Deep Clustering with Associative Memories,Bishwajit Saha; Dmitry Krotov; Mohammed Zaki; Parikshit Ram,,,neuralcomp2024.txt
+3,2024,paper,Training Block-wise Sparse Models Using Kronecker Product Decomposition,Ding Zhu; Zhiqun Zuo; Mahdi Khalili,,,neuralcomp2024.txt
+3,2024,paper,Non-interactive Remote Coordination,Yassine Hamdi; Xueyan Niu; Bo Bai; Deniz Gunduz,,,neuralcomp2024.txt
+3,2024,paper,Transformers Learn to Compress Variable-order Markov Chains in-Context,Ruida Zhou; Chao Tian; Suhas Diggavi,,,neuralcomp2024.txt
+3,2024,paper,Exploiting Temporal Priors for Efficient Real-time Compression and Feedback of Wireless Channels,Akshay Malhotra; Mohamed Salah Ibrahim; Keya Patani,,,neuralcomp2024.txt
+3,2024,paper,Polar Codes for Channel Simulation,Sharang Sriramu; Rochelle Barsz; Elizabeth Polito; Aaron Wagner,,,neuralcomp2024.txt
+3,2024,paper,Dense Backpropagation Improves Routing for Sparsely-Gated Mixture-of-Experts,Ashwinee Panda; Vatsal Baherwani; Zain Sarwar; Benjamin Thérien; Stephen Rawls; Sambit Sahu; Supriyo Chakraborty; Tom Goldstein,,,neuralcomp2024.txt
+3,2024,paper,Flexible image decoding in learned image compression,Hossein Motamednia; Azadeh Mansouri; Fariba Saadati Monem; Ahmad Mahmoudi-Aznaveh,,,neuralcomp2024.txt
+3,2024,paper,PerCo (SD): Open Perceptual Compression,Nikolai Körber; Eduard Kromer; Andreas Siebert; Sascha Hauke; Daniel Mueller-Gritschneder; Björn W. Schuller,,,neuralcomp2024.txt
+3,2024,paper,Grow to Compress? Efficient Training of Robust Networks on the Edge,Vignesh Sundaresha; Naresh Shanbhag,,,neuralcomp2024.txt
+3,2024,paper,Wasserstein Distortion with Intrinsic $\sigma$-Maps,Yang Qiu; Ziyuan Lin; Aaron Wagner,,,neuralcomp2024.txt
+3,2024,paper,Information-theoretic Generalization Analysis for Vector-Quantized VAEs,Futoshi Futami; Masahiro Fujisawa,,,neuralcomp2024.txt
+3,2024,paper,Sample Compression Hypernetworks: From Generalization Bounds to Meta-Learning,Benjamin Leblanc; Mathieu Bazinet; Nathaniel D& x27 Amours; Pascal Germain; Alexandre Drouin,,,neuralcomp2024.txt
+3,2024,paper,An image to tailor: I-Frame Domain Adaptation in Neural Video Compression,Alberto Presta; Gabriele Spadaro; Attilio Fiandrotti; Marco Grangetto,,,neuralcomp2024.txt
+3,2024,paper,Simple LLM Compression Recovery Using Dynamic Prompting with Theoretical Analysis,Duc Hoang; Minsik Cho; Thomas Merth; Mohammad Rastegari; Zhangyang &quot Atlas&quot Wang,,,neuralcomp2024.txt
+3,2024,paper,Training-Free Visual Token Compression via Delayed Spatial Merging,Jung Hwan Heo; Armin Azizi; Arash Fayyazi; Massoud Pedram,,,neuralcomp2024.txt
+3,2024,paper,A Tighter Complexity Analysis of SparseGPT,Xiaoyu Li; Yingyu Liang; Zhenmei Shi; Zhao Song,,,neuralcomp2024.txt
+3,2024,paper,Improving Knowledge Distillation with Teacher's Explanation,Sayantan Chowdhury; Ben Liang; Ali Tizghadam; Ilijc Albanese,,,neuralcomp2024.txt
+3,2024,paper,Efficient Compression of Sparse Accelerator Data Using Implicit Neural Representations and Importance Sampling,Xihaier Luo; Samuel Lurvey; Yi Huang; Yihui Ren; Jin Huang; Byung-Jun Yoon,,,neuralcomp2024.txt
+3,2024,paper,Layer-Importance guided Adaptive Quantization for Efficient Speech Emotion Recognition,Tushar Shinde; RITIKA JAIN; Avinash Kumar Sharma,,,neuralcomp2024.txt
+3,2024,paper,Differentiable Attention,Yancheng Wang; Dongfang Sun; Yingzhen Yang,,,neuralcomp2024.txt
+3,2024,paper,P-SpikeSSM: Harnessing Probabilistic Spiking State Space Models for Long-Range Dependency Tasks,Malyaban Bal; Abhronil Sengupta,,,neuralcomp2024.txt
+3,2024,paper,Learning to Compress: Local Rank and Information Compression in Deep Neural Networks,Niket Patel; Ravid Shwartz-Ziv,,,neuralcomp2024.txt
+3,2024,paper,SpikingVTG: Saliency Feedback Gating Enabled Spiking Video Temporal Grounding,Malyaban Bal; Brian Matejek; Susmit Jha; Adam Cobb,,,neuralcomp2024.txt
+3,2024,paper,What Makes for Good Image Captions?,Delong Chen; Samuel Cahyawijaya; Etsuko Ishii; Ho Chan; Yejin Bang; Pascale N Fung,,,neuralcomp2024.txt
+3,2024,paper,Fused-Layer CNNs for Memory-Efficient Inference on Microcontrollers,Mark Deutel; Frank Hannig; Christopher Mutschler; Jürgen Teich,,,neuralcomp2024.txt
+3,2024,paper,Diffusion Models With Learned Adaptive Noise,Subham Sahoo; Aaron Gokaslan; Christopher De Sa; Volodymyr Kuleshov,,,neuralcomp2024.txt
+3,2024,paper,Towards Scalable Compression with Universally Quantized Diffusion Models,Yibo Yang; Justus C. Will; Stephan Mandt,,,neuralcomp2024.txt
+3,2024,paper,Unified Lookup Tables: Privacy-Preserving Foundation Models,Nikita Janakarajan; Irina Morales; Marvin Alberts; Andrea Giovannini; Matteo Manica; Antonio Foncubierta-Rodriguez,,,neuralcomp2024.txt
+3,2024,paper,Benchmarking neural lossless compression algorithms on multi-purpose astronomical image data,Tuan Truong; Rithwik Sudharsan; Yibo Yang; Peter Xiangyuan; Ruihan Yang; Stephan Mandt; Joshua Bloom,,,neuralcomp2024.txt
+3,2024,paper,Efficient Model Compression Techniques with FishLeg,Jamie McGowan; Wei Sheng Lai; Weibin Chen; Henry Aldridge; Jools Clarke; Jezabel Garcia; Rui Xia; Yilei Liang; Guillaume Hennequin; Alberto Bernacchia,,,neuralcomp2024.txt
+3,2024,paper,Efficient and Robust Spike Ensemble Coding of Signals,Anik Chattopadhyay; Arunava Banerjee,,,neuralcomp2024.txt
+3,2024,session,Talks and panels,,,,neuralcomp2024.txt
+3,2024,talk,EAMQ: Environment-based Adaptive Model Quantization on Federated Reinforcement Learning,YU CHENYUE,Talks and panels,,neuralcomp2024.txt
+3,2024,talk,Adaptive Quantization and Pruning of Deep Neural Networks via Layer Importance Estimation,Tushar Shinde,Talks and panels,,neuralcomp2024.txt
+3,2024,talk,Losslessly Compressible Neural Network Parameters,Matthew Farrugia-Roberts,Talks and panels,,neuralcomp2024.txt
+3,2024,panel,Panel discussion,Aaron Wagner; Ayfer Ozgur; Ashish Khisti; Sanae Lotfi,Talks and panels,,neuralcomp2024.txt
+3,2024,session,Organizers,,,,neuralcomp2024.txt
+3,2024,talk,Organizing committee,Yibo Yang (organizer); Karen Ullrich (organizer); Justus C. Will (organizer); Ezgi Ozyilkan (organizer); Elza Erkip (organizer); Stephan Mandt (organizer),Organizers,,neuralcomp2024.txt

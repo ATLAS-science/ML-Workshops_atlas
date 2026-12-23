@@ -1,0 +1,43 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:adam-prugel-bennett-dblppxadamprugelbennett, dblp: "p/AdamPrugelBennett"}
+  - {id: name:ahmed-m-elgammal-dblpexahmedmelgammal, dblp: "e/AhmedMElgammal"}
+  - {id: name:alan-medlar-dblpegxjefj, dblp: "46/9459"}
+  - {id: name:artem-sokolov-dblphjxdbheyb, dblp: "79/3174-1"}
+  - {id: name:bilal-piot-dblpbcgxbhbi, dblp: "126/1718"}
+  - {id: name:carlo-ciliberto-dblpiixbaddc, dblp: "88/10332"}
+  - {id: name:dorota-glowacka-dblpicxjdib, dblp: "82/9381"}
+  - {id: name:emmanuel-senft-dblpbdjxdhag, dblp: "139/3706"}
+  - {id: name:francesca-odone-dblphdxcgdd, dblp: "73/2633"}
+  - {id: name:frank-dittrich-dblpfgxjiah, dblp: "56/9807"}
+  - {id: name:giulia-pasquale-dblpbeexedag, dblp: "144/4306"}
+  - {id: name:heriberto-cuayahuitl-dblphhxcfa, dblp: "77/250"}
+  - {id: name:kalle-ilves-dblpbddxhbfb, dblp: "133/7151"}
+  - {id: name:lorenzo-natale-dblpbhxeggh, dblp: "17/4667"}
+  - {id: name:lorenzo-rosasco-dblpabxghii, dblp: "01/6788"}
+  - {id: name:luc-van-gool-dblpgbxfabh, dblp: "61/5017"}
+  - {id: name:lutz-frommberger-dblpicxccaa, dblp: "82/2200"}
+  - {id: name:martijn-van-otterlo-dblpcfxhddi, dblp: "25/7338"}
+  - {id: name:matthias-rolf-dblpgbxiffg, dblp: "61/8556"}
+  - {id: name:matthieu-geist-dblpdixgfai, dblp: "38/6508"}
+  - {id: name:minoru-asada-dblpabxbdja, dblp: "01/1390"}
+  - {id: name:nina-dethlefs-dblpgdxideb, dblp: "63/8341"}
+  - {id: name:olivier-pietquin-dblpfixgcgj, dblp: "58/6269"}
+  - {id: name:paul-baxter-dblpebxgghbyb, dblp: "41/6671-1"}
+  - {id: name:praneeth-vepakomma-dblpbdbxggje, dblp: "131/6694"}
+  - {id: name:shaona-ghosh-dblpbdexdffh, dblp: "134/3557"}
+  - {id: name:shay-b-cohen-dblpaexfgcj, dblp: "04/5629"}
+  - {id: name:stefan-riezler-dblpddxcgdb, dblp: "33/2631"}
+  - {id: name:sule-yildirim-yayilgan-dblpjbxbageh, dblp: "91/10647"}
+  - {id: name:tony-belpaeme-dblpicxgiic, dblp: "82/6882"}
+  - {id: name:vivek-sharma-dblpjcxghcdyb, dblp: "92/6723-1"}

@@ -1,0 +1,33 @@
+# ML4AD 2020, held with ICML 2020
+# source: https://icml.cc/virtual/2020/workshop/5733 (read 2026-12-23)
+Open Remark 1 | Wei-Lun Chao {Wei-Lun Chao Dblpgexiiec}; Rowan McAllister {Rowan McAllister Dblpbcdxgebg}; Li Erran Li {Li Erran Li Dblplxerranlli}; Sven Kreiss {Sven Kreiss Dblpcchxddhf}; Adrien Gaidon {Adrien Gaidon Dblpagxhfei}
+Paper presentation opening | Rowan McAllister {Rowan McAllister Dblpbcdxgebg}; Li Erran Li {Li Erran Li Dblplxerranlli}; Adrien Gaidon {Adrien Gaidon Dblpagxhfei}; Sven Kreiss {Sven Kreiss Dblpcchxddhf}; Wei-Lun Chao {Wei-Lun Chao Dblpgexiiec}
+Imitation Learning Approach for AI Driving Olympics Trained on Real-world and Simulation Data Simultaneously | Mikita Sazanovich {Mikita Sazanovich Dblpcghxfgcd}; Konstantin Chaika {Konstantin Chaika Dblpchaxaiah}; Kirill Krinkin {Kirill Krinkin Dblpbjxjjga}; Aleksei Shpilman {Aleksei Shpilman Dblpcbdxbhge}
+Deep Representation Learning and Clustering of Traffic Scenarios | Nick Harmening {Nick Harmening Dblpchaxbiij}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}; Marin Biloš {Marin Biloš Dblpcejxfeca}
+Depth Meets CNN: A Fusion Based Approach for Semantic Road Segmentation | Abhinav Atrishi {Abhinav Atrishi Dblpdbdxijfb}; Deepak Singh {Deepak Singh Dblpghxead}; Sarthak Gupta {Sarthak Gupta Dblpbjixjhcb}; Raghav Marwaha
+Trajectograms: Which Semi-Supervised Trajectory Prediction Model to Use? | Nick Lamm {Nick Lamm Dblpchaxcbia}; Iddo Drori {Iddo Drori Dblpigxcffh}; Shashank Jaiprakash {Shashank Jaiprakash Dblpchaxbfch}
+Learning Multiplicative Interactions with Bayesian Neural Networks for Visual-Inertial Odometry | Kashmira Shinde {Kashmira Shinde Dblpcgbxjiag}; Jongseok Lee {Jongseok Lee Dblpfixejgg}
+Learning Invariant Representations for Reinforcement Learning without Reconstruction | Amy Zhang {Amy Zhang Dblpedxchfeyb}; Rowan Thomas McAllister {Rowan McAllister Dblpbcdxgebg}; Roberto Calandra {Roberto Calandra Dblpbbixicdj}; Yarin Gal {Yarin Gal Dblpghxjahg}; Sergey Levine {Sergey Levine Dblpiaxhfje}
+Can Autonomous Vehicles Identify, Recover From, and Adapt to Distribution Shifts? | Angelos Filos {Angelos Filos Dblpcecxjcdi}; Panagiotis Tigas {Panagiotis Tigas Dblpbfjxhcee}
+Open Remark 2 | Wei-Lun Chao {Wei-Lun Chao Dblpgexiiec}; Sven Kreiss {Sven Kreiss Dblpcchxddhf}; Rowan McAllister {Rowan McAllister Dblpbcdxgebg}; Li Erran Li {Li Erran Li Dblplxerranlli}; Adrien Gaidon {Adrien Gaidon Dblpagxhfei}
+@session Talks and panels |
+@invited Deep Direct Visual SLAM | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}
+@invited Raster-based Motion Prediction for Safe Self-Driving | Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}
+@invited Under the Radar: System-Level Self-Supervision for Radar Perception and Navigation | Ingmar Posner {Ingmar Posner Dblpfjxfec}
+@invited Motion Prediction for Vulnerable Road Users | Dariu Gavrila {Dariu Gavrila Dblpgxdariugavrila}
+@invited Neural Motion Planning for Self-Driving | Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@invited Autonomous Driving: The Way Forward | Vladlen Koltun {Vladlen Koltun Dblpggxfefi}
+@invited What we learned from Argoverse Competitions | James Hays {James Hays Dblpfhxfjfi}
+@invited Feedback in Imitation Learning: Confusion on Causality and Covariate Shift (Arun Venkatraman & | Sanjiban Choudhury {Sanjiban Choudhury Dblpbdfxicah}; Arun Venkatraman {Arun Venkatraman Dblpbeexbagb}
+@invited INTERPRET: INTERACTION-dataset-based PREdicTion Challenge | Wei Zhan {Wei Zhan Dblpiaxggceyc}
+@talk Multi-agent Graph Reinforcement Learning for Connected Automated Driving | TIANYU SHI
+@talk Autonomous Driving with Reinforcement Learning and Rule-based Policies | Amarildo Likmeta {Amarildo Likmeta Dblpcffxgjja}
+@talk SalsaNext: Fast, Uncertainty-aware Semantic Segmentation of LiDAR Point Clouds for Autonomous Driving | Eren AKSOY
+@talk Towards Map-Based Validation of Semantic Segmentation Masks | Laura von Rueden
+@talk Probabilistic Object Detection: Strengths, Weaknesses, Opportunities | Dhaivat Jitendra Bhatt
+@talk Interpretable End-to-end Autonomous Driving with Reinforcement Learning | Jianyu Chen {Jianyu Chen Dblphfxigdjyc}
+@talk INSTA-YOLO: Real-Time Instance Segmentation based on YOLO | Eslam Mohamed Abd El Rahman
+@panel Panel Discussion 1 | Daniel Cremers {Daniel Cremers Dblpcxdanielcremers}; Nemanja Djuric {Nemanja Djuric Dblpdfxjjij}; Ingmar Posner {Ingmar Posner Dblpfjxfec}; Dariu Gavrila {Dariu Gavrila Dblpgxdariugavrila}
+@panel Panel Discussion 2 | James Hays {James Hays Dblpfhxfjfi}; James Bagnell; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun}
+@session Organizers |
+@talk Organizing committee | Wei-Lun Chao {Wei-Lun Chao Dblpgexiiec} [organizer]; Rowan McAllister {Rowan McAllister Dblpbcdxgebg} [organizer]; Adrien Gaidon {Adrien Gaidon Dblpagxhfei} [organizer]; Li Erran Li {Li Erran Li Dblplxerranlli} [organizer]; Sven Kreiss {Sven Kreiss Dblpcchxddhf} [organizer]

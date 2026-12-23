@@ -18,6 +18,15 @@
    "web": "https://aiforsocialgood.github.io/iclr2019/",
    "programme": true,
    "host": "iclr"
+  },
+  {
+   "n": 2,
+   "year": 2019,
+   "dates": "June 9-15, 2019",
+   "place": "Long Beach, CA, USA",
+   "web": "https://icml.cc/Conferences/2019/Schedule?showEvent=3505",
+   "programme": true,
+   "host": "icml"
   }
  ],
  "people": [
@@ -118,6 +127,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:alana-lewin-dblpcdixaefh",
+   "name": "Alana Lewin",
+   "aliases": [],
+   "dblp": [
+    "238/0457"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:alejandro-coca-castro-dblpcdcxcabb",
    "name": "Alejandro Coca-Castro",
    "aliases": [],
@@ -176,6 +197,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:ankush-chatterjee-dblpbhhxbjeb",
+   "name": "Ankush Chatterjee",
+   "aliases": [],
+   "dblp": [
+    "177/1941"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:areti-manataki-dblpbixgcca",
    "name": "Areti Manataki",
    "aliases": [],
@@ -217,6 +250,18 @@
    "aliases": [],
    "dblp": [
     "241/9526"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:beatriu-reig-dblpcdixadda",
+   "name": "Beatriu Reig",
+   "aliases": [],
+   "dblp": [
+    "238/0330"
    ],
    "orcid": "",
    "affiliations": [],
@@ -380,6 +425,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:eralda-mema-dblpcdgxdfjb",
+   "name": "Eralda Mema",
+   "aliases": [],
+   "dblp": [
+    "236/3591"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:eric-kim-dblpbbjxehhf",
+   "name": "Eric Kim",
+   "aliases": [],
+   "dblp": [
+    "119/4775"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:esther-hwang-dblpcdixacff",
+   "name": "Esther Hwang",
+   "aliases": [],
+   "dblp": [
+    "238/0255"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:faiza-azam-dblpcdcxcejd",
    "name": "Faiza Azam",
    "aliases": [],
@@ -397,6 +478,18 @@
    "aliases": [],
    "dblp": [
     "36/2787"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:hildegard-toth-dblpcdixabjb",
+   "name": "Hildegard Toth",
+   "aliases": [],
+   "dblp": [
+    "238/0191"
    ],
    "orcid": "",
    "affiliations": [],
@@ -431,6 +524,18 @@
    "aliases": [],
    "dblp": [
     "164/7297"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jason-phang-dblpcchxdbhe",
+   "name": "Jason Phang",
+   "aliases": [],
+   "dblp": [
+    "227/3174"
    ],
    "orcid": "",
    "affiliations": [],
@@ -474,6 +579,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:jiyon-lee-dblpbigxaief",
+   "name": "Jiyon Lee",
+   "aliases": [],
+   "dblp": [
+    "186/0845"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:joachim-folz-dblpbdfxddce",
    "name": "Joachim Folz",
    "aliases": [],
@@ -486,11 +603,59 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:joe-katsnelson-dblpcdaxegec",
+   "name": "Joe Katsnelson",
+   "aliases": [],
+   "dblp": [
+    "230/4642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:jonathan-lebensold-dblpcedxfhdc",
    "name": "Jonathan Lebensold",
    "aliases": [],
    "dblp": [
     "243/5732"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joshua-d-weinstein-dblpcdixaagf",
+   "name": "Joshua D. Weinstein",
+   "aliases": [],
+   "dblp": [
+    "238/0065"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jungkyu-park-dblpcbaxhggj",
+   "name": "Jungkyu Park",
+   "aliases": [],
+   "dblp": [
+    "210/7669"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:kara-ho-dblpcdixaebc",
+   "name": "Kara Ho",
+   "aliases": [],
+   "dblp": [
+    "238/0412"
    ],
    "orcid": "",
    "affiliations": [],
@@ -522,6 +687,42 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kristine-pysarenko-dblpcdixafdg",
+   "name": "Kristine Pysarenko",
+   "aliases": [],
+   "dblp": [
+    "238/0536"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krystal-airola-dblpcdixadjg",
+   "name": "Krystal Airola",
+   "aliases": [],
+   "dblp": [
+    "238/0396"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:krzysztof-j-geras-dblpbcexijca",
+   "name": "Krzysztof J. Geras",
+   "aliases": [],
+   "dblp": [
+    "124/8920"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:kuan-chieh-wang-dblpebhxjdic",
    "name": "Kuan-Chieh Wang",
    "aliases": [],
@@ -546,11 +747,71 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:kyunghyun-cho-dblpebxjhdg",
+   "name": "Kyunghyun Cho",
+   "aliases": [],
+   "dblp": [
+    "41/9736"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:laura-heacock-dblpcdixadeb",
+   "name": "Laura Heacock",
+   "aliases": [],
+   "dblp": [
+    "238/0341"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:laura-wynter-dblpjbxfbdc",
    "name": "Laura Wynter",
    "aliases": [],
    "dblp": [
     "91/5132"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:leng-leng-young-lin-dblpcdixadfh",
+   "name": "Leng Leng Young Lin",
+   "aliases": [],
+   "dblp": [
+    "238/0357"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:linda-moy-dblpgexgdde",
+   "name": "Linda Moy",
+   "aliases": [],
+   "dblp": [
+    "64/6334"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:masha-zorin-dblpcdixacdf",
+   "name": "Masha Zorin",
+   "aliases": [],
+   "dblp": [
+    "238/0235"
    ],
    "orcid": "",
    "affiliations": [],
@@ -582,11 +843,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:meghana-joshi-dblpccixjcii",
+   "name": "Meghana Joshi",
+   "aliases": [],
+   "dblp": [
+    "228/9288"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:misha-benjamin-dblpcdixbdbg",
    "name": "Misha Benjamin",
    "aliases": [],
    "dblp": [
     "238/1316"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nan-wu-dblpfixceieyi",
+   "name": "Nan Wu",
+   "aliases": [],
+   "dblp": [
+    "58/2484-8"
    ],
    "orcid": "",
    "affiliations": [],
@@ -618,11 +903,35 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:naziya-samreen-dblpcdixacha",
+   "name": "Naziya Samreen",
+   "aliases": [],
+   "dblp": [
+    "238/0270"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:negar-rostamzadeh-dblpbcgxajic",
    "name": "Negar Rostamzadeh",
    "aliases": [],
    "dblp": [
     "126/0982"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nitya-raviprakash-dblpccixjdgj",
+   "name": "Nitya Raviprakash",
+   "aliases": [],
+   "dblp": [
+    "228/9369"
    ],
    "orcid": "",
    "affiliations": [],
@@ -702,6 +1011,18 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:puneet-agrawal-dblpbicxbjjc",
+   "name": "Puneet Agrawal",
+   "aliases": [],
+   "dblp": [
+    "182/1992"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:richard-zemel-dblpbgxgdgg",
    "name": "Richard Zemel",
    "aliases": [],
@@ -750,11 +1071,95 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:sonam-damani-dblpccixjdhd",
+   "name": "Sonam Damani",
+   "aliases": [],
+   "dblp": [
+    "228/9373"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stacey-wolfson-dblpbjixafja",
+   "name": "Stacey Wolfson",
+   "aliases": [],
+   "dblp": [
+    "198/0590"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stanislaw-jastrzebski-dblpbdjxabih",
+   "name": "Stanislaw Jastrzebski",
+   "aliases": [],
+   "dblp": [
+    "139/0187"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:stephanie-chung-dblpbecxejfj",
+   "name": "Stephanie Chung",
+   "aliases": [],
+   "dblp": [
+    "142/4959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sungheon-gene-kim-dblpdadxhiij",
+   "name": "Sungheon Gene Kim",
+   "aliases": [],
+   "dblp": [
+    "303/7889"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sushma-gaddam-dblpcdixadhh",
+   "name": "Sushma Gaddam",
+   "aliases": [],
+   "dblp": [
+    "238/0377"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:suzanne-tamang-dblpacxcchi",
    "name": "Suzanne Tamang",
    "aliases": [],
    "dblp": [
     "02/2278"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thibault-fevry-dblpcchxddcb",
+   "name": "Thibault Févry",
+   "aliases": [],
+   "dblp": [
+    "227/3321"
    ],
    "orcid": "",
    "affiliations": [],
@@ -791,6 +1196,18 @@
    "aliases": [],
    "dblp": [
     "197/3604"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ujas-parikh-dblpcdixaajf",
+   "name": "Ujas Parikh",
+   "aliases": [],
+   "dblp": [
+    "238/0095"
    ],
    "orcid": "",
    "affiliations": [],
@@ -856,50 +1273,40 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:genevieve-boucher-dblpcbdxeacj",
-   "name": "Geneviève Boucher",
+   "id": "name:yiming-gao-dblpcdixacfd",
+   "name": "Yiming Gao",
    "aliases": [],
    "dblp": [
-    "213/4029"
+    "238/0253"
    ],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
+   "confidence": "high",
+   "why": "one spelling of the name"
   },
   {
-   "id": "name:jack-clark-dblpbchxbbbc",
-   "name": "Jack Clark",
+   "id": "name:yiqiu-shen-dblpcajxjjjf",
+   "name": "Yiqiu Shen",
    "aliases": [],
    "dblp": [
-    "127/1112"
+    "209/9995"
    ],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
+   "confidence": "high",
+   "why": "one spelling of the name"
   },
   {
-   "id": "name:joanna-bryson-dblpbxjbryson",
-   "name": "Joanna Bryson",
+   "id": "name:zhe-huang-dblpdaxiahdyf",
+   "name": "Zhe Huang",
    "aliases": [],
    "dblp": [
-    "b/JBryson"
+    "30/8073-5"
    ],
    "orcid": "",
    "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:joey-hyun-joon-lee",
-   "name": "Joey Hyun Joon Lee",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
+   "confidence": "high",
+   "why": "one spelling of the name"
   },
   {
    "id": "name:jonnie-penn-dblpdbdxeicb",
@@ -907,18 +1314,6 @@
    "aliases": [],
    "dblp": [
     "313/4821"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:kentaro-toyama-dblpcexbede",
-   "name": "Kentaro Toyama",
-   "aliases": [],
-   "dblp": [
-    "24/1434"
    ],
    "orcid": "",
    "affiliations": [],
@@ -962,30 +1357,6 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:rijul-magu-dblpbjixaede",
-   "name": "Rijul Magu",
-   "aliases": [],
-   "dblp": [
-    "198/0434"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
-   "id": "name:sanae-lotfi-dblpcibxggch",
-   "name": "Sanae Lotfi",
-   "aliases": [],
-   "dblp": [
-    "281/6627"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:sean-mcgregor-dblpbhdxhigb",
    "name": "Sean McGregor",
    "aliases": [],
@@ -1014,6 +1385,112 @@
    "name": "Virgile Sylvain",
    "aliases": [],
    "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:genevieve-boucher-dblpcbdxeacj",
+   "name": "Geneviève Boucher",
+   "aliases": [],
+   "dblp": [
+    "213/4029"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:girmaw-abebe-tadesse-dblpbicxigfg",
+   "name": "Girmaw Abebe Tadesse",
+   "aliases": [],
+   "dblp": [
+    "182/8656"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jack-clark-dblpbchxbbbc",
+   "name": "Jack Clark",
+   "aliases": [],
+   "dblp": [
+    "127/1112"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joanna-bryson-dblpbxjbryson",
+   "name": "Joanna Bryson",
+   "aliases": [],
+   "dblp": [
+    "b/JBryson"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joey-hyun-joon-lee",
+   "name": "Joey Hyun Joon Lee",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:kentaro-toyama-dblpcexbede",
+   "name": "Kentaro Toyama",
+   "aliases": [],
+   "dblp": [
+    "24/1434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lester-mackey-dblpafxcjgb",
+   "name": "Lester Mackey",
+   "aliases": [],
+   "dblp": [
+    "05/2961"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:rijul-magu-dblpbjixaede",
+   "name": "Rijul Magu",
+   "aliases": [],
+   "dblp": [
+    "198/0434"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:sanae-lotfi-dblpcibxggch",
+   "name": "Sanae Lotfi",
+   "aliases": [],
+   "dblp": [
+    "281/6627"
+   ],
    "orcid": "",
    "affiliations": [],
    "confidence": "medium",
@@ -1654,6 +2131,248 @@
     {
      "id": "name:kentaro-toyama-dblpcexbede",
      "as_printed": "Kentaro Toyama",
+     "role": "organizer"
+    },
+    {
+     "id": "name:rayid-ghani-dblpbjxggih",
+     "as_printed": "Rayid Ghani",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "aisg2019b:000",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Using AI for Economic Upliftment of Handicraft Industry",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nitya-raviprakash-dblpccixjdgj",
+     "as_printed": "Nitya Raviprakash"
+    },
+    {
+     "id": "name:sonam-damani-dblpccixjdhd",
+     "as_printed": "Sonam Damani"
+    },
+    {
+     "id": "name:ankush-chatterjee-dblpbhhxbjeb",
+     "as_printed": "Ankush Chatterjee"
+    },
+    {
+     "id": "name:meghana-joshi-dblpccixjcii",
+     "as_printed": "Meghana Joshi"
+    },
+    {
+     "id": "name:puneet-agrawal-dblpbicxbjjc",
+     "as_printed": "Puneet Agrawal"
+    }
+   ]
+  },
+  {
+   "id": "aisg2019b:001",
+   "edition": 2,
+   "year": 2019,
+   "kind": "paper",
+   "title": "Deep Neural Networks Improve Radiologists' Performance in Breast Cancer Screening",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nan-wu-dblpfixceieyi",
+     "as_printed": "Nan Wu"
+    },
+    {
+     "id": "name:jason-phang-dblpcchxdbhe",
+     "as_printed": "Jason Phang"
+    },
+    {
+     "id": "name:jungkyu-park-dblpcbaxhggj",
+     "as_printed": "Jungkyu Park"
+    },
+    {
+     "id": "name:yiqiu-shen-dblpcajxjjjf",
+     "as_printed": "Yiqiu Shen"
+    },
+    {
+     "id": "name:zhe-huang-dblpdaxiahdyf",
+     "as_printed": "Zhe Huang"
+    },
+    {
+     "id": "name:masha-zorin-dblpcdixacdf",
+     "as_printed": "Masha Zorin"
+    },
+    {
+     "id": "name:stanislaw-jastrzebski-dblpbdjxabih",
+     "as_printed": "Stanislaw Jastrzebski"
+    },
+    {
+     "id": "name:thibault-fevry-dblpcchxddcb",
+     "as_printed": "Thibault Févry"
+    },
+    {
+     "id": "name:joe-katsnelson-dblpcdaxegec",
+     "as_printed": "Joe Katsnelson"
+    },
+    {
+     "id": "name:eric-kim-dblpbbjxehhf",
+     "as_printed": "Eric Kim"
+    },
+    {
+     "id": "name:stacey-wolfson-dblpbjixafja",
+     "as_printed": "Stacey Wolfson"
+    },
+    {
+     "id": "name:ujas-parikh-dblpcdixaajf",
+     "as_printed": "Ujas Parikh"
+    },
+    {
+     "id": "name:sushma-gaddam-dblpcdixadhh",
+     "as_printed": "Sushma Gaddam"
+    },
+    {
+     "id": "name:leng-leng-young-lin-dblpcdixadfh",
+     "as_printed": "Leng Leng Young Lin"
+    },
+    {
+     "id": "name:kara-ho-dblpcdixaebc",
+     "as_printed": "Kara Ho"
+    },
+    {
+     "id": "name:joshua-d-weinstein-dblpcdixaagf",
+     "as_printed": "Joshua D. Weinstein"
+    },
+    {
+     "id": "name:beatriu-reig-dblpcdixadda",
+     "as_printed": "Beatriu Reig"
+    },
+    {
+     "id": "name:yiming-gao-dblpcdixacfd",
+     "as_printed": "Yiming Gao"
+    },
+    {
+     "id": "name:hildegard-toth-dblpcdixabjb",
+     "as_printed": "Hildegard Toth"
+    },
+    {
+     "id": "name:kristine-pysarenko-dblpcdixafdg",
+     "as_printed": "Kristine Pysarenko"
+    },
+    {
+     "id": "name:alana-lewin-dblpcdixaefh",
+     "as_printed": "Alana Lewin"
+    },
+    {
+     "id": "name:jiyon-lee-dblpbigxaief",
+     "as_printed": "Jiyon Lee"
+    },
+    {
+     "id": "name:krystal-airola-dblpcdixadjg",
+     "as_printed": "Krystal Airola"
+    },
+    {
+     "id": "name:eralda-mema-dblpcdgxdfjb",
+     "as_printed": "Eralda Mema"
+    },
+    {
+     "id": "name:stephanie-chung-dblpbecxejfj",
+     "as_printed": "Stephanie Chung"
+    },
+    {
+     "id": "name:esther-hwang-dblpcdixacff",
+     "as_printed": "Esther Hwang"
+    },
+    {
+     "id": "name:naziya-samreen-dblpcdixacha",
+     "as_printed": "Naziya Samreen"
+    },
+    {
+     "id": "name:sungheon-gene-kim-dblpdadxhiij",
+     "as_printed": "Sungheon Gene Kim"
+    },
+    {
+     "id": "name:laura-heacock-dblpcdixadeb",
+     "as_printed": "Laura Heacock"
+    },
+    {
+     "id": "name:linda-moy-dblpgexgdde",
+     "as_printed": "Linda Moy"
+    },
+    {
+     "id": "name:kyunghyun-cho-dblpebxjhdg",
+     "as_printed": "Kyunghyun Cho"
+    },
+    {
+     "id": "name:krzysztof-j-geras-dblpbcexijca",
+     "as_printed": "Krzysztof J. Geras"
+    }
+   ]
+  },
+  {
+   "id": "aisg2019b:002",
+   "edition": 2,
+   "year": 2019,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "aisg2019b:003",
+   "edition": 2,
+   "year": 2019,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:margaux-luck-dblpbhcxajce",
+     "as_printed": "Margaux Luck",
+     "role": "organizer"
+    },
+    {
+     "id": "name:kris-sankaran-dblpcaxbaefb",
+     "as_printed": "Kris Sankaran",
+     "role": "organizer"
+    },
+    {
+     "id": "name:tristan-sylvain-dblpbjaxhdbb",
+     "as_printed": "Tristan Sylvain",
+     "role": "organizer"
+    },
+    {
+     "id": "name:sean-mcgregor-dblpbhdxhigb",
+     "as_printed": "Sean McGregor",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jonnie-penn-dblpdbdxeicb",
+     "as_printed": "Jonnie Penn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:girmaw-abebe-tadesse-dblpbicxigfg",
+     "as_printed": "Girmaw Abebe Tadesse",
+     "role": "organizer"
+    },
+    {
+     "id": "name:virgile-sylvain",
+     "as_printed": "Virgile Sylvain",
+     "role": "organizer"
+    },
+    {
+     "id": "name:myriam-cote-dblpiexbbfj",
+     "as_printed": "Myriam Côté",
+     "role": "organizer"
+    },
+    {
+     "id": "name:lester-mackey-dblpafxcjgb",
+     "as_printed": "Lester Mackey",
      "role": "organizer"
     },
     {

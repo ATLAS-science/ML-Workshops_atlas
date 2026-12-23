@@ -1,41 +1,204 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,paper,Rethinking Randomized Smoothing from the Perspective of Scalability,Sukrit Jindal; Devansh Bhardwaj; Anupriya Kumari,,,advmlfront2024.txt
-1,2024,paper,In-distribution adversarial attacks on object recognition models using gradient-free search,Spandan Madan; Tomotake Sasaki; Tzu-Mao Li; Hanspeter Pfister; Xavier Boix,,,advmlfront2024.txt
-1,2024,paper,Track 1: Robust Offline Learning via Adversarial World Models,Uljad Berdica; Kelvin Li; Michael Beukman; Alexander D. Goldie; Perla Maiolino; Jakob Foerster,,,advmlfront2024.txt
-1,2024,paper,Learning to Forget using Diffusion Hypernetworks,Jose Miguel Lara Rangel; Usman Anwar; Stefan Schoepf; Jack Foster; David Krueger,,,advmlfront2024.txt
-1,2024,paper,SkipOOD: Efficient Out-of-Distribution Input Detection using Skipping Mechanism,Mirazul Haque; Natraj Raman; Petr Babkin; Armineh Nourbakhsh; Xiaomo Liu,,,advmlfront2024.txt
-1,2024,paper,LLM-PIRATE: A benchmark for indirect prompt injection attacks in Large Language Models,Anil Ramakrishna; Jimit Majmudar; Rahul Gupta; Devamanyu Hazarika,,,advmlfront2024.txt
-1,2024,paper,Smoothing-Based Adversarial Defense Methods for Inverse Problems,Yang Sun; Jonathan Scarlett,,,advmlfront2024.txt
-1,2024,paper,Unveiling Synthetic Faces: How Synthetic Datasets Can Expose Real Identities,Hatef Otroshi Shahreza; Sébastien Marcel,,,advmlfront2024.txt
-1,2024,paper,TrackPGD: Efficient Adversarial Attack using Object Binary Masks against Robust Transformer Trackers,Fatemeh Nourilenjan Nokabadi; Yann Pequignot; Jean-Francois Lalonde; Christian Gagné,,,advmlfront2024.txt
-1,2024,paper,RenderAttack: Hundreds of Adversarial Attacks Through Differentiable Texture Generation,Dron Hazra; Alex Bie; Mantas Mazeika; Xuwang Yin; Andy Zou; Dan Hendrycks; Max Kaufmann,,,advmlfront2024.txt
-1,2024,paper,Adversarial Databases Improve Success in Retrieval-based Large Language Models,Sean Wu; Michael Koo; Li Kao; Andy Black; Lesley Blum; Fabien Scalzo; Ira Kurtz,,,advmlfront2024.txt
-1,2024,paper,Robustness of Practical Perceptual Hashing Algorithms to Hash-Evasion and Hash-Inversion Attacks,Jordan Madden; Moxanki Bhavsar; Lhamo Dorje; Xiaohua Li,,,advmlfront2024.txt
-1,2024,paper,When Do Universal Image Jailbreaks Transfer Between Vision-Language Models?,Rylan Schaeffer; Dan Valentine; Luke Bailey; James Chua; Cristobal Eyzaguirre; Zane Durante; Joe Benton; Brando Miranda; Henry Sleight; Tony Wang; John Hughes; Rajashree Agrawal; Mrinank Sharma; Scott Emmons; Sanmi Koyejo; Ethan Perez,,,advmlfront2024.txt
-1,2024,paper,The Ultimate Cookbook for Invisible Poison: Crafting Subtle Clean-Label Text Backdoors with Style Attributes,Wencong You; Daniel Lowd,,,advmlfront2024.txt
-1,2024,paper,Advancing NLP Security by Leveraging LLMs as Adversarial Engines,Sudarshan Srinivasan; Maria Mahbub; Amir Sadovnik,,,advmlfront2024.txt
-1,2024,paper,dSTAR: Straggler Tolerant and Byzantine Resilient Distributed SGD,Jiahe Yan; Pratik Chaudhari; Leonard Kleinrock,,,advmlfront2024.txt
-1,2024,paper,Adversarial Watermarking for Face Recognition,Yuguang Yao; Anil Jain; Sijia Liu,,,advmlfront2024.txt
-1,2024,paper,vTune: Verifiable Fine-Tuning Through Backdooring,Eva Zhang; Akilesh Potti; Micah Goldblum,,,advmlfront2024.txt
-1,2024,paper,Certified Robustness via Knowledge Continuity,Alan Sun; Chiyu Ma; Kenneth Ge; Soroush Vosoughi,,,advmlfront2024.txt
-1,2024,paper,Adversarial Training based Domain Adaptation for Cross-Subject Emotion Recognition,Sungpil Woo; MUHAMMAD ZUBAIR; Sunhwan Lim; Daeyoung Kim,,,advmlfront2024.txt
-1,2024,paper,Jailbreak Defense in a Narrow Domain: Failures of existing methods and Improving Transcript-Based Classifiers,Tony Wang; John Hughes; Henry Sleight; Rylan Schaeffer; Rajashree Agrawal; Fazl Barez; Mrinank Sharma; Jesse Mu; Nir Shavit; Ethan Perez,,,advmlfront2024.txt
-1,2024,paper,Imitation Guided Automated Red Teaming,Sajad Mousavi; Desik Rengarajan; Ashwin Ramesh Babu; Vineet Gundecha; Antonio Guillen-Perez; Ricardo Luna Gutierrez; Avisek Naug; Sahand Ghorbanpour; Soumyendu Sarkar,,,advmlfront2024.txt
-1,2024,paper,Adversarial Bounding Boxes Generation (ABBG) Attack against Visual Object Trackers,Fatemeh Nourilenjan Nokabadi; Jean-Francois Lalonde; Christian Gagné,,,advmlfront2024.txt
-1,2024,paper,Rethinking Backdoor Detection Evaluation for Language Models,Jun Yan; Wenjie Mo; Xiang Ren; Robin Jia,,,advmlfront2024.txt
-1,2024,paper,Moral Persuasion in Large Language Models: Evaluating Susceptibility and Ethical Alignment,Allison Huang; Carlos Mougan; Yulu Pi,,,advmlfront2024.txt
-1,2024,paper,Class Attribute Inference Attacks: Inferring Sensitive Class Information by Diffusion-Based Attribute Manipulations,Lukas Struppek; Dominik Hintersdorf; Felix Friedrich; Manuel Brack; Patrick Schramowski; Kristian Kersting,,,advmlfront2024.txt
-1,2024,paper,Provable Robustness of (Graph) Neural Networks Against Data Poisoning and Backdoor Attacks,Lukas Gosch; Mahalakshmi Sabanayagam; Debarghya Ghoshdastidar; Stephan Günnemann,,,advmlfront2024.txt
-1,2024,paper,Logicbreaks: A Framework for Understanding Subversion of Rule-based Inference,Anton Xue; Avishree Khare; Rajeev Alur; Surbhi Goel; Eric Wong,,,advmlfront2024.txt
-1,2024,paper,Sparse Transfer Learning Accelerates and Enhances Certified Robustness: A Comprehensive Study,Zhangheng LI; Tianlong Chen; Linyi Li; Bo Li; Zhangyang &quot Atlas&quot Wang,,,advmlfront2024.txt
-1,2024,paper,Hiding-in-Plain-Sight (HiPS) Attack on CLIP for Targetted Object Removal from Images,Megan Chung; Arka Daw; Maria Mahbub; Amir Sadovnik,,,advmlfront2024.txt
-1,2024,paper,Can Watermarking Large Language Models Prevent Copyrighted Text Generation and Hide Training Data?,Michael-Andrei Panaitescu-Liess; Zora Che; Bang An; Yuancheng Xu; Pankayaraj Pathmanathan; Souradip Chakraborty; Sicheng Zhu; Tom Goldstein; Furong Huang,,,advmlfront2024.txt
-1,2024,paper,Ensemble everything everywhere: Multi-scale aggregation for adversarial robustness,Stanislav Fort; Balaji Lakshminarayanan,,,advmlfront2024.txt
-1,2024,paper,Learning From Convolution-based Unlearnable Datasets,Dohyun Kim; Pedro Sandoval-Segura,,,advmlfront2024.txt
-1,2024,paper,Adversarial Learnig in Irregular Time-Series Forecasting,Heejeong Nam; Jihyun Kim; Jimin Yeom,,,advmlfront2024.txt
-1,2024,paper,Sparse patches adversarial attacks via extrapolating point-wise information,Yaniv Nemcovsky; Avi Mendelson; Chaim Baskin,,,advmlfront2024.txt
-1,2024,paper,AdjointDEIS: Efficient Gradients for Diffusion Models,Zander W. Blasingame; Chen Liu,,,advmlfront2024.txt
-1,2024,session,Talks and panels,,,,advmlfront2024.txt
-1,2024,talk,In Search of the $\textit{Successful}$ Interpolation: On the Role of $\textit{Sharpness}$ in CLIP Generalization,alireza abdollahpour,Talks and panels,,advmlfront2024.txt
-1,2024,session,Organizers,,,,advmlfront2024.txt
-1,2024,talk,Organizing committee,Sijia Liu (organizer); Kathrin Grosse (organizer); Pin-Yu Chen (organizer); Dongxiao Zhu (organizer); Eric Wong (organizer); Yao Qin (organizer); Baharan Mirzasoleiman (organizer); Sanmi Koyejo (organizer); Yuguang Yao (organizer); Yihua Zhang (organizer),Organizers,,advmlfront2024.txt
+1,2022,paper,Model Transferability With Responsive Decision Subjects,Yang Liu; Yatong Chen; Zeyu Tang; Kun Zhang,,,advmlfront2022.txt
+1,2022,paper,What is a Good Metric to Study Generalization of Minimax Learners?,Asuman Ozdaglar; Sarath Pattathil; Jiawei Zhang; Kaiqing Zhang,,,advmlfront2022.txt
+1,2022,paper,Toward Efficient Robust Training against Union of Lp Threat Models,Gaurang Sriramanan; Maharshi Gor; Soheil Feizi,,,advmlfront2022.txt
+1,2022,paper,"On the interplay of adversarial robustness and architecture components: patches, convolution and attention",Francesco Croce; Matthias Hein,,,advmlfront2022.txt
+1,2022,paper,Overcoming Adversarial Attacks for Human-in-the-Loop Applications,Ryan McCoppin; Sean Kennedy; Platon Lukyanenko; Marla Kennedy,,,advmlfront2022.txt
+1,2022,paper,Ad Hoc Teamwork in the Presence of Adversaries,Ted Fujimoto; Samrat Chatterjee; Auroop R Ganguly,,,advmlfront2022.txt
+1,2022,paper,Learner Knowledge Levels in Adversarial Machine Learning,Sophie Dai; Prateek Mittal,,,advmlfront2022.txt
+1,2022,paper,Easy Batch Normalization,Arip Asadulaev; Alexander Panfilov; Andrey Filchenkov,,,advmlfront2022.txt
+1,2022,paper,Adversarial Training Improve Joint Energy-Based Generative Modelling,Rostislav Korst; Arip Asadulaev,,,advmlfront2022.txt
+1,2022,paper,Multi-step domain adaptation by adversarial attack to $\mathcal{H} \Delta \mathcal{H}$-divergence,Arip Asadulaev; Alexander Panfilov; Andrey Filchenkov,,,advmlfront2022.txt
+1,2022,paper,Rethinking Multidimensional Discriminator Output for Generative Adversarial Networks,Mengyu Dai; Haibin Hang; Anuj Srivastava,,,advmlfront2022.txt
+1,2022,paper,Generative Models with Information-Theoretic Protection Against Membership Inference Attacks,Parisa Hassanzadeh; Robert Tillman,,,advmlfront2022.txt
+1,2022,paper,Availability Attacks on Graph Neural Networks,Shyam Tailor; Miguel Tairum Cruz; Tiago Azevedo; Nic Lane; Partha Maji,,,advmlfront2022.txt
+1,2022,paper,Robust Models are less Over-Confident,Julia Grabinski; Paul Gavrikov; Janis Keuper; Margret Keuper,,,advmlfront2022.txt
+1,2022,paper,Exploring Adversarial Attacks and Defenses in Vision Transformers trained with DINO,Javier Rando; Thomas Baumann; Nasib Naimi; Max Mathys,,,advmlfront2022.txt
+1,2022,paper,Distributionally Robust counterfactual Explanations via an End-to-End Training Approach,Hangzhi Guo; Feiran Jia; Jinghui Chen; Anna Squicciarini; Amulya Yadav,,,advmlfront2022.txt
+1,2022,paper,Meta-Learning Adversarial Bandits,Nina Balcan; Keegan Harris; Mikhail Khodak; Steven Wu,,,advmlfront2022.txt
+1,2022,paper,Boosting Image Generation via a Robust Classifier,Roy Ganz; Michael Elad,,,advmlfront2022.txt
+1,2022,paper,Why adversarial training can hurt robust accuracy,jacob clarysse; Julia Hörrmann; Fanny Yang,,,advmlfront2022.txt
+1,2022,paper,Superclass Adversarial Attack,Soichiro Kumano; Hiroshi Kera; Toshihiko Yamasaki,,,advmlfront2022.txt
+1,2022,paper,Individually Fair Learning with One-Sided Feedback,Yahav Bechavod; Aaron Roth,,,advmlfront2022.txt
+1,2022,paper,Multi-Task Federated Reinforcement Learning with Adversaries,Aqeel Anwar; Zishen Wan; Arijit Raychowdhury,,,advmlfront2022.txt
+1,2022,paper,Adversarial Cheap Talk,Christopher Lu; Timon Willi; Alistair Letcher; Jakob Foerster,,,advmlfront2022.txt
+1,2022,paper,Thinking Two Moves Ahead: Anticipating Other Users Improves Backdoor Attacks in Federated Learning,Yuxin Wen; Jonas Geiping; Liam Fowl; Hossein Souri; Rama Chellappa; Micah Goldblum; Tom Goldstein,,,advmlfront2022.txt
+1,2022,paper,Synthetic Dataset Generation for Adversarial Machine Learning Research,Xiruo Liu; Shibani Singh; Cory Cornelius; Colin Busho; Mike Tan; Anindya Paul; Jason Martin,,,advmlfront2022.txt
+1,2022,paper,Making Corgis Important for Honeycomb Classification: Adversarial Attacks on Concept-based Explainability Tools,Davis Brown; Henry Kvinge,,,advmlfront2022.txt
+1,2022,paper,Do Perceptually Aligned Gradients Imply Adversarial Robustness?,Roy Ganz; Bahjat Kawar; Michael Elad,,,advmlfront2022.txt
+1,2022,paper,Make Some Noise: Reliable and Efficient Single-Step Adversarial Training,Pau de Jorge Aranda; Adel Bibi; Riccardo Volpi; Amartya Sanyal; Phil Torr; Gregory Rogez; Puneet Dokania,,,advmlfront2022.txt
+1,2022,paper,Catastrophic overfitting is a bug but also a feature,Guillermo Ortiz Jimenez; Pau de Jorge Aranda; Amartya Sanyal; Adel Bibi; Puneet Dokania; Pascal Frossard; Gregory Rogez; Phil Torr,,,advmlfront2022.txt
+1,2022,paper,Fair Universal Representations using Adversarial Models,Monica Welfert; Peter Kairouz; Jiachun Liao; Chong Huang; Lalitha Sankar,,,advmlfront2022.txt
+1,2022,paper,Sleeper Agent: Scalable Hidden Trigger Backdoors for Neural Networks Trained from Scratch,Hossein Souri; Liam Fowl; Rama Chellappa; Micah Goldblum; Tom Goldstein,,,advmlfront2022.txt
+1,2022,paper,Early Layers Are More Important For Adversarial Robustness,Can Bakiskan; Metehan Cekic; Upamanyu Madhow,,,advmlfront2022.txt
+1,2022,paper,Provably Adversarially Robust Detection of Out-of-Distribution Data (Almost) for Free,Alexander Meinke; Julian Bitterwolf; Matthias Hein,,,advmlfront2022.txt
+1,2022,paper,Attacking Adversarial Defences by Smoothing the Loss Landscape,Panagiotis Eustratiadis; Henry Gouk; Da Li; Timothy Hospedales,,,advmlfront2022.txt
+1,2022,paper,Sound randomized smoothing in floating-point arithmetics,Václav Voráček; Matthias Hein,,,advmlfront2022.txt
+1,2022,paper,"Robustness in deep learning: The width (good), the depth (bad), and the initialization (ugly)",Zhenyu Zhu; Fanghui Liu; Grigorios Chrysos; Volkan Cevher,,,advmlfront2022.txt
+1,2022,paper,Riemannian data-dependent randomized smoothing for neural network certification,Pol Labarbarie; Hatem Hajri; Marc Arnaudon,,,advmlfront2022.txt
+1,2022,paper,Adversarial robustness of $\beta-$VAE through the lens of local geometry,Asif Khan; Amos Storkey,,,advmlfront2022.txt
+1,2022,paper,``Why do so?'' --- A practical perspective on adversarial machine learning,Kathrin Grosse; Lukas Bieringer; Tarek R. Besold; Battista Biggio; Katharina Krombholz,,,advmlfront2022.txt
+1,2022,paper,Adversarial Estimation of Riesz Representers,Victor Chernozhukov; Whitney Newey; Rahul Singh; Vasilis Syrgkanis,,,advmlfront2022.txt
+1,2022,paper,Saliency Guided Adversarial Training for Tackling Generalization Gap with Applications to Medical Imaging Classification System,Xin Li; Yao Qiang; CHNEGYIN LI; Sijia Liu; Dongxiao Zhu,,,advmlfront2022.txt
+1,2022,paper,Self-Destructing Models: Increasing the Costs of Harmful Dual Uses in Foundation Models,Eric Mitchell; Peter Henderson; Christopher Manning; Dan Jurafsky; Chelsea Finn,,,advmlfront2022.txt
+1,2022,paper,Illusionary Attacks on Sequential Decision Makers and Countermeasures,Tim Franzmeyer; Joao Henriques; Jakob Foerster; Phil Torr; Adel Bibi; Christian Schroeder,,,advmlfront2022.txt
+1,2022,paper,Can we achieve robustness from data alone?,Julia Kempe; Nikolaos Tsilivis; Jingtong Su,,,advmlfront2022.txt
+1,2022,paper,Gradient-Based Adversarial and Out-of-Distribution Detection,Jinsol Lee; Mohit Prabhushankar; Ghassan AlRegib,,,advmlfront2022.txt
+1,2022,paper,Investigating Why Contrastive Learning Benefits Robustness against Label Noise,Yihao Xue; Kyle Whitecross; Baharan Mirzasoleiman,,,advmlfront2022.txt
+1,2022,paper,Layerwise Hebbian/anti-Hebbian (HaH) Learning In Deep Networks: A Neuro-inspired Approach To Robustness,Metehan Cekic; Can Bakiskan; Upamanyu Madhow,,,advmlfront2022.txt
+1,2022,paper,Efficient and Effective Augmentation Strategy for Adversarial Training,Sravanti Addepalli; Samyak Jain; Venkatesh Babu Radhakrishnan,,,advmlfront2022.txt
+1,2022,paper,Robust Empirical Risk Minimization with Tolerance,Robi Bhattacharjee; Max Hopkins; Akash Kumar; Hantao Yu; Kamalika Chaudhuri,,,advmlfront2022.txt
+1,2022,paper,Towards Out-of-Distribution Adversarial Robustness,Adam Ibrahim; Charles Guille-Escuret; Ioannis Mitliagkas; Irina Rish; David Krueger; Pouya Bashivan,,,advmlfront2022.txt
+1,2022,paper,Reducing Exploitability with Population Based Training,Pavel Czempin; Adam Gleave,,,advmlfront2022.txt
+1,2022,paper,RUSH: Robust Contrastive Learning via Randomized Smoothing,Yijiang Pang; Boyang Liu; Jiayu Zhou,,,advmlfront2022.txt
+1,2022,session,Talks and panels,,,,advmlfront2022.txt
+1,2022,talk,Adversarial attacks on deep learning : Model explanation & transfer to the physical world,Ajmal Mian,Talks and panels,,advmlfront2022.txt
+1,2022,talk,A tale of adversarial attacks & out-of-distribution detection stories in the activation space,Celia Cintas,Talks and panels,,advmlfront2022.txt
+1,2022,talk,Machine Learning Security: Lessons Learned and Future Challenges,Battista Biggio,Talks and panels,,advmlfront2022.txt
+1,2022,talk,What Can the Primate Brain Teach Us about Robust Object Recognition?,Joel Dapello,Talks and panels,,advmlfront2022.txt
+1,2022,talk,New adversarial ML applications on safety-critical human-robot systems,Changliu Liu,Talks and panels,,advmlfront2022.txt
+1,2022,talk,Talk,Aleksander Madry,Talks and panels,,advmlfront2022.txt
+1,2022,talk,Robust physical perturbation attacks and defenses for deep learning visual classifiers,Atul Prakash,Talks and panels,,advmlfront2022.txt
+1,2022,talk,Adversarial Robustness and Cryptography,Somesh Jha,Talks and panels,,advmlfront2022.txt
+1,2022,talk,Talk,Nitesh Chawla,Talks and panels,,advmlfront2022.txt
+1,2022,session,Organizers,,,,advmlfront2022.txt
+1,2022,talk,Organizing committee,Sijia Liu (organizer); Pin-Yu Chen (organizer); Dongxiao Zhu (organizer); Eric Wong (organizer); Kathrin Grosse (organizer); Himabindu Lakkaraju (organizer); Sanmi Koyejo (organizer),Organizers,,advmlfront2022.txt
+2,2023,paper,Adversarial Training Should Be Cast as a Non-Zero-Sum Game,Alex Robey; Fabian Latorre; George J. Pappas; Hamed Hassani; Volkan Cevher,,,advmlfront2023.txt
+2,2023,paper,Evading Black-box Classifiers Without Breaking Eggs,Edoardo Debenedetti; Nicholas Carlini; Florian Tramer,,,advmlfront2023.txt
+2,2023,paper,Tunable Dual-Objective GANs for Stable Training,Monica Welfert; Kyle Otstot; Gowtham Kurri; Lalitha Sankar,,,advmlfront2023.txt
+2,2023,paper,Visual Adversarial Examples Jailbreak Aligned Large Language Models,Xiangyu Qi; Kaixuan Huang; Ashwinee Panda; Mengdi Wang; Prateek Mittal,,,advmlfront2023.txt
+2,2023,paper,Learning Shared Safety Constraints from Multi-task Demonstrations,Konwoo Kim; Gokul Swamy; Zuxin Liu; Ding Zhao; Sanjiban Choudhury; Steven Wu,,,advmlfront2023.txt
+2,2023,paper,MLSMM: Machine Learning Security Maturity Model,Felix Jedrzejewski; Davide Fucci; Oleksandr Adamov,,,advmlfront2023.txt
+2,2023,paper,Deceptive Alignment Monitoring,Andres Carranza; Dhruv Pai; Rylan Schaeffer; Arnuv Tandon; Sanmi Koyejo,,,advmlfront2023.txt
+2,2023,paper,How Can Neuroscience Help Us Build More Robust Deep Neural Networks?,Sayanton Dibbo; Siddharth Mansingh; Jocelyn Rego; Garrett T Kenyon; Juston Moore; Michael Teti,,,advmlfront2023.txt
+2,2023,paper,The Challenge of Differentially Private Screening Rules,Amol Khanna; Fred Lu; Edward Raff,,,advmlfront2023.txt
+2,2023,paper,Benchmarking the Reliability of Post-training Quantization: a Particular Focus on Worst-case Performance,Zhihang Yuan; Jiawei Liu; Jiaxiang Wu; Dawei Yang; Qiang Wu; Guangyu Sun; Wenyu Liu; Xinggang Wang; Bingzhe Wu,,,advmlfront2023.txt
+2,2023,paper,Benchmarking Adversarial Robustness of Compressed Deep Learning Models,Brijesh Vora; Kartik Patwari; Syed Mahbub Hafiz; Zubair Shafiq; Chen-Nee Chuah,,,advmlfront2023.txt
+2,2023,paper,Robustness through Data Augmentation Loss Consistency,Tianjian Huang; Shaunak Halbe; Chinnadhurai Sankar; Pooyan Amini; Satwik Kottur; Alborz Geramifard; Meisam Razaviyayn; Ahmad Beirami,,,advmlfront2023.txt
+2,2023,paper,Expressivity of Graph Neural Networks Through the Lens of Adversarial Robustness,Francesco Campi; Lukas Gosch; Tom Wollschläger; Yan Scholten; Stephan Günnemann,,,advmlfront2023.txt
+2,2023,paper,Provably Robust Cost-Sensitive Learning via Randomized Smoothing,Yuan Xin; Michael Backes; Xiao Zhang,,,advmlfront2023.txt
+2,2023,paper,Like Oil and Water: Group Robustness and Poisoning Defenses Don’t Mix,Michael-Andrei Panaitescu-Liess; Yigitcan Kaya; Tudor Dumitras,,,advmlfront2023.txt
+2,2023,paper,Provable Instance Specific Robustness via Linear Constraints,Ahmed Imtiaz Humayun; Josue Casco-Rodriguez; Randall Balestriero; Richard Baraniuk,,,advmlfront2023.txt
+2,2023,paper,Adversarial Training in Continuous-Time Models and Irregularly Sampled Time-Series,Alvin Li; Mathias Lechner; Alexander Amini; Daniela Rus,,,advmlfront2023.txt
+2,2023,paper,Few-shot Anomaly Detection via Personalization,Sangkyung Kwak; Jongheon Jeong; Hankook Lee; Woohyuck Kim; Jinwoo Shin,,,advmlfront2023.txt
+2,2023,paper,Rethinking Label Poisoning for GNNs: Pitfalls and Attacks,Vijay Lingam; Mohammad Sadegh Akhondzadeh; Aleksandar Bojchevski,,,advmlfront2023.txt
+2,2023,paper,Shrink & Cert: Bi-level Optimization for Certified Robustness,Kavya Gupta; Sagar Verma,,,advmlfront2023.txt
+2,2023,paper,Preventing Reward Hacking with Occupancy Measure Regularization,Cassidy Laidlaw; Shivam Singhal; Anca Dragan,,,advmlfront2023.txt
+2,2023,paper,Baselines for Identifying Watermarked Large Language Models,Leonard Tang; Gavin Uberti; Tom Shlomi,,,advmlfront2023.txt
+2,2023,paper,Why do universal adversarial attacks work on large language models?: Geometry might be the answer,Varshini Subhash; Anna Bialas; Siddharth Swaroop; Weiwei Pan; Finale Doshi-Velez,,,advmlfront2023.txt
+2,2023,paper,FACADE: A Framework for Adversarial Circuit Anomaly Detection and Evaluation,Dhruv Pai; Andres Carranza; Rylan Schaeffer; Arnuv Tandon; Sanmi Koyejo,,,advmlfront2023.txt
+2,2023,paper,Robust Deep Learning via Layerwise Tilted Exponentials,Bhagyashree Puranik; Ahmad Beirami; Yao Qin; Upamanyu Madhow,,,advmlfront2023.txt
+2,2023,paper,Teach GPT To Phish,Ashwinee Panda; Zhengming Zhang; Yaoqing Yang; Prateek Mittal,,,advmlfront2023.txt
+2,2023,paper,Physics-oriented adversarial attacks on SAR image target recognition,Jiahao Cui; wang Guo; Run Shao; tiandong Shi; Haifeng Li,,,advmlfront2023.txt
+2,2023,paper,"Accurate, Explainable, and Private Models: Providing Recourse While Minimizing Training Data Leakage",Catherine Huang; Chelse Swoopes; Christina Xiao; Jiaqi Ma; Himabindu Lakkaraju,,,advmlfront2023.txt
+2,2023,paper,Theoretically Principled Trade-off for Stateful Defenses against Query-Based Black-Box Attacks,Ashish Hooda; Neal Mangaokar; Ryan Feng; Kassem Fawaz; Somesh Jha; Atul Prakash,,,advmlfront2023.txt
+2,2023,paper,DiffScene: Diffusion-Based Safety-Critical Scenario Generation for Autonomous Vehicles,Chejian Xu; Ding Zhao; Alberto Sngiovanni Vincentelli; Bo Li,,,advmlfront2023.txt
+2,2023,paper,Improving Adversarial Training for Multiple Perturbations through the Lens of Uniform Stability,Jiancong Xiao; Zeyu Qin; Yanbo Fan; Baoyuan Wu; Jue Wang; Zhi-Quan Luo,,,advmlfront2023.txt
+2,2023,paper,A Theoretical Perspective on the Robustness of Feature Extractors,Arjun Nitin Bhagoji; Daniel Cullina; Ben Zhao,,,advmlfront2023.txt
+2,2023,paper,Characterizing the Optimal $0-1$ Loss for Multi-class Classification with a Test-time Attacker,Sophie Dai; Wenxin Ding; Arjun Nitin Bhagoji; Daniel Cullina; Ben Zhao; Heather Zheng; Prateek Mittal,,,advmlfront2023.txt
+2,2023,paper,RODEO: Robust Out-of-distribution Detection via Exposing Adaptive Outliers,Hossein Mirzaei; Mohammad Jafari; Hamid Reza Dehbashi; Ali Ansari; Sepehr Ghobadi; Masoud Hadi; Arshia Soltani Moakhar; Mohammad Azizmalayeri; Mahdieh Soleymani Baghshah; Mohammad H Rohban,,,advmlfront2023.txt
+2,2023,paper,Rethinking Robust Contrastive Learning from the Adversarial Perspective,Fatemeh Ghofrani; Mehdi Yaghouti; Pooyan Jamshidi,,,advmlfront2023.txt
+2,2023,paper,TMI! Finetuned Models Spill Secrets from Pretraining,John Abascal; Stanley Wu; Alina Oprea; Jonathan Ullman,,,advmlfront2023.txt
+2,2023,paper,A First Order Meta Stackelberg Method for Robust Federated Learning,Yunian Pan; Tao Li; Henger Li; Tianyi Xu; Quanyan Zhu; Zizhan Zheng,,,advmlfront2023.txt
+2,2023,paper,Backdoor Attacks for In-Context Learning with Language Models,Nikhil Kandpal; Matthew Jagielski; Florian Tramer; Nicholas Carlini,,,advmlfront2023.txt
+2,2023,paper,R-LPIPS: An Adversarially Robust Perceptual Similarity Metric,Sara Ghazanfari; Siddharth Garg; Prashanth Krishnamurthy; Farshad Khorrami; Alexandre Araujo,,,advmlfront2023.txt
+2,2023,paper,Risk-Averse Predictions on Unseen Domains via Neural Style Smoothing,Akshay Mehra; Yunbei Zhang; Bhavya Kailkhura; Jihun Hamm,,,advmlfront2023.txt
+2,2023,paper,A Simple and Yet Fairly Effective Defense for Graph Neural Networks,Sofiane ENNADIR; Yassine Abbahaddou; Michalis Vazirgiannis; Henrik Boström,,,advmlfront2023.txt
+2,2023,paper,Incentivizing Honesty among Competitors in Collaborative Learning,Florian Dorner; Nikola Konstantinov; Georgi Pashaliev; Martin Vechev,,,advmlfront2023.txt
+2,2023,paper,Towards Effective Data Poisoning for Imbalanced Classification,Snigdha Sushil Mishra; Hao He; Hao Wang,,,advmlfront2023.txt
+2,2023,paper,Black Box Adversarial Prompting for Foundation Models,Natalie Maus; Patrick Chao; Eric Wong; Jacob Gardner,,,advmlfront2023.txt
+2,2023,paper,Exposing the Fake: Effective Diffusion-Generated Images Detection,RuiPeng Ma; Jinhao Duan; Fei Kong; Xiaoshuang Shi; Kaidi Xu,,,advmlfront2023.txt
+2,2023,paper,Proximal Compositional Optimization for Distributionally Robust Learning,Prashant Khanduri; Chengyin Li; RAFI IBN SULTAN; Yao Qiang; Joerg Kliewer; Dongxiao Zhu,,,advmlfront2023.txt
+2,2023,paper,PIAT: Parameter Interpolation based Adversarial Training for Image Classification,Kun He; Xin Liu; Yichen Yang; Zhou Qin; Weigao Wen; Hui Xue'; John Hopcroft,,,advmlfront2023.txt
+2,2023,paper,Mathematical Theory of Adversarial Deep Learning,Xiao-Shan Gao; Lijia Yu; Shuang Liu,,,advmlfront2023.txt
+2,2023,paper,Game-Theoretic Robust Reinforcement Learning Handles Temporally-Coupled Perturbations,Yongyuan Liang; Yanchao Sun; Ruijie Zheng; Xiangyu Liu; Tuomas Sandholm; Furong Huang; Stephen Mcaleer,,,advmlfront2023.txt
+2,2023,paper,Navigating Graph Robust Learning against All-Intensity Attacks,Xiangchi Yuan; Chunhui Zhang; Yijun Tian; Chuxu Zhang,,,advmlfront2023.txt
+2,2023,paper,Towards Out-of-Distribution Adversarial Robustness,Adam Ibrahim; Charles Guille-Escuret; Ioannis Mitliagkas; Irina Rish; David Krueger; Pouya Bashivan,,,advmlfront2023.txt
+2,2023,paper,Generalizable Lightweight Proxy for Robust NAS against Diverse Perturbations,Hyeonjeong Ha; Minseon Kim; Sung Ju Hwang,,,advmlfront2023.txt
+2,2023,paper,Adversarial Robustness for Tabular Data through Cost and Utility Awareness,Klim Kireev; Bogdan Kulynych; Carmela Troncoso,,,advmlfront2023.txt
+2,2023,paper,Scoring Black-Box Models for Adversarial Robustness,Jian Vora; Pranay Reddy Samala,,,advmlfront2023.txt
+2,2023,paper,When Can Linear Learners be Robust to Indiscriminate Poisoning Attacks?,Fnu Suya; Xiao Zhang; Yuan Tian; David Evans,,,advmlfront2023.txt
+2,2023,paper,Context-Aware Self-Adaptation for Domain Generalization,Hao Yan; Yuhong Guo,,,advmlfront2023.txt
+2,2023,paper,Label Noise: Correcting a Correction Loss,William Toner; Amos Storkey,,,advmlfront2023.txt
+2,2023,paper,Robust Semantic Segmentation: Strong Adversarial Attacks and Fast Training of Robust Models,Francesco Croce; Naman Singh; Matthias Hein,,,advmlfront2023.txt
+2,2023,paper,Model-tuning Via Prompts Makes NLP Models Adversarially Robust,Mrigank Raman; Pratyush Maini; Zico Kolter; Zachary Lipton; Danish Pruthi,,,advmlfront2023.txt
+2,2023,paper,Which Models have Perceptually-Aligned Gradients? An Explanation via Off-Manifold Robustness,Suraj Srinivas; Sebastian Bordt; Himabindu Lakkaraju,,,advmlfront2023.txt
+2,2023,paper,Adaptive Certified Training: Towards Better Accuracy-Robustness Tradeoffs,Zhakshylyk Nurlanov; Frank R Schmidt; Florian Bernard,,,advmlfront2023.txt
+2,2023,paper,Illusory Attacks: Detectability Matters in Adversarial Attacks on Sequential Decision-Makers,Tim Franzmeyer; Stephen Mcaleer; Joao Henriques; Jakob Foerster; Phil Torr; Adel Bibi; Christian Schroeder,,,advmlfront2023.txt
+2,2023,paper,Certified Calibration: Bounding Worst-Case Calibration under Adversarial Attacks,Cornelius Emde; Francesco Pinto; Thomas Lukasiewicz; Phil Torr; Adel Bibi,,,advmlfront2023.txt
+2,2023,paper,Don't trust your eyes: on the (un)reliability of feature visualizations,Robert Geirhos; Roland S. Zimmermann; Blair Bilodeau; Wieland Brendel; Been Kim,,,advmlfront2023.txt
+2,2023,paper,Classifier Robustness Enhancement Via Test-Time Transformation,Tsachi Blau; Roy Ganz; Chaim Baskin; Michael Elad; Alex Bronstein,,,advmlfront2023.txt
+2,2023,paper,CertViT: Certified Robustness of Pre-Trained Vision Transformers,Kavya Gupta; Sagar Verma,,,advmlfront2023.txt
+2,2023,paper,Transferable Adversarial Perturbations between Self-Supervised Speech Recognition Models,Raphaël Olivier; Hadi Abdullah; Bhiksha Raj,,,advmlfront2023.txt
+2,2023,paper,Unsupervised Adversarial Detection without Extra Model: Training Loss Should Change,Chien Cheng Chyou; Hung-Ting Su; Winston Hsu,,,advmlfront2023.txt
+2,2023,paper,Stabilizing GNN for Fairness via Lipschitz Bounds,Yaning Jia; Chunhui Zhang,,,advmlfront2023.txt
+2,2023,paper,Equal Long-term Benefit Rate: Adapting Static Fairness Notions to Sequential Decision Making,Yuancheng Xu; Chenghao Deng; Yanchao Sun; Ruijie Zheng; xiyao wang; Jieyu Zhao; Furong Huang,,,advmlfront2023.txt
+2,2023,paper,Exploiting Programmatic Behavior of LLMs: Dual-Use Through Standard Security Attacks,Daniel Kang; Xuechen Li; Ion Stoica; Carlos Guestrin; Matei Zaharia; Tatsunori Hashimoto,,,advmlfront2023.txt
+2,2023,paper,Certifying Ensembles: A General Certification Theory with S-Lipschitzness,Aleksandar Petrov; Francisco Eiras; Amartya Sanyal; Phil Torr; Adel Bibi,,,advmlfront2023.txt
+2,2023,paper,On the Limitations of Model Stealing with Uncertainty Quantification Models,David Pape; Sina Däubener; Thorsten Eisenhofer; Antonio Emanuele Cinà; Lea Schönherr,,,advmlfront2023.txt
+2,2023,paper,PAC-Bayesian Adversarially Robust Generalization Bounds for Deep Neural Networks,Jiancong Xiao; Ruoyu Sun; Zhi-Quan Luo,,,advmlfront2023.txt
+2,2023,paper,Sentiment Perception Adversarial Attacks on Neural Machine Translation Systems,Vyas Raina; Mark Gales,,,advmlfront2023.txt
+2,2023,paper,(Almost) Provable Error Bounds Under Distribution Shift via Disagreement Discrepancy,Elan Rosenfeld; Saurabh Garg,,,advmlfront2023.txt
+2,2023,paper,Feature Partition Aggregation: A Fast Certified Defense Against a Union of $\ell_0$ Attacks,Zayd S Hammoudeh; Daniel Lowd,,,advmlfront2023.txt
+2,2023,paper,Near Optimal Adversarial Attack on UCB Bandits,Shiliang Zuo,,,advmlfront2023.txt
+2,2023,paper,Learning Exponential Families from Truncated Samples,Jane Lee; Andre Wibisono; Manolis Zampetakis,,,advmlfront2023.txt
+2,2023,paper,Identifying Adversarially Attackable and Robust Samples,Vyas Raina; Mark Gales,,,advmlfront2023.txt
+2,2023,paper,Toward Testing Deep Learning Library via Model Fuzzing,Wei Kong; huayang cao; Tong Wang; Yuanping Nie; hu li; Xiaohui Kuang,,,advmlfront2023.txt
+2,2023,paper,Adversarial Attacks and Defenses in Explainable Artificial Intelligence: A Survey,Hubert Baniecki; Przemyslaw Biecek,,,advmlfront2023.txt
+2,2023,paper,Sharpness-Aware Minimization Alone can Improve Adversarial Robustness,Zeming Wei; Jingyu Zhu; Yihao Zhang,,,advmlfront2023.txt
+2,2023,paper,On feasibility of intent obfuscating attacks,ZhaoBin Li; Patrick Shafto,,,advmlfront2023.txt
+2,2023,paper,Adversarial Training with Generated Data in High-Dimensional Regression: An Asymptotic Study,Yue Xing,,,advmlfront2023.txt
+2,2023,session,Talks and panels,,,,advmlfront2023.txt
+2,2023,talk,Talk,Una-May O'Reilly,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Lea Schönherr,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Jihun Hamm,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Kamalika Chaudhuri,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Zhangyang &quot Atlas&quot Wang,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Stacy Fay Hobson,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Aditi Raghunathan,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Talk,Zico Kolter,Talks and panels,,advmlfront2023.txt
+2,2023,talk,The Future of Cyber Systems: Human-AI Reinforcement Learning with Adversarial Robustness,Nicole Nichols,Talks and panels,,advmlfront2023.txt
+2,2023,talk,AdversNLP: A Practical Guide to Assessing NLP Robustness Against Text Adversarial Attacks,Othmane BELMOUKADAM,Talks and panels,,advmlfront2023.txt
+2,2023,talk,Refined and Enriched Physics-based Captions for Unseen Dynamic Changes,Hidetomo Sakaino,Talks and panels,,advmlfront2023.txt
+2,2023,session,Organizers,,,,advmlfront2023.txt
+2,2023,talk,Organizing committee,Sijia Liu (organizer); Pin-Yu Chen (organizer); Dongxiao Zhu (organizer); Eric Wong (organizer); Kathrin Grosse (organizer); Baharan Mirzasoleiman (organizer); Sanmi Koyejo (organizer),Organizers,,advmlfront2023.txt
+3,2024,paper,Rethinking Randomized Smoothing from the Perspective of Scalability,Sukrit Jindal; Devansh Bhardwaj; Anupriya Kumari,,,advmlfront2024.txt
+3,2024,paper,In-distribution adversarial attacks on object recognition models using gradient-free search,Spandan Madan; Tomotake Sasaki; Tzu-Mao Li; Hanspeter Pfister; Xavier Boix,,,advmlfront2024.txt
+3,2024,paper,Track 1: Robust Offline Learning via Adversarial World Models,Uljad Berdica; Kelvin Li; Michael Beukman; Alexander D. Goldie; Perla Maiolino; Jakob Foerster,,,advmlfront2024.txt
+3,2024,paper,Learning to Forget using Diffusion Hypernetworks,Jose Miguel Lara Rangel; Usman Anwar; Stefan Schoepf; Jack Foster; David Krueger,,,advmlfront2024.txt
+3,2024,paper,SkipOOD: Efficient Out-of-Distribution Input Detection using Skipping Mechanism,Mirazul Haque; Natraj Raman; Petr Babkin; Armineh Nourbakhsh; Xiaomo Liu,,,advmlfront2024.txt
+3,2024,paper,LLM-PIRATE: A benchmark for indirect prompt injection attacks in Large Language Models,Anil Ramakrishna; Jimit Majmudar; Rahul Gupta; Devamanyu Hazarika,,,advmlfront2024.txt
+3,2024,paper,Smoothing-Based Adversarial Defense Methods for Inverse Problems,Yang Sun; Jonathan Scarlett,,,advmlfront2024.txt
+3,2024,paper,Unveiling Synthetic Faces: How Synthetic Datasets Can Expose Real Identities,Hatef Otroshi Shahreza; Sébastien Marcel,,,advmlfront2024.txt
+3,2024,paper,TrackPGD: Efficient Adversarial Attack using Object Binary Masks against Robust Transformer Trackers,Fatemeh Nourilenjan Nokabadi; Yann Pequignot; Jean-Francois Lalonde; Christian Gagné,,,advmlfront2024.txt
+3,2024,paper,RenderAttack: Hundreds of Adversarial Attacks Through Differentiable Texture Generation,Dron Hazra; Alex Bie; Mantas Mazeika; Xuwang Yin; Andy Zou; Dan Hendrycks; Max Kaufmann,,,advmlfront2024.txt
+3,2024,paper,Adversarial Databases Improve Success in Retrieval-based Large Language Models,Sean Wu; Michael Koo; Li Kao; Andy Black; Lesley Blum; Fabien Scalzo; Ira Kurtz,,,advmlfront2024.txt
+3,2024,paper,Robustness of Practical Perceptual Hashing Algorithms to Hash-Evasion and Hash-Inversion Attacks,Jordan Madden; Moxanki Bhavsar; Lhamo Dorje; Xiaohua Li,,,advmlfront2024.txt
+3,2024,paper,When Do Universal Image Jailbreaks Transfer Between Vision-Language Models?,Rylan Schaeffer; Dan Valentine; Luke Bailey; James Chua; Cristobal Eyzaguirre; Zane Durante; Joe Benton; Brando Miranda; Henry Sleight; Tony Wang; John Hughes; Rajashree Agrawal; Mrinank Sharma; Scott Emmons; Sanmi Koyejo; Ethan Perez,,,advmlfront2024.txt
+3,2024,paper,The Ultimate Cookbook for Invisible Poison: Crafting Subtle Clean-Label Text Backdoors with Style Attributes,Wencong You; Daniel Lowd,,,advmlfront2024.txt
+3,2024,paper,Advancing NLP Security by Leveraging LLMs as Adversarial Engines,Sudarshan Srinivasan; Maria Mahbub; Amir Sadovnik,,,advmlfront2024.txt
+3,2024,paper,dSTAR: Straggler Tolerant and Byzantine Resilient Distributed SGD,Jiahe Yan; Pratik Chaudhari; Leonard Kleinrock,,,advmlfront2024.txt
+3,2024,paper,Adversarial Watermarking for Face Recognition,Yuguang Yao; Anil Jain; Sijia Liu,,,advmlfront2024.txt
+3,2024,paper,vTune: Verifiable Fine-Tuning Through Backdooring,Eva Zhang; Akilesh Potti; Micah Goldblum,,,advmlfront2024.txt
+3,2024,paper,Certified Robustness via Knowledge Continuity,Alan Sun; Chiyu Ma; Kenneth Ge; Soroush Vosoughi,,,advmlfront2024.txt
+3,2024,paper,Adversarial Training based Domain Adaptation for Cross-Subject Emotion Recognition,Sungpil Woo; MUHAMMAD ZUBAIR; Sunhwan Lim; Daeyoung Kim,,,advmlfront2024.txt
+3,2024,paper,Jailbreak Defense in a Narrow Domain: Failures of existing methods and Improving Transcript-Based Classifiers,Tony Wang; John Hughes; Henry Sleight; Rylan Schaeffer; Rajashree Agrawal; Fazl Barez; Mrinank Sharma; Jesse Mu; Nir Shavit; Ethan Perez,,,advmlfront2024.txt
+3,2024,paper,Imitation Guided Automated Red Teaming,Sajad Mousavi; Desik Rengarajan; Ashwin Ramesh Babu; Vineet Gundecha; Antonio Guillen-Perez; Ricardo Luna Gutierrez; Avisek Naug; Sahand Ghorbanpour; Soumyendu Sarkar,,,advmlfront2024.txt
+3,2024,paper,Adversarial Bounding Boxes Generation (ABBG) Attack against Visual Object Trackers,Fatemeh Nourilenjan Nokabadi; Jean-Francois Lalonde; Christian Gagné,,,advmlfront2024.txt
+3,2024,paper,Rethinking Backdoor Detection Evaluation for Language Models,Jun Yan; Wenjie Mo; Xiang Ren; Robin Jia,,,advmlfront2024.txt
+3,2024,paper,Moral Persuasion in Large Language Models: Evaluating Susceptibility and Ethical Alignment,Allison Huang; Carlos Mougan; Yulu Pi,,,advmlfront2024.txt
+3,2024,paper,Class Attribute Inference Attacks: Inferring Sensitive Class Information by Diffusion-Based Attribute Manipulations,Lukas Struppek; Dominik Hintersdorf; Felix Friedrich; Manuel Brack; Patrick Schramowski; Kristian Kersting,,,advmlfront2024.txt
+3,2024,paper,Provable Robustness of (Graph) Neural Networks Against Data Poisoning and Backdoor Attacks,Lukas Gosch; Mahalakshmi Sabanayagam; Debarghya Ghoshdastidar; Stephan Günnemann,,,advmlfront2024.txt
+3,2024,paper,Logicbreaks: A Framework for Understanding Subversion of Rule-based Inference,Anton Xue; Avishree Khare; Rajeev Alur; Surbhi Goel; Eric Wong,,,advmlfront2024.txt
+3,2024,paper,Sparse Transfer Learning Accelerates and Enhances Certified Robustness: A Comprehensive Study,Zhangheng LI; Tianlong Chen; Linyi Li; Bo Li; Zhangyang &quot Atlas&quot Wang,,,advmlfront2024.txt
+3,2024,paper,Hiding-in-Plain-Sight (HiPS) Attack on CLIP for Targetted Object Removal from Images,Megan Chung; Arka Daw; Maria Mahbub; Amir Sadovnik,,,advmlfront2024.txt
+3,2024,paper,Can Watermarking Large Language Models Prevent Copyrighted Text Generation and Hide Training Data?,Michael-Andrei Panaitescu-Liess; Zora Che; Bang An; Yuancheng Xu; Pankayaraj Pathmanathan; Souradip Chakraborty; Sicheng Zhu; Tom Goldstein; Furong Huang,,,advmlfront2024.txt
+3,2024,paper,Ensemble everything everywhere: Multi-scale aggregation for adversarial robustness,Stanislav Fort; Balaji Lakshminarayanan,,,advmlfront2024.txt
+3,2024,paper,Learning From Convolution-based Unlearnable Datasets,Dohyun Kim; Pedro Sandoval-Segura,,,advmlfront2024.txt
+3,2024,paper,Adversarial Learnig in Irregular Time-Series Forecasting,Heejeong Nam; Jihyun Kim; Jimin Yeom,,,advmlfront2024.txt
+3,2024,paper,Sparse patches adversarial attacks via extrapolating point-wise information,Yaniv Nemcovsky; Avi Mendelson; Chaim Baskin,,,advmlfront2024.txt
+3,2024,paper,AdjointDEIS: Efficient Gradients for Diffusion Models,Zander W. Blasingame; Chen Liu,,,advmlfront2024.txt
+3,2024,session,Talks and panels,,,,advmlfront2024.txt
+3,2024,talk,In Search of the $\textit{Successful}$ Interpolation: On the Role of $\textit{Sharpness}$ in CLIP Generalization,alireza abdollahpour,Talks and panels,,advmlfront2024.txt
+3,2024,session,Organizers,,,,advmlfront2024.txt
+3,2024,talk,Organizing committee,Sijia Liu (organizer); Kathrin Grosse (organizer); Pin-Yu Chen (organizer); Dongxiao Zhu (organizer); Eric Wong (organizer); Yao Qin (organizer); Baharan Mirzasoleiman (organizer); Sanmi Koyejo (organizer); Yuguang Yao (organizer); Yihua Zhang (organizer),Organizers,,advmlfront2024.txt

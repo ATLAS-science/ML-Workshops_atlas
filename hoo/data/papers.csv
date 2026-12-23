@@ -1,35 +1,68 @@
 edition,year,kind,title,people,session,track,programme
 1,2019,session,Organizers,,,,hoo2019.txt
-1,2019,talk,Organizing committee,Anastasios Kyrillidis (organizer); Albert Berahas (organizer); Fred Roosta (organizer); Michael Mahoney (organizer),Organizers,,hoo2019.txt
-2,2022,paper,How Small Amount of Data Sharing Benefits Higher-Order Distributed Optimization and Learning,Mingxi Zhu; Yinyu Ye,,,hoo2022.txt
-2,2022,paper,A Stochastic Conjugate Subgradient Algorithm for Kernelized Support Vector Machines: The Evidence,Di Zhang; Suvrajeet Sen,,,hoo2022.txt
-2,2022,paper,Distributed Newton-Type Methods with Communication Compression and Bernoulli Aggregation,Rustem Islamov; Xun Qian; Slavomír Hanzely; Mher Safaryan; Peter Richtarik,,,hoo2022.txt
-2,2022,paper,Fully Stochastic Trust-Region Sequential Quadratic Programming for Equality-Constrained Optimization Problems,Yuchen Fang; Sen Na; Mladen Kolar,,,hoo2022.txt
-2,2022,paper,Trust-Region Sequential Quadratic Programming for Stochastic Optimization with Random Models: First-Order Stationarity,Yuchen Fang; Sen Na; Mladen Kolar,,,hoo2022.txt
-2,2022,paper,Black Box Lie Group Preconditioners for SGD,Xilin Li,,,hoo2022.txt
-2,2022,paper,Perseus: A Simple and Optimal High-Order Method for Variational Inequalities,Tianyi Lin; Michael Jordan,,,hoo2022.txt
-2,2022,paper,High-Order Optimization of Gradient Boosted Decision Trees,Jean Pachebat; Sergey IVANOV,,,hoo2022.txt
-2,2022,paper,On the Global Convergence of the Regularized Generalized Gauss-Newton Algorithm,Vincent Roulet; Maryam Fazel; Siddhartha Srinivasa; Zaid Harchaoui,,,hoo2022.txt
-2,2022,paper,Disentangling the Mechanisms Behind Implicit Regularization in SGD,Zachary Novack; Simran Kaur; Tanya Marwah; Saurabh Garg; Zachary Lipton,,,hoo2022.txt
-2,2022,paper,Effects of momentum scaling for SGD,Dmitry A. Pasechnyuk; Alexander Gasnikov; Martin Takac,,,hoo2022.txt
-2,2022,paper,Using quadratic equations for overparametrized models,Shuang Li; William Swartworth; Martin Takac; Deanna Needell; Robert Gower,,,hoo2022.txt
-2,2022,paper,Alternating minimization for generalized rank one matrix sensing: Sharp predictions from a random initialization,MENGQI LOU; Kabir Chandrasekher; Ashwin Pananjady,,,hoo2022.txt
-2,2022,paper,Improving Levenberg-Marquardt Algorithm for Neural Networks,Omead Pooladzandi; Yiming Zhou,,,hoo2022.txt
-2,2022,paper,DRSOM: A Dimension Reduced Second-Order Method,Chuwen Zhang; Jiang Bo; Chang He; Yuntian Jiang; Dongdong Ge; Yinyu Ye,,,hoo2022.txt
-2,2022,paper,Random-subspace adaptive cubic regularisation method for nonconvex optimisation,Coralia Cartis; Zhen Shao,,,hoo2022.txt
-2,2022,paper,Quartic Polynomial Sub-problem Solutions in Tensor Methods for Nonconvex Optimization,Wenqi Zhu; Coralia Cartis,,,hoo2022.txt
-2,2022,paper,FLECS-CGD: A Federated Learning Second-Order Framework via Compression and Sketching with Compressed Gradient Differences,Artem Agafonov; Brahim Erraji; Martin Takac,,,hoo2022.txt
-2,2022,paper,Statistical and Computational Complexities of BFGS Quasi-Newton Method for Generalized Linear Models,Qiujiang Jin; Aryan Mokhtari; Nhat Ho; Tongzheng Ren,,,hoo2022.txt
-2,2022,paper,The Trade-offs of Incremental Linearization Algorithms for Nonsmooth Composite Problems,Krishna Pillutla; Vincent Roulet; Sham Kakade; Zaid Harchaoui,,,hoo2022.txt
-2,2022,paper,Cubic Regularized Quasi-Newton Methods,Dmitry Kamzolov; Klea Ziu; Artem Agafonov; Martin Takac,,,hoo2022.txt
-2,2022,paper,ASDL: A Unified Interface for Gradient Preconditioning in PyTorch,Kazuki Osawa; Satoki Ishikawa; Rio Yokota; Shigang Li; Torsten Hoefler,,,hoo2022.txt
-2,2022,paper,PSPS: Preconditioned Stochastic Polyak Step-size method for badly scaled data,Farshed Abdukhakimov; Chulu Xiang; Dmitry Kamzolov; Robert Gower; Martin Takac,,,hoo2022.txt
-2,2022,paper,HesScale: Scalable Computation of Hessian Diagonals,Mohamed Elsayed; Rupam Mahmood,,,hoo2022.txt
-2,2022,session,Talks and panels,,,,hoo2022.txt
-2,2022,talk,Efficient Second-Order Stochastic Methods for Machine Learning,Donald Goldfarb,Talks and panels,,hoo2022.txt
-2,2022,talk,Tensor Methods for Nonconvex Optimization,Coralia Cartis,Talks and panels,,hoo2022.txt
-2,2022,talk,Deterministically Constrained Stochastic Optimization,Frank E. Curtis,Talks and panels,,hoo2022.txt
-2,2022,talk,Low Rank Approximation for Faster Convex Optimization,Madeleine Udell,Talks and panels,,hoo2022.txt
-2,2022,talk,"A Fast, Fisher Based Pruning of Transformers without Retraining",Amir Gholami,Talks and panels,,hoo2022.txt
-2,2022,session,Organizers,,,,hoo2022.txt
-2,2022,talk,Organizing committee,Albert Berahas (organizer); Jelena Diakonikolas (organizer); Jarad Forristal (organizer); Brandon Reese (organizer); Martin Takac (organizer); Yan Xu (organizer),Organizers,,hoo2022.txt
+1,2019,talk,Organizing committee,Anastasios Kyrillidis (organizer); Albert S Berahas (organizer); Fred Roosta (organizer); Michael Mahoney (organizer),Organizers,,hoo2019.txt
+2,2020,paper,Step-size Adaptation Using Exponentiated Gradient Updates,Ehsan Amid; Rohan Anil; Christopher Fifty; Manfred K. Warmuth,,,hoo2020.txt
+2,2020,session,Talks and panels,,,,hoo2020.txt
+2,2020,talk,Fast linear convergence of randomized BFGS,Peter Richtarik,Talks and panels,,hoo2020.txt
+2,2020,talk,Second Order Strikes Back - Globally convergent Newton methods for ill-conditioned generalized self-concordant Losses,Francis Bach,Talks and panels,,hoo2020.txt
+2,2020,talk,A Second-Order Optimization Algorithm for Solving Problems Involving Group Sparse Regularization,Daniel Robinson,Talks and panels,,hoo2020.txt
+2,2020,talk,Ridge Riding: Finding diverse solutions by following eigenvectors of the Hessian,Jack Parker-Holder,Talks and panels,,hoo2020.txt
+2,2020,talk,PyHessian: Neural Networks Through the Lens of the Hessian,Amir Gholaminejad,Talks and panels,,hoo2020.txt
+2,2020,talk,Dimensionality reduction techniques for large-scale optimization problems,Coralia Cartis,Talks and panels,,hoo2020.txt
+2,2020,talk,MomentumRNN: Integrating Momentum into Recurrent Neural Networks,Minh Nguyen,Talks and panels,,hoo2020.txt
+2,2020,talk,Competitive Mirror Descent,Florian Schäfer,Talks and panels,,hoo2020.txt
+2,2020,talk,Large scale deep learning: new trends and optimization challenges,Boris Ginsburg,Talks and panels,,hoo2020.txt
+2,2020,talk,ML Models in Production,Jonathan Hseu,Talks and panels,,hoo2020.txt
+2,2020,talk,Shifting the DL industry to 2nd order methods,Andres Rodriguez,Talks and panels,,hoo2020.txt
+2,2020,talk,Statistical Adaptive Stochastic Gradient Methods,Lin Xiao,Talks and panels,,hoo2020.txt
+2,2020,talk,Weighted Optimization: better generalization by smoother interpolation,Rachel Ward,Talks and panels,,hoo2020.txt
+2,2020,talk,"Degree of Approximation and Overhead of Computing Curvature, Information, and Noise Matrices",Rio Yokota,Talks and panels,,hoo2020.txt
+2,2020,session,Organizers,,,,hoo2020.txt
+2,2020,talk,Organizing committee,Albert S Berahas (organizer); Amir Gholaminejad (organizer); Anastasios Kyrillidis (organizer); Michael Mahoney (organizer); Fred Roosta (organizer),Organizers,,hoo2020.txt
+3,2021,paper,"SGD in the Large: Average-case Analysis, Asymptotics, and Stepsize Criticality",Courtney Paquette; Kiwon Lee; Fabian Pedregosa; Elliot Paquette,,,hoo2021.txt
+3,2021,paper,Convergence Analysis and Implicit Regularization of Feedback Alignment for Deep Linear Networks,Manuela Girotti; Ioannis Mitliagkas; Gauthier Gidel,,,hoo2021.txt
+3,2021,paper,Computing the Newton-step faster than Hessian accumulation,Akshay Srinivasan; Emanuel Todorov,,,hoo2021.txt
+3,2021,paper,Regularized Newton Method with Global O(1/k^2) Convergence,Konstantin Mishchenko,,,hoo2021.txt
+3,2021,paper,Structured second-order methods via natural-gradient descent,Wu Lin; Frank Nielsen; Mohammad Emtiyaz Khan; Mark Schmidt,,,hoo2021.txt
+3,2021,session,Talks and panels,,,,hoo2021.txt
+3,2021,talk,Recent trends in regularization methods with adaptive accuracy requirements,Stefania Bellavia,Talks and panels,,hoo2021.txt
+3,2021,talk,Conjugate gradient techniques for nonconvex optimization,Clément Royer,Talks and panels,,hoo2021.txt
+3,2021,talk,Algorithms for Deterministically Constrained Stochastic Optimization,Frank E Curtis,Talks and panels,,hoo2021.txt
+3,2021,talk,Descent method framework in optimization,Ashia Wilson,Talks and panels,,hoo2021.txt
+3,2021,talk,Faster Empirical Risk Minimization,Jelena Diakonikolas,Talks and panels,,hoo2021.txt
+3,2021,talk,Implicit Regularization in Overparameterized Bilevel Optimization,Paul Vicol,Talks and panels,,hoo2021.txt
+3,2021,talk,Stochastic Variance-Reduced High-order Optimization for Nonconvex Optimization,Quanquan Gu,Talks and panels,,hoo2021.txt
+3,2021,session,Organizers,,,,hoo2021.txt
+3,2021,talk,Organizing committee,Albert S Berahas (organizer); Anastasios Kyrillidis (organizer); Fred Roosta (organizer); Amir Gholaminejad (organizer); Michael Mahoney (organizer); Rachael Tappenden (organizer); Raghu Bollapragada (organizer); Rixon Crane (organizer); J. Lyle Kim (organizer),Organizers,,hoo2021.txt
+4,2022,paper,How Small Amount of Data Sharing Benefits Higher-Order Distributed Optimization and Learning,Mingxi Zhu; Yinyu Ye,,,hoo2022.txt
+4,2022,paper,A Stochastic Conjugate Subgradient Algorithm for Kernelized Support Vector Machines: The Evidence,Di Zhang; Suvrajeet Sen,,,hoo2022.txt
+4,2022,paper,Distributed Newton-Type Methods with Communication Compression and Bernoulli Aggregation,Rustem Islamov; Xun Qian; Slavomír Hanzely; Mher Safaryan; Peter Richtarik,,,hoo2022.txt
+4,2022,paper,Fully Stochastic Trust-Region Sequential Quadratic Programming for Equality-Constrained Optimization Problems,Yuchen Fang; Sen Na; Mladen Kolar,,,hoo2022.txt
+4,2022,paper,Trust-Region Sequential Quadratic Programming for Stochastic Optimization with Random Models: First-Order Stationarity,Yuchen Fang; Sen Na; Mladen Kolar,,,hoo2022.txt
+4,2022,paper,Black Box Lie Group Preconditioners for SGD,Xilin Li,,,hoo2022.txt
+4,2022,paper,Perseus: A Simple and Optimal High-Order Method for Variational Inequalities,Tianyi Lin; Michael Jordan,,,hoo2022.txt
+4,2022,paper,High-Order Optimization of Gradient Boosted Decision Trees,Jean Pachebat; Sergey IVANOV,,,hoo2022.txt
+4,2022,paper,On the Global Convergence of the Regularized Generalized Gauss-Newton Algorithm,Vincent Roulet; Maryam Fazel; Siddhartha Srinivasa; Zaid Harchaoui,,,hoo2022.txt
+4,2022,paper,Disentangling the Mechanisms Behind Implicit Regularization in SGD,Zachary Novack; Simran Kaur; Tanya Marwah; Saurabh Garg; Zachary Lipton,,,hoo2022.txt
+4,2022,paper,Effects of momentum scaling for SGD,Dmitry A. Pasechnyuk; Alexander Gasnikov; Martin Takac,,,hoo2022.txt
+4,2022,paper,Using quadratic equations for overparametrized models,Shuang Li; William Swartworth; Martin Takac; Deanna Needell; Robert Gower,,,hoo2022.txt
+4,2022,paper,Alternating minimization for generalized rank one matrix sensing: Sharp predictions from a random initialization,MENGQI LOU; Kabir Chandrasekher; Ashwin Pananjady,,,hoo2022.txt
+4,2022,paper,Improving Levenberg-Marquardt Algorithm for Neural Networks,Omead Pooladzandi; Yiming Zhou,,,hoo2022.txt
+4,2022,paper,DRSOM: A Dimension Reduced Second-Order Method,Chuwen Zhang; Jiang Bo; Chang He; Yuntian Jiang; Dongdong Ge; Yinyu Ye,,,hoo2022.txt
+4,2022,paper,Random-subspace adaptive cubic regularisation method for nonconvex optimisation,Coralia Cartis; Zhen Shao,,,hoo2022.txt
+4,2022,paper,Quartic Polynomial Sub-problem Solutions in Tensor Methods for Nonconvex Optimization,Wenqi Zhu; Coralia Cartis,,,hoo2022.txt
+4,2022,paper,FLECS-CGD: A Federated Learning Second-Order Framework via Compression and Sketching with Compressed Gradient Differences,Artem Agafonov; Brahim Erraji; Martin Takac,,,hoo2022.txt
+4,2022,paper,Statistical and Computational Complexities of BFGS Quasi-Newton Method for Generalized Linear Models,Qiujiang Jin; Aryan Mokhtari; Nhat Ho; Tongzheng Ren,,,hoo2022.txt
+4,2022,paper,The Trade-offs of Incremental Linearization Algorithms for Nonsmooth Composite Problems,Krishna Pillutla; Vincent Roulet; Sham Kakade; Zaid Harchaoui,,,hoo2022.txt
+4,2022,paper,Cubic Regularized Quasi-Newton Methods,Dmitry Kamzolov; Klea Ziu; Artem Agafonov; Martin Takac,,,hoo2022.txt
+4,2022,paper,ASDL: A Unified Interface for Gradient Preconditioning in PyTorch,Kazuki Osawa; Satoki Ishikawa; Rio Yokota; Shigang Li; Torsten Hoefler,,,hoo2022.txt
+4,2022,paper,PSPS: Preconditioned Stochastic Polyak Step-size method for badly scaled data,Farshed Abdukhakimov; Chulu Xiang; Dmitry Kamzolov; Robert Gower; Martin Takac,,,hoo2022.txt
+4,2022,paper,HesScale: Scalable Computation of Hessian Diagonals,Mohamed Elsayed; Rupam Mahmood,,,hoo2022.txt
+4,2022,session,Talks and panels,,,,hoo2022.txt
+4,2022,talk,Efficient Second-Order Stochastic Methods for Machine Learning,Donald Goldfarb,Talks and panels,,hoo2022.txt
+4,2022,talk,Tensor Methods for Nonconvex Optimization,Coralia Cartis,Talks and panels,,hoo2022.txt
+4,2022,talk,Deterministically Constrained Stochastic Optimization,Frank E Curtis,Talks and panels,,hoo2022.txt
+4,2022,talk,Low Rank Approximation for Faster Convex Optimization,Madeleine Udell,Talks and panels,,hoo2022.txt
+4,2022,talk,"A Fast, Fisher Based Pruning of Transformers without Retraining",Amir Gholaminejad,Talks and panels,,hoo2022.txt
+4,2022,session,Organizers,,,,hoo2022.txt
+4,2022,talk,Organizing committee,Albert S Berahas (organizer); Jelena Diakonikolas (organizer); Jarad Forristal (organizer); Brandon Reese (organizer); Martin Takac (organizer); Yan Xu (organizer),Organizers,,hoo2022.txt

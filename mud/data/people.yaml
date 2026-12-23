@@ -1,0 +1,70 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:albrecht-zimmermann-dblpzxalbrechtzimmermann, dblp: "z/AlbrechtZimmermann"}
+  - {id: name:ali-ziat-dblpbgexhbce, dblp: "164/7124"}
+  - {id: name:arik-senderovich-dblpbegxefeh, dblp: "146/4547"}
+  - {id: name:avigdor-gal-dblpgxavigdorgal, dblp: "g/AvigdorGal"}
+  - {id: name:avishai-mandelbaum-dblpfbxibh, dblp: "51/817"}
+  - {id: name:axel-schulz-dblpdhxciagyb, dblp: "37/2806-1"}
+  - {id: name:becca-coates-dblpbgexhbcd, dblp: "164/7123"}
+  - {id: name:boris-chidlovskii-dblpcxbchidlovskii, dblp: "c/BChidlovskii"}
+  - {id: name:celine-robardet-dblprxcrobardet, dblp: "r/CRobardet"}
+  - {id: name:cesar-ferri-ramirez-dblpfxcesarferri, dblp: "f/CesarFerri"}
+  - {id: name:christian-politz-dblpggxehhg, dblp: "66/4776"}
+  - {id: name:christos-mitatakis-dblpbgexhbch, dblp: "164/7127"}
+  - {id: name:colin-robertson-dblpefxhcfg, dblp: "45/7256"}
+  - {id: name:cristina-i-font-julian-dblpbgexhbci, dblp: "164/7128"}
+  - {id: name:dimitrios-gunopulos-dblpgxdimitriosgunopulos, dblp: "g/DimitriosGunopulos"}
+  - {id: name:francisco-contreras-ochando-dblpbgexhbcj, dblp: "164/7129"}
+  - {id: name:francois-schnitzler-dblpbixjife, dblp: "18/9854"}
+  - {id: name:frederik-janssen-dblpaixciie, dblp: "08/2884"}
+  - {id: name:gabriella-contardo-dblpbdjxaifj, dblp: "139/0859"}
+  - {id: name:gennady-l-andrienko-dblpaxgennadylandrienko, dblp: "a/GennadyLAndrienko"}
+  - {id: name:haydn-lawrence-dblpbgexhbbh, dblp: "164/7117"}
+  - {id: name:indre-zliobaite-dblpaaxggja, dblp: "00/6690"}
+  - {id: name:ioannis-boutsis-dblpbbhxchgd, dblp: "117/2763"}
+  - {id: name:ioannis-katakis-dblpcfxghef, dblp: "25/6745"}
+  - {id: name:jean-francois-boulicaut-dblpbxjfboulicaut, dblp: "b/JFBoulicaut"}
+  - {id: name:joelle-pineau-dblppxjoellepineau, dblp: "p/JoellePineau"}
+  - {id: name:johannes-furnkranz-dblpfxjohannesfurnkranz, dblp: "f/JohannesFurnkranz"}
+  - {id: name:katharina-morik-dblpmxkatharinamorik, dblp: "m/KatharinaMorik"}
+  - {id: name:ketan-shankardass-dblpbgexhbcf, dblp: "164/7125"}
+  - {id: name:krystelle-shaughnessy-dblpbeaxeccd, dblp: "140/4223"}
+  - {id: name:lidia-contreras-ochando-dblpbgexhbcc, dblp: "164/7122"}
+  - {id: name:ludovic-denoyer-dblpfexfffb, dblp: "54/5551"}
+  - {id: name:marc-plantevit-dblpegxcjgf, dblp: "46/2965"}
+  - {id: name:marco-stolpe-dblpjexjjih, dblp: "94/9987"}
+  - {id: name:martin-sykora-dblpgbxbjdf, dblp: "61/1935"}
+  - {id: name:matthias-weidlich-dblpgbxcgh, dblp: "61/267"}
+  - {id: name:mehdi-kaytoue-dblpaaxgidb, dblp: "00/6831"}
+  - {id: name:michael-mathioudakis-dblpiaxdfga, dblp: "80/3560"}
+  - {id: name:nicolas-baskiotis-dblpijxgjah, dblp: "89/6907"}
+  - {id: name:nikolaos-larios-dblpbgexhbbg, dblp: "164/7116"}
+  - {id: name:nikolaos-panagiotou-dblpbgexhbcg, dblp: "164/7126"}
+  - {id: name:nikolaos-zygouras-dblpbdexdfif, dblp: "134/3585"}
+  - {id: name:nikos-zacheilas-dblpbgaxbabj, dblp: "160/1019"}
+  - {id: name:pekka-parviainen-dblpdcxiddg, dblp: "32/8336"}
+  - {id: name:petar-ristoski-dblpbbixdegg, dblp: "118/3466"}
+  - {id: name:peter-sanders-dblpsxpetersanders, dblp: "s/PeterSanders"}
+  - {id: name:pierre-luc-bacon-dblpbgexhbcb, dblp: "164/7121"}
+  - {id: name:rob-feick-dblpgjxdfcd, dblp: "69/3523"}
+  - {id: name:robin-schirrmeister-dblpbjixbdhb, dblp: "198/1371"}
+  - {id: name:sabine-storandt-dblphexjihh, dblp: "74/9877"}
+  - {id: name:shie-mannor-dblpcaxbggj, dblp: "20/1669"}
+  - {id: name:stefan-funke-dblpfxstefanfunke, dblp: "f/StefanFunke"}
+  - {id: name:thomas-liebig-dblpjexdccg, dblp: "94/3226"}
+  - {id: name:thomas-w-jackson-dblpicxhjg, dblp: "82/796"}
+  - {id: name:tomi-janhunen-dblpjxtomijanhunen, dblp: "j/TomiJanhunen"}
+  - {id: name:tuukka-lehtiniemi-dblpbgexhbbj, dblp: "164/7119"}
+  - {id: name:vana-kalogeraki-dblpkxvanakalogeraki, dblp: "k/VanaKalogeraki"}
+  - {id: name:walied-othman-dblpbaxeadc, dblp: "10/4032"}

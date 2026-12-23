@@ -1,0 +1,17 @@
+# HOO 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8369 (read 2026-12-23)
+SGD in the Large: Average-case Analysis, Asymptotics, and Stepsize Criticality | Courtney Paquette {Courtney Paquette Dblpcbhxedca}; Kiwon Lee {Kiwon Lee Dblpbaxgjfg}; Fabian Pedregosa {Fabian Pedregosa Dblpbbxjhge}; Elliot Paquette {Elliot Paquette Dblpbcgxgjig}
+Convergence Analysis and Implicit Regularization of Feedback Alignment for Deep Linear Networks | Manuela Girotti {Manuela Girotti Dblpcibxghce}; Ioannis Mitliagkas {Ioannis Mitliagkas Dblpidxihfh}; Gauthier Gidel {Gauthier Gidel Dblpbiixgdcg}
+Computing the Newton-step faster than Hessian accumulation | Akshay Srinivasan {Akshay Srinivasan Dblpbfexgfhg}; Emanuel Todorov {Emanuel Todorov Dblpfaxbjjg}
+Regularized Newton Method with Global O(1/k^2) Convergence | Konstantin Mishchenko {Konstantin Mishchenko Dblpcccxjifd}
+Structured second-order methods via natural-gradient descent | Wu Lin {Wu Lin Dblphaxbaddi}; Frank Nielsen {Frank Nielsen Dblpnxfranknielsen}; Mohammad Emtiyaz Khan {Mohammad Emtiyaz Khan Dblpfixbaedc}; Mark Schmidt {Mark Schmidt Dblpdfxcgdi}
+@session Talks and panels |
+@talk Recent trends in regularization methods with adaptive accuracy requirements | Stefania Bellavia {Stefania Bellavia Dblpehxgejd}
+@talk Conjugate gradient techniques for nonconvex optimization | Clément Royer {Clément Royer Dblpdadxeefg}
+@talk Algorithms for Deterministically Constrained Stochastic Optimization | Frank E Curtis {Frank E Curtis Dblpgbxhgae}
+@talk Descent method framework in optimization | Ashia Wilson {Ashia Wilson Dblpcfaxjbfd}
+@talk Faster Empirical Risk Minimization | Jelena Diakonikolas {Jelena Diakonikolas Dblpbehxfbhi}
+@talk Implicit Regularization in Overparameterized Bilevel Optimization | Paul Vicol {Paul Vicol Dblpbghxjjce}
+@talk Stochastic Variance-Reduced High-order Optimization for Nonconvex Optimization | Quanquan Gu {Quanquan Gu Dblpfaxefjh}
+@session Organizers |
+@talk Organizing committee | Albert S Berahas {Albert Berahas Dblpbfexbeje} [organizer]; Anastasios Kyrillidis {Anastasios Kyrillidis Dblpfdxjihj} [organizer]; Fred Roosta {Fred Roosta Dblpbddxigda} [organizer]; Amir Gholaminejad {Amir Gholaminejad Dblpbfaxgdad} [organizer]; Michael Mahoney {Michael Mahoney Dblpbecxgefj} [organizer]; Rachael Tappenden {Rachael Tappenden Dblpbgexgaae} [organizer]; Raghu Bollapragada {Raghu Bollapragada Dblpcaaxigaa} [organizer]; Rixon Crane {Rixon Crane Dblpcdexihjg} [organizer]; J. Lyle Kim [organizer]

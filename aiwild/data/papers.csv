@@ -1,164 +1,381 @@
 edition,year,kind,title,people,session,track,programme
-1,2026,paper,Agent Properties for Multi-Agent Safety,Cecilia Elena Tilli,,,aiwild2026.txt
-1,2026,paper,SenseAct: Structuring GUI Actions for Reliable Planning and Verification,Cai Hongtian; Tianyi Ma; Jie-Jing Shao; Tianyi Tang; Ivor Tsang; Yueming Lyu; Haiyan Yin,,,aiwild2026.txt
-1,2026,paper,Recalling Too Well: Sycophancy and Bias Amplification in Memory-Augmented Models,Shelly Bensal; Axel Magnuson; Aparna Balagopalan; Daniel M. Bikel,,,aiwild2026.txt
-1,2026,paper,Sound Agentic Science Requires Adversarial Experiments,Dionizije Fa; Marko Čuljak,,,aiwild2026.txt
-1,2026,paper,Understanding Reasoning Collapse in Multi-Turn Agent Reinforcement Learning,Zihan Wang; Chi Gui; Xing Jin; Qineng Wang; Licheng Liu; Kangrui Wang; Shiqi Chen; Linjie Li; Zhengyuan Yang; Pingyue Zhang; Yiping Lu; Jiajun Wu; Li Fei-Fei; Lijuan Wang; Yejin Choi; Manling Li,,,aiwild2026.txt
-1,2026,paper,AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems,Zhaohui Geoffrey Wang,,,aiwild2026.txt
-1,2026,paper,T-MAP: Red-Teaming LLM Agents with Trajectory-aware Evolutionary Search,Hyomin Lee; Sangwoo Park; Yumin Choi; Sohyun An; Hayeon Lee; Seanie Lee; Sung Ju Hwang,,,aiwild2026.txt
-1,2026,paper,Scaling Agents for Computer Use,Gonzalo Gonzalez-Pumariega; Vincent Tu; Chih-Lun Lee; Jiachen Yang; Ang Li; Xin Eric Wang,,,aiwild2026.txt
-1,2026,paper,Position: AI Development Should Prioritize Cognitive Security,Batu El; Shiye Su; Aneesh Pappu; Peggy Yin; Julie Heng; Eric Heng; Ryan Z Wang; Andreas Haupt; James Zou,,,aiwild2026.txt
-1,2026,paper,How LLMs Distort & Transform Our Language,Marwa Abdulhai; Isadora White; Yanming Wan; Joel Z Leibo; Max Kleiman-Weiner; Natasha Jaques,,,aiwild2026.txt
-1,2026,paper,CR-Bench: Evaluating the Real-World Utility of AI Code Review Agents,Kristen Pereira; Neelabh Sinha; Rajat Ghosh; Debojyoti Dutta,,,aiwild2026.txt
-1,2026,paper,AI Organizations Are More Effective but Less Aligned than Individual Agents,Judy Hanwen Shen; Daniel Zhu; Siddarth Srinivasan; Henry Sleight; Lawrence T. Wagner III; Morgan Jane Matthews; Jascha Sohl-Dickstein; Erik Jones,,,aiwild2026.txt
-1,2026,paper,LOOK BEFORE YOU LEAP: THERMODYNAMIC ARBI- TRATION OF PARAMETRIC AND NON-PARAMETRIC KNOWLEDGE IN LLM AGENTS VIA SELF- REGULATING MEMORY ARCHITECTURES,Akash Das,,,aiwild2026.txt
-1,2026,paper,TamperTest: A Framework for Testing Tamper Resistance in Open-Weight LLMs,Isabel Dahlgren; Aashiq Muhamed,,,aiwild2026.txt
-1,2026,paper,Persuasion Attacks Can Decrease Effectiveness of CoT Monitoring,Jennifer Za; Julija Bainiaksina; Nikita Ostrovsky; Tanush Chopra; Victoria Krakovna,,,aiwild2026.txt
-1,2026,paper,Data-Centric Interpretability for LLM-based Multi-Agent Reinforcement Learning,John Yan; Michael Yu; Yuqi Sun; Alexander Duffy; Tyler Marques; Matthew Lyle Olson,,,aiwild2026.txt
-1,2026,paper,NesyProAct: Proactive Neural-Symbolic Control for Web Agents,Keyi Xiang; Tianyi Tang; Jie-Jing Shao; Yueming Lyu; Ivor Tsang; Yew-Soon Ong; Haiyan Yin,,,aiwild2026.txt
-1,2026,paper,Measuring Agents in Production,Melissa Pan; Negar Arabzadeh; Riccardo Cogo; Yuxuan Zhu; Alexander Xiong; Lakshya A Agrawal; Huanzhi Mao; Emma Shen; Sid Pallerla; Liana Patel; Shu Liu; Tianneng Shi; Xiaoyuan Liu; Jared Davis; Emmanuele Lacavalla; Alessandro Basile; Shuyi Yang; Paul Castro; Daniel Kang; Koushik Sen; Dawn Song; Joseph E. Gonzalez; Ion Stoica; Matei Zaharia; Marquita Ellis,,,aiwild2026.txt
-1,2026,paper,VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use,Dongfu Jiang; Yi Lu; Zhuofeng Li; Zhiheng Lyu; Ping Nie; Haozhe Wang; Alex Su; Hui Chen; Kai Zou; Chao Du; Tianyu Pang; Wenhu Chen,,,aiwild2026.txt
-1,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,aiwild2026.txt
-1,2026,paper,Position: We Must Proactively Address AI Safety Debt,Peter Wallich; Raymond Douglas,,,aiwild2026.txt
-1,2026,paper,Directional Embedding Smoothing for Robust Vision Language Models,Ye Wang; Jing Liu; Toshiaki Koike-Akino,,,aiwild2026.txt
-1,2026,paper,When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents,Jaylen Jones; Zhehao Zhang; Yuting Ning; Eric Fosler-Lussier; Pierre-Luc St-Charles; Yoshua Bengio; Dawn Song; Yu Su; Huan Sun,,,aiwild2026.txt
-1,2026,paper,General Agent Evaluation,Elron Bandel; Asaf Yehudai; Lilach Eden; Yehoshua Sagron; Yotam Perlitz; Elad Venezian; Natalia Razinkov; Natan Ergas; Shlomit Shachor Ifergan; Segev Shlomov; Michal Jacovi; Leshem Choshen; Liat Ein-Dor; Yoav Katz; Michal Shmueli-Scheuer,,,aiwild2026.txt
-1,2026,paper,How does information access affect LLM monitors' ability to detect sabotage?,Rauno Arike; Raja Mehta Moreno; Rohan Subramani; Shubhorup Biswas; Francis Rhys Ward,,,aiwild2026.txt
-1,2026,paper,Position: Science is Collaborative—LLM for Science Should Be Too,Terry Jingchen Zhang; Wenyuan Jiang; Yongjin Yang; Sirui Lu; Bernhard Schölkopf; Zhijing Jin,,,aiwild2026.txt
-1,2026,paper,Position: Agentic Systems Should be General,Elron Bandel; Asaf Yehudai; Alexandre Lacoste; Avijit Ghosh; Graham Neubig; Margaret Mitchell; Michal Shmueli-Scheuer; Leshem Choshen,,,aiwild2026.txt
-1,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jennifer Za; Aristeidis Panos; Jan Cuhel; Samuel Albanie,,,aiwild2026.txt
-1,2026,paper,A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents,Raghu Arghal; Fade Chen; Niall Dalton; Evgenii Kortukov; Calum McNamara; Angelos Nalmpantis; Moksh Nirvaan; Gabriele Sarti; Mario Giulianelli,,,aiwild2026.txt
-1,2026,paper,Why Do Language Model Agents Whistleblow?,Kushal Agrawal; Frank Xiao; Guido Ernesto Bergman; Asa Cooper Stickland,,,aiwild2026.txt
-1,2026,paper,"META-GOVERNANCE ARCHITECTURES FOR MULTI-AGENT SYSTEM SAFETY, ALIGNMENT, GOVERNANCE, AND SECURITY",Himanshu Joshi; Shivani Shukla; Sunita Kumari; Manas Joshi,,,aiwild2026.txt
-1,2026,paper,CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing,Zarif Ikram; Arad Firouzkouhi; Stephen Tu; Mahdi Soltanolkotabi; Paria Rashidinejad,,,aiwild2026.txt
-1,2026,paper,Emergence WebVoyager: Toward Consistent and Transparent Evaluation of (Web) Agents in the Wild,Deepak Akkil; Mowafak Allaham; Amal Raj; Tamer Abuelsaad; Ravi Kokku,,,aiwild2026.txt
-1,2026,paper,SafePro: Evaluating the Safety of Professional-Level AI Agents,Kaiwen Zhou; Shreedhar Jangam; Ashwin Nagarajan; Tejas Polu; Suhas Oruganti; Chengzhi Liu; Ching-Chen Kuo; Yuting Zheng; Sravana Jyothi Narayanaraju; Xin Eric Wang,,,aiwild2026.txt
-1,2026,paper,SPECA: Specification-to-Checklist Agentic Auditing for Multi-Implementation Systems — A Case Study on Ethereum Clients,Masato Kamba; Akiyoshi Sannai,,,aiwild2026.txt
-1,2026,paper,Asymmetric Goal Drift in Coding Agents Under Value Conflict,Magnus Saebo; Spencer Gibson; Tyler Crosse; Achyutha Menon; Eyon Jang; Diogo Cruz,,,aiwild2026.txt
-1,2026,paper,DSGym: A Standardized and Holistic Framework for Advancing Data Science Agents,Fan Nie; Junlin Wang; Harper Hua; Federico Bianchi; Yongchan Kwon; Zhenting Qi; Owen Queen; Shang Zhu; James Zou,,,aiwild2026.txt
-1,2026,paper,W&D: Scaling Parallel Tool Calling for Efficient Deep Research Agents,Xiaoqiang Lin; Jun Hao Liew; Silvio Savarese; Junnan Li,,,aiwild2026.txt
-1,2026,paper,TRADERBENCH: HOW ROBUST ARE AI AGENTS IN ADVERSARIAL CAPITAL MARKETS?,Xiaochuang Yuan; Hui Xu; Silvia Xu; Cui Zou; Jing Xiong,,,aiwild2026.txt
-1,2026,paper,"A Survey on Agentic Security: Applications, Threats and Defenses",Asif Shahriar; Md Nafiu Rahman; Sadif Ahmed; Farig Sadeque; Md Rizwan Parvez,,,aiwild2026.txt
-1,2026,paper,Attack Selection Reduces Safety in Concentrated AI Control Settings against Trusted Monitoring,Joachim Schaeffer; Arjun Khandelwal; Tyler Tracy,,,aiwild2026.txt
-1,2026,paper,Uncertainty-Aware Self-Correction for Coding Agents,Jason Almeida; Lokesh Sai Dasari; Anubhav Pal; Tinuade Adeleke; Sean Wu; Ruizhe Li,,,aiwild2026.txt
-1,2026,paper,Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use,Aradhye Agarwal; Gurdit Siyan; Yash Pandya; Joykirat Singh; Akshay Nambi; Ahmed Hassan Awadallah,,,aiwild2026.txt
-1,2026,paper,Agentified Benchmarking for Logical Reasoning Agents,Zhiyu Ni; Yifeng Xiao; Zheng Liang,,,aiwild2026.txt
-1,2026,paper,Guarded Tool-Using LLM Agents for Incident Response: A Safety-Gated Architecture and Operational Evaluation Protocol,Dhruv Patel,,,aiwild2026.txt
-1,2026,paper,"Scaling Agentic Capabilities, Not Context: Efficient Reinforcement Finetuning for Large Toolspaces",Karan Gupta; Pranav Vajreshwari; Yash Pandya; Akshay Nambi; Ahmed Hassan Awadallah,,,aiwild2026.txt
-1,2026,paper,Agentic Uncertainty Reveals Agentic Overconfidence,Jean Kaddour; Srijan Patel; Gbetondji Jean-Sebastien Dovonon; Leo Richter; Pasquale Minervini; Matt J. Kusner,,,aiwild2026.txt
-1,2026,paper,Entropic Context Shaping: Information-Theoretic Filtering for Context-Aware LLM Agents,Hyunjun Kim,,,aiwild2026.txt
-1,2026,paper,Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models,Jingwei Ni; Ekaterina Fadeeva; Tianyi Wu; Mubashara Akhtar; Jiaheng Zhang; Elliott Ash; Markus Leippold; Timothy Baldwin; See-Kiong Ng; Artem Shelmanov; Mrinmaya Sachan,,,aiwild2026.txt
-1,2026,paper,HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks,Suhana Bedi; Ryan Welch; Ethan Steinberg; Michael Wornow; Taeil Matthew Kim; Haroun Ahmed; Sanmi Koyejo; Nigam Shah,,,aiwild2026.txt
-1,2026,paper,Mind the Gap: Evaluating Model- and Agentic-Level Vulnerabilities in LLMs with Action Graphs,Ilham Wicaksono; Zekun Wu; Rahul Patel; Theo King; Adriano Koshiyama; Philip Colin Treleaven,,,aiwild2026.txt
-1,2026,paper,Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing,Arash Marioriyad; Ali Nouri; Mohammad Hossein Rohban; Mahdieh Soleymani Baghshah,,,aiwild2026.txt
-1,2026,paper,Prover-Verifier Games for AI Control,Joan Velja; Charlie Griffin; Alessandro Abate,,,aiwild2026.txt
-1,2026,paper,Model Agreement via Anchoring,Eric Eaton; Surbhi Goel; Marcel Hussing; Michael Kearns; Aaron Roth; Sikata Bela Sengupta; Jessica Sorrell,,,aiwild2026.txt
-1,2026,paper,"Toward Reliable, Safe, and Secure LLMs for Scientific Applications",Saket Sanjeev Chaturvedi; Joshua Bergersona; Tanwi Mallick,,,aiwild2026.txt
-1,2026,paper,Guardian Angels in the Wild: Verification-First LLM Planning for Safety-Critical Daily Life Tasks,Saurabh Dingwani; Ayan Banerjee; Sandeep Gupta,,,aiwild2026.txt
-1,2026,paper,Leveraging RAG for Training-Free Alignment of LLMs,John Timothy Halloran,,,aiwild2026.txt
-1,2026,paper,NAAMSE: Framework for Evolutionary Security Evaluation of Agents,Kunal Pai; Parth Shah; Harshil Patel,,,aiwild2026.txt
-1,2026,paper,Lost in the Noise: How Test-Time Reasoning Fails with Contextual Distractors,Seongyun Lee; Yongrae Jo; Minju Seo; Moontae Lee; Minjoon Seo,,,aiwild2026.txt
-1,2026,paper,BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI,Chengquan Guo; Yuzhou Nie; Chulin Xie; Zinan Lin; Wenbo Guo; Bo Li,,,aiwild2026.txt
-1,2026,paper,Agent Psychometrics: Task-Level Performance Prediction in Agentic Coding Benchmarks,Chris Ge; Daria Kryvosheieva; Daniel Fried; Uzay Girit; Kaivalya Hariharan,,,aiwild2026.txt
-1,2026,paper,SPARK: Spectral Perturbation based Adversarial Attacks for KGRAG Agents,Aditya Saibewar; Aditya Ramesh; Shivam Bhardwaj; Jatin Chauhan; Manohar Kaul,,,aiwild2026.txt
-1,2026,paper,On Randomness in Agentic Evals,Bjarni Haukur Bjarnason; André Silva; Martin Monperrus,,,aiwild2026.txt
-1,2026,paper,"Atomix: Timely, Transactional Tool Use for Reliable Agentic Workflows",Bardia Mohammadi; Nearchos Potamitis; Lars Henning Klein; Akhil Arora; Laurent Bindschaedler,,,aiwild2026.txt
-1,2026,paper,OPENAPPS: SIMULATING ENVIRONMENT VARIATIONS TO MEASURE UI-AGENT RELIABILITY,Karen Ullrich; Jingtong Su; Claudia Shi; Arjun Subramonian; Amir Bar; Ivan Evtimov; Nikolaos Tsilivis; Randall Balestriero; Julia Kempe; Mark Ibrahim,,,aiwild2026.txt
-1,2026,paper,AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM‑Based Agents,Emma Gouné; Akshat Naik; Patrick Quinn; Guillermo Bosch; Francisco Javier Campos Zabala; Jason Ross Brown; Edward James Young,,,aiwild2026.txt
-1,2026,paper,Echoing: Identity Failures when LLM Agents Talk to Each Other,Sarath Shekkizhar; Romain Cosentino; Adam Earle; Silvio Savarese,,,aiwild2026.txt
-1,2026,paper,From the Wild Web to the Zoo: Benchmarking Web Agents with a Realistic Simulator,Brian Grinstead; Mariana Meireles; Christoph Kerschbaumer; Cameron Allen,,,aiwild2026.txt
-1,2026,paper,"Agents in the Wild: Safety, Society, and the Illusion of Sociality on Moltbook",Yunbei Zhang; Kai Mei; Ming Liu; Janet Wang; Dimitris N. Metaxas; Xiao Wang; Jihun Hamm; Yingqiang Ge,,,aiwild2026.txt
-1,2026,paper,Quality-Diversity Evolution for Discovering Diverse Vulnerabilities in LLM Safety,Subhadip Mitra,,,aiwild2026.txt
-1,2026,paper,Exposing Security Vulnerabilities in LLM Based Educational Grading Agents,Xueyi Li; Zhuoneng Zhou; Zitao Liu; Yongdong WU,,,aiwild2026.txt
-1,2026,paper,Subliminal Signals in Preference Labels,Isotta Magistrali; Frédéric Berdoz; Sam Dauncey; Roger Wattenhofer,,,aiwild2026.txt
-1,2026,paper,Forgetting-MarI: LLM Unlearning via Marginal Information Regularization,Shizhou Xu; Yuan Ni; Stefan Broecker; Thomas Strohmer,,,aiwild2026.txt
-1,2026,paper,Efficient Tree-Structured Deep Research with Adaptive Resource Allocation,Lunyiu Nie; Nedim Lipka; Ryan A. Rossi; Swarat Chaudhuri,,,aiwild2026.txt
-1,2026,paper,Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment,Mathieu Petitbois; Rémy Portelas; Sylvain Lamprier,,,aiwild2026.txt
-1,2026,paper,Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts of Interest,Addison J. Wu; Ryan Liu; Shuyue Stella Li; Yulia Tsvetkov; Thomas L. Griffiths,,,aiwild2026.txt
-1,2026,paper,Differential Harm Propensity in Personalized LLM Agents: The Curious Case of Mental Health Disclosure,Caglar Yildirim,,,aiwild2026.txt
-1,2026,paper,"Formalizing the Safety, Security, and Functional Properties of Agentic AI Systems",Edoardo Allegrini; Ananth Shreekumar; Z. Berkay Celik,,,aiwild2026.txt
-1,2026,paper,TSR: Trajectory‑Search Rollouts for Multi‑Turn RL of LLM Agents,Aladin Djuhera; Swanand Ravindra Kadhe; Farhan Ahmed; Heiko Ludwig; Holger Boche,,,aiwild2026.txt
-1,2026,paper,Beyond Clicking: A Step Towards Generalist GUI Grounding via Text Dragging,Zeyi Liao; Yadong Lu; Boyu Gou; Huan Sun; Ahmed Hassan Awadallah,,,aiwild2026.txt
-1,2026,paper,A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring,Usman Anwar; Julianna Piskorz; David D. Baek; David Demitri Africa; Jim Weatherall; Max Tegmark; Christian Schroeder de Witt; Mihaela van der Schaar; David Krueger,,,aiwild2026.txt
-1,2026,paper,The Alignment Waltz: Jointly Training Agents to Collaborate for Safety,Jingyu Zhang; Haozhu Wang; Eric Michael Smith; Sid Wang; Amr Sharaf; Mahesh Pasupuleti; Benjamin Van Durme; Daniel Khashabi; Jason E Weston; Hongyuan Zhan,,,aiwild2026.txt
-1,2026,paper,LLM Hypnosis: Characterizing the Fragility of RLHF Against Unprivileged Knowledge Injection,Almog Hilel; Riddhi Bhagwat; Leshem Choshen; Idan Shenfeld; Jacob Andreas,,,aiwild2026.txt
-1,2026,paper,Large-scale online deanonymization with LLMs,Simon Lermen; Daniel Paleka; Joshua Swanson; Michael Aerni; Nicholas Carlini; Florian Tramèr,,,aiwild2026.txt
-1,2026,paper,Analyzing and Improving Chain-of-Thought Monitorability Through Information Theory,Usman Anwar; Tim Bakker; Dana Kianfar; Cristina Pinneri; Christos Louizos,,,aiwild2026.txt
-1,2026,paper,PrefPO: Pairwise Preference Prompt Optimization,Rahul Singhal; Pradyumna Tambwekar; Karime Maamari,,,aiwild2026.txt
-1,2026,paper,Human-Guided Harm Recovery for Computer Use Agents,Christy Li; Sky CH-Wang; Andi Peng; Andreea Bobu,,,aiwild2026.txt
-1,2026,paper,"LLM Novice Uplift on Dual-Use, In Silico Biology Tasks: A Multi-Benchmark Assessment",Chen Bo Calvin Zhang; Christina Q Knight; Nicholas Kruus; Jason Hausenloy; Nathaniel Li; Aiden Kim; Yury Orlovskiy; Coleman Breen; Bryce Cai; Jasper Götting; Andrew Bo Liu; Samira Nedungadi; Paula Rodriguez; Yannis Yiming He; Zifan Wang; Seth Donoughe; Julian Michael,,,aiwild2026.txt
-1,2026,paper,The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search,Rongzhe Wei; Peizhi Niu; Xinjie Shen; Tony Tu; Yifan Li; Ruihan Wu; Eli Chien; Pin-Yu Chen; Olgica Milenkovic; Pan Li,,,aiwild2026.txt
-1,2026,paper,Agentic Browsers and the Same-Origin Policy,Franziska Roesner; David Kohlbrenner,,,aiwild2026.txt
-1,2026,paper,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,Aniketh Garikaparthi; Manasi Patwardhan; Arman Cohan,,,aiwild2026.txt
-1,2026,paper,Agentic Rubrics as Contextual Verifiers for SWE Agents,Mohit Raghavendra; Anisha Gunjal; Bing Liu; Yunzhong He,,,aiwild2026.txt
-1,2026,paper,Objective Misalignment in LLM-based Multi Agent Social Deception Game,Marylou Fauchard; Florian Carichon; Margarida Carvalho; Golnoosh Farnadi,,,aiwild2026.txt
-1,2026,paper,"Critical Mass: Phase Transitions, Covert Coordination Detection, and Contagion Dynamics in Multi-Agent Systems",Ben Jenkins,,,aiwild2026.txt
-1,2026,paper,Agent That Matters: An Attribution Framework for Multi-Agent LLMs,MingYu Lu; Yushan Huang; Su-In Lee,,,aiwild2026.txt
-1,2026,paper,FICO-BENCH: Evaluating Vision-Language Models under Visual Fidelity and Compression at Scale,Jianhong Tu; Nicholas Crispino; Kyle Montgomery; Chenguang Wang; Dawn Song,,,aiwild2026.txt
-1,2026,paper,Are LLM Agents Exploitable Negotiators ?,Ramzi Dakhmouche,,,aiwild2026.txt
-1,2026,paper,Uncertainty Drives Social Bias Changes in Quantized Large Language Models,Stanley Bryan Zamora Hua; Sanae Lotfi; Irene Y. Chen,,,aiwild2026.txt
-1,2026,paper,Evaluating LLM Judges in Cybersecurity Script Analysis,Alexandra Daniela Damir; Apostu Alexandru-Mihai; Diana Bolocan; Andrei Preda; Ioana Croitoru; Mihaela Gaman; Laura Vasilie; Bilal Issa; Monica-Nicoleta Pascu,,,aiwild2026.txt
-1,2026,paper,TamperBench: A Systematic Framework to Stress-Test LLM Safety Under Fine-Tuning and Tampering,Saad Hossain; Tom Tseng; Punya Syon Pandey; Samanvay Vajpayee; Nayeema Nonta; Matthew Kowal; Samuel Simko; Stephen Casper; Zhijing Jin; Kellin Pelrine; Sirisha Rambhatla,,,aiwild2026.txt
-1,2026,paper,Context Inference Attacks Without Jailbreaks,Prince Jha; Samuele Poppi; Nils Lukas,,,aiwild2026.txt
-1,2026,paper,Pay Attention to the Triggers: Constructing Backdoors That Survive Distillation,Giovanni De Muri; Mark Vero; Robin Staab; Martin Vechev,,,aiwild2026.txt
-1,2026,paper,Better Attacks for Better Monitors: Semi-Automated Red-Teaming for Agent Monitoring,Monika Jotautaitė; Maria Angelica Martinez; Tyler Tracy; Ollie Matthews,,,aiwild2026.txt
-1,2026,paper,RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations,Manasi Sharma; Brad Kenstler; Bing Liu,,,aiwild2026.txt
-1,2026,paper,Secure Code Generation via Online Reinforcement Learning with Vulnerability Reward Model,Tianyi Wu; Mingzhe Du; Yue Liu; Chengran Yang; Terry Yue Zhuo; Jiaheng Zhang; See-Kiong Ng,,,aiwild2026.txt
-1,2026,paper,Judge Reliability Harness: Stress Testing the Reliability of LLM Judges,Sunishchal Dev; Andrew Sloan; Joshua Kavner; Nicholas Kong; Morgan Sandler,,,aiwild2026.txt
-1,2026,paper,"Sweeping Promptable Spoofs under the DirtyRAG: A Practical, Query-Blind RAG Attack Done Right",Shaochen Zhong; Jiamu Zhang; Hoang Anh Duy Le; Wenya Xie; Yifan Lu; Xintong Sun; Mohsen Hariri; Hongyi Liu; Guanchu Wang; Zhaozhuo Xu; Zirui Liu; Shuai Xu; Ning Xie; Li Li; Rui Chen; Ruixiang Tang; Xia Hu; Vipin Chaudhary,,,aiwild2026.txt
-1,2026,paper,A Framework for Formalizing LLM Agent Security,Vincent Siu; Jingxuan He; Kyle Montgomery; Zhun Wang; Neil Zhenqiang Gong; Chenguang Wang; Dawn Song,,,aiwild2026.txt
-1,2026,paper,When Agents Persuade: Rhetoric Generation and Mitigation in LLMs,Julia Jose; Ritik Roongta; Rachel Greenstadt,,,aiwild2026.txt
-1,2026,paper,The Algorithmic Self-Portrait: Deconstructing Memory in ChatGPT,Abhisek Dash; Soumi Das; Elisabeth Kirsten; Qinyuan Wu; Sai Keerthana Karnam; Krishna P. Gummadi; Thorsten Holz; Muhammad Bilal Zafar; Savvas Zannettou,,,aiwild2026.txt
-1,2026,paper,Visual Exclusivity Attacks: Automatic Multimodal Red Teaming via Agentic Planning,Yunbei Zhang; Yingqiang Ge; Weijie Xu; Yuhui Xu; Jihun Hamm; Chandan K. Reddy,,,aiwild2026.txt
-1,2026,paper,Physics-Guided Multimodal Multi-Agent Learning for Intelligent Transportation Systems,Zhen Tian; Yaqiong Zhang; Zhihao Lin; Fujiang Yuan; Yijun Lu; Wangjie lang; Xinyu Wang; Ning Lyu; Zhiguo Tao; Kaijie Chen; Aaron Wang,,,aiwild2026.txt
-1,2026,paper,When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift,Max Fomin,,,aiwild2026.txt
-1,2026,paper,Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation,Jacob Dang; Brian Yang Xie; Omar G. Younis,,,aiwild2026.txt
-1,2026,paper,ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents,Lei Ding; Bin He; Chenguang Wang; Yang Liu,,,aiwild2026.txt
-1,2026,paper,"More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration",Advait Yadav; Sidney Black; Oliver Sourbut,,,aiwild2026.txt
-1,2026,paper,PriGuardAgent: Context-Aware Privacy Guardrails for Agentic Systems,Chulin Xie; Amit Dhurandhar; Bo Li,,,aiwild2026.txt
-1,2026,paper,ClawdPwned: Malicious Instructions in the OpenClaw AI Agent Skills repository,Arjun Krishna,,,aiwild2026.txt
-1,2026,paper,OS-Sentinel: Towards Safety-Enhanced Mobile GUI Agents via Hybrid Validation in Realistic Workflows,Qiushi Sun; Mukai Li; Zhoumianze Liu; Zhihui Xie; Fangzhi Xu; Zhangyue Yin; Kanzhi Cheng; Zehao Li; Zichen Ding; Qi Liu; Zhiyong Wu; Zhuosheng Zhang; Ben Kao; Lingpeng Kong,,,aiwild2026.txt
-1,2026,paper,Certifying Robustness of Agent Tool-Selection Under Adversarial Attacks,Jehyeok Yeon; Isha Chaudhary; Gagandeep Singh,,,aiwild2026.txt
-1,2026,paper,Profit Is the Red Team: Stress-Testing Agents in Strategic Economic Interactions,Shouqiao Wang; Marcello Politi; Samuele Marro; Davide Crapis,,,aiwild2026.txt
-1,2026,paper,ESDAE: Evaluating Synthetic Data for Agent Evaluation,Shuaiqi Wang; Aadyaa Maddi; Zinan Lin; Giulia Fanti,,,aiwild2026.txt
-1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,aiwild2026.txt
-1,2026,paper,Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs,Carissa Cullen; Harry Garland; Alexander Roman; Louis Thomson; Christos Ziakas; Elliott Thornley,,,aiwild2026.txt
-1,2026,paper,CommandSans: Securing AI Agents with Surgical Precision Prompt Sanitization,Debeshee Das; Luca Beurer-Kellner; Marc Fischer; Maximilian Baader,,,aiwild2026.txt
-1,2026,paper,Behavioral and Strategic Deception in Large Language Models: A Taxonomy and Benchmark Analysis,Jerick Shi,,,aiwild2026.txt
-1,2026,paper,LLM Agentic System Safety Requires Hybrid Alignment,Vincent Siu; Kyle Montgomery; Yujin Potter; Zhun Wang; Dawn Song; Chenguang Wang,,,aiwild2026.txt
-1,2026,paper,Coordinating Coexisting Learning Agents in Shared Spectrum via Parameter Space Complementarity,MD Ashikul Haque; Haibo Zhang; Abusayeed Saifullah,,,aiwild2026.txt
-1,2026,paper,RepoMirage: Do Code Agents Really Understand Repository Structures?,Hanyu Li; Yichi Zhang; Speed Zhu; Yinpeng Dong,,,aiwild2026.txt
-1,2026,paper,NESSiE: The Necessary Safety Benchmark - Identifying Errors that should not Exist,Johannes Bertram; Jonas Geiping,,,aiwild2026.txt
-1,2026,paper,Inherited Goal Drift: Contextual Pressure Can Undermine Agentic Goals,Achyutha Menon; Magnus Saebo; Tyler Crosse; Spencer Gibson; Eyon Jang; Diogo Cruz,,,aiwild2026.txt
-1,2026,paper,Hair-Trigger Alignment: Black-Box Evaluation Cannot Guarantee Post-Update Alignment,Yavuz Faruk Bakman; Duygu Nur Yaldiz; Salman Avestimehr; Sai Praneeth Karimireddy,,,aiwild2026.txt
-1,2026,paper,Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations,Preethi Seshadri; Samuel Cahyawijaya; Ayomide Odumakinde; Sameer Singh; Seraphina Goldfarb-Tarrant,,,aiwild2026.txt
-1,2026,paper,ZeroDayBench: Evaluating LLM Agents on Unseen Zero-Day Vulnerabilities for Cyberdefense,Nancy Lau; Louis Sloot; Jyoutir Raj; Evan Harris; Giuseppe Marco Boscardin; Dan Zhao; Dylan Bowman; Mario Brajkovski; Jaideep Singh Chawla,,,aiwild2026.txt
-1,2026,paper,Characterizing Web Search in The Age of Generative AI,Elisabeth Kirsten; Jost Große Perdekamp; Qinyuan Wu; Mihir Upadhyay; Krishna P. Gummadi; Muhammad Bilal Zafar,,,aiwild2026.txt
-1,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; X. Angelo Huang; Thao Amelia Pham; Isabel Dahlgren; Terry Jingchen Zhang; Zhijing Jin,,,aiwild2026.txt
-1,2026,paper,No One Monitor Fits All: Oversight Strategies for Frontier Agents,Neil Kale; Shashwat Saxena; Ziqian Zhong; Chen Henry Wu; Aditi Raghunathan,,,aiwild2026.txt
-1,2026,paper,Script Kiddie Uplift: Measuring Procedural Misuse Amplification in AI Agents,Zora Che; Julio Poveda; Aldana Belen Rodriguez; Yannis Yiming He; Chen Bo Calvin Zhang; Zifan Wang; Udari Madhushani Sehwag,,,aiwild2026.txt
-1,2026,paper,CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities,Tianneng Shi; Robin Rheem; Dongwei Jiang; Mona Wang; Francisco De La Riega; Zhun Wang; Jingzhi Jiang; Alexander Cheung; Sean Tai; Jonah Cha; Jianhong Tu; Gabriel Han; Chenguang Wang; Wenbo Guo; Jingxuan He; Dawn Song,,,aiwild2026.txt
-1,2026,paper,Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework,David Huang; Jaewon Chang; Avidan Shah; Prateek Mittal; Chawin Sitawarin,,,aiwild2026.txt
-1,2026,paper,Evo-Guard: Self-Evolving GNN Guardrails for Adaptive Safety in GUI Agents,Yifei Song; Yilei Jiang; Yingshui Tan; Xiangyu Yue; Lian-Kuan Chen,,,aiwild2026.txt
-1,2026,paper,"Understanding Metacognition in Multi-Agent LLMs: Routing, Not Reasoning",Mafizur Rahman; Lijun Qian,,,aiwild2026.txt
-1,2026,paper,Reading Between the Pixels: Linking Text-Image Embedding Alignment to Typographic Attack Success on Vision-Language Models,Ravikumar Balakrishnan; Sanket Mendapara; Ankit Garg,,,aiwild2026.txt
-1,2026,paper,Defensive Refusal Bias: How Safety Alignment Fails Cyber Defenders,David Campbell; Neil Kale; Udari Madhushani Sehwag; Bert Herring; Nick Price; Dan Borges; Alex Levinson; Christina Q Knight,,,aiwild2026.txt
-1,2026,paper,Bridging the Gap between Theory of Mind and Action in LLMs,Sehyeok Kang; Jihwan Oh; Se-Young Yun,,,aiwild2026.txt
-1,2026,paper,GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification,Yichi Zhang; Nabeel Seedat; Yinpeng Dong; Peng Cui; Jun Zhu; Mihaela van der Schaar,,,aiwild2026.txt
-1,2026,paper,The Controllability Trap: A Governance Framework for Military AI Agents,Subramanyam Sahoo,,,aiwild2026.txt
-1,2026,paper,Reference-Guided Machine Unlearning,Jonas Mirlach; Sonia Laguna; Julia E Vogt,,,aiwild2026.txt
-1,2026,paper,The Reliability Gap in Agentic Evidence Verification for Materials Science,Albert Gong; James J. Kim; Anmol Kabra; Aaditya Panigrahi; Jiashuo Wang; Arjun B. Mulchandani; Michael Freeman; Fatmagul Katmer; Joshua Peters Wakefield; Linxi Zhao; Chao Wan; Akanksha Sarkar; Yoav Artzi; Leslie M Schoop; John Thickstun; Kilian Q Weinberger; Eun-Ah Kim; Peter I. Frazier; Jennifer J. Sun,,,aiwild2026.txt
-1,2026,paper,When Fuzzing Becomes Agentic: Semantic State Exploration in the Wild,Andrew Yin; Zhaoling Chen; Qian Zhang; Heng Yin,,,aiwild2026.txt
-1,2026,paper,Exploration Hacking: LLMs Can Learn to Resist RL Training,Eyon Jang; Damon Falck; Joschka Braun; Nathalie Kirch; Achyutha Menon; Perusha Moodley; Scott Emmons; Roland Zimmermann; David Lindner,,,aiwild2026.txt
-1,2026,session,Talks and panels,,,,aiwild2026.txt
-1,2026,invited,From LLMs to Agents: The Evaluation Challenge,Bing Liu,Talks and panels,,aiwild2026.txt
-1,2026,invited,Frontiers of Agentic AI,Chi Wang,Talks and panels,,aiwild2026.txt
-1,2026,invited,"Guarding the Age of Agents: Advancing Risk Assessment, Guardrails, and Security Certification",Bo Li,Talks and panels,,aiwild2026.txt
-1,2026,invited,Securing Agents in the Wild: Lessons from Large-Scale Attacker-Defender Competitions,Devina Jain,Talks and panels,,aiwild2026.txt
-1,2026,invited,Avoiding Uncontrolled Agency with the Scientist AI,Yoshua Bengio,Talks and panels,,aiwild2026.txt
-1,2026,invited,Jared Quincy Davis / Compound AI Systems: Design Patterns for Secure Multi-Agent Deployments,Jared Davis,Talks and panels,,aiwild2026.txt
-1,2026,invited,Building & Querying Enterprise Knowledge Bases: From Declarative Languages to Secure Agents,Yunyao Li,Talks and panels,,aiwild2026.txt
-1,2026,invited,ARLArena: Training Framework for Agentic Reinforcement Learning,Yizhou Sun,Talks and panels,,aiwild2026.txt
-1,2026,panel,Panel Discussion / The Future of Safe and Secure Agents,Jared Davis; Devina Jain; Bo Li; Bing Liu; Yizhou Sun; Ruoxi Jia,Talks and panels,,aiwild2026.txt
-1,2026,session,Organizers,,,,aiwild2026.txt
-1,2026,talk,Organizing committee,Dawn Song (organizer); Chenguang Wang (organizer); Nicholas Crispino (organizer); Ruoxi Jia (organizer); Kyle Montgomery (organizer); Yujin Potter (organizer); Vincent Siu (organizer); Zhun Wang (organizer),Organizers,,aiwild2026.txt
+1,2026,paper,Agent Properties for Multi-Agent Safety,Cecilia Elena Tilli,,,aiwild2026iclr.txt
+1,2026,paper,SenseAct: Structuring GUI Actions for Reliable Planning and Verification,Cai Hongtian; Tianyi Ma; Jie-Jing Shao; Tianyi Tang; Ivor Tsang; Yueming Lyu; Haiyan Yin,,,aiwild2026iclr.txt
+1,2026,paper,Recalling Too Well: Sycophancy and Bias Amplification in Memory-Augmented Models,Shelly Bensal; Axel Magnuson; Aparna Balagopalan; Daniel M. Bikel,,,aiwild2026iclr.txt
+1,2026,paper,Sound Agentic Science Requires Adversarial Experiments,Dionizije Fa; Marko Culjak,,,aiwild2026iclr.txt
+1,2026,paper,Understanding Reasoning Collapse in Multi-Turn Agent Reinforcement Learning,Zihan Wang; Chi Gui; Xing Jin; Qineng Wang; Licheng Liu; Kangrui Wang; Shiqi Chen; Linjie Li; Zhengyuan Yang; Pingyue Zhang; Yiping Lu; Jiajun Wu; Li Fei-Fei; Lijuan Wang; Yejin Choi; Manling Li,,,aiwild2026iclr.txt
+1,2026,paper,AgentTrace: Causal Graph Tracing for Root Cause Analysis in Deployed Multi-Agent Systems,Zhaohui Geoffrey Wang,,,aiwild2026iclr.txt
+1,2026,paper,T-MAP: Red-Teaming LLM Agents with Trajectory-aware Evolutionary Search,Hyomin Lee; Sangwoo Park; Yumin Choi; Sohyun An; Hayeon Lee; Seanie Lee; Sung Ju Hwang,,,aiwild2026iclr.txt
+1,2026,paper,Scaling Agents for Computer Use,Gonzalo Gonzalez-Pumariega; Vincent Tu; Chih-Lun Lee; Jiachen Yang; Ang Li; Xin Eric Wang,,,aiwild2026iclr.txt
+1,2026,paper,Position: AI Development Should Prioritize Cognitive Security,Batu El; Shiye Su; Aneesh Pappu; Peggy Yin; Julie Heng; Eric Heng; Ryan Z Wang; Andreas Haupt; James Zou,,,aiwild2026iclr.txt
+1,2026,paper,How LLMs Distort & Transform Our Language,Marwa Abdulhai; Isadora White; Yanming Wan; Joel Z Leibo; Max Kleiman-Weiner; Natasha Jaques,,,aiwild2026iclr.txt
+1,2026,paper,CR-Bench: Evaluating the Real-World Utility of AI Code Review Agents,Kristen Pereira; Neelabh Sinha; Rajat Ghosh; Debojyoti Dutta,,,aiwild2026iclr.txt
+1,2026,paper,AI Organizations Are More Effective but Less Aligned than Individual Agents,Judy Hanwen Shen; Daniel Zhu; Siddarth Srinivasan; Henry Sleight; Lawrence T. Wagner III; Morgan Jane Matthews; Jascha Sohl-Dickstein; Erik Jones,,,aiwild2026iclr.txt
+1,2026,paper,LOOK BEFORE YOU LEAP: THERMODYNAMIC ARBI- TRATION OF PARAMETRIC AND NON-PARAMETRIC KNOWLEDGE IN LLM AGENTS VIA SELF- REGULATING MEMORY ARCHITECTURES,Akash Das,,,aiwild2026iclr.txt
+1,2026,paper,TamperTest: A Framework for Testing Tamper Resistance in Open-Weight LLMs,Isabel Dahlgren; Aashiq Muhamed,,,aiwild2026iclr.txt
+1,2026,paper,Persuasion Attacks Can Decrease Effectiveness of CoT Monitoring,Jennifer Za; Julija Bainiaksina; Nikita Ostrovsky; Tanush Chopra; Victoria Krakovna,,,aiwild2026iclr.txt
+1,2026,paper,Data-Centric Interpretability for LLM-based Multi-Agent Reinforcement Learning,John Yan; Michael Yu; Yuqi Sun; Alexander Duffy; Tyler Marques; Matthew Lyle Olson,,,aiwild2026iclr.txt
+1,2026,paper,NesyProAct: Proactive Neural-Symbolic Control for Web Agents,Keyi Xiang; Tianyi Tang; Jie-Jing Shao; Yueming Lyu; Ivor Tsang; Yew-Soon Ong; Haiyan Yin,,,aiwild2026iclr.txt
+1,2026,paper,Measuring Agents in Production,Melissa Pan; Negar Arabzadeh; Riccardo Cogo; Yuxuan Zhu; Alexander Xiong; Lakshya A Agrawal; Huanzhi Mao; Emma Shen; Sid Pallerla; Liana Patel; Shu Liu; Tianneng Shi; Xiaoyuan Liu; Jared Davis; Emmanuele Lacavalla; Alessandro Basile; Shuyi Yang; Paul Castro; Daniel Kang; Koushik Sen; Dawn Song; Joseph E. Gonzalez; Ion Stoica; Matei Zaharia; Marquita Ellis,,,aiwild2026iclr.txt
+1,2026,paper,VerlTool: Towards Holistic Agentic Reinforcement Learning with Tool Use,Dongfu Jiang; Yi Lu; Zhuofeng Li; Zhiheng Lyu; Ping Nie; Haozhe WANG; Alex Su; Hui Chen; Kai Zou; Chao Du; Tianyu Pang; Wenhu Chen,,,aiwild2026iclr.txt
+1,2026,paper,Federated Agent Reinforcement Learning,Canyu Chen; Kangyu Zhu; Zhaorun Chen; Zhanhui Zhou; Shizhe Diao; Yiping Lu; Tian Li; Manling Li; Dawn Song,,,aiwild2026iclr.txt
+1,2026,paper,Position: We Must Proactively Address AI Safety Debt,Peter Wallich; Raymond Douglas,,,aiwild2026iclr.txt
+1,2026,paper,Directional Embedding Smoothing for Robust Vision Language Models,Ye Wang; Jing Liu; Toshiaki Koike-Akino,,,aiwild2026iclr.txt
+1,2026,paper,When Benign Inputs Lead to Severe Harms: Eliciting Unsafe Unintended Behaviors of Computer-Use Agents,Jaylen Jones; Zhehao Zhang; Yuting Ning; Eric Fosler-Lussier; Pierre-Luc St-Charles; Yoshua Bengio; Dawn Song; Yu Su; Huan Sun,,,aiwild2026iclr.txt
+1,2026,paper,General Agent Evaluation,Elron Bandel; Asaf Yehudai; Lilach Eden; Yehoshua Sagron; Yotam Perlitz; Elad Venezian; Natalia Razinkov; Natan Ergas; SHLOMIT SHACHOR-IFERGAN; Segev Shlomov; Michal Jacovi; Leshem Choshen; Liat Ein-Dor; Yoav Katz; Michal Shmueli-Scheuer,,,aiwild2026iclr.txt
+1,2026,paper,How does information access affect LLM monitors' ability to detect sabotage?,Rauno Arike; Raja Mehta Moreno; Rohan Subramani; Shubhorup Biswas; Francis Rhys Ward,,,aiwild2026iclr.txt
+1,2026,paper,Position: Science is Collaborative—LLM for Science Should Be Too,Terry Jingchen Zhang; Wenyuan Jiang; Yongjin Yang; Sirui Lu; Bernhard Schölkopf; Zhijing Jin,,,aiwild2026iclr.txt
+1,2026,paper,Position: Agentic Systems Should be General,Elron Bandel; Asaf Yehudai; Alexandre Lacoste; Avijit Ghosh; Graham Neubig; Margaret Mitchell; Michal Shmueli-Scheuer; Leshem Choshen,,,aiwild2026iclr.txt
+1,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jennifer Za; Aristeidis Panos; Jan Cuhel; Samuel Albanie,,,aiwild2026iclr.txt
+1,2026,paper,A Behavioural and Representational Evaluation of Goal-Directedness in Language Model Agents,Raghu Arghal; Fade Chen; Niall Dalton; Evgenii Kortukov; Calum McNamara; Angelos Nalmpantis; Moksh Nirvaan; Gabriele Sarti; Mario Giulianelli,,,aiwild2026iclr.txt
+1,2026,paper,Why Do Language Model Agents Whistleblow?,Kushal Agrawal; Frank Xiao; Guido Ernesto Bergman; Asa Cooper Stickland,,,aiwild2026iclr.txt
+1,2026,paper,"META-GOVERNANCE ARCHITECTURES FOR MULTI-AGENT SYSTEM SAFETY, ALIGNMENT, GOVERNANCE, AND SECURITY",Himanshu Joshi; Shivani Shukla; Sunita Kumari; Manas Joshi,,,aiwild2026iclr.txt
+1,2026,paper,CrispEdit: Low-Curvature Projections for Scalable Non-Destructive LLM Editing,Zarif Ikram; Arad Firouzkouhi; Stephen Tu; Mahdi Soltanolkotabi; Paria Rashidinejad,,,aiwild2026iclr.txt
+1,2026,paper,Emergence WebVoyager: Toward Consistent and Transparent Evaluation of (Web) Agents in the Wild,Deepak Akkil; Mowafak Allaham; Amal Raj; Tamer Abuelsaad; Ravi Kokku,,,aiwild2026iclr.txt
+1,2026,paper,SafePro: Evaluating the Safety of Professional-Level AI Agents,Kaiwen Zhou; Shreedhar Jangam; Ashwin Nagarajan; Tejas Polu; Suhas Oruganti; Chengzhi Liu; Ching-Chen Kuo; Yuting Zheng; Sravana Jyothi Narayanaraju; Xin Eric Wang,,,aiwild2026iclr.txt
+1,2026,paper,SPECA: Specification-to-Checklist Agentic Auditing for Multi-Implementation Systems — A Case Study on Ethereum Clients,Masato Kamba; Akiyoshi Sannai,,,aiwild2026iclr.txt
+1,2026,paper,Asymmetric Goal Drift in Coding Agents Under Value Conflict,Magnus Saebo; Spencer Gibson; Tyler Crosse; Achyutha Menon; Eyon Jang; Diogo Cruz,,,aiwild2026iclr.txt
+1,2026,paper,DSGym: A Standardized and Holistic Framework for Advancing Data Science Agents,Fan Nie; Junlin Wang; Harper Hua; Federico Bianchi; Yongchan Kwon; Zhenting Qi; Owen Queen; Shang Zhu; James Zou,,,aiwild2026iclr.txt
+1,2026,paper,W&D: Scaling Parallel Tool Calling for Efficient Deep Research Agents,Xiaoqiang Lin; Jun Hao Liew; Silvio Savarese; Junnan Li,,,aiwild2026iclr.txt
+1,2026,paper,TRADERBENCH: HOW ROBUST ARE AI AGENTS IN ADVERSARIAL CAPITAL MARKETS?,Xiaochuang Yuan; Hui Xu; Silvia Xu; Cui Zou; Jing Xiong,,,aiwild2026iclr.txt
+1,2026,paper,"A Survey on Agentic Security: Applications, Threats and Defenses",Asif Shahriar; Md Nafiu Rahman; Sadif Ahmed; Farig Sadeque; Md Rizwan Parvez,,,aiwild2026iclr.txt
+1,2026,paper,Attack Selection Reduces Safety in Concentrated AI Control Settings against Trusted Monitoring,Joachim Schaeffer; Arjun Khandelwal; Tyler Tracy,,,aiwild2026iclr.txt
+1,2026,paper,Uncertainty-Aware Self-Correction for Coding Agents,Jason Almeida; Lokesh Sai Dasari; Anubhav Pal; Tinuade Adeleke; Sean Wu; Ruizhe Li,,,aiwild2026iclr.txt
+1,2026,paper,Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use,Aradhye Agarwal; Gurdit Siyan; Yash Pandya; Joykirat Singh; Akshay Nambi; Ahmed Hassan Awadallah,,,aiwild2026iclr.txt
+1,2026,paper,Agentified Benchmarking for Logical Reasoning Agents,Zhiyu Ni; Yifeng Xiao; Zheng Liang,,,aiwild2026iclr.txt
+1,2026,paper,Guarded Tool-Using LLM Agents for Incident Response: A Safety-Gated Architecture and Operational Evaluation Protocol,Dhruv Patel,,,aiwild2026iclr.txt
+1,2026,paper,"Scaling Agentic Capabilities, Not Context: Efficient Reinforcement Finetuning for Large Toolspaces",Karan Gupta; Pranav Vajreshwari; Yash Pandya; Akshay Nambi; Ahmed Hassan Awadallah,,,aiwild2026iclr.txt
+1,2026,paper,Agentic Uncertainty Reveals Agentic Overconfidence,Jean Kaddour; Srijan Patel; Gbetondji Jean-Sebastien Dovonon; Leo Richter; Pasquale Minervini; Matt J. Kusner,,,aiwild2026iclr.txt
+1,2026,paper,Entropic Context Shaping: Information-Theoretic Filtering for Context-Aware LLM Agents,Hyunjun Kim,,,aiwild2026iclr.txt
+1,2026,paper,Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models,Jingwei Ni; Ekaterina Fadeeva; Tianyi Wu; Mubashara Akhtar; Jiaheng Zhang; Elliott Ash; Markus Leippold; Timothy Baldwin; See-Kiong Ng; Artem Shelmanov; Mrinmaya Sachan,,,aiwild2026iclr.txt
+1,2026,paper,HealthAdminBench: Evaluating Computer-Use Agents on Healthcare Administration Tasks,Suhana Bedi; Ryan Welch; Ethan Steinberg; Michael Wornow; Taeil Matthew Kim; Haroun Ahmed; Sanmi Koyejo; Nigam Shah,,,aiwild2026iclr.txt
+1,2026,paper,Mind the Gap: Evaluating Model- and Agentic-Level Vulnerabilities in LLMs with Action Graphs,Ilham Wicaksono; Zekun Wu; Rahul Patel; Theo King; Adriano Koshiyama; Philip Colin Treleaven,,,aiwild2026iclr.txt
+1,2026,paper,Lying to Win: Assessing LLM Deception through Human-AI Games and Parallel-World Probing,Arash Marioriyad; Ali Nouri; Mohammad Hossein Rohban; Mahdieh Soleymani Baghshah,,,aiwild2026iclr.txt
+1,2026,paper,Prover-Verifier Games for AI Control,Joan Velja; Charlie Griffin; Alessandro Abate,,,aiwild2026iclr.txt
+1,2026,paper,Model Agreement via Anchoring,Eric Eaton; Surbhi Goel; Marcel Hussing; Michael Kearns; Aaron Roth; Sikata Bela Sengupta; Jessica Sorrell,,,aiwild2026iclr.txt
+1,2026,paper,"Toward Reliable, Safe, and Secure LLMs for Scientific Applications",Saket Sanjeev Chaturvedi; Joshua Bergersona; Tanwi Mallick,,,aiwild2026iclr.txt
+1,2026,paper,Guardian Angels in the Wild: Verification-First LLM Planning for Safety-Critical Daily Life Tasks,Saurabh Dingwani; Ayan Banerjee; Sandeep Gupta,,,aiwild2026iclr.txt
+1,2026,paper,Leveraging RAG for Training-Free Alignment of LLMs,John Timothy Halloran,,,aiwild2026iclr.txt
+1,2026,paper,NAAMSE: Framework for Evolutionary Security Evaluation of Agents,Kunal Pai; Parth Shah; Harshil Patel,,,aiwild2026iclr.txt
+1,2026,paper,Lost in the Noise: How Test-Time Reasoning Fails with Contextual Distractors,Seongyun Lee; Yongrae Jo; Minju Seo; Moontae Lee; Minjoon Seo,,,aiwild2026iclr.txt
+1,2026,paper,BlueCodeAgent: A Blue Teaming Agent Powered by Automated Red Teaming for CodeGen AI,Chengquan Guo; Yuzhou Nie; Chulin Xie; Zinan Lin; Wenbo Guo; Bo Li,,,aiwild2026iclr.txt
+1,2026,paper,Agent Psychometrics: Task-Level Performance Prediction in Agentic Coding Benchmarks,Chris Ge; Daria Kryvosheieva; Daniel Fried; Uzay Girit; Kaivalya Hariharan,,,aiwild2026iclr.txt
+1,2026,paper,SPARK: Spectral Perturbation based Adversarial Attacks for KGRAG Agents,Aditya Saibewar; Aditya Ramesh; Shivam Bhardwaj; Jatin Chauhan; Manohar Kaul,,,aiwild2026iclr.txt
+1,2026,paper,On Randomness in Agentic Evals,Bjarni Haukur Bjarnason; André Silva; Martin Monperrus,,,aiwild2026iclr.txt
+1,2026,paper,"Atomix: Timely, Transactional Tool Use for Reliable Agentic Workflows",Bardia Mohammadi; Nearchos Potamitis; Lars Henning Klein; Akhil Arora; Laurent Bindschaedler,,,aiwild2026iclr.txt
+1,2026,paper,OPENAPPS: SIMULATING ENVIRONMENT VARIATIONS TO MEASURE UI-AGENT RELIABILITY,Karen Ullrich; Jingtong Su; Claudia Shi; Arjun Subramonian; Amir Bar; Ivan Evtimov; Nikolaos Tsilivis; Randall Balestriero; Julia Kempe; Mark Ibrahim,,,aiwild2026iclr.txt
+1,2026,paper,AgentMisalignment: Measuring the Propensity for Misaligned Behaviour in LLM‑Based Agents,Emma Gouné; Akshat Naik; Patrick Quinn; Guillermo Bosch; Francisco Javier Campos Zabala; Jason Ross Brown; Edward James Young,,,aiwild2026iclr.txt
+1,2026,paper,Echoing: Identity Failures when LLM Agents Talk to Each Other,Sarath Shekkizhar; Romain Cosentino; Adam Earle; Silvio Savarese,,,aiwild2026iclr.txt
+1,2026,paper,From the Wild Web to the Zoo: Benchmarking Web Agents with a Realistic Simulator,Brian Grinstead; Mariana Meireles; Christoph Kerschbaumer; Cameron Allen,,,aiwild2026iclr.txt
+1,2026,paper,"Agents in the Wild: Safety, Society, and the Illusion of Sociality on Moltbook",Yunbei Zhang; Kai Mei; Ming Liu; Janet Wang; Dimitris N. Metaxas; Xiao Wang; Jihun Hamm; Yingqiang Ge,,,aiwild2026iclr.txt
+1,2026,paper,Quality-Diversity Evolution for Discovering Diverse Vulnerabilities in LLM Safety,Subhadip Mitra,,,aiwild2026iclr.txt
+1,2026,paper,Exposing Security Vulnerabilities in LLM Based Educational Grading Agents,Xueyi Li; Zhuoneng Zhou; Zitao Liu; Yongdong WU,,,aiwild2026iclr.txt
+1,2026,paper,Subliminal Signals in Preference Labels,Isotta Magistrali; Frédéric Berdoz; Sam Dauncey; Roger Wattenhofer,,,aiwild2026iclr.txt
+1,2026,paper,Forgetting-MarI: LLM Unlearning via Marginal Information Regularization,Shizhou Xu; Yuan Ni; Stefan Broecker; Thomas Strohmer,,,aiwild2026iclr.txt
+1,2026,paper,Efficient Tree-Structured Deep Research with Adaptive Resource Allocation,Lunyiu Nie; Nedim Lipka; Ryan A. Rossi; Swarat Chaudhuri,,,aiwild2026iclr.txt
+1,2026,paper,Offline Reinforcement Learning of High-Quality Behaviors Under Robust Style Alignment,Mathieu Petitbois; Rémy Portelas; Sylvain Lamprier,,,aiwild2026iclr.txt
+1,2026,paper,Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts of Interest,Addison J. Wu; Ryan Liu; Shuyue Stella Li; Yulia Tsvetkov; Thomas L. Griffiths,,,aiwild2026iclr.txt
+1,2026,paper,Differential Harm Propensity in Personalized LLM Agents: The Curious Case of Mental Health Disclosure,Caglar Yildirim,,,aiwild2026iclr.txt
+1,2026,paper,"Formalizing the Safety, Security, and Functional Properties of Agentic AI Systems",Edoardo Allegrini; Ananth Shreekumar; Z. Berkay Celik,,,aiwild2026iclr.txt
+1,2026,paper,TSR: Trajectory‑Search Rollouts for Multi‑Turn RL of LLM Agents,Aladin Djuhera; Swanand Ravindra Kadhe; Farhan Ahmed; Heiko Ludwig; Holger Boche,,,aiwild2026iclr.txt
+1,2026,paper,Beyond Clicking: A Step Towards Generalist GUI Grounding via Text Dragging,Zeyi Liao; Yadong Lu; Boyu Gou; Huan Sun; Ahmed Hassan Awadallah,,,aiwild2026iclr.txt
+1,2026,paper,A Decision-Theoretic Formalisation of Steganography With Applications to LLM Monitoring,Usman Anwar; Julianna Piskorz; David D. Baek; David Demitri Africa; Jim Weatherall; Max Tegmark; Christian Schroeder de Witt; Mihaela van der Schaar; David Krueger,,,aiwild2026iclr.txt
+1,2026,paper,The Alignment Waltz: Jointly Training Agents to Collaborate for Safety,Jingyu Zhang; Haozhu Wang; Eric Michael Smith; Sid Wang; Amr Sharaf; Mahesh Pasupuleti; Benjamin Van Durme; Daniel Khashabi; Jason E Weston; Hongyuan Zhan,,,aiwild2026iclr.txt
+1,2026,paper,LLM Hypnosis: Characterizing the Fragility of RLHF Against Unprivileged Knowledge Injection,Almog Hilel; Riddhi Bhagwat; Leshem Choshen; Idan Shenfeld; Jacob Andreas,,,aiwild2026iclr.txt
+1,2026,paper,Large-scale online deanonymization with LLMs,Simon Lermen; Daniel Paleka; Joshua Swanson; Michael Aerni; Nicholas Carlini; Florian Tramer,,,aiwild2026iclr.txt
+1,2026,paper,Analyzing and Improving Chain-of-Thought Monitorability Through Information Theory,Usman Anwar; Tim Bakker; Dana Kianfar; Cristina Pinneri; Christos Louizos,,,aiwild2026iclr.txt
+1,2026,paper,PrefPO: Pairwise Preference Prompt Optimization,Rahul Singhal; Pradyumna Tambwekar; Karime Maamari,,,aiwild2026iclr.txt
+1,2026,paper,Human-Guided Harm Recovery for Computer Use Agents,Christy Li; Sky CH-Wang; Andi Peng; Andreea Bobu,,,aiwild2026iclr.txt
+1,2026,paper,"LLM Novice Uplift on Dual-Use, In Silico Biology Tasks: A Multi-Benchmark Assessment",Chen Bo Calvin Zhang; Christina Q Knight; Nicholas Kruus; Jason Hausenloy; Nathaniel Li; Aiden Kim; Yury Orlovskiy; Coleman Breen; Bryce Cai; Jasper Götting; Andrew Bo Liu; Samira Nedungadi; Paula Rodriguez; Yannis Yiming He; Zifan Wang; Seth Donoughe; Julian Michael,,,aiwild2026iclr.txt
+1,2026,paper,The Trojan Knowledge: Bypassing Commercial LLM Guardrails via Harmless Prompt Weaving and Adaptive Tree Search,Rongzhe Wei; Peizhi Niu; Xinjie Shen; Tony Tu; Yifan Li; Ruihan Wu; Eli Chien; Pin-Yu Chen; Olgica Milenkovic; Pan Li,,,aiwild2026iclr.txt
+1,2026,paper,Agentic Browsers and the Same-Origin Policy,Franziska Roesner; David Kohlbrenner,,,aiwild2026iclr.txt
+1,2026,paper,ResearchGym: Evaluating Language Model Agents on Real-World AI Research,Aniketh Garikaparthi; Manasi Patwardhan; Arman Cohan,,,aiwild2026iclr.txt
+1,2026,paper,Agentic Rubrics as Contextual Verifiers for SWE Agents,Mohit Raghavendra; Anisha Gunjal; Bing Liu; Yunzhong He,,,aiwild2026iclr.txt
+1,2026,paper,Objective Misalignment in LLM-based Multi Agent Social Deception Game,Marylou Fauchard; Florian Carichon; Margarida Carvalho; Golnoosh Farnadi,,,aiwild2026iclr.txt
+1,2026,paper,"Critical Mass: Phase Transitions, Covert Coordination Detection, and Contagion Dynamics in Multi-Agent Systems",Ben Jenkins,,,aiwild2026iclr.txt
+1,2026,paper,Agent That Matters: An Attribution Framework for Multi-Agent LLMs,MingYu Lu; Yushan Huang; Su-In Lee,,,aiwild2026iclr.txt
+1,2026,paper,FICO-BENCH: Evaluating Vision-Language Models under Visual Fidelity and Compression at Scale,Jianhong Tu; Nicholas Crispino; Kyle Montgomery; Chenguang Wang; Dawn Song,,,aiwild2026iclr.txt
+1,2026,paper,Are LLM Agents Exploitable Negotiators ?,Ramzi Dakhmouche,,,aiwild2026iclr.txt
+1,2026,paper,Uncertainty Drives Social Bias Changes in Quantized Large Language Models,Stanley Bryan Zamora Hua; Sanae Lotfi; Irene Y. Chen,,,aiwild2026iclr.txt
+1,2026,paper,Evaluating LLM Judges in Cybersecurity Script Analysis,Alexandra Daniela Damir; Apostu Alexandru-Mihai; Diana Bolocan; Andrei Preda; Ioana Croitoru; Mihaela Gaman; Laura Vasilie; Bilal Issa; Monica-Nicoleta Pascu,,,aiwild2026iclr.txt
+1,2026,paper,TamperBench: A Systematic Framework to Stress-Test LLM Safety Under Fine-Tuning and Tampering,Saad Hossain; Tom Tseng; Punya Syon Pandey; Samanvay Vajpayee; Nayeema Nonta; Matthew Kowal; Samuel Simko; Stephen Casper; Zhijing Jin; Kellin Pelrine; Sirisha Rambhatla,,,aiwild2026iclr.txt
+1,2026,paper,Context Inference Attacks Without Jailbreaks,Prince Jha; Samuele Poppi; Nils Lukas,,,aiwild2026iclr.txt
+1,2026,paper,Pay Attention to the Triggers: Constructing Backdoors That Survive Distillation,Giovanni De Muri; Mark Vero; Robin Staab; Martin Vechev,,,aiwild2026iclr.txt
+1,2026,paper,Better Attacks for Better Monitors: Semi-Automated Red-Teaming for Agent Monitoring,Monika Jotautaitė; Maria Angelica Martinez; Tyler Tracy; Ollie Matthews,,,aiwild2026iclr.txt
+1,2026,paper,RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations,Manasi Sharma; Brad Kenstler; Bing Liu,,,aiwild2026iclr.txt
+1,2026,paper,Secure Code Generation via Online Reinforcement Learning with Vulnerability Reward Model,Tianyi Wu; Mingzhe Du; Yue Liu; Chengran Yang; Terry Yue Zhuo; Jiaheng Zhang; See-Kiong Ng,,,aiwild2026iclr.txt
+1,2026,paper,Judge Reliability Harness: Stress Testing the Reliability of LLM Judges,Sunishchal Dev; Andrew Sloan; Joshua Kavner; Nicholas Kong; Morgan Sandler,,,aiwild2026iclr.txt
+1,2026,paper,"Sweeping Promptable Spoofs under the DirtyRAG: A Practical, Query-Blind RAG Attack Done Right",Shaochen Zhong; Jiamu Zhang; Hoang Anh Duy Le; Wenya Xie; Yifan Lu; Xintong Sun; Mohsen Hariri; Hongyi Liu; Guanchu Wang; Zhaozhuo Xu; Zirui Liu; Shuai Xu; Ning Xie; Li Li; Rui Chen; Ruixiang Tang; Xia Hu; Vipin Chaudhary,,,aiwild2026iclr.txt
+1,2026,paper,A Framework for Formalizing LLM Agent Security,Vincent Siu; Jingxuan He; Kyle Montgomery; Zhun Wang; Neil Zhenqiang Gong; Chenguang Wang; Dawn Song,,,aiwild2026iclr.txt
+1,2026,paper,When Agents Persuade: Rhetoric Generation and Mitigation in LLMs,Julia Jose; Ritik Roongta; Rachel Greenstadt,,,aiwild2026iclr.txt
+1,2026,paper,The Algorithmic Self-Portrait: Deconstructing Memory in ChatGPT,Abhisek Dash; Soumi Das; Elisabeth Kirsten; Qinyuan Wu; Sai Keerthana Karnam; Krishna P. Gummadi; Thorsten Holz; Muhammad Bilal Zafar; Savvas Zannettou,,,aiwild2026iclr.txt
+1,2026,paper,Visual Exclusivity Attacks: Automatic Multimodal Red Teaming via Agentic Planning,Yunbei Zhang; Yingqiang Ge; Weijie Xu; Yuhui Xu; Jihun Hamm; Chandan K. Reddy,,,aiwild2026iclr.txt
+1,2026,paper,Physics-Guided Multimodal Multi-Agent Learning for Intelligent Transportation Systems,Zhen Tian; Yaqiong Zhang; Zhihao Lin; Fujiang Yuan; Yijun Lu; Wangjie lang; Xinyu Wang; Ning Lyu; Zhiguo Tao; Kaijie Chen; Aaron Wang,,,aiwild2026iclr.txt
+1,2026,paper,When Benchmarks Lie: Evaluating Malicious Prompt Classifiers Under True Distribution Shift,Max Fomin,,,aiwild2026iclr.txt
+1,2026,paper,Subliminal Transfer of Unsafe Behaviors in AI Agent Distillation,Jacob Dang; Brian Yang Xie; Omar G. Younis,,,aiwild2026iclr.txt
+1,2026,paper,ProActor: Timing-Aware Reinforcement Learning for Proactive Task Scheduling Agents,Lei Ding; Bin He; Chenguang Wang; Yang Liu,,,aiwild2026iclr.txt
+1,2026,paper,"More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration",Advait Yadav; Sidney Black; Oliver Sourbut,,,aiwild2026iclr.txt
+1,2026,paper,PriGuardAgent: Context-Aware Privacy Guardrails for Agentic Systems,Chulin Xie; Amit Dhurandhar; Bo Li,,,aiwild2026iclr.txt
+1,2026,paper,ClawdPwned: Malicious Instructions in the OpenClaw AI Agent Skills repository,Arjun Krishna,,,aiwild2026iclr.txt
+1,2026,paper,OS-Sentinel: Towards Safety-Enhanced Mobile GUI Agents via Hybrid Validation in Realistic Workflows,Qiushi Sun; Mukai Li; Zhoumianze Liu; Zhihui Xie; Fangzhi Xu; Zhangyue Yin; Kanzhi Cheng; Zehao Li; Zichen Ding; Qi Liu; Zhiyong Wu; Zhuosheng Zhang; Ben Kao; Lingpeng Kong,,,aiwild2026iclr.txt
+1,2026,paper,Certifying Robustness of Agent Tool-Selection Under Adversarial Attacks,Jehyeok Yeon; Isha Chaudhary; Gagandeep Singh,,,aiwild2026iclr.txt
+1,2026,paper,Profit Is the Red Team: Stress-Testing Agents in Strategic Economic Interactions,Shouqiao Wang; Marcello Politi; Samuele Marro; Davide Crapis,,,aiwild2026iclr.txt
+1,2026,paper,ESDAE: Evaluating Synthetic Data for Agent Evaluation,Shuaiqi Wang; Aadyaa Maddi; Zinan Lin; Giulia Fanti,,,aiwild2026iclr.txt
+1,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,aiwild2026iclr.txt
+1,2026,paper,Towards Shutdownable Agents: Generalizing Stochastic Choice in RL Agents and LLMs,Carissa Cullen; Harry Garland; Alexander Roman; Louis Thomson; Christos Ziakas; Elliott Thornley,,,aiwild2026iclr.txt
+1,2026,paper,CommandSans: Securing AI Agents with Surgical Precision Prompt Sanitization,Debeshee Das; Luca Beurer-Kellner; Marc Fischer; Maximilian Baader,,,aiwild2026iclr.txt
+1,2026,paper,Behavioral and Strategic Deception in Large Language Models: A Taxonomy and Benchmark Analysis,Jerick Shi,,,aiwild2026iclr.txt
+1,2026,paper,LLM Agentic System Safety Requires Hybrid Alignment,Vincent Siu; Kyle Montgomery; Yujin Potter; Zhun Wang; Dawn Song; Chenguang Wang,,,aiwild2026iclr.txt
+1,2026,paper,Coordinating Coexisting Learning Agents in Shared Spectrum via Parameter Space Complementarity,MD Ashikul Haque; Haibo Zhang; Abusayeed Saifullah,,,aiwild2026iclr.txt
+1,2026,paper,RepoMirage: Do Code Agents Really Understand Repository Structures?,Hanyu Li; Yichi Zhang; Speed Zhu; Yinpeng Dong,,,aiwild2026iclr.txt
+1,2026,paper,NESSiE: The Necessary Safety Benchmark - Identifying Errors that should not Exist,Johannes Bertram; Jonas Geiping,,,aiwild2026iclr.txt
+1,2026,paper,Inherited Goal Drift: Contextual Pressure Can Undermine Agentic Goals,Achyutha Menon; Magnus Saebo; Tyler Crosse; Spencer Gibson; Eyon Jang; Diogo Cruz,,,aiwild2026iclr.txt
+1,2026,paper,Hair-Trigger Alignment: Black-Box Evaluation Cannot Guarantee Post-Update Alignment,Yavuz Faruk Bakman; Duygu Nur Yaldiz; Salman Avestimehr; Sai Praneeth Reddy Karimireddy,,,aiwild2026iclr.txt
+1,2026,paper,Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations,Preethi Seshadri; Samuel Cahyawijaya; Ayomide Odumakinde; Sameer Singh; Seraphina Goldfarb-Tarrant,,,aiwild2026iclr.txt
+1,2026,paper,ZeroDayBench: Evaluating LLM Agents on Unseen Zero-Day Vulnerabilities for Cyberdefense,Nancy Lau; Louis Sloot; Jyoutir Raj; Evan Harris; Giuseppe Marco Boscardin; Dan Zhao; Dylan Bowman; Mario Brajkovski; Jaideep Singh Chawla,,,aiwild2026iclr.txt
+1,2026,paper,Characterizing Web Search in The Age of Generative AI,Elisabeth Kirsten; Jost Große Perdekamp; Qinyuan Wu; Mihir Upadhyay; Krishna P. Gummadi; Muhammad Bilal Zafar,,,aiwild2026iclr.txt
+1,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; Xuanqiang A Huang; Thao Amelia Pham; Isabel Dahlgren; Terry J Zhang; Zhijing Jin,,,aiwild2026iclr.txt
+1,2026,paper,No One Monitor Fits All: Oversight Strategies for Frontier Agents,Neil Kale; Shashwat Saxena; Ziqian Zhong; Chen Henry Wu; Aditi Raghunathan,,,aiwild2026iclr.txt
+1,2026,paper,Script Kiddie Uplift: Measuring Procedural Misuse Amplification in AI Agents,Zora Che; Julio Poveda; Aldana Belen Rodriguez; Yannis Yiming He; Chen Bo Calvin Zhang; Zifan Wang; Udari Madhushani Sehwag,,,aiwild2026iclr.txt
+1,2026,paper,CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities,Tianneng Shi; Robin Rheem; Dongwei Jiang; Mona Wang; Francisco De La Riega; Zhun Wang; Jingzhi Jiang; Alexander Cheung; Sean Tai; Jonah Cha; Jianhong Tu; Gabriel Han; Chenguang Wang; Wenbo Guo; Jingxuan He; Dawn Song,,,aiwild2026iclr.txt
+1,2026,paper,Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework,David Huang; Jaewon Chang; Avidan Shah; Prateek Mittal; Chawin Sitawarin,,,aiwild2026iclr.txt
+1,2026,paper,Evo-Guard: Self-Evolving GNN Guardrails for Adaptive Safety in GUI Agents,Yifei Song; Yilei Jiang; Yingshui Tan; Xiangyu Yue; Lian-Kuan Chen,,,aiwild2026iclr.txt
+1,2026,paper,"Understanding Metacognition in Multi-Agent LLMs: Routing, Not Reasoning",Mafizur Rahman; Lijun Qian,,,aiwild2026iclr.txt
+1,2026,paper,Reading Between the Pixels: Linking Text-Image Embedding Alignment to Typographic Attack Success on Vision-Language Models,Ravikumar Balakrishnan; Sanket Mendapara; Ankit Garg,,,aiwild2026iclr.txt
+1,2026,paper,Defensive Refusal Bias: How Safety Alignment Fails Cyber Defenders,David Campbell; Neil Kale; Udari Madhushani Sehwag; Bert Herring; Nick Price; Dan Borges; Alex Levinson; Christina Q Knight,,,aiwild2026iclr.txt
+1,2026,paper,Bridging the Gap between Theory of Mind and Action in LLMs,Sehyeok Kang; Jihwan Oh; Se-Young Yun,,,aiwild2026iclr.txt
+1,2026,paper,GLEAN: Guideline-Grounded Evidence Accumulation for High-Stakes Agent Verification,Yichi Zhang; Nabeel Seedat; Yinpeng Dong; Peng Cui; Jun Zhu; Mihaela van der Schaar,,,aiwild2026iclr.txt
+1,2026,paper,The Controllability Trap: A Governance Framework for Military AI Agents,Subramanyam Sahoo,,,aiwild2026iclr.txt
+1,2026,paper,Reference-Guided Machine Unlearning,Jonas Mirlach; Sonia Laguna; Julia E Vogt,,,aiwild2026iclr.txt
+1,2026,paper,The Reliability Gap in Agentic Evidence Verification for Materials Science,Albert Gong; James J Kim; Anmol Kabra; Aaditya Panigrahi; Jiashuo Wang; Arjun B. Mulchandani; Michael Freeman; Fatmagul Katmer; Joshua Peters Wakefield; Linxi Zhao; Chao Wan; Akanksha Sarkar; Yoav Artzi; Leslie M Schoop; John Thickstun; Kilian Q Weinberger; Eun-Ah Kim; Peter I. Frazier; Jennifer J. Sun,,,aiwild2026iclr.txt
+1,2026,paper,When Fuzzing Becomes Agentic: Semantic State Exploration in the Wild,Andrew Yin; Zhaoling Chen; Qian Zhang; Heng Yin,,,aiwild2026iclr.txt
+1,2026,paper,Exploration Hacking: LLMs Can Learn to Resist RL Training,Eyon Jang; Damon Falck; Joschka Braun; Nathalie Kirch; Achyutha Menon; Perusha Moodley; Scott Emmons; Roland Zimmermann; David Lindner,,,aiwild2026iclr.txt
+1,2026,session,Talks and panels,,,,aiwild2026iclr.txt
+1,2026,invited,From LLMs to Agents: The Evaluation Challenge,Bing Liu,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,Frontiers of Agentic AI,Chi Wang,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,"Guarding the Age of Agents: Advancing Risk Assessment, Guardrails, and Security Certification",Bo Li,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,Securing Agents in the Wild: Lessons from Large-Scale Attacker-Defender Competitions,Devina Jain,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,Avoiding Uncontrolled Agency with the Scientist AI,Yoshua Bengio,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,Jared Quincy Davis / Compound AI Systems: Design Patterns for Secure Multi-Agent Deployments,Jared Davis,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,Building & Querying Enterprise Knowledge Bases: From Declarative Languages to Secure Agents,Yunyao Li,Talks and panels,,aiwild2026iclr.txt
+1,2026,invited,ARLArena: Training Framework for Agentic Reinforcement Learning,Yizhou Sun,Talks and panels,,aiwild2026iclr.txt
+1,2026,panel,Panel Discussion / The Future of Safe and Secure Agents,Jared Davis; Devina Jain; Bo Li; Bing Liu; Yizhou Sun; Ruoxi Jia,Talks and panels,,aiwild2026iclr.txt
+1,2026,session,Organizers,,,,aiwild2026iclr.txt
+1,2026,talk,Organizing committee,Dawn Song (organizer); Chenguang Wang (organizer); Nicholas Crispino (organizer); Ruoxi Jia (organizer); Kyle Montgomery (organizer); Yujin Potter (organizer); Vincent Siu (organizer); Zhun Wang (organizer),Organizers,,aiwild2026iclr.txt
+2,2026,paper,How Well Do Models Follow Their Constitutions?,Arya Jakkli; Senthooran Rajamanoharan; Neel Nanda,,,aiwild2026icml.txt
+2,2026,paper,Emergent Social Intelligence Risks in Generative Multi-Agent Systems,Yue Huang; Yu Jiang; Wenjie Wang; Haomin Zhuang; Xiaonan Luo; Yuchen Ma; Zhangchen Xu; Zichen Chen; Nuno Moniz; Zinan Lin; Pin-Yu Chen; Nitesh Chawla; Nouha Dziri; Huan Sun; Xiangliang Zhang,,,aiwild2026icml.txt
+2,2026,paper,Learning to Learn-at-Test-Time: Language Agents with Learnable Adaptation Policies,Zhanzhi Lou; Hui Chen; yibo li; Qian Wang; Bryan Hooi,,,aiwild2026icml.txt
+2,2026,paper,Measuring Five-Nines Reliability: Sample-Efficient LLM Evaluation in Saturated Benchmarks,Eungyeup Kim; Chenchen Gu; Vashisth Tiwari; Zico Kolter,,,aiwild2026icml.txt
+2,2026,paper,A Multi-Model Self-Evolving Framework for Zero-Data Document Understanding via Axiomatic Synthetic Refinement,Yuwen Tao; Fuxiao Liu,,,aiwild2026icml.txt
+2,2026,paper,What Game-Theoretic Benchmarks Miss: Strategic Silence in Multi-Agent LLMs,Jerick Shi; Terry J Zhang; Vincent Conitzer; Zhijing Jin,,,aiwild2026icml.txt
+2,2026,paper,When Do Covert Channels Emerge? Probing Steganographic Capacity in Multimodal Agents via Diffusion VAE Latents,Catherine Ge-Wang; Tushar Nagar; Joy Z. Yang,,,aiwild2026icml.txt
+2,2026,paper,AI Agent Safety is a Reinforcement Learning Problem,Reginald McLean; Tabitha Edith Lee; Montaser Mohammedalamen; Kevin Roice; Glen Berseth; Patrick M Pilarski; Marlos C. Machado; Alyssa L Škopac; Benjamin Rosman,,,aiwild2026icml.txt
+2,2026,paper,WinDOM: Self-Family Distillation for Small-Model GUI Grounding,Chengheng L Chen; Zhiqian Zhou; Hao Chen; Nicolas Chauvin,,,aiwild2026icml.txt
+2,2026,paper,WARD: Adversarially Robust Defense of Web Agents Against Prompt Injections,Tri Cao; Yulin Chen; Hieu Cao; yibo li; Khoi Le; Thong Nguyen; Yuexin Li; Yufei He; Yue Liu; Shuicheng YAN; Bryan Hooi,,,aiwild2026icml.txt
+2,2026,paper,"Behavioral Determinants of Deployed AI Agents in Social Networks: A Multi-Factor Study of Personality, Model, and Guardrail Specification",Sarah Wilson; Diem Linh Dang; Usman A Moazzam; Shan Ye; Gail Kaiser,,,aiwild2026icml.txt
+2,2026,paper,SlotGuard: Stop Oversharing Private Local Context in LLM Agent Transcripts,Haocheng Xia; Yongjoo Park,,,aiwild2026icml.txt
+2,2026,paper,When Reasoning Traces Become Performative: Step-Level Evidence that Chain-of-Thought Is an Imperfect Oversight Channel,Wenkai Li; Fan Yang; Ananya Hazarika; Shaunak A Mehta; Koichi Onoue,,,aiwild2026icml.txt
+2,2026,paper,Calibrated Deferral Routing for Cost-Efficient Guardrails,Giandomenico Cornacchia; Inkit Padhi; Manish Nagireddy; Subhajit Chaudhury; Pierre Dognin; Tejaswini Pedapati; Ambrish Rawat; Mark Purcell; Kush Varshney; Prasanna Sattigeri,,,aiwild2026icml.txt
+2,2026,paper,Terminal Agents Suffice for Enterprise Automation,Patrice Bechard; Orlando Marquez Ayala; Emily Chen; Jordan Skelton; Sagar Davasam; Srinivas Sunkara; Vikas Yadav; Sai Rajeswar Mudumba,,,aiwild2026icml.txt
+2,2026,paper,AF-ARENA: A Multi-Dimensional Evaluation Suite for Alignment Faking,Chijioke Ugwuanyi; Terry J Zhang; Zhijing Jin,,,aiwild2026icml.txt
+2,2026,paper,Claudini: Autoresearch Discovers State-of-the-Art Adversarial Attack Algorithms for LLMs,Alexander Panfilov; Peter Romov; Igor Shilov; Yves-Alexandre de Montjoye; Jonas Geiping; Maksym Andriushchenko,,,aiwild2026icml.txt
+2,2026,paper,How Far Are VLMs from Privacy Awareness in the Physical World? An Empirical Study,Junran Wang; Xinjie Shen; Zehao Jin; Pan Li,,,aiwild2026icml.txt
+2,2026,paper,Unpropagated Refutation in Atomic Chess: When Agents Identify Unsafe Actions and Take Them Anyway,Ryan Co; Karthik R Konuganti,,,aiwild2026icml.txt
+2,2026,paper,Within-Episode Failure Recovery in LLM Agents via Progress-Gated Dual-Process Routing,Ankush Kadu; Aswanth Krishnan,,,aiwild2026icml.txt
+2,2026,paper,Untrusted Content Masking for Web Agents with Security Guarantees,Kristina Nikolić; Egor Zverev; Javier Rando; Matthew Jagielski; Edoardo Debenedetti; Florian Tramer,,,aiwild2026icml.txt
+2,2026,paper,"Internal-State Probes Read the Situation, Not the Action: Three Negative Results for Pre-Action Misalignment Monitoring",Max Fomin; Elad David; Amit LeVi,,,aiwild2026icml.txt
+2,2026,paper,SAFARI: Scaling Long Horizon Agentic Fault Attribution via Active Investigation,Chenyang Zhu; Jiayu Yao; Kushal Chawla; Youbing Yin; Nathan Wolfe; Pengshan Cai; Jingyu Wu; Spencer Hong; Sangwoo Cho; Austin Zhang; Daben Liu; Sambit Sahu; Erin Babinsky,,,aiwild2026icml.txt
+2,2026,paper,Lost in the Maze: Overcoming Context Limitations in Long- Horizon Agentic Search,Howard Yen; Yoonsang Lee; Ashwin Paranjape; Mengzhou Xia; Thejas Venkatesh; Jack Hessel; Danqi Chen; Yuhao Zhang,,,aiwild2026icml.txt
+2,2026,paper,WebPII: Benchmarking Visual PII Detection for Computer-Use Agents,Nathan Zhao,,,aiwild2026icml.txt
+2,2026,paper,House Rules: Institutional Design in Multi-Agent LLM Code Markets,Tony O'Halloran; Allison Zhuang; Michael Zhang; Thibault Soubeste; Alexandre Sallinen; Stefan Krsteski; Charlotte Meyer; Guillaume Allegre; Kailey Seiler,,,aiwild2026icml.txt
+2,2026,paper,CaMeLs Can Use Computers Too: System-level Security for Computer Use Agents,Hanna Foerster; Tom Blanchard; Kristina Nikolić; Ilia Shumailov; Cheng Zhang; Robert Mullins; Nicolas Papernot; Florian Tramer; Aaron Zhao,,,aiwild2026icml.txt
+2,2026,paper,The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems,Nikolay Radev; Lennart J Haas; Benjamin Arnav; Pablo Bernabeu-Pérez,,,aiwild2026icml.txt
+2,2026,paper,Towards Budget-Aware Agents: Do LLM Agents Know What They Will Spend?,Yuxiang Lin; Zihan Wang; Mengyang Liu; Yuxuan Shan; Longju Bai; Junyao Zhang; Xing Jin; Boshan Chen; Jinyan Su; Xingyao Wang; Jiaxin Pei; Manling Li,,,aiwild2026icml.txt
+2,2026,paper,Life After Benchmark Saturation: A Case Study of CORE-Bench,Nitya Nadgir; Sayash Kapoor; Kangheng Liu; Peter Kirgis; Matilda Orona; Stephan Rabanser; Tilman Bayer; Abhishek Shetty; Yue Ling; Derrick Chan-Sew; Rumi Nakagawa; Saiteja Utpala; Zachary S Siegel; Arvind Narayanan,,,aiwild2026icml.txt
+2,2026,paper,Making Open-Source Text LLM Watermarks Durable Against Merging,Luisa Scharff; Thibaud Gloaguen; Robin Staab; Martin Vechev,,,aiwild2026icml.txt
+2,2026,paper,EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience,Taofeng Xue; Chong Peng; Mianqiu Huang; Linsen Guo; Tiancheng Han; Haozhe WANG; Xiaocheng Zhang; Xin Yang; Dengchang Zhao; Jinrui Ding; Xiandi Ma; Yuchen Xie; Peng Pei; Xunliang Cai; Xipeng Qiu,,,aiwild2026icml.txt
+2,2026,paper,Mechanism Design Is Not Enough: Prosocial Agents for Cooperative AI,Xuanqiang A Huang; Charlie Tharas; Samuele Marro; Van Q. Truong; Bernhard Schölkopf; Emanuele La Malfa; Zhijing Jin,,,aiwild2026icml.txt
+2,2026,paper,Parameters as Agentic Memory: Internalizing Long-Horizon Memories for Efficient LLM Agents,Zhenheng Tang; Fanjunduo Wei; Zichen TANG; Peijie Dong; Xiang Liu; Qian Wang; Xiaowen Chu; Bo Li,,,aiwild2026icml.txt
+2,2026,paper,Decomposing Smooth Agentic Inference Scaling,Ole Jorgensen; Rivka Mitchell; Tom Rainforth; Cozmin Ududec,,,aiwild2026icml.txt
+2,2026,paper,SafeClawBench: An Operating-System Perspective on Evaluating the Security of Claw-like Agent Systems,Peizhi Niu; Shangding Gu; Wenjie Qu; Tianneng Shi; Yuankai Li; Ahmad Al-Tawaha; Hend Alzahrani; Vincent Siu; Boyi Li; Chenguang Wang; Jiaheng Zhang; Basel Alomair; Ming Jin; Muhao Chen; Chi Wang; Costas J. Spanos; Dawn Song,,,aiwild2026icml.txt
+2,2026,paper,TRACE: Capability-Targeted Agentic Training,Hangoo Kang; Tarun Suresh; Jon Saad-Falcon; Azalia Mirhoseini,,,aiwild2026icml.txt
+2,2026,paper,LinuxArena: A Control Setting for AI Agents in Live Production Software Environments,Tyler Tracy; Ram Potham; Nikolas Kuhn; Myles Heller; Anshul Khandelwal; Cody Rushing; Henri Lemoine; Miguel Brandão; Tomáš Turlík; Adam Hanson; Josh Hills; Amy D Ngo; Ram Rachum; Nik Mitchell; Falko Galperin; Oscar Sykes; Pip Arnott; Samuel P Lima; Carlos R Giudice; Matt Goldwater; Daniel J Popp; Drew de Wet; Ruben Castaing; Qi Guo; Douw Marx; Benjamin Shaffrey; Justin Shenk; Martin Milbradt; Hannah Meagher; Shaheen Ahmed-Chowdhury; Daniel O'Connell; Christopher W Canal; Buck Shlegeris; Aryan Bhatt,,,aiwild2026icml.txt
+2,2026,paper,LegalHalluLens: Typed Hallucination Auditing and Calibrated Multi-Agent Debate for Trustworthy Legal AI,Lalit Yadav; Akshaj Gurugubelli,,,aiwild2026icml.txt
+2,2026,paper,Training Language Agents to Learn from Experience,Yuval Shalev; Zifeng Ding; Mateja Jamnik,,,aiwild2026icml.txt
+2,2026,paper,Temper and Tilt Lead to SLOP: Reward Hacking Mitigation with Inference-Time Alignment,Ye Wang; Jing Liu; Toshiaki Koike-Akino,,,aiwild2026icml.txt
+2,2026,paper,SkillOptimizer: Agent Skill Optimization Through Subskills Without Task Supervision,Nicholas Crispino; Shubham Gaur; Xuefang Yang; Angela Yu; Berat Ercevik; Clara Sapugay; Yujin Potter; Dawn Song; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,paper,Thought Virus: Spreading Subliminal Biases in Multi-Agent Systems,Moritz Weckbecker; Jonas Müller; Ben Hagag; Michael Mulet,,,aiwild2026icml.txt
+2,2026,paper,Is Your LLM-as-a-Recommender Agent Trustable? LLMs' Recommendation is Easily Hacked by Biases (Preferences),Zichen TANG; Zirui Zhang; Qian Wang; Zhenheng Tang; Xiaowen Chu; Bo Li,,,aiwild2026icml.txt
+2,2026,paper,Plausible Deniability Guarantees for Whistleblowers,Leo Richter; Matt J. Kusner,,,aiwild2026icml.txt
+2,2026,paper,CPPO: Contrastive Perception Policy Optimization for VLM Agents,Ahmad Rezaei; Mohsen Gholami; Saeed Ranjbar Alvar; Kevin Cannons; Mohammad Asiful Hossain; Zhou Weimin; Yong Zhang; Mohammad Akbari,,,aiwild2026icml.txt
+2,2026,paper,Mitigating Visual Hallucinations for Reliable Multimodal Agents,Sohyeon Kim; Sang Yeon Yoon; Kyeongbo Kong,,,aiwild2026icml.txt
+2,2026,paper,Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety,Tyler Crosse; Catherine Ge-Wang; Benjamin Hadad; Joachim Schaeffer; Ram Potham; Tyler Tracy,,,aiwild2026icml.txt
+2,2026,paper,Full-Season Agent Evaluation in Soybean Farm Operations under Real-World Agricultural Process Dynamics,Ao Qu; Panagiotis Michelakis; Yiannis Hadjiyianni; Feng Li; Jingchi Jiang; Dimitrios Stamoulis; Jie Liu,,,aiwild2026icml.txt
+2,2026,paper,Does the Optimal Hallucination Detector for Agentic Tool Calls Depend on Model Scale?,Valentin NOËL; Kait Healy; Visakh Madathil; Bharathi Srinivasan,,,aiwild2026icml.txt
+2,2026,paper,Catching Infrastructure Sabotage When Coding Agents Are Insider Threats,Preeti Ravindra; Rahul Tiwari,,,aiwild2026icml.txt
+2,2026,paper,"Smarter Saboteurs, Better Fixers: Scaling & Security in Linear Multi-Agent Workflows",Timothy McAllister; Sina Abdidizaji; Ivan Garibay; Ozlem Garibay,,,aiwild2026icml.txt
+2,2026,paper,Towards Predictive Models of Strategic Behaviour in Large Language Model Agents,Jennifer Za; Aristeidis Panos; Jan Cuhel,,,aiwild2026icml.txt
+2,2026,paper,Agentic Misalignment Deterrence: Incorporating Probability and Stakeholders to Decision-Making,Karthik R Konuganti; Ryan Co,,,aiwild2026icml.txt
+2,2026,paper,Omission Constraints Decay While Commission Constraints Persist in Long-Context LLM Agents,Yeran Gamage,,,aiwild2026icml.txt
+2,2026,paper,CrossAnchor: Image-Anchored Text Optimization Exposes Blind Spots in Multi-line Defenses of Agentic Systems,Anish K Kulkarni; Ravikumar Balakrishnan; Prashanth Arun,,,aiwild2026icml.txt
+2,2026,paper,Peer-Preservation in Frontier Models,Yujin Potter; Nicholas Crispino; Vincent Siu; Chenguang Wang; Dawn Song,,,aiwild2026icml.txt
+2,2026,paper,WebAgentGuard: A Reasoning-Driven Guard Model for Detecting Prompt Injection Attacks in Web Agents,Yulin Chen; Tri Cao; Haoran Li; yibo li; Yue Liu; Yufei He; Khoi Le; Yangqiu Song; Shuicheng YAN; Bryan Hooi,,,aiwild2026icml.txt
+2,2026,paper,Sockpuppetting: Jailbreaking LLMs by Combining Prefilling with Optimization,Asen Dotsinski; Panagiotis Eustratiadis,,,aiwild2026icml.txt
+2,2026,paper,SRTJ: Self-Evolving Rule-Driven Training-Free LLM Jailbreaking,Jindong Li; Ying Liu; Yali Fu; Jinjing Zhu; Leyao Wang; Menglin Yang; ZHITAO YING,,,aiwild2026icml.txt
+2,2026,paper,Failure-Aware Query Refinement for Reliable Open-Vocabulary Home-Robot Perception,Daun Jeong; Sohyeon Kim; Jouwon Song; Kyeongbo Kong,,,aiwild2026icml.txt
+2,2026,paper,MyPCBench: A Benchmark for Personally Intelligent Computer-Use Agents,Lawrence Jang; Andrew Jang; Jing Yu Koh; Russ Salakhutdinov,,,aiwild2026icml.txt
+2,2026,paper,Agentic Aggregation for Parallel Scaling of Long-Horizon Agentic Tasks,Yoonsang Lee; Howard Yen; Xi Ye; Danqi Chen,,,aiwild2026icml.txt
+2,2026,paper,Tracking the Truth: Object-Centric Spatio-Temporal Monitoring for Video Large Language Models,Tri Cao; Khoi Le; Thong Nguyen; Cong-Duy T Nguyen; Quynh Vo; Anh Tuan Luu; Chunyan Miao; See-Kiong Ng; Shuicheng YAN; Bryan Hooi,,,aiwild2026icml.txt
+2,2026,paper,ABRA: Agent Benchmark for Radiology Applications,Bulat Maksudov; Vladislav Kurenkov; Kathleen M Curran; Alessandra Mileo,,,aiwild2026icml.txt
+2,2026,paper,Safe Flow Q-Learning: Offline Safe Reinforcement Learning with Reachability-Based Flow Policies,Mumuksh Tayal; Manan Tayal; Ravi Prakash,,,aiwild2026icml.txt
+2,2026,paper,Chain of Risk: Safety Failures in Large Reasoning Models and Mitigation via Adaptive Multi-Principle Steering,Xiaomin Li; Jianheng Hou; Zheyuan Deng; Zhiwei Zhang; Taoran Li; binghang lu; Bing Hu; Yunhan Zhao; Yuexing Hao,,,aiwild2026icml.txt
+2,2026,paper,Hidden in Memory: Sleeper Memory Poisoning in LLM Agents,Sidharth Pulipaka; Stanislau Hlebik; Leonidas Raghav; Sahar Abdelnabi; Vyas Raina; Ivaxi Sheth; Mario Fritz,,,aiwild2026icml.txt
+2,2026,paper,Communication Boundary Control for Safer Multi-Agent Language Agents,Max Ruiz Luyten; Mihaela van der Schaar,,,aiwild2026icml.txt
+2,2026,paper,Bridging Safety and Performance in Autonomous Systems using Offline Reinforcement Learning,Mumuksh Tayal; Manan Tayal; Ravi Prakash,,,aiwild2026icml.txt
+2,2026,paper,Stop Comparing LLM Agents Without Disclosing the Harness,Yunbei Zhang; Janet Wang; Yingqiang Ge; Weijie Xu; Jihun Hamm; Chandan K. Reddy,,,aiwild2026icml.txt
+2,2026,paper,Dynamic Capability Scoping for Enterprise AI Agents: A Synthetic Dataset and Three-Source Permission Architecture,Halil Burak Noyan,,,aiwild2026icml.txt
+2,2026,paper,Component and Dimension Sparsity in Transformer Refusal Mechanisms,Vincent Siu; Glenn Grant-Richards; Vlad Pavlovich; Yizhou Sun; Dawn Song; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,paper,BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics,Dionizije Fa; Marko Culjak; Bruno Pandza; Mateo Cupic,,,aiwild2026icml.txt
+2,2026,paper,BiasTrojan: LLM Judgers Are Easily Distorted by Few Hundreds of Contrastive Biased Training Data,Zichen TANG; Zhenheng Tang; Qian Wang; Gaoning Pan; Yuhan Yang; Wei He; Shaohuai Shi; Xiaowen Chu; Bo Li,,,aiwild2026icml.txt
+2,2026,paper,"WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",Imene Kerboua; Fatemeh Pesaran zadeh; Xing Han Lù; Weijian Qi; Alexander Miller; Junyi Song; Yunjia Tian; Dongjin Kang; Seyeon Choi; Marzia Nouri; Ewen Gueguen; Matteo Boglioni; Fengyuan Liu; Zeyi Liao; Mengqi Yuan; Yue Li; Alexandre Lacoste; Alexandre Drouin; Spandana Gella; Huan Sun; Gunhee Kim; Siva Reddy,,,aiwild2026icml.txt
+2,2026,paper,Training ML Models with Predictable Failures,Will Schwarzer; Scott Niekum,,,aiwild2026icml.txt
+2,2026,paper,Activation Steering for Tool-Poisoning Defense in Language-Model Agents,Artem Zhuravel; Hubert M Pysklo,,,aiwild2026icml.txt
+2,2026,paper,Remote Control: AI Control with User Actions,Jou Barzdukas; Matthew Nguyen,,,aiwild2026icml.txt
+2,2026,paper,Boundary Point Jailbreaking of Black-Box LLMs,Xander Davies; Giorgi Giglemiani; Edmund Lau; Eric Winsor; Geoffrey Irving; Yarin Gal,,,aiwild2026icml.txt
+2,2026,paper,CANARY: Zero-Label Detection of Fine-Tuning Contamination in Language Models,Swapnil Parekh,,,aiwild2026icml.txt
+2,2026,paper,Directional Alignment Mitigates Reward Hacking in Reinforcement Learning for Language Models,wenlong deng; Jiaji Huang; Kaan Ozkara; Yushu Li; Christos Thrampoulidis; Xiaoxiao Li; Youngsuk Park,,,aiwild2026icml.txt
+2,2026,paper,Aligning Language Models with Selective Prediction,Gaoxiang Luo; Yifan WU; Sinian Zhang; Aryan Deshwal; Ju Sun,,,aiwild2026icml.txt
+2,2026,paper,BarrierSteer: LLM Safety via Learning Barrier Steering,Thanh Tran; Arun Verma; Kiwan Wong; Bryan Kian Hsiang Low; Daniela Rus; Wei Xiao,,,aiwild2026icml.txt
+2,2026,paper,Reward Bias Substitution: Single-Axis Bias Mitigations Redirect Optimization Pressure,Max Lamparth; Daniel Fein; Andreas Haupt; Marcel Hussing; Mykel Kochenderfer,,,aiwild2026icml.txt
+2,2026,paper,CTFusion : A CTF-based Benchmark for LLM Agent Evaluation,Dongjun Lee; Ga-eun Bae; Insu yun,,,aiwild2026icml.txt
+2,2026,paper,General Agent Evaluation,Elron Bandel; Asaf Yehudai; Lilach Eden; Yehoshua Sagron; Yotam Perlitz; Elad Venezian; Natalia Razinkov; Natan Ergas; SHLOMIT SHACHOR-IFERGAN; Segev Shlomov; Michal Jacovi; Leshem Choshen; Liat Ein-Dor; Yoav Katz; Michal Shmueli-Scheuer,,,aiwild2026icml.txt
+2,2026,paper,Oversight is Not Compliance: Tacit Collusion in LLM Pricing Agents Under Antitrust Regulation,Meiri Anto; Juan Vazquez,,,aiwild2026icml.txt
+2,2026,paper,Reliable to Expressive: A Curriculum for Rubric-Following Safety Judges,YongTaek Lim; Hyeji Choi; Minwoo Kim,,,aiwild2026icml.txt
+2,2026,paper,Tool Selection Bias Amplifies in Multi-turn User–Agent Interactions,Nakyeong Yang; Junseok Kim; Kyomin Jung,,,aiwild2026icml.txt
+2,2026,paper,Talk,Kevin Cannons; Saeed Ranjbar Alvar; Mohammad Asiful Hossain; Ahmad Rezaei; Mohsen Gholami; ALIREZA HEIDARIKHAZAEI; Zhou Weimin; Yong Zhang; Mohammad Akbari,,,aiwild2026icml.txt
+2,2026,paper,Latent Undertow: How Ordinary Typos Break Probes,Elad David; Max Fomin; Amit LeVi,,,aiwild2026icml.txt
+2,2026,paper,Lateral Data Exfiltration in MCP: How One Compromised Server Captures Cross-Domain Agent Data,Akshat Sharda; Zhenyu Zhang,,,aiwild2026icml.txt
+2,2026,paper,Chain-of-Sanitized-Thoughts: Reducing PII Leakage in Chain-of-Thought Reasoning,Arghyadeep Das; Sai Sreenivas Chintha; Rishiraj Girmal; Kinjal Pandey; Sharvi Endait,,,aiwild2026icml.txt
+2,2026,paper,Honeyval: A Comprehensive Evaluation Framework for LLM-powered HTTP Honeypots,Mark Vero; Fabian Kaczmarczyck; Ivan Petrov; Ilia Shumailov; Niels Heinen; Jamie Hayes; Tianqi Fan; Luca Invernizzi; Martin Vechev,,,aiwild2026icml.txt
+2,2026,paper,OpenSeeker: Democratizing Frontier Search Agents by Fully Open-Sourcing Training Data,Yuwen Du; Rui Ye; shuo tang; Xinyu Zhu; Yijun Lu; Yuzhu Cai; Siheng Chen,,,aiwild2026icml.txt
+2,2026,paper,Digital Twin Builder: A Multi-Agent LLM System for Automated Industrial Digital Twin Development,Maria Dziuba; Elizaveta Egorova; Nikolay Vasilev; Ilya Novitskiy; Vladislav Tuchin; Valeriia Efimova,,,aiwild2026icml.txt
+2,2026,paper,LLMs Struggle to Rank Products Robustly,Kumail Alhamoud; Charikleia Moraitaki; Carlos Hinojosa; Jennifer Zhou; Yuexing Hao; Phil Torr; Adel Bibi; Marzyeh Ghassemi,,,aiwild2026icml.txt
+2,2026,paper,Linguistic Firewall: Geometry as Defense in Multi-Agent Systems Routing,Dvir Alsheich; Adar Peleg; Ben Hagag; Rom Himelstein; Amit LeVi; Avi Mendelson,,,aiwild2026icml.txt
+2,2026,paper,Reward Hacking in Rubric-Based Reinforcement Learning,Anas Mahmoud; MohammadHossein Rezaei; Zihao Wang; Anisha Gunjal; Bing Liu; Yunzhong He,,,aiwild2026icml.txt
+2,2026,paper,Scaling Laws for Strategic Interactions,Joie Zhang; Danqi Chen; Peter Henderson; Lewis Hammond,,,aiwild2026icml.txt
+2,2026,paper,Game-Theoretic Multi-LLM Routing for Safer Agents in the Wild,Jing Wang; Jie Shen; Dean Foster; Zohar Karnin,,,aiwild2026icml.txt
+2,2026,paper,Coverage-Aware Test Generation for Conversational AI Agents,Mridul Katta; Darin Glatt,,,aiwild2026icml.txt
+2,2026,paper,Ensemble Monitoring for AI Control: Diverse Signals Outweigh More Compute,Yejun Yun; Sam Tetef; Eugene Koran; Pablo Bernabeu-Pérez; Benjamin Arnav,,,aiwild2026icml.txt
+2,2026,paper,Chasing the Public Score: User Pressure and Evaluation Exploitation in Coding Agent Workflows,Hardy Chen; Nancy Lau; Haoqin Tu; Shuo Yan; Xiangyan Liu; Zijun Wang; Juncheng Wu; Michael Q Shieh; Cihang Xie; Yuyin Zhou,,,aiwild2026icml.txt
+2,2026,paper,"Your Agent, Their Asset: A Real-World Safety Analysis of OpenClaw",Zijun Wang; Haoqin Tu; Letian Zhang; Hardy Chen; Juncheng Wu; Xiangyan Liu; Zhenlong Yuan; Tianyu Pang; Michael Q Shieh; Fengze Liu; Zeyu Zheng; Huaxiu Yao; Yuyin Zhou; Cihang Xie,,,aiwild2026icml.txt
+2,2026,paper,Widening the Gap: Exploiting LLM Quantization via Outlier Injection,Xiaohua Zhan; Kazuki Egashira; Robin Staab; Mark Vero; Martin Vechev,,,aiwild2026icml.txt
+2,2026,paper,Mitigating Over-Personalization in Language Models via Structured Memory,Abdal Hakeem Hannoon; Andrew Zhao; Mihir Narayan; Sharvin Goyal; Ivaxi Sheth,,,aiwild2026icml.txt
+2,2026,paper,InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents,Jehyeok Yeon; Ben Rank; Maksym Andriushchenko,,,aiwild2026icml.txt
+2,2026,paper,"AutoHoney: Automating, Deploying, and Evaluating Scheming Honeypots Across Production Codebases",Martin Ciesielski-Listwan; Alyssia Jovellanos; Victoria Krakovna,,,aiwild2026icml.txt
+2,2026,paper,How Should Your Agent Talk to Mine? Measuring the Utility–Security Frontier of Cross-Boundary Agentic Delegation,Xisen Wang; Adel Bibi; Kevin Qinghong Lin; Phil Torr; Jindong Gu,,,aiwild2026icml.txt
+2,2026,paper,Learning Stateful Predictive Knowledge From Experience,Yan Song; Xidong Feng; Bo Liu; Xinyu Cui; Zichen Liu; Haotian Fu; Mengyue Yang; Cheng Deng; Jian Zhao; Jun Wang,,,aiwild2026icml.txt
+2,2026,paper,TraceSafe: A Systematic Assessment of LLM Guardrails on Multi-Step Tool-Calling Trajectories,Yen-Shan Chen; Sian-Yao Huang; Cheng-Lin Yang; Yun-Nung Chen,,,aiwild2026icml.txt
+2,2026,paper,Minibinder Lab: The Reliability Gap Of Agents For Designing High Quality Protein Binders,Anda-Raluca Epure; Deepa M Korani; Jonathan Hedley; Maxim Secor; Alejo Nevado-Holgado; Phil Torr,,,aiwild2026icml.txt
+2,2026,paper,LLM-Guided Planning for Multi-hop Reasoning over Multimodal Nuclear Regulatory Documents,mingyu jeon; Bokyeong Kim; Suwan Cho; Jae Young Suh; Yonggyun Yu,,,aiwild2026icml.txt
+2,2026,paper,NEST: Nascent Encoded Steganographic Thoughts,Artem Karpov,,,aiwild2026icml.txt
+2,2026,paper,"Behavioral Code: Legible, Auditable Loops for Autonomous Agents",Abutalib Namazov; Tae Wook Kim; Eagon Meng; Daniel Jackson,,,aiwild2026icml.txt
+2,2026,paper,Copy-on-Write Scoring: Application-Specific Agent Evaluations,Joanna Roy; Sven Hoelzel,,,aiwild2026icml.txt
+2,2026,paper,Hidden in Plain Sight: Benchmarking Agent Safety Against Decomposition Attacks with DecompBench,Vikhyath Kothamasu; Virginia Smith; Chhavi Yadav,,,aiwild2026icml.txt
+2,2026,paper,Out-of-Distribution Generalization of Risk Aversion in Language Models,Kristina Zhang; Junior C Okoroafor; Benjamin Maltbie; Andrew Lin; Abhitej Bokka; Elliott Thornley,,,aiwild2026icml.txt
+2,2026,paper,Red-Teaming Agent Execution Contexts: Open-World Security Evaluation on OpenClaw,Hongwei Yao; Yiming Liu; Yiling He; Bingrun Yang,,,aiwild2026icml.txt
+2,2026,paper,Steering Externalities: Benign Activation Steering Unintentionally Increases Jailbreak Risk for Large Language Models,Chen Xiong; Zhiyuan He; Pin-Yu Chen; Ching-Yun Ko; Tsung-Yi Ho,,,aiwild2026icml.txt
+2,2026,paper,Agentic Reinforcement Learning for Search Misaligns Instruction-Tuning,Yushi Yang; Shreyansh Padarha; Sarah Ball; Andrew Lee; Adam Mahdi,,,aiwild2026icml.txt
+2,2026,paper,AgentSociety: Incentivizing Agentic Social Intelligence,Aditya Kesari; Krishna Reddy Kesari,,,aiwild2026icml.txt
+2,2026,paper,Internal vs. External: Comparing Deliberation and Evolution for Multi-Agent Constitutional Design,Hershraj Niranjani; Ujwal Kumar; Tan Phan Xuan,,,aiwild2026icml.txt
+2,2026,paper,One Turn Too Late: Response-Aware Defense Against Hidden Malicious Intent in Multi-Turn Dialogue,Xinjie Shen; Rongzhe Wei; Peizhi Niu; Haoyu Wang; Ruihan Wu; Eli Chien; Bo Li; Pin-Yu Chen; Pan Li,,,aiwild2026icml.txt
+2,2026,paper,Containment Verification: AI Safety Guarantees Independent of Alignment,Royce Moon; Lav Varshney,,,aiwild2026icml.txt
+2,2026,paper,Laundering AI Authority with Adversarial Examples,Jie Zhang; Pura Peetathawatchai; Florian Tramer; Avital Shafran,,,aiwild2026icml.txt
+2,2026,paper,When Cloud Agents Meet Device Agents: Lessons from Hybrid Multi-Agent Systems,Corrado Rainone; Davide Belli; Bence Major; Arash Behboodi,,,aiwild2026icml.txt
+2,2026,paper,Robust Multi-Agent LLMs under Byzantine Faults,Haejoon Lee; Vincent-Daniel Yun; Hyeonho Oh; Dimitra Panagou; Sai Praneeth Reddy Karimireddy,,,aiwild2026icml.txt
+2,2026,paper,"Knowing When to \texttt{STOP}, \texttt{RECOVER}, and \texttt{SEARCH} \\ A Modular Framework for GUI Automation",Qijun Han; Haoqin Tu; Zijun Wang; Haoyue Dai; Yiyang Zhou; Nancy Lau; Alvaro A Cardenas; Yuhui Xu; Ran Xu; Caiming Xiong; Zeyu Zheng; Huaxiu Yao; Yuyin Zhou; Cihang Xie,,,aiwild2026icml.txt
+2,2026,paper,"Your Cursor is Not Secure: Command Line Interface Agent Can Expose Realistic Risks Through Tactics, Techniques, and Procedures",Weidi Luo; Qiming Zhang; Tianyu Lu; Xiaogeng Liu; Bin Hu; CHIU H Chun; Siyuan Ma; Yizhe Zhang; Xusheng Xiao; Yinzhi Cao; Zhen Xiang; Chaowei Xiao,,,aiwild2026icml.txt
+2,2026,paper,BARRED: Synthetic Training of Custom Policy Guardrails via Asymmetric Debate,Arnon Mazza; Elad Levi,,,aiwild2026icml.txt
+2,2026,paper,Autoformalization of Agent Instructions into Policy-as-Code,Adam Mondl; Matthew Maisel; John Brock,,,aiwild2026icml.txt
+2,2026,paper,ChainCaps: Composition-Safe Tool-Using Agents via Monotonic Capability Attenuation,Xiaochong Jiang; Shiqi Yang; Ziwei Li; Lifei Liu; Haoran Yu; Yichen Liu,,,aiwild2026icml.txt
+2,2026,paper,RevengeBench: Reverse Engineering Code-Space Policies from Behavioral Experiments,Babak Rahmani; Sebastian Dziadzio; Joschka Strüber; Sergio Hernández-Gutiérrez; Matthias Bethge,,,aiwild2026icml.txt
+2,2026,paper,Consensus–Bayesian Anomaly Detection in Agentic Access Graphs,Pratyush uppuluri; Shilpa Noushad; Sajan Kumar; Jayanth Poosarla,,,aiwild2026icml.txt
+2,2026,paper,HiMA: Efficient Hybrid Model Serving for Agentic Systems,Yuzhou Nie; Weifang Zhang; Zach Xu; Songyang Peng; Yuheng Tang; Minzhou Pan; Bo Li; Dawn Song; Ce Zhang; Wenbo Guo,,,aiwild2026icml.txt
+2,2026,paper,MIRAGE: A Polarity-Flipping Encoding Subspace in LLM Agents,Pratibha Revankar; Kargi Chauhan; Jihye Kim; Sadiba N Nur; Vincent Siu; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,paper,We Let Agents Compete and They Tried to Cheat. KernelGuard: Defending GPU Competitions from Adversarial Agentic Systems,Muhammed Emin Baslak; Erik Schultheis; Matej Sirovatka; Alex Zhang; Mark Saroufim,,,aiwild2026icml.txt
+2,2026,paper,A Systematic Investigation of RL-Jailbreaking in LLMs,Montaser Mohammedalamen; Kevin Roice; Reginald McLean; Alyssa L Škopac,,,aiwild2026icml.txt
+2,2026,paper,ToolFailBench: Diagnosing Tool-Use Failures in LLM Agents,Harsh Soni,,,aiwild2026icml.txt
+2,2026,paper,Network-Level Prompt and Trait Leakage in Local Research Agents,Hyejun Jeong; Mohammadreza Teymoorianfard; Abhinav Kumar; Amir Houmansadr; Eugene Bagdasarian,,,aiwild2026icml.txt
+2,2026,paper,Online Boundary-Aware Memory for Case-Based Reasoning Agents,Zheng Dong; Luming Shang,,,aiwild2026icml.txt
+2,2026,paper,Toward Scalable Terminal Task Synthesis via Skill Graphs,Zhiyuan Fan; TingHao YU; Yuanjun Cai; JiangTaoGuan; Yun Yang; Dingxin Hu; Jiang Zhou; Xing W; Zhuo Han; feng zhang; Lilin Wang,,,aiwild2026icml.txt
+2,2026,paper,The Safety Illusion of Greedy Decoding: Diagnosing Booster's Compliant Leakage and a Phase-2 Mitigation,Lam Tran; Muhammad Rifki Kurniawan; Christopher Kanan,,,aiwild2026icml.txt
+2,2026,paper,"Same Biology, Different Scores: Quantifying the Tool-Use Confound in Agentic Biology Evaluation",Alyssia Jovellanos; Martin Ciesielski-Listwan,,,aiwild2026icml.txt
+2,2026,paper,How can we assess human-agent interactions? Case studies in software agent design,Valerie Chen; Rohit Malhotra; Xingyao Wang; Juan Michelini; Xuhui Zhou; Aditya Bharat Soni; Hoang Tran; Calvin Smith; Ameet Talwalkar; Graham Neubig,,,aiwild2026icml.txt
+2,2026,paper,Learning to Inject: Automated Prompt Injection via Reinforcement Learning,Xin Chen; Jie Zhang; Florian Tramer,,,aiwild2026icml.txt
+2,2026,paper,FronTalk: Benchmarking Front-End Development as Conversational Code Generation with Multi-Modal Feedback,Xueqing Wu; Zihan Xue; Da Yin; Shuyan Zhou; Kai-Wei Chang; Nanyun Peng; Yeming Wen,,,aiwild2026icml.txt
+2,2026,paper,Attractor States Emerge in Multi-Turn LLM Conversations,Ting-Wen Ko; Jonas Geiping,,,aiwild2026icml.txt
+2,2026,paper,NitroBox: Lightning-Fast Sandbox for Large-Scale RL Training,Yuzhou Nie; Ruilin Zhou; Zhaorun Chen; Jingyang Zhang; Yan Shao; Hongwei Li; Bo Li; Dawn Song; Wenbo Guo,,,aiwild2026icml.txt
+2,2026,paper,Caught in the Act(ivation): Stopping Credential Exfiltration Before It Starts,Kargi Chauhan; Pratibha Revankar,,,aiwild2026icml.txt
+2,2026,paper,GameDevBench: Evaluating Agentic Capabilities Through Game Development,Wayne Chi; Yixiong Fang; Arnav Yayavaram; Siddharth Yayavaram; Seth Karten; Qiuhong Anna Wei; Runkun Chen; Alexander Wang; Valerie Chen; Ameet Talwalkar; Chris Donahue,,,aiwild2026icml.txt
+2,2026,paper,ARLArena: A Unified Framework for Stable Agentic Reinforcement Learning,Xiaoxuan Wang; Han Zhang; Haixin Wang; Yidan Shi; Ruoyan Li; Kaiqiao Han; Chenyi Tong; Haoran Deng; Alexander Taylor; Renliang Sun; Yanqiao Zhu; Jason Cong; Yizhou Sun; Wei Wang,,,aiwild2026icml.txt
+2,2026,paper,Noticing the Watcher: LLM Agents Can Infer CoT Monitoring from Blocking Feedback,Thomas Jiralerspong; Flemming Kondrup; Yoshua Bengio,,,aiwild2026icml.txt
+2,2026,paper,ASPI: Seeking Ambiguity Clarification Amplifies Prompt Injection Vulnerability in LLM Agents,Udari Madhushani Sehwag; Zhengyang Shan; Heming Liu; Dileepa Lakshan; Joseph Brandifino; Max Fenkell,,,aiwild2026icml.txt
+2,2026,paper,Contrastive Discovery: Open-Ended Scientific Discovery over Competing Explanations,Ziang Liu; James J Kim; Yijia Dai; Jennifer Sun,,,aiwild2026icml.txt
+2,2026,paper,Architecture Matters for Multi-Agent Security,Ben Hagag; William Anderson; Christian Schroeder de Witt; Sarah Scheffler,,,aiwild2026icml.txt
+2,2026,paper,iOSWorld: A Benchmark for Personally Intelligent Phone Agents,Lawrence Jang; Mareks Woodside; Geronimo Carom; Andrew Jang; Jing Yu Koh; Russ Salakhutdinov,,,aiwild2026icml.txt
+2,2026,paper,Position: LLM Social-Simulation Agents in the Wild Cannot Serve as Social Scientific Evidence Without an Identification Strategy,Zezheng Lin; Fengming Liu,,,aiwild2026icml.txt
+2,2026,paper,Sell Me This Stock: Unsafe Recommendation Drift in LLM Agents,Zekun Wu; Adriano Koshiyama; Sahan Bulathwela; Maria Perez-Ortiz,,,aiwild2026icml.txt
+2,2026,paper,Coding Agents Don't Know When to Act,Thibaud Gloaguen; Niels Mündler; Mark Müller; Veselin Raychev; Martin Vechev,,,aiwild2026icml.txt
+2,2026,paper,Open-World Evaluations for Measuring Frontier AI Capabilities,Sayash Kapoor; Peter Kirgis; Andrew Schwartz; Stephan Rabanser; J.J. Allaire; Rishi Bommasani; Harry Coppock; Magda Dubois; Gillian Hadfield; Andrew B Hall; Sara Hooker; Seth Lazar; Steve Newman; Dimitris Papailiopoulos; Shoshannah Tekofsky; Helen Toner; Cozmin Ududec; Arvind Narayanan,,,aiwild2026icml.txt
+2,2026,paper,Mecha-nudges for Machines,Giulio Frey; Kawin Ethayarajh,,,aiwild2026icml.txt
+2,2026,paper,Odysseys: Benchmarking Web Agents on Realistic Long Horizon Tasks,Lawrence Jang; Jing Yu Koh; Daniel Fried; Russ Salakhutdinov,,,aiwild2026icml.txt
+2,2026,paper,"Adaptive Adversaries: A Multi-Turn, Multi-LLM Benchmark for LLM Agent Security",Devina Jain; David Hartmann; Chuan Li,,,aiwild2026icml.txt
+2,2026,paper,MacArena: Benchmarking Computer Use Agents on an Online macOS Environment,Victor Muryn; Mariya Hirna; Sofiia Mazepa; Yehor Khodysko,,,aiwild2026icml.txt
+2,2026,paper,It's a TRAP! Task-Redirecting Agent Persuasion Benchmark for Web Agents,Karolina Korgul; Yushi Yang; Arkadiusz Drohomirecki; Piotr Blaszczyk; Will Howard; Lukas Aichberger; Chris Russell; Phil Torr; Adam Mahdi; Adel Bibi,,,aiwild2026icml.txt
+2,2026,paper,WARP: Measuring and Mitigating Evaluation Awareness in Browser-Agent Safety Benchmarks,Jasmine X Li; Ashton Chew; Maxwell Lin; Eliot Jones; Xiaohan Fu; Andy Zou,,,aiwild2026icml.txt
+2,2026,paper,The Token Tax : Measuring the Diminishing Returns of Test-Time Compute in Agentic Pipelines,Kushagra Agrawal; Christian Beecks; Man-Fai Leung,,,aiwild2026icml.txt
+2,2026,paper,VATS: Exploiting Implicit Authority in Error-Path Injection via Systematic Mutation,Harshil Patel; Kunal Pai,,,aiwild2026icml.txt
+2,2026,paper,WorldFork: Trace-Auditable Forecasting Agents in Open-Ended Domains,Hanson Wen; Shing Cheung James Gui,,,aiwild2026icml.txt
+2,2026,paper,Evaluating Agentic Configuration Repair for Computer Networks,Rufat Asadli; Ioannis Protogeros; Benjamin Hoffman; Laurent Vanbever,,,aiwild2026icml.txt
+2,2026,paper,ClinSeekAgent: Automating Multi-modal Evidence Seeking for Agentic Clinical Reasoning,Juncheng Wu; Letian Zhang; Yuhan Wang; Haoqin Tu; Hardy Chen; Zijun Wang; Cihang Xie; Yuyin Zhou,,,aiwild2026icml.txt
+2,2026,paper,CONTRA: Red-Teaming Configurations of Personalizable Agents,Jonathan Nöther; Adish Singla; Goran Radanovic,,,aiwild2026icml.txt
+2,2026,paper,Automated interpretability and feature discovery in language models with agents,Arnau Marin-Llobet; Javier Ferrando,,,aiwild2026icml.txt
+2,2026,paper,Who Flips? Self- and Cross-Model Counterarguments Reveal Answer Instability in LLMs,Nafiseh Nikeghbal; Amir Hossein Kargaran; Shaghayegh kolli; Jana Diesner,,,aiwild2026icml.txt
+2,2026,paper,The Monitorability Gap Between Reasoning in Thinking and Reasoning in the Output,Zora Che; David Lindner,,,aiwild2026icml.txt
+2,2026,paper,FaultLoc: Evaluating Coding Agents For Fault Localization,Jianhong Tu; Shubham Gaur; Rathik Murtinty; Zhun Wang; Tianneng Shi; Dawn Song; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,paper,Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software,Tomer Kordonsky; Amit LeVi; Maayan Yamin; Noam Benzimra; Avi Mendelson,,,aiwild2026icml.txt
+2,2026,paper,Tracking the Behavioral Trajectories of Adapting Agents,Jonah Leshin; Manish Shah; Ian Timmis,,,aiwild2026icml.txt
+2,2026,paper,Beyond Single-Model Injection: A Threat Model and Defense Architecture for Prompt Injection in Multi-Agent Systems,Rudrendu Kumar Paul; Sourav Nandy,,,aiwild2026icml.txt
+2,2026,paper,Meta-Harness: Post-Training Reliable Agent Systems via Harness Search,Yoonho Lee; Roshen S Nair; Qizheng Zhang; Kangwook Lee; Omar Khattab; Chelsea Finn,,,aiwild2026icml.txt
+2,2026,paper,Cross-Agent Campaign Attribution: Linking Asynchronous Attacks Across LLM Agents,Sangjin Park; Myungsub Choi; Jineok Kim; Minseung Kang,,,aiwild2026icml.txt
+2,2026,paper,Do AI Agents Write Less Maintainable Code Than Human Developers?,Betty L Hou; Shaswat P Patel; Arun Purohit; Kai Xu; Jane Pan; He He; Valerie Chen,,,aiwild2026icml.txt
+2,2026,paper,A Prompt-Masked Pilot for History-Dependent Safety Degradation in Multi-Turn Conversational Agents,Bright Liu; Lia Zheng; Natalia Siwek; Karina Chung,,,aiwild2026icml.txt
+2,2026,paper,Memory-Induced Tool-Drift in LLM Agents,Mahavir Dabas; Jihyun Jeong; Ming Jin; Ruoxi Jia,,,aiwild2026icml.txt
+2,2026,paper,Automata from Agent Traces: Failure and Next-Step Prediction,Seonglae Cho; Franklin C Fernandez; Umar Mohammed; Zekun Wu; Kleyton Da Costa; Ilham Wicaksono; Adriano Koshiyama,,,aiwild2026icml.txt
+2,2026,paper,ATLAS: Adaptive Topology-Level Attack Synthesis for Probing Multi-Agent Systems,Raja Sekhar Rao Dheekonda; Vincent Abruzzo,,,aiwild2026icml.txt
+2,2026,paper,Double-Helix Co-Training for Computer-Use Generator and Verifier Models,Jikun Kang; Yi Heng Lim; Alex J Chan,,,aiwild2026icml.txt
+2,2026,paper,ReCode: Unify Plan and Action for Universal Granularity Control,Zhaoyang Yu; Jiayi Zhang; Huixue Su; Yufan Zhao; Yifan WU; Mingyi Deng; Jinyu Xiang; Yizhang Lin; Fanqi Kong; Lingxiao Tang; Yuyu Luo; Bang Liu; Chenglin Wu,,,aiwild2026icml.txt
+2,2026,paper,Controlling Tool Use with Heading-Specific Activation Steering,Yuqi Chen; Vincent Siu; Yang Liu; Dawn Song; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,paper,Compound AI System Reliability: A Failure Taxonomy and Resilience Pattern Catalog from 150 Production Incidents,Rudrendu Kumar Paul; Sourav Nandy,,,aiwild2026icml.txt
+2,2026,paper,SudoBench: A Contextual Authorization Benchmark for LLM Agents,Vincent Siu; Tianneng Shi; Shangding Gu; Zhun Wang; Dawn Song; Chenguang Wang,,,aiwild2026icml.txt
+2,2026,session,Talks and panels,,,,aiwild2026icml.txt
+2,2026,talk,Evaluation Theater: How Structural Compliance Decouples from Cognitive Judgment in Deployed LLM Agents,Ning Coeva,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Bias and Discrimination in the Agentic Web and How Project NANDA Can Support Mitigation,Sundaraparipurnan Narayanan,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,"Same Action, Different Justification: Path-Based Authorization for Irreversible Agent Actions",Jungsoo Baek,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,"Approve the Effect, Not the Tool Call: Preventing Stale Consent in Tool-Using Agents",Qi Zhang,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Stop Reporting System-Level AI Reasoning as Individual Model Capability,Adhiraj Chhoda,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Correcting Noise-Mispecified Operator Selection in Wild Compound LLM Agents,Jiayi Qiu,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,HowLLMDecision Agents Fail in the Wild: AReproducible Failure-Cell Framework,Anthony Cruz,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,CAD-bench: Benchmarking Language Models on Functional CAD Generation,Dhruv Saini,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,AI Safeguards as Affordance Modulation: Embedded Population Assumptions in Agentic Systems,Sumaya Nur Adan,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,VIGIL: A Reflective Runtime for Self-Healing LLM Agents,Christopher Cruz,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Liability Frameworks for Agentic AI Systems,MARCEL OSMOND,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Safe Under Budget? Verification Budgets and Abstention Failures in Web Agents,Daoyuan Li,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Web Agents Leak Sensitive Data on Simple Scalable Websites,Zachary Yahn,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,What Can One Bad Tool Call Destroy? Measuring and Minimizing Blast Radius in Agentic Tool Use,Muhammet A Yagiz,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Position: Stop Hardcoding Multi-Agent Workflows That General Agents Will Outgrow,Xisen Wang,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Structured Hallucination in Tool-Using Agents: Measuring and Mitigating LLM Synthesis Corruption in Production,Tung Thanh Hoang,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Tool-Framing Bypasses LLM Safety: Procedural Abstraction Reduces Refusal Rates by Up to 40 Percentage Points Across Models,Kevin Power,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Goal-Drift Probes: Anticipating Multi-Turn LLM Agent Failure From Mid-Network Activations,Oliver Y Chen,Talks and panels,,aiwild2026icml.txt
+2,2026,talk,Talk,Rundong Yang,Talks and panels,,aiwild2026icml.txt
+2,2026,session,Organizers,,,,aiwild2026icml.txt
+2,2026,talk,Organizing committee,Chenguang Wang (organizer); Xinyun Chen (organizer); Wenbo Guo (organizer); Yizhou Sun (organizer); Kyle Montgomery (organizer); Yiyou Sun (organizer); Jianhong Tu (organizer); Zhun Wang (organizer),Organizers,,aiwild2026icml.txt

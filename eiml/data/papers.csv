@@ -1,0 +1,17 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,What Does Disagreement Mean? A Semantic Identifiability Frontier for Pairwise Preference Learning,Manoj Saravanan; Rohit Kumar Salla; Shrikar R Kota,,,eiml2026.txt
+1,2026,paper,On the Epistemic Uncertainty of Overparametrized Neural Networks,David Rügamer,,,eiml2026.txt
+1,2026,paper,Decomposing Epistemic Uncertainty for Causal Decision Making,Md Musfiqur Rahman; Ziwei Jiang; Hilaf Hasson; Murat Kocaoglu,,,eiml2026.txt
+1,2026,paper,Robust Learning to Rank from Incomplete Rankings under Positional Censoring,Cristiano Migali; Gianmarco Genalti; Alberto Maria Metelli; Marco Mussi,,,eiml2026.txt
+1,2026,paper,Task-Aware Calibration: Provably Optimal Decoding in LLMs,Tim Tomov; Dominik Fuchsgruber; Rajeev Verma; Stephan Günnemann,,,eiml2026.txt
+1,2026,paper,Diffusion as Prior Construction: A Bayesian View of Communication in Multi-Agent POMDPs,Muhyun Byun; Eunae Lee; Jahun Oh; Seok Joo Doo,,,eiml2026.txt
+1,2026,paper,Leveraging Class Similarity for Enhanced Conformal Prediction,Ariel Fargion; Lahav Dabah; Tom Tirer,,,eiml2026.txt
+1,2026,paper,What Shapes Emergent Misalignment?,Yuchen Zhang; Diego Garcia-Olano; Maksym Andriushchenko,,,eiml2026.txt
+1,2026,paper,The Posterior–Prior Epistemic Gap: When World Model Imagination Fails to Carry Task-Relevant Signals,JAEROCK KWON; Elahe Delavari; Haewoon Nam,,,eiml2026.txt
+1,2026,paper,Rethinking Uncertainty Evaluation in Large Language Models,Krish Matta; Atharv Naphade; Andy Zou,,,eiml2026.txt
+1,2026,session,Talks and panels,,,,eiml2026.txt
+1,2026,talk,MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation,Ahanaf Ariq,Talks and panels,,eiml2026.txt
+1,2026,talk,A Tale of Two Uncertainties: Global–Local Attribution for Conformal Prediction,Sanghack Lee,Talks and panels,,eiml2026.txt
+1,2026,talk,Epistemic Gatekeeper: Training-Free One-Shot Gating for Open-World Industrial Anomaly Detection,Suk-Ju Kang,Talks and panels,,eiml2026.txt
+1,2026,session,Organizers,,,,eiml2026.txt
+1,2026,talk,Organizing committee,Siu Lun Chau (organizer); Shireen Kudukkil Manchingal (organizer); Michele Caprio (organizer); Arnaud Doucet (organizer); Sahar Abdelnabi (organizer); Krikamol Muandet (organizer),Organizers,,eiml2026.txt

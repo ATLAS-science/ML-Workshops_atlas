@@ -11,4 +11,6 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2019, dates: "December 8-14, 2019", place: "Vancouver, Canada", web: "https://neurips.cc/Conferences/2019/Schedule?showEvent=13156", program: "hoo2019.txt", checked: true, host: neurips}
-- {n: 2, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/50003", program: "hoo2022.txt", checked: true, host: neurips}
+- {n: 2, year: 2020, dates: "July 13-18, 2020", place: "online", web: "https://icml.cc/virtual/2020/workshop/5737", program: "hoo2020.txt", checked: true, host: icml}
+- {n: 3, year: 2021, dates: "July 18-24, 2021", place: "online", web: "https://icml.cc/virtual/2021/workshop/8369", program: "hoo2021.txt", checked: true, host: icml}
+- {n: 4, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/50003", program: "hoo2022.txt", checked: true, host: neurips}

@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alfonso-perez-dblpjbxbdge, dblp: "91/1364"}
+  - {id: name:amelie-anglade-dblpjfxbbcd, dblp: "95/1123"}
+  - {id: name:atte-tenkanen-dblpigxjidj, dblp: "86/9839"}
+  - {id: name:balazs-kegl-dblpkxbalazskegl, dblp: "k/BalazsKegl"}
+  - {id: name:carlos-perez-sancho-dblpfgxghdg, dblp: "56/6736"}
+  - {id: name:christopher-raphael-dblpgbxfbgc, dblp: "61/5162"}
+  - {id: name:daniel-mullensiefen-dblpfgxcice, dblp: "56/2824"}
+  - {id: name:darrell-conklin-dblpifxbeih, dblp: "85/1487"}
+  - {id: name:david-rizo-dblpjhxfdbj, dblp: "97/5319"}
+  - {id: name:derry-fitzgerald-dblpcdxiffa, dblp: "23/8550"}
+  - {id: name:douglas-eck-dblphjxegeg, dblp: "79/4646"}
+  - {id: name:emilia-gomez-dblpjgxhe, dblp: "96/74"}
+  - {id: name:eric-nichols-dblpjixedgf, dblp: "98/4365"}
+  - {id: name:eugene-coyle-dblpdexbeia, dblp: "34/1480"}
+  - {id: name:fernando-gualda-dblpbdexgdde, dblp: "134/6334"}
+  - {id: name:geraint-a-wiggins-dblpgdxcbjg, dblp: "63/2196"}
+  - {id: name:jeroen-geertzen-dblpgxjeroengeertzen, dblp: "g/JeroenGeertzen"}
+  - {id: name:jose-m-inesta-dblpdhxbfhi, dblp: "37/1578"}
+  - {id: name:josep-lluis-arcos-dblpjexdfhj, dblp: "94/3579"}
+  - {id: name:kjell-lemstrom-dblplxkjelllemstrom, dblp: "l/KjellLemstrom"}
+  - {id: name:marcus-t-pearce-dblpccdxeihe, dblp: "223/4874"}
+  - {id: name:matt-cranitch-dblpeixifdi, dblp: "48/8538"}
+  - {id: name:menno-van-zaanen-dblpedxgije, dblp: "43/6894"}
+  - {id: name:miguel-molina-solana-dblpjcxheah, dblp: "92/7407"}
+  - {id: name:mikko-karvonen-dblpdaxbabbc, dblp: "30/10112"}
+  - {id: name:nick-collins-dblpbbxbaaa, dblp: "11/1000"}
+  - {id: name:pedro-j-ponce-de-leon-dblpaixfgah, dblp: "08/5607"}
+  - {id: name:placido-r-illescas-dblpbhfxdeic, dblp: "175/3482"}
+  - {id: name:placido-roman-dblpbexigfe, dblp: "14/8654"}
+  - {id: name:simon-dixon-dblpbbxhabd, dblp: "11/7013"}
+  - {id: name:stefan-kersten-dblpidxhgef, dblp: "83/7645"}
+  - {id: name:teppo-e-ahonen-dblphixjjff, dblp: "78/9955"}
+  - {id: name:thierry-bertin-mahieux-dblpcdxfagj, dblp: "23/5069"}

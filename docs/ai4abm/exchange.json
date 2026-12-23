@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2022,
+   "dates": "July 17-23, 2022",
+   "place": "Baltimore, MD, USA",
+   "web": "https://icml.cc/virtual/2022/workshop/13470",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 2,
    "year": 2023,
    "dates": "May 1-5, 2023",
    "place": "Kigali, Rwanda",
@@ -22,13 +31,75 @@
  ],
  "people": [
   {
-   "id": "name:ani-calinescu-dblphhxccah",
+   "id": "name:joel-dyer-dblpchbxidbf",
+   "name": "Joel Dyer",
+   "aliases": [],
+   "dblp": [
+    "271/8315"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:j-doyne-farmer-dblpecxbah",
+   "name": "J. Doyne Farmer",
+   "aliases": [],
+   "dblp": [
+    "42/107"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:patrick-cannon-dblpdbdxcjih",
+   "name": "Patrick Cannon",
+   "aliases": [],
+   "dblp": [
+    "313/2987"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:sebastian-m-schmon-dblpcecxddce",
+   "name": "Sebastian M. Schmon",
+   "aliases": [],
+   "dblp": [
+    "242/3324"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:anisoara-calinescu-dblphhxccah",
    "name": "Anisoara Calinescu",
    "aliases": [
     "Ani Calinescu"
    ],
    "dblp": [
     "77/2207"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:aymeric-vie-dblpbcfxhgci",
+   "name": "Aymeric Vie",
+   "aliases": [
+    "Aymeric Vié"
+   ],
+   "dblp": [
+    "125/7628"
    ],
    "orcid": "",
    "affiliations": [],
@@ -48,11 +119,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:joel-dyer-dblpchbxidbf",
-   "name": "Joel Dyer",
+   "id": "name:adway-mitra-dblpbcaxgibc",
+   "name": "Adway Mitra",
    "aliases": [],
    "dblp": [
-    "271/8315"
+    "120/6812"
    ],
    "orcid": "",
    "affiliations": [],
@@ -108,18 +179,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:aymeric-vie-dblpbcfxhgci",
-   "name": "Aymeric Vié",
-   "aliases": [],
-   "dblp": [
-    "125/7628"
-   ],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "high",
-   "why": "one spelling of the name"
-  },
-  {
    "id": "name:bhavesh-neekhra-dblpdcjxgcai",
    "name": "Bhavesh Neekhra",
    "aliases": [],
@@ -149,6 +208,18 @@
    "aliases": [],
    "dblp": [
     "341/1609"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:dingyang-chen-dblpcbcxhfecyb",
+   "name": "Dingyang Chen",
+   "aliases": [],
+   "dblp": [
+    "212/7542-1"
    ],
    "orcid": "",
    "affiliations": [],
@@ -192,11 +263,11 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:j-doyne-farmer-dblpecxbah",
-   "name": "J. Doyne Farmer",
+   "id": "name:jihwan-oh-dblpcahxheib",
+   "name": "Jihwan Oh",
    "aliases": [],
    "dblp": [
-    "42/107"
+    "207/7481"
    ],
    "orcid": "",
    "affiliations": [],
@@ -209,6 +280,30 @@
    "aliases": [],
    "dblp": [
     "222/3130"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:joonkee-kim-dblpdcdxeggb",
+   "name": "Joonkee Kim",
+   "aliases": [],
+   "dblp": [
+    "323/4661"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:jordan-langham-lopez-dblpdcexccde",
+   "name": "Jordan Langham-Lopez",
+   "aliases": [],
+   "dblp": [
+    "324/2234"
    ],
    "orcid": "",
    "affiliations": [],
@@ -324,6 +419,30 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:myungsik-cho-dblpcddxdjfj",
+   "name": "Myungsik Cho",
+   "aliases": [],
+   "dblp": [
+    "233/3959"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nat-dilokthanakul-dblpbhjxcdbb",
+   "name": "Nat Dilokthanakul",
+   "aliases": [],
+   "dblp": [
+    "179/2311"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:nicanor-quijano-dblpijxieg",
    "name": "Nicanor Quijano",
    "aliases": [],
@@ -336,11 +455,155 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:nigel-shadbolt-dblpsxnigelshadbolt",
+   "name": "Nigel Shadbolt",
+   "aliases": [],
+   "dblp": [
+    "s/NigelShadbolt"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:partha-pratim-chakrabarti-dblpcxppchakrabarti",
+   "name": "Partha Pratim Chakrabarti",
+   "aliases": [],
+   "dblp": [
+    "c/PPChakrabarti"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:poramate-manoonpong-dblpihxcaba",
+   "name": "Poramate Manoonpong",
+   "aliases": [],
+   "dblp": [
+    "87/2010"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:qi-zhang-dblpfcxdcdydi",
+   "name": "Qi Zhang",
+   "aliases": [],
+   "dblp": [
+    "52/323-38"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:rujikorn-charakorn-dblpcfhxdabf",
+   "name": "Rujikorn Charakorn",
+   "aliases": [],
+   "dblp": [
+    "257/3015"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:se-young-yun-dblpcdxiigc",
+   "name": "Se-Young Yun",
+   "aliases": [],
+   "dblp": [
+    "23/8862"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
    "id": "name:sebastian-schulze-dblpcbhxcecf",
    "name": "Sebastian Schulze",
    "aliases": [],
    "dblp": [
     "217/2425"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:siddhartha-datta-dblpehxcaih",
+   "name": "Siddhartha Datta",
+   "aliases": [],
+   "dblp": [
+    "47/2087"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:thinh-t-doan-dblpbjdxdeab",
+   "name": "Thinh T. Doan",
+   "aliases": [],
+   "dblp": [
+    "193/3401"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:varun-madhavan-dblpcijxgbed",
+   "name": "Varun Madhavan",
+   "aliases": [],
+   "dblp": [
+    "289/6143"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:whiyoung-jung-dblpcfgxbgec",
+   "name": "Whiyoung Jung",
+   "aliases": [],
+   "dblp": [
+    "256/1642"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:woojun-kim-dblpcdgxejhe",
+   "name": "Woojun Kim",
+   "aliases": [],
+   "dblp": [
+    "236/4974"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:youngchul-sung-dblpbhxghji",
+   "name": "Youngchul Sung",
+   "aliases": [],
+   "dblp": [
+    "17/6798"
    ],
    "orcid": "",
    "affiliations": [],
@@ -372,6 +635,54 @@
    "why": "one spelling of the name"
   },
   {
+   "id": "name:brandon-kaplowitz-dblpdffxeddj",
+   "name": "Brandon Kaplowitz",
+   "aliases": [],
+   "dblp": [
+    "355/4339"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:christian-schroeder-de-witt-dblpbeexhide",
+   "name": "Christian Schroeder de Witt",
+   "aliases": [],
+   "dblp": [
+    "144/7834"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:jakob-foerster-dblpbhgxfajf",
+   "name": "Jakob Foerster",
+   "aliases": [],
+   "dblp": [
+    "176/5095"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pablo-samuel-castro-dblpafxfeff",
+   "name": "Pablo Samuel Castro",
+   "aliases": [],
+   "dblp": [
+    "05/5455"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:sihong-he-dblpcdhxgaig",
    "name": "Sihong He",
    "aliases": [],
@@ -384,11 +695,23 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:brandon-kaplowitz-dblpdffxeddj",
-   "name": "Brandon Kaplowitz",
+   "id": "name:alexander-lavin-dblpbgdxbiai",
+   "name": "Alexander Lavin",
    "aliases": [],
    "dblp": [
-    "355/4339"
+    "163/1808"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:blas-kolic-dblpchbxieib",
+   "name": "Blas Kolic",
+   "aliases": [],
+   "dblp": [
+    "271/8481"
    ],
    "orcid": "",
    "affiliations": [],
@@ -408,11 +731,11 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:christian-schroeder-de-witt-dblpbeexhide",
-   "name": "Christian Schroeder de Witt",
+   "id": "name:christian-schroeder-dblphhxhiib",
+   "name": "Christian Schroeder",
    "aliases": [],
    "dblp": [
-    "144/7834"
+    "77/7881"
    ],
    "orcid": "",
    "affiliations": [],
@@ -444,11 +767,21 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:jakob-foerster-dblpbhgxfajf",
-   "name": "Jakob Foerster",
+   "id": "name:dylan-radovic",
+   "name": "Dylan Radovic",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:ezgi-korkmaz-dblpdaaxhida",
+   "name": "Ezgi Korkmaz",
    "aliases": [],
    "dblp": [
-    "176/5095"
+    "300/7830"
    ],
    "orcid": "",
    "affiliations": [],
@@ -468,6 +801,18 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:kyle-cranmer-dblpcgxdcjc",
+   "name": "Kyle Cranmer",
+   "aliases": [],
+   "dblp": [
+    "26/3292"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:manuela-veloso-dblpvxmanuelamveloso",
    "name": "Manuela Veloso",
    "aliases": [],
@@ -480,11 +825,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:pablo-samuel-castro-dblpafxfeff",
-   "name": "Pablo Samuel Castro",
+   "id": "name:michelle-girvan-dblpbdbxggdc",
+   "name": "Michelle Girvan",
    "aliases": [],
    "dblp": [
-    "05/5455"
+    "131/6632"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mingyu-kim-dblpgexbagceyc",
+   "name": "Mingyu Kim",
+   "aliases": [],
+   "dblp": [
+    "64/10624-2"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:prateek-gupta-dblpccxcbc",
+   "name": "Prateek Gupta",
+   "aliases": [],
+   "dblp": [
+    "22/212"
    ],
    "orcid": "",
    "affiliations": [],
@@ -504,11 +873,35 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:stephan-zheng-dblpbhjxcedd",
+   "name": "Stephan Zheng",
+   "aliases": [],
+   "dblp": [
+    "179/2433"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:sumitra-ganesh-dblpjixegd",
    "name": "Sumitra Ganesh",
    "aliases": [],
    "dblp": [
     "98/463"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:swapneel-mehta-dblpccexhbdc",
+   "name": "Swapneel Mehta",
+   "aliases": [],
+   "dblp": [
+    "224/7132"
    ],
    "orcid": "",
    "affiliations": [],
@@ -526,6 +919,40 @@
    "why": "speaker or session chair only, known by name"
   },
   {
+   "id": "name:theresa-reiker",
+   "name": "Theresa Reiker",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:tuong-manh-vu-dblpbecxebhd",
+   "name": "Tuong Manh Vu",
+   "aliases": [],
+   "dblp": [
+    "142/4173"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yang-zhang-dblpagxghif",
+   "name": "Yang Zhang",
+   "aliases": [],
+   "dblp": [
+    "06/6785"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
    "id": "name:yang-zhang",
    "name": "Yang Zhang",
    "aliases": [],
@@ -534,12 +961,500 @@
    "affiliations": [],
    "confidence": "medium",
    "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yongli-zhu-dblphgxbhja",
+   "name": "Yongli Zhu",
+   "aliases": [],
+   "dblp": [
+    "76/1790"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
   }
  ],
  "items": [
   {
-   "id": "ai4abm2023:000",
+   "id": "ai4abm2022:000",
    "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Generating Diverse Cooperative Agents by Learning Incompatible Policies",
+   "session": "",
+   "people": [
+    {
+     "id": "name:rujikorn-charakorn-dblpcfhxdabf",
+     "as_printed": "Rujikorn Charakorn"
+    },
+    {
+     "id": "name:poramate-manoonpong-dblpihxcaba",
+     "as_printed": "Poramate Manoonpong"
+    },
+    {
+     "id": "name:nat-dilokthanakul-dblpbhjxcdbb",
+     "as_printed": "Nat Dilokthanakul"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:001",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "High Performance Simulation for Scalable Multi-Agent Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jordan-langham-lopez-dblpdcexccde",
+     "as_printed": "Jordan Langham-Lopez"
+    },
+    {
+     "id": "name:sebastian-m-schmon-dblpcecxddce",
+     "as_printed": "Sebastian M. Schmon"
+    },
+    {
+     "id": "name:patrick-cannon-dblpdbdxcjih",
+     "as_printed": "Patrick Cannon"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:002",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Calibrating Agent-based Models to Microdata with Graph Neural Networks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:joel-dyer-dblpchbxidbf",
+     "as_printed": "Joel Dyer"
+    },
+    {
+     "id": "name:patrick-cannon-dblpdbdxcjih",
+     "as_printed": "Patrick Cannon"
+    },
+    {
+     "id": "name:j-doyne-farmer-dblpecxbah",
+     "as_printed": "J. Doyne Farmer"
+    },
+    {
+     "id": "name:sebastian-m-schmon-dblpcecxddce",
+     "as_printed": "Sebastian M. Schmon"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:003",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Low-Loss Subspace Compression for Clean Gains against Multi-Agent Backdoor Attacks",
+   "session": "",
+   "people": [
+    {
+     "id": "name:siddhartha-datta-dblpehxcaih",
+     "as_printed": "Siddhartha Datta"
+    },
+    {
+     "id": "name:nigel-shadbolt-dblpsxnigelshadbolt",
+     "as_printed": "Nigel Shadbolt"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:004",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Deep Learning-based Spatially Explicit Emulation of an Agent-Based Simulator for Pandemic in a City",
+   "session": "",
+   "people": [
+    {
+     "id": "name:varun-madhavan-dblpcijxgbed",
+     "as_printed": "Varun Madhavan"
+    },
+    {
+     "id": "name:adway-mitra-dblpbcaxgibc",
+     "as_printed": "Adway Mitra"
+    },
+    {
+     "id": "name:partha-pratim-chakrabarti-dblpcxppchakrabarti",
+     "as_printed": "Partha Pratim Chakrabarti"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:005",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Convergence and Price of Anarchy Guarantees of the Softmax Policy Gradient in Markov Potential Games",
+   "session": "",
+   "people": [
+    {
+     "id": "name:dingyang-chen-dblpcbcxhfecyb",
+     "as_printed": "Dingyang Chen"
+    },
+    {
+     "id": "name:qi-zhang-dblpfcxdcdydi",
+     "as_printed": "Qi Zhang"
+    },
+    {
+     "id": "name:thinh-t-doan-dblpbjdxdeab",
+     "as_printed": "Thinh T. Doan"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:006",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "A Variational Approach to Mutual Information-Based Coordination for Multi-Agent Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:woojun-kim-dblpcdgxejhe",
+     "as_printed": "Woojun Kim"
+    },
+    {
+     "id": "name:whiyoung-jung-dblpcfgxbgec",
+     "as_printed": "Whiyoung Jung"
+    },
+    {
+     "id": "name:myungsik-cho-dblpcddxdjfj",
+     "as_printed": "Myungsik Cho"
+    },
+    {
+     "id": "name:youngchul-sung-dblpbhxghji",
+     "as_printed": "Youngchul Sung"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:007",
+   "edition": 1,
+   "year": 2022,
+   "kind": "paper",
+   "title": "Risk Perspective Exploration in Distributional Reinforcement Learning",
+   "session": "",
+   "people": [
+    {
+     "id": "name:jihwan-oh-dblpcahxheib",
+     "as_printed": "Jihwan Oh"
+    },
+    {
+     "id": "name:joonkee-kim-dblpdcdxeggb",
+     "as_printed": "Joonkee Kim"
+    },
+    {
+     "id": "name:se-young-yun-dblpcdxiigc",
+     "as_printed": "Se-Young Yun"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:008",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ai4abm2022:009",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "What will be the ImageNet moment for ABMs?",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:stephan-zheng-dblpbhjxcedd",
+     "as_printed": "Stephan Zheng"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:010",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The intersection of simulation-based inference and agent based modelling",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:kyle-cranmer-dblpcgxdcjc",
+     "as_printed": "Kyle Cranmer"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:011",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Reservoir Computing for Predicting Complex Network Dynamics",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:michelle-girvan-dblpbdbxggdc",
+     "as_printed": "Michelle Girvan"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:012",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Adding AI to Agent-Based Models – Applications in infectious disease epidemiology",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:theresa-reiker",
+     "as_printed": "Theresa Reiker"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:013",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Evology: an Empirically-Calibrated Market Ecology Agent-Based Model for Trading Strategy Search",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aymeric-vie-dblpbcfxhgci",
+     "as_printed": "Aymeric Vie"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:014",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Exploring social theory integration in agent-based modelling using multi-objective grammatical evolution",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:tuong-manh-vu-dblpbecxebhd",
+     "as_printed": "Tuong Manh Vu"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:015",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Differentiable agent-based epidemiological modeling for end-to-end learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ayush-chopra-dblpbjfxfgac",
+     "as_printed": "Ayush Chopra"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:016",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Estimating Policy Functions in Payments Systems Using Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:pablo-samuel-castro-dblpafxfeff",
+     "as_printed": "Pablo Samuel Castro"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:017",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Latent state estimation for agent-based models using data assimilation",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:blas-kolic-dblpchbxieib",
+     "as_printed": "Blas Kolic"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:018",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Physics-infused learning with ABM",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:alexander-lavin-dblpbgdxbiai",
+     "as_printed": "Alexander Lavin"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:019",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The StarCraft Multi-Agent Challenges+ : Learning of Sub-tasks and Environmental Benefits without Precise Reward Functions",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:mingyu-kim-dblpgexbagceyc",
+     "as_printed": "Mingyu Kim"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:020",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Estimating the Impact of Coordinated Inauthentic Behavior on Content Recommendations in Social Networks",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:swapneel-mehta-dblpccexhbdc",
+     "as_printed": "Swapneel Mehta"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:021",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The AI Macroeconomy: A New Set of Benchmarks for Multiagent Reinforcement Learning Models",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:brandon-kaplowitz-dblpdffxeddj",
+     "as_printed": "Brandon Kaplowitz"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:022",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "The Robustness of Inverse Reinforcement Learning",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:ezgi-korkmaz-dblpdaaxhida",
+     "as_printed": "Ezgi Korkmaz"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:023",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Introducing our mentee",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:aymeric-vie-dblpbcfxhgci",
+     "as_printed": "Aymeric Vie"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:024",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Introducing our mentor",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:yongli-zhu-dblphgxbhja",
+     "as_printed": "Yongli Zhu"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:025",
+   "edition": 1,
+   "year": 2022,
+   "kind": "panel",
+   "title": "Panel discussion",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:christian-schroeder-de-witt-dblpbeexhide",
+     "as_printed": "Christian Schroeder de Witt"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2022:026",
+   "edition": 1,
+   "year": 2022,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "ai4abm2022:027",
+   "edition": 1,
+   "year": 2022,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:christian-schroeder-dblphhxhiib",
+     "as_printed": "Christian Schroeder",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yang-zhang-dblpagxghif",
+     "as_printed": "Yang Zhang",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anisoara-calinescu-dblphhxccah",
+     "as_printed": "Anisoara Calinescu",
+     "role": "organizer"
+    },
+    {
+     "id": "name:dylan-radovic",
+     "as_printed": "Dylan Radovic",
+     "role": "organizer"
+    },
+    {
+     "id": "name:prateek-gupta-dblpccxcbc",
+     "as_printed": "Prateek Gupta",
+     "role": "organizer"
+    },
+    {
+     "id": "name:jakob-foerster-dblpbhgxfajf",
+     "as_printed": "Jakob Foerster",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "ai4abm2023:000",
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Towards Evology: a Market Ecology Agent-Based Model of US Equity Mutual Funds II",
@@ -557,7 +1472,7 @@
   },
   {
    "id": "ai4abm2023:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "About latent roles in forecasting players in team sports",
@@ -591,7 +1506,7 @@
   },
   {
    "id": "ai4abm2023:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Bayesian calibration of differentiable agent-based models",
@@ -606,7 +1521,7 @@
      "as_printed": "Ayush Chopra"
     },
     {
-     "id": "name:ani-calinescu-dblphhxccah",
+     "id": "name:anisoara-calinescu-dblphhxccah",
      "as_printed": "Anisoara Calinescu"
     },
     {
@@ -621,7 +1536,7 @@
   },
   {
    "id": "ai4abm2023:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Agent Performing Autonomous Stock Trading under Good and Bad Situations",
@@ -639,7 +1554,7 @@
   },
   {
    "id": "ai4abm2023:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Interpretable Reinforcement Learning via Neural Additive Models for Inventory Management",
@@ -665,7 +1580,7 @@
   },
   {
    "id": "ai4abm2023:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Understanding the World to Solve Social Dilemmas using Multi-Agent Reinforcement Learning",
@@ -687,7 +1602,7 @@
   },
   {
    "id": "ai4abm2023:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "SynthPop++: A Hybrid Framework for Generating A Country-scale Synthetic Population",
@@ -709,7 +1624,7 @@
   },
   {
    "id": "ai4abm2023:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "paper",
    "title": "Combining search strategies to improve performance in the calibration of economic ABMs",
@@ -735,7 +1650,7 @@
   },
   {
    "id": "ai4abm2023:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "session",
    "title": "Talks and panels",
@@ -744,7 +1659,7 @@
   },
   {
    "id": "ai4abm2023:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Prof. Doyne Farmer (University of Oxford)",
@@ -758,7 +1673,7 @@
   },
   {
    "id": "ai4abm2023:010",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Prof. Christopher Summerfield (University of Oxford / Google DeepMind) - Building a Sustainable Economy with Deep Reinforcement Learning",
@@ -772,7 +1687,7 @@
   },
   {
    "id": "ai4abm2023:011",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Agent-based model introspection using differentiable probabilistic surrogates",
@@ -786,7 +1701,7 @@
   },
   {
    "id": "ai4abm2023:012",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Robust Multi-Agent Reinforcement Learning Considering State Uncertainties",
@@ -800,7 +1715,7 @@
   },
   {
    "id": "ai4abm2023:013",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Proposed Reinforcement Learning Microfoundations of Behavioral Phenomena Project",
@@ -814,7 +1729,7 @@
   },
   {
    "id": "ai4abm2023:014",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Dr. Priya Donti (MIT / CCAI)",
@@ -828,7 +1743,7 @@
   },
   {
    "id": "ai4abm2023:015",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Dr. Chris Rackauckas (MIT, Julia Computing)",
@@ -842,7 +1757,7 @@
   },
   {
    "id": "ai4abm2023:016",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Dr Joshua E. Epstein (NYU) - Agent_Zero, Generative Social Science, and the Rational Actor",
@@ -856,7 +1771,7 @@
   },
   {
    "id": "ai4abm2023:017",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Talk by Prof. Manuela Veloso (Carnegie Mellon University / JP Morgan)",
@@ -870,7 +1785,7 @@
   },
   {
    "id": "ai4abm2023:018",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "A Robust and Constrained Multi-Agent Reinforcement Learning Method for Electric Vehicle Rebalancing in AMoD Systems",
@@ -884,7 +1799,7 @@
   },
   {
    "id": "ai4abm2023:019",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "session",
    "title": "Organizers",
@@ -893,7 +1808,7 @@
   },
   {
    "id": "ai4abm2023:020",
-   "edition": 1,
+   "edition": 2,
    "year": 2023,
    "kind": "talk",
    "title": "Organizing committee",
@@ -910,7 +1825,7 @@
      "role": "organizer"
     },
     {
-     "id": "name:ani-calinescu-dblphhxccah",
+     "id": "name:anisoara-calinescu-dblphhxccah",
      "as_printed": "Ani Calinescu",
      "role": "organizer"
     },

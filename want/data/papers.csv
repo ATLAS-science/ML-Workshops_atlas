@@ -50,3 +50,54 @@ edition,year,kind,title,people,session,track,programme
 1,2023,panel,Panel Discussion,Yang You; Olatunji Ruwase; Natalia Vassilieva; Mohammad Shoeybi; Ana Gainaru; Lionel Eyraud-Dubois; Jean Kossaifi,Talks and panels,,want2023.txt
 1,2023,session,Organizers,,,,want2023.txt
 1,2023,talk,Organizing committee,Julia Gusak (organizer); Jean Kossaifi (organizer); Alena Shilova (organizer); Rocco Sedona (organizer); Cristiana Bentes (organizer); Animashree Anandkumar (organizer); Olivier Beaumont (organizer),Organizers,,want2023.txt
+2,2024,paper,An Analytical Approach to Enhancing DNN Efficiency and Accuracy Using Approximate Multiplication,Salar Shakibhamedan; Anice Jahanjoo; Amin Aminifar; Nima Amirafshar; Nima TaheriNejad; Axel Jantsch,,,want2024.txt
+2,2024,paper,Memory and Bandwidth are All Your Need for Fully Sharded Data Parallel,J. Wang; Jan Ebert; Oleg Filatov; Stefan Kesselheim,,,want2024.txt
+2,2024,paper,Zeroth-Order Fine-Tuning of LLMs with Extreme Sparsity,Wentao Guo; Jikai Long; YIMENG ZENG; Zirui Liu; Xinyu Yang; Yide Ran; Jacob Gardner; Osbert Bastani; Chris De Sa; Xiaodong Yu; Beidi Chen; Zhaozhuo Xu,,,want2024.txt
+2,2024,paper,DiLoCo: Distributed Low-Communication Training of Language Models,Arthur Douillard; Qixuan Feng; Andrei Rusu; Rachita Chhaparia; Yani Donchev; Adhiguna Kuncoro; Marc'Aurelio Ranzato; Arthur Szlam; Jiajun Shen,,,want2024.txt
+2,2024,paper,Bayesian-LoRA: LoRA based Parameter Efficient Fine-Tuning using Optimal Quantization levels and Rank Values trough Differentiable Bayesian Gates,Cristian Meo; Ksenia Sycheva; Anirudh Goyal; Justin Dauwels,,,want2024.txt
+2,2024,paper,TinyGPT-V: Efficient Multimodal Large Language Model via Small Backbones,Zhengqing Yuan; Zhaoxu Li; Weiran Huang; Yanfang Ye; Lichao Sun,,,want2024.txt
+2,2024,paper,Multi-objective Differentiable Neural Architecture Search,Rhea Sukthanker; Arber Zela; Benedikt Staffler; Samuel Dooley; Josif Grabocka; Frank Hutter,,,want2024.txt
+2,2024,paper,Resource-constrained Neural Architecture Search on Language Models: A Case Study,Andreas Paraskeva; Joao Reis; Suzan Verberne; Jan Rijn,,,want2024.txt
+2,2024,paper,SatDiffMoE: A Mixture of Estimation Method for Satellite Image Super-resolution with Latent Diffusion Models,Zhaoxu Luo; Bowen Song; Liyue Shen,,,want2024.txt
+2,2024,paper,Accelerating Best-of-N via Speculative Rejection,Ruiqi Zhang; Momin Haider; Ming Yin; Jiahao Qiu; Mengdi Wang; Peter Bartlett; Andrea Zanette,,,want2024.txt
+2,2024,paper,Adaptive Model Pruning in Federated Learning through Loss Exploration,Christian Internò; Elena Raponi; Niki van Stein; Thomas Bäck; Markus Olhofer; Yaochu Jin; CITEC Barbara Hammer,,,want2024.txt
+2,2024,paper,Single Train Multi Deploy on Topology Search Spaces using Kshot-Hypernet,Jingyue Zhuge; Christian Mayr; Anand Subramoney; David Kappel,,,want2024.txt
+2,2024,paper,Enhancing Fine-grained Multi-modal Alignment via Adapters: A Parameter-Efficient Training Framework for Referring Image Segmentation,Zunnan Xu; Jiaqi Huang; Ting Liu; Yong Liu; Haonan Han; Kehong Yuan; Xiu Li,,,want2024.txt
+2,2024,paper,Liouna: Biologically Plausible Learning for Efficient Pre-Training of Transferrable Deep Models,Fady Rezk; Antreas Antoniou; Henry Gouk; Timothy Hospedales,,,want2024.txt
+2,2024,paper,Boolean Logic for Low-Energy Deep Learning,Van Minh NGUYEN; Cristian Ocampo; Aymen Askri; Ba-Hien Tran,,,want2024.txt
+2,2024,paper,Class-aware Initialization of Early Exits for Pre-training Large Language Models,Alperen Gormez; Erdem Koyuncu,,,want2024.txt
+2,2024,paper,Communication Efficient Federated Learning with Differentiated Aggregation,Peyman Gholami; Hulya Seferoglu,,,want2024.txt
+2,2024,paper,Language Adaptation on a Tight Academic Compute Budget: Tokenizer Swapping Works and Pure bfloat16 Is Enough,Konstantin Dobler; Gerard de Melo,,,want2024.txt
+2,2024,paper,MoReDrop: Dropout without Dropping,Li Jiang; Duo Li; Yichuan Ding; Xue Liu; Victor Chan,,,want2024.txt
+2,2024,paper,ECO: Efficient Computational Optimization for Exact Machine Unlearning in Deep Neural Networks,Yu-Ting Huang; Pei-Yuan Wu; Chuan-Ju Wang,,,want2024.txt
+2,2024,paper,DrJAX: Scalable and Differentiable MapReduce Primitives in JAX,J K Rush; Zachary Charles; Zachary Garrett; Sean Augenstein; Nicole Mitchell,,,want2024.txt
+2,2024,paper,Variational Stochastic Gradient Descent for Deep Neural Networks,Haotian Chen; Anna Kuzina; Babak Esmaeili; Jakub Tomczak,,,want2024.txt
+2,2024,paper,Towards Efficient and Scalable Training of Differentially Private Deep Learning,Sebastian Rodriguez Beltran; Marlon Tobaben; Niki Loppi; Antti Honkela,,,want2024.txt
+2,2024,paper,Lowering PyTorch's Memory Consumption for Selective Differentiation,Samarth Bhatia; Felix Dangel,,,want2024.txt
+2,2024,paper,Adversarial Robustness Limits via Scaling-Law and Human-Alignment Studies,Brian Bartoldson; James Diffenderfer; Konstantinos Parasyris; Bhavya Kailkhura,,,want2024.txt
+2,2024,paper,DASH: Warm-Starting Neural Network Training Without Loss of Plasticity Under Stationarity,Baekrok Shin; Junsoo Oh; Hanseul Cho; Chulhee Yun,,,want2024.txt
+2,2024,paper,Efficient Adaptive Federated Optimization,Su Hyeong Lee; Sidharth Sharma; Manzil Zaheer; Tian Li,,,want2024.txt
+2,2024,paper,Fisher-aware Quantization for DETR Detectors with Critical-category Objectives,Huanrui Yang; Yafeng Huang; Zhen Dong; Denis Gudovskiy; Tomoyuki Okuno; Yohei Nakata; Yuan Du; EECS Kurt Keutzer; Shanghang Zhang,,,want2024.txt
+2,2024,paper,Efficient Document Ranking with Learnable Late Interactions,Himanshu Jain; Ziwei Ji; Ankit Singh Rawat; Andreas Veit; Sadeep Jayasumana; Sashank J. Reddi; Aditya Menon; Felix Xinnan Yu,,,want2024.txt
+2,2024,paper,Effective Layer Pruning Through Similarity Metric Perspective,Ian Pons; Bruno L. Yamamoto; Anna Reali; Artur Jordao Lima Correia,,,want2024.txt
+2,2024,paper,Model-Agnostic Graph Dataset Compression with the Tree Mover’s Distance,Mika Jain; Stefanie Jegelka; Ishani Karmarkar; Luana Ruiz; Ellen Vitercik,,,want2024.txt
+2,2024,paper,Scalify: scale propagation for efficient low-precision LLM training,Paul Balanca; Sam Hosegood; Carlo Luschi; Andrew Fitzgibbon,,,want2024.txt
+2,2024,paper,u-μP: The Unit-Scaled Maximal Update Parametrization,Charles Blake; Constantin Eichenberg; Josef Dean; Lukas Balles; Luke Prince; Björn Deiseroth; Andres Felipe Cruz Salinas; Carlo Luschi; Samuel Weinbach; Douglas Orr,,,want2024.txt
+2,2024,paper,Resolving Discrepancies in Compute-Optimal Scaling of Language Models,Tomer Porian; Mitchell Wortsman; Jenia Jitsev; Ludwig Schmidt; Yair Carmon,,,want2024.txt
+2,2024,paper,Lottery Ticket Adaptation: Mitigating Destructive Interference in LLMs,Ashwinee Panda; Berivan Isik; Xiangyu Qi; Sanmi Koyejo; Tsachy Weissman; Prateek Mittal,,,want2024.txt
+2,2024,paper,Asynchronous Local-SGD Training for Language Modeling,Bo Liu; Rachita Chhaparia; Arthur Douillard; Satyen Kale; Andrei Rusu; Jiajun Shen; Arthur Szlam; Marc'Aurelio Ranzato,,,want2024.txt
+2,2024,paper,AdaMeM: Memory Efficient Momentum for Adafactor,Nikhil Vyas; Depen Morwani; Sham Kakade,,,want2024.txt
+2,2024,paper,Can LLMs Enhance Performance Prediction for Deep Learning Models?,Karthick Panner Selvam; Phitchaya Phothilimthana; Sami Abu-El-Haija; Bryan Perozzi; Mats Brorsson,,,want2024.txt
+2,2024,paper,LoQT: Low Rank Adapters for Quantized Training,Sebastian Loeschcke; Mads Toftrup; Michael Kastoryano; Serge Belongie; Vésteinn Snæbjarnarson,,,want2024.txt
+2,2024,paper,SVFT: Parameter-Efficient Fine-Tuning with Singular Vectors,Vijay Lingam; Atula Tejaswi; Aditya Vavre; Aneesh Shetty; Gautham Krishna Gudur; Joydeep Ghosh; Eunsol Choi; Alexandros Dimakis; Aleksandar Bojchevski; Sujay Sanghavi,,,want2024.txt
+2,2024,session,Talks and panels,,,,want2024.txt
+2,2024,talk,Online Training from Numerical Simulations,Bruno Raffin,Talks and panels,,want2024.txt
+2,2024,talk,Making device-agnostic ML training and inference easy at scale,Zach Mueller,Talks and panels,,want2024.txt
+2,2024,talk,Enabling extremely fast inference and training performance using dataflow and custom chip,Urmish Thakker,Talks and panels,,want2024.txt
+2,2024,talk,Structured matrices for memory-efficient training and finetuning,Beidi Chen,Talks and panels,,want2024.txt
+2,2024,talk,Architecting and deploying compute clusters for large language models,Adam DeConinck,Talks and panels,,want2024.txt
+2,2024,talk,Optimistic Asynchrony Control: Achieving Synchronous Convergence With Asynchronous Throughput for Embedding Model Training,Roger Waleffe,Talks and panels,,want2024.txt
+2,2024,talk,Coarse-to-Fine Semi-Structured Pruning of Graph Convolutional Networks for Skeleton-based Recognition,Hichem SAHBI,Talks and panels,,want2024.txt
+2,2024,panel,Panel discussion,Adam DeConinck; Zach Mueller; Bruno Raffin; Max Ryabinin; Julia Gusak,Talks and panels,,want2024.txt
+2,2024,session,Organizers,,,,want2024.txt
+2,2024,talk,Organizing committee,Julia Gusak (organizer); Jean Kossaifi (organizer); Alena Shilova (organizer); Rocco Sedona (organizer); Jan Kautz (organizer),Organizers,,want2024.txt

@@ -11,3 +11,4 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2025, dates: "November 30 - December 7, 2025", place: "San Diego, CA, USA, and Mexico City, Mexico", web: "https://neurips.cc/virtual/2025/workshop/109576", program: "ai4nextg2025.txt", checked: true, host: neurips}
+- {n: 2, year: 2026, dates: "July 6-11, 2026", place: "Seoul, South Korea", web: "https://icml.cc/virtual/2026/workshop/54101", program: "ai4nextg2026.txt", checked: true, host: icml}

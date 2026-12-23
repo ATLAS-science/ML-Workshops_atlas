@@ -12,6 +12,15 @@
  "editions": [
   {
    "n": 1,
+   "year": 2017,
+   "dates": "August 6-11, 2017",
+   "place": "Sydney, Australia",
+   "web": "https://icml.cc/Conferences/2017/Schedule?showEvent=16",
+   "programme": true,
+   "host": "icml"
+  },
+  {
+   "n": 2,
    "year": 2019,
    "dates": "May 6-9, 2019",
    "place": "New Orleans, LA, USA",
@@ -430,16 +439,6 @@
    "why": "one spelling of the name"
   },
   {
-   "id": "name:aaron-courville",
-   "name": "Aaron Courville",
-   "aliases": [],
-   "dblp": [],
-   "orcid": "",
-   "affiliations": [],
-   "confidence": "medium",
-   "why": "speaker or session chair only, known by name"
-  },
-  {
    "id": "name:alex-lamb-dblpbdexdfeg",
    "name": "Alex Lamb",
    "aliases": [],
@@ -457,6 +456,40 @@
    "aliases": [],
    "dblp": [
     "172/1039"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:yoshua-bengio-dblpfgxjfd",
+   "name": "Yoshua Bengio",
+   "aliases": [],
+   "dblp": [
+    "56/953"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:aaron-courville",
+   "name": "Aaron Courville",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:joelle-pineau-dblppxjoellepineau",
+   "name": "Joelle Pineau",
+   "aliases": [],
+   "dblp": [
+    "p/JoellePineau"
    ],
    "orcid": "",
    "affiliations": [],
@@ -488,11 +521,21 @@
    "why": "speaker or session chair only, known by name"
   },
   {
-   "id": "name:yoshua-bengio-dblpfgxjfd",
-   "name": "Yoshua Bengio",
+   "id": "name:rosemary-nan-ke",
+   "name": "Rosemary Nan Ke",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:samy-bengio-dblpbxsamybengio",
+   "name": "Samy Bengio",
    "aliases": [],
    "dblp": [
-    "56/953"
+    "b/SamyBengio"
    ],
    "orcid": "",
    "affiliations": [],
@@ -502,8 +545,57 @@
  ],
  "items": [
   {
-   "id": "rml2019:000",
+   "id": "rml2017:000",
    "edition": 1,
+   "year": 2017,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "rml2017:001",
+   "edition": 1,
+   "year": 2017,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:rosemary-nan-ke",
+     "as_printed": "Rosemary Nan Ke",
+     "role": "organizer"
+    },
+    {
+     "id": "name:anirudh-goyal-dblpbhcxbadj",
+     "as_printed": "Anirudh Goyal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:alex-lamb-dblpbdexdfeg",
+     "as_printed": "Alex Lamb",
+     "role": "organizer"
+    },
+    {
+     "id": "name:joelle-pineau-dblppxjoellepineau",
+     "as_printed": "Joelle Pineau",
+     "role": "organizer"
+    },
+    {
+     "id": "name:samy-bengio-dblpbxsamybengio",
+     "as_printed": "Samy Bengio",
+     "role": "organizer"
+    },
+    {
+     "id": "name:yoshua-bengio-dblpfgxjfd",
+     "as_printed": "Yoshua Bengio",
+     "role": "organizer"
+    }
+   ]
+  },
+  {
+   "id": "rml2019:000",
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "EvalNE: A Framework for Evaluating Network Embeddings on Link Prediction",
@@ -525,7 +617,7 @@
   },
   {
    "id": "rml2019:001",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Reproducibility and Stability Analysis in Metric-Based Few-Shot Learning",
@@ -559,7 +651,7 @@
   },
   {
    "id": "rml2019:002",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Challenging Common Assumptions in the Unsupervised Learning of Disentangled Representations",
@@ -597,7 +689,7 @@
   },
   {
    "id": "rml2019:003",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Reproducing Meta-learning with differentiable closed-form solvers",
@@ -619,7 +711,7 @@
   },
   {
    "id": "rml2019:004",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "A Hitchhiker's Guide to Statistical Comparisons of Reinforcement Learning Algorithms",
@@ -641,7 +733,7 @@
   },
   {
    "id": "rml2019:005",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "simple_rl: Reproducible Reinforcement Learning in Python",
@@ -655,7 +747,7 @@
   },
   {
    "id": "rml2019:006",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Reproducibility in Machine Learning for Health",
@@ -689,7 +781,7 @@
   },
   {
    "id": "rml2019:007",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "paper",
    "title": "Minigo: A Case Study in Reproducing Reinforcement Learning Research",
@@ -719,7 +811,7 @@
   },
   {
    "id": "rml2019:008",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "session",
    "title": "Organizers",
@@ -728,7 +820,7 @@
   },
   {
    "id": "rml2019:009",
-   "edition": 1,
+   "edition": 2,
    "year": 2019,
    "kind": "talk",
    "title": "Organizing committee",

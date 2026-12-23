@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,track,programme
+1,2026,paper,A Theory of Atomic Features and Four Testable Predictions,Kenny Peng; Jon Kleinberg; Nikhil Garg,,,colorai2026.txt
+1,2026,paper,EinSort: Sorting is All We Need for Tensorizing LLM,Toshiaki Koike-Akino; Jing Liu; Ye Wang,,,colorai2026.txt
+1,2026,paper,Impact of Connectivity on Laplacian Representations in Reinforcement Learning,Tommaso Giorgi; Pierriccardo Olivieri; Keyue Jiang; Laura Toni; Matteo Papini,,,colorai2026.txt
+1,2026,paper,Connecting Low-Rank Adapters and Policy Stability in GRPO Fine-Tuning,Antonin Rottman; Francesco Tonin; Yongtao Wu; Toshiaki Koike-Akino; Volkan Cevher,,,colorai2026.txt
+1,2026,paper,Reusable Low-Rank Subspaces Explain Why Cross-Modal Transfer Adapts with Tiny Updates,Alexis Roger; Prateek Humane; Zhenghan Tai; Gwen Legate; Andrei Mircea; Vasilii Feofanov; Irina Rish,,,colorai2026.txt
+1,2026,paper,Bayesian Adaptation Gym: A Benchmark for the Bayesian Low-Rank Adaptation of Multi-Modal Language Models,Colin Samplawski; Ramneet Kaur; Manoj Acharya; Anirban Roy; Adam Cobb,,,colorai2026.txt
+1,2026,paper,Improved State Mixing in Higher-order and Block Diagonal Linear Recurrent Networks,Igor Dubinin; Antonio Orvieto; Felix Effenberger,,,colorai2026.txt
+1,2026,paper,Heterogeneous Low-Bandwidth Pre-Training of LLMs,Yazan Obeidi; Amir Sarfi; Joel Lidin; Paul Janson; Eugene Belilovsky,,,colorai2026.txt
+1,2026,paper,SAD LoRA: Spectral Alignment for Low-Rank Knowledge Distillation,Omer Tariq; Syed Muhammad Raza; Jeongbae Son,,,colorai2026.txt
+1,2026,paper,Scalable Deep Basis Kernel Gaussian Processes,Yunqin Zhu; Henry Yuchi; Yao Xie,,,colorai2026.txt
+1,2026,paper,Succeeding at Scale: Enterprise Retrieval Benchmark Construction and Index-Preserving Query Adaptation for Multi-Tenant Search,Prateek Jain; Shabari S Nair; Ritesh Goru; Prakhar Agarwal; Ajay Yadav; Yoga S Varadharajan; Constantine Caramanis,,,colorai2026.txt
+1,2026,paper,Finer Parameter Steps for Low-Rank PEFT: A Controlled Study with CP Tensor Adapters,Xinjue Wang; Xiuheng Wang; Yejun Zhang; Sergiy A Vorobyov; Esa Ollila; Zhi-Yong WANG,,,colorai2026.txt
+1,2026,paper,Orth-Dion: Eliminating Geometric Mismatch in Distributed Low-Rank Spectral Optimization,Laura Gomezjurado; Tatsuhiro Nakamori; Ganesh Talluri; Ansh Tiwari; Hideyuki Kawashima; Ioannis Mitliagkas; Guillaume Rabusseau; Hiroki Naganuma,,,colorai2026.txt
+1,2026,paper,Structure Over Scale: Rethinking Adaptation for Reinforcement Learning with Verifiable Rewards,Allan Kazakov; Abdurrahman Javat,,,colorai2026.txt
+1,2026,paper,Tensor Brain: Structured Probabilistic Modeling for Neural Population Activity with Tensor Networks,Yunyu Huang; Fujia Wu; DAIRUI CHEN; Xiaowei Gu; Sun Zhe; Chao Li,,,colorai2026.txt
+1,2026,paper,"Spectral Dynamics of Low-Rank Adaptation: Rank Monotonicity, Implicit Bias, and Optimal Rank Selection in LoRA and Tucker Fine-Tuning",Siddharth Karuturi; Kaustubh Bukkapatnam; Soham Batra,,,colorai2026.txt
+1,2026,paper,"Dynamic BB-OPLoRA: Rigid Core, Flexible Border for Subspace-Aware Low-Rank Adaptation",Ali Sharifian; Julian Herold; Tara Gheshlaghi; Alexander Schug,,,colorai2026.txt
+1,2026,paper,Low-rank Factorization for LLM Compression with Dynamic Capacity Allocation and Block-level Refinement,Atul Kumar Sinha; François Fleuret,,,colorai2026.txt
+1,2026,paper,Learnable Low-Rank Polynomial Sketch for Effective Linear Attention,Zongyue Qin; Haoran Deng; Jason Cong; Yizhou Sun,,,colorai2026.txt
+1,2026,paper,Sparse Fourier Regularization for Modular Arithmetic Models,Amogh Dalal; Adityasinh Rathod; Akshay Rangamani,,,colorai2026.txt
+1,2026,paper,Spectral Distillation: From Nonlinear Dynamics to Linear State-Space Models,Liane Galanti; Devan Shah; Shlomo Fortgang; Elad Hazan,,,colorai2026.txt
+1,2026,paper,Pushing the Limitation of High-order Interaction in Language Models Using Tensor Networks,Zhan Su; Fengran Mo; Guojun Liang; Prayag Tiwari,,,colorai2026.txt
+1,2026,paper,Less is More in Kolmogorov-Arnold Networks: The Shared-Atom Architecture,Sanjam Wadhwa; Hrideya Sharma; Shashank singh; Saurabh sharma,,,colorai2026.txt
+1,2026,paper,Integral Formulas for Vector Spherical Tensor Products,Valentin Heyraud; Zachary Weller-Davies; Jules Tilly,,,colorai2026.txt
+1,2026,paper,A Low-Rank Subspace Analysis of LLM Interventions,Angira Sharma; Christian Schroeder de Witt; Phil Torr; Anisoara Calinescu; Jialin Yu,,,colorai2026.txt
+1,2026,paper,Distill to Detect: Exposing Stealth Biases in LLMs through Cartridge Distillation,Shayan Talaei; Abhinav Chinta; Fnu Devvrit; Amin Karbasi; Azalia Mirhoseini; Amin Saberi,,,colorai2026.txt
+1,2026,paper,Fast and Expressive Multi-Byte Prediction with Probabilistic Circuits,Andreas Grivas; Lorenzo Loconte; Emile van Krieken; Piotr Nawrot; Yu Zhao; Euan Wielewski; Pasquale Minervini; Edoardo Ponti; Antonio Vergari,,,colorai2026.txt
+1,2026,paper,Where to Approximate in Neurosymbolic Inference?,Samy Badreddine; Emile van Krieken; Luciano Serafini; Antonio Vergari,,,colorai2026.txt
+1,2026,paper,Multiplicative Mixture of Experts for Rank-Efficient LLM Finetuning,Francesco S Carzaniga; Michael Hersche; David Cox; Abbas Rahimi,,,colorai2026.txt
+1,2026,paper,BiLoCo: Binary Low-Rank Corrections for LLM FP4 Decode,David Jin; Beshr Islam Bouli; Tarushii Goel; Han Guo; Yoon Kim,,,colorai2026.txt
+1,2026,paper,"Minimal Filling Architectures of Polynomial Neural Networks: Counterexamples, Frontier Search, and Defects",Kevin Dao; Jose Israel Rodriguez,,,colorai2026.txt
+1,2026,paper,CTR-Net: Continuous Tensor Ring Network for Off-the-Grid 5D Data Reconstruction,Qingfang Wang; Dawei Liu; Yisi Luo; Xiaokai Wang; Wenchao Chen; Deyu Meng,,,colorai2026.txt
+1,2026,paper,Tensorion: A Tensor-Aware Generalization of the Muon Optimizer,Vladimir Bogachev; Vladimir Aletov; Alexander Molozhavenko; Sergei Kudriashov; Maxim Rakhuba,,,colorai2026.txt
+1,2026,paper,Dimension-free Bounds for Covariance Estimation with Tensor-Train Structure,Artsiom Patarusau; Nikita Puchkin; Maxim Rakhuba; Fedor Noskov,,,colorai2026.txt
+1,2026,paper,Compact Approximation of Redundant Blocks in Tabular Foundation Models,Irene Cannistraci; Julia Vogt,,,colorai2026.txt
+1,2026,paper,Tensor Product Representation Probes Reveal Shared Structure Across Linear Directions,Andrew Lee; Fernanda Viégas; Martin Wattenberg,,,colorai2026.txt
+1,2026,paper,Talk,Sung Moon Ko; Jaewan Lee; Sumin Lee; Soorin Yim; Sehui Han,,,colorai2026.txt
+1,2026,paper,T-GINEE: A Tensor-Based Multi-Graph Representation Learning,Maolin Wang; Haoxuan Li,,,colorai2026.txt
+1,2026,paper,Near-Universal Multiplicative Updates for Nonnegative Einsum Factorization,John Hood; Aaron Schein,,,colorai2026.txt
+1,2026,paper,(MPO)²: Multivariate Polynomial Optimization based on Matrix Product Operators,Niccolo' Ciolli; Anders Vestergaard Nørskov; Michael Kastoryano; Petr Taborsky; Morten Mørup,,,colorai2026.txt
+1,2026,paper,OASIS: Online Activation Subspace Learning for Memory-Efficient Training,Sakshi Choudhary; Utkarsh Saxena; Kaushik Roy,,,colorai2026.txt
+1,2026,paper,Tucker Attention: A generalization of approximate attention mechanisms,Timon Klein; Jonas Kusch; Sebastian Sager; Stefan Schnake; Steffen Schotthöfer,,,colorai2026.txt
+1,2026,paper,WildCat: Near-Linear Attention in Theory and Practice,Tobias Schröder; Lester Mackey,,,colorai2026.txt
+1,2026,paper,Probe Generalization as Subspace Selection for OOD Deception Detection,Daniel Yoo; Adrians Skapars,,,colorai2026.txt
+1,2026,paper,Two-Sided Low-Rank SOAP for Efficient LLM Training,Fedor Romashov; Nikolay Yudin; Maxim Rakhuba,,,colorai2026.txt
+1,2026,paper,Provable Forgetting Bounds Drive Capacity Savings: Spectral Thresholding in Continual LoRA,Louis Barinka; Giulia Lanzillotta; Enis Simsar; Tanguy Dieudonné; Thomas Hofmann,,,colorai2026.txt
+1,2026,paper,Even Faster Kernel Matrix Linear Algebra via Density Estimation,Rikhav Shah; Sandeep Silwal; Haike Xu,,,colorai2026.txt
+1,2026,paper,Separability and Hierarchical Structure in Multilingual LLM Representations,Boris Marinov; Angira Sharma; Christian Schroeder de Witt; Phil Torr; Anisoara Calinescu; Jialin Yu,,,colorai2026.txt
+1,2026,paper,SYN-DIGITS: A Synthetic Control Framework for Calibrated Digital Twin Simulation,Grace J Fan; Chengpiao Huang; Tianyi Peng; Kaizheng Wang; Yuhang Wu,,,colorai2026.txt
+1,2026,paper,FlexRank: Nested Low-Rank Knowledge Decomposition for Adaptive Model Deployment,Riccardo Zaccone; Stefanos Laskaridis; Marco Ciccone; Samuel Horváth,,,colorai2026.txt
+1,2026,paper,Learned Subspace Compression for Communication-Efficient Pipeline Parallelism,Paul Janson; Edouard Oyallon; Eugene Belilovsky,,,colorai2026.txt
+1,2026,paper,AntiPaSTO: Self-Supervised Honesty Steering via Anti-Parallel Representations,Michael J. Clark,,,colorai2026.txt
+1,2026,paper,Tensorizing Engram: Sharing Latents Across N-Gram Embeddings is Beneficial in LLMs,Wuyang Zhou; Yuxuan Gu; Giorgos Iacovides; Yuning Qiu; Qibin Zhao; Danilo Mandic,,,colorai2026.txt
+1,2026,paper,Steering-Conditioned LoRA via Sparse Autoencoders,David ONeil Ferreira; Diogo Silva; Arlindo R Galvão Filho,,,colorai2026.txt
+1,2026,paper,RankMoD: Replacing Skips with Low-Rank Computation in Mixture of Depths,Maksim Vasilev; Xiuying Wei; Caglar Gulcehre,,,colorai2026.txt
+1,2026,paper,MoRE: Scaling mixture of experts with hardware-aware low-rank routing,Honam Wong; Surbhi Goel; Enric B Adserà,,,colorai2026.txt
+1,2026,paper,Mixture-of-Control: State-Aware Fine-Tuning for Transformer-based Models,Duc Anh Nguyen; Tien N Luu; Tung Pham; Toan Tran,,,colorai2026.txt
+1,2026,paper,Learning Rate Matters: Vanilla LoRA May Suffice for LLM Fine-tuning,Yu-Ang Lee; Ching-Yun Ko; Pin-Yu Chen; MI-YEN YEH,,,colorai2026.txt
+1,2026,paper,A Latent Anchor Approach to Identifiable Nonnegative Tucker Decomposition,John Hood; Aaron Schein,,,colorai2026.txt
+1,2026,paper,Exploration-Exploitation Generative Framework for Constrained Combinatorial Optimization with Tensor Trains,Sergei Iudin; Mikhail Podobrii; Dmitry Zheltkov; Stanislav Moiseev,,,colorai2026.txt
+1,2026,paper,FracQuant: Rank-Adaptive Image Super-resolution Network Quantization via Fractal Complexity Assessment,Chia-Ming Lee; Yu-Fan Lin; Wen-Hsin Tsai; Ming-Ching Chang; Xin Li; Chih-Chung Hsu,,,colorai2026.txt
+1,2026,paper,Revisiting NeRN: Optimizing Training Strategies for Weight Reconstruction,Hongjun Choi; Jay Thiagarajan; Ruben Glatt; Shusen Liu,,,colorai2026.txt
+1,2026,paper,How Many Features Can a Language Model Store Under the Linear Representation Hypothesis?,Nikhil Garg; Jon Kleinberg; Kenny Peng,,,colorai2026.txt
+1,2026,paper,Leveraging Low-Rank Structures for High-Dimensional Score-Based Sampling,Robert Gruhlke; Julius Berner; David Sommer; Lorenz Richter,,,colorai2026.txt
+1,2026,paper,When One Adapter Speaks for Many: Discovering Low-Rank Redundancy in Continual Fine-Tuning,Tanguy Dieudonné; Giulia Lanzillotta; Enis Simsar; Louis Barinka; Thomas Hofmann,,,colorai2026.txt
+1,2026,paper,ELSAA: Efficient Low-Rank and Sparse Attention Approximation for Training Transformers,Mahdi Heidari; Mohammad Mahdi Rahimi; Jaekyun Moon,,,colorai2026.txt
+1,2026,paper,Learning Instance-Adaptive Low-Rank Orthogonal Subspaces for Clothes-Changing Person Re-Identification,Dongwoo Kim; Tae-Kyun Kim,,,colorai2026.txt
+1,2026,paper,Gating Enables Curvature: A Geometric Expressivity Gap in Attention,Satwik Bathula; Anand Joshi,,,colorai2026.txt
+1,2026,session,Talks and panels,,,,colorai2026.txt
+1,2026,invited,Talk,Kijung Shin; Yuqi Gu,Talks and panels,,colorai2026.txt
+1,2026,invited,Talk,YooJung Choi; Evangelos Papalexakis,Talks and panels,,colorai2026.txt
+1,2026,talk,Parameter-Efficient Transformer Embeddings via Functional Factorization,Henry Ndubuaku,Talks and panels,,colorai2026.txt
+1,2026,talk,Listening at the Right Layer: Pretraining and Effective Rank in Audio Models,Arnesh Batra,Talks and panels,,colorai2026.txt
+1,2026,talk,Cross-Entropy Induces Linear Representations,Su Hyeong Lee,Talks and panels,,colorai2026.txt
+1,2026,talk,COLA: Compressed Latent Adapter Memory for Lifelong Learning,Jaya Krishna Mandivarapu,Talks and panels,,colorai2026.txt
+1,2026,talk,Savitar: Curve-Aware Interaction-Structured Kernels for Low-Budget Bayesian Optimization in Rare-Winner Combinatorial Spaces,Ishan Gonehal,Talks and panels,,colorai2026.txt
+1,2026,talk,Low-Rank Embedding Adaptation for Models with Expanding Vocabularies,Rishabh Agrawal,Talks and panels,,colorai2026.txt
+1,2026,session,Organizers,,,,colorai2026.txt
+1,2026,talk,Organizing committee,Antonio Vergari (organizer); Grigorios Chrysos (organizer); Chao Li (organizer); Evrim Acar (organizer),Organizers,,colorai2026.txt
