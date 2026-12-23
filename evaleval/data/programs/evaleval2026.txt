@@ -1,0 +1,26 @@
+# EvalEval 2026, held with ACL 2026
+# source: https://aclanthology.org/volumes/2026.evaleval-1/ (read 2026-12-23)
+# source: https://dblp.org/ (the ids of the people; dblp XML dump https://dblp.org/xml/, read 2026-12-23)
+Rigorous Interpretation Is a Form of Evaluation | Isabelle Lee {Isabelle Lee Dblpcjaxhcjf}; Emmy Liu {Emmy Liu Dblpcejxgjjh}; Cathy Jiao {Cathy Jiao Dblpcbxiihi}; Brihi Joshi {Brihi Joshi Dblpcbixfbjb}; Dani Yogatama {Dani Yogatama Dblpaixibhi}; Fazl Barez {Fazl Barez Dblpdaixcffa}; Michael Saxon {Michael Saxon Dblpcccxggfg}
+Evaluating Multi-turn Human-AI Interaction | Shi Ding {Shi Ding Dblpdhixaabi}; Sijian Tan {Sijian Tan Dblpedhxhbhj}
+Guidelines for Whom? Rethinking AI Ethics in Resource-Constrained Migration Services | Nari Yoo {Nari Yoo Dblpdjhxbcig}; Ashley Khor {Ashley Khor Dblpeecxdfig}; Namrata Mukhija {Namrata Mukhija Dblpdaexcjdb}; Aminat Adebiyi {Aminat Adebiyi Dblpbedxcajd}; Miri Zilka {Miri Zilka Dblpdafxifbf}
+Evaluating Large Language Model News Sentiment in Finance under Liquidity and Market Frictions | Kemal Kirtac {Kemal Kirtac Dblpdigxjcif}
+From Wordle to Fibble5: Evaluating LLM Reasoning Under Escalating Deception | Chang Liu
+Mind the Gap: How Elicitation Protocols Shape the Stated-Revealed Preference Gap in Language Models | Pranav Mahajan {Pranav Mahajan Dblpciixggec}; Ihor Kendiukhov {Ihor Kendiukhov Dblpchgxaddh}; Syed Hussain {Syed Hussain Dblpiaxjbaa}; Lydia Nottingham {Lydia Nottingham Dblpechxiiae}
+When Scanners Lie: Evaluator Instability in LLM Red-Teaming | Lidor Erez {Lidor Erez Dblpedcxeihi}; Omer Hofman {Omer Hofman Dblpdejxefdj}; Tamir Nizri {Tamir Nizri Dblpedcxfgjd}; Roman Vainshtein {Roman Vainshtein Dblpccixcfhd}
+Reasoning Model Is Superior LLM-Judge, Yet Suffers from Biases | Hui Huang {Hui Huang Dblpddxfhgdycb}; Xuanxin Wu {Xuanxin Wu Dblpdhbxjgig}; Muyun Yang {Muyun Yang Dblpccxcdbc}; Yuki Arase {Yuki Arase Dblpcfxbgaf}
+From Rubrics to Recipe: Principle-Centric Benchmark for Evaluating Large Language Models | Shirley Anugrah Hayati {Shirley Anugrah Hayati Dblpbjixdhjj}; Ruizi Wang {Ruizi Wang Dblpchdxcafb}; Dongyeop Kang {Dongyeop Kang Dblpgjxjafg}
+Too long; didn’t solve | Lucía Cabrera; Jocelyn D’Arcy {Jocelyn D’Arcy Dblpefaxgddf}; Isaac Saxton-Knight {Isaac Saxton-Knight Dblpedexigbh}
+Graduating the Benchmark Scale: Lessons from Thermometry | Sean Trott {Sean Trott Dblpbhjxchcj}; Oisín Parkinson-Coombs {Oisín Parkinson-Coombs Dblpdhexcbjg}
+Caged Birds and Cute Bookworms: Feminine Tropes and Implicit Gender Bias in Large Language Models | Sachita Nishal {Sachita Nishal Dblpdbhxadgj}; Jack Bandy {Jack Bandy Dblpbhixjibf}
+Scorecard of AI Benchmark Quality | Ayrton San Joaquin {Ayrton San Joaquin Dblpdbhxhadh}; Rokas Gipiškis {Rokas Gipiškis Dblpdfexefab}; Ze Shen Chin {Ze Shen Chin Dblpdjbxhfih}
+Defining Cultural Capabilities for AI Evaluation: A Taxonomy Grounded in Intercultural Communication Theory | Isar Nejadgholi {Isar Nejadgholi Dblpfaxhgae}; Masoud Kianpour {Masoud Kianpour Dblpedhxhhgc}; Krishnapriya Vishnubhotla {Krishnapriya Vishnubhotla Dblpccexbjhf}; Maryam Molamohammadi {Maryam Molamohammadi Dblpdeaxibda}
+BenchNavigator: A Discovery Interface for Comparing LLM Benchmarks | Anna Sokol {Anna Sokol Dblpdddxiajh}; Inge Vejsbjerg {Inge Vejsbjerg Dblpcbgxaafc}; Elizabeth M. Daly {Elizabeth M. Daly Dblpbaxfhfa}; David Piorkowski {David Piorkowski Dblpidxihhb}; Michael Hind {Michael Hind Dblpeaxggfc}; Nuno Moniz {Nuno Moniz Dblpbccxdchh}; Nitesh V. Chawla {Nitesh V. Chawla Dblpcxniteshvchawla}
+Beyond Static Benchmarks: A Validity, Reliability, and Sociotechnical Framework for Evaluating LLMs in Deployment Contexts | Ben Jenkins {Ben Jenkins Dblpecxbbfc}
+From Guidelines to Guarantees: A Graph-Based Evaluation Harness for Domain-Specific Evaluation of LLMs | Jessica M. Lundin {Jessica M. Lundin Dblpcibxggcd}; Usman Nasir Nakakana; Guillaume Chabot-Couture {Guillaume Chabot-Couture Dblpdjfxcdha}
+Document Overlap Is Not Evidence Continuity: Measuring Retrieval Jitter in Citation-Based RAG Evaluation | Punitha Ponnuraj
+Measuring AI-Induced Disempowerment: A Framework and Proposed Metrics | Je Qin Chooi {Je Qin Chooi Dblpebjxfgdh}; Jaeho Lee; Jasmine Xinze Li {Jasmine Xinze Li Dblpdibxeggh}
+Position: Evaluations of AI Moral Reasoning Still Miss Half of the Picture | Aidan Kierans {Aidan Kierans Dblpdegxidae}; Ritam Dutt {Ritam Dutt Dblpcbdxhhea}; Kaley Rittichier {Kaley Rittichier Dblpeahxhcgh}; Shiri Dori-Hacohen {Shiri Dori-Hacohen Dblpajxceda}; Avijit Ghosh {Avijit Ghosh Dblpbbxcjag}
+Evaluation Cards for XAI Metrics | Rokas Gipiškis {Rokas Gipiškis Dblpdfexefab}; Olga Kurasova {Olga Kurasova Dblpggxbedd}
+@session Organizers |
+@talk Organizing committee | Mubashara Akhtar {Mubashara Akhtar Dblpdcexdddg} [organizer]; Jan Batzner {Jan Batzner Dblpdhbxeedj} [organizer]; Leshem Choshen {Leshem Choshen Dblpcbixfcdh} [organizer]; Avijit Ghosh {Avijit Ghosh Dblpbbxcjag} [organizer]; Usman Gohar {Usman Gohar Dblpddgxbhhj} [organizer]; Jennifer Mickel {Jennifer Mickel Dblpdhfxcijb} [organizer]; Ichhya Pant {Ichhya Pant Dblpcfjxjffh} [organizer]; Zeerak Talat {Zeerak Talat Dblpdafxhebe} [organizer]; Michelle Lin {Michelle Lin Dblpcfbxbhgd} [organizer]

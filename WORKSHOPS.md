@@ -7,7 +7,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [AAIP](https://atlas-science.github.io/ML-Workshops_atlas/aaip/) | Workshop on Approaches and Applications of Inductive Programming | 2005 | 9 |
 | [AdvML-Frontiers](https://atlas-science.github.io/ML-Workshops_atlas/advmlfront/) | Workshop on New Frontiers in Adversarial Machine Learning | 2022-2024 | 173 |
 | [AFC (AFCI, AFCP, AFCR, AFT, AFME)](https://atlas-science.github.io/ML-Workshops_atlas/afc/) | Algorithmic Fairness through the Lens of Causality, Robustness, Privacy, Time and Metrics | 2020-2024, 2026 | 166 |
-| [AfricaNLP](https://atlas-science.github.io/ML-Workshops_atlas/africanlp/) | Workshop on African Natural Language Processing | 2020, 2022-2024 | 16 |
+| [AfricaNLP](https://atlas-science.github.io/ML-Workshops_atlas/africanlp/) | Workshop on African Natural Language Processing | 2020, 2022-2025 | 44 |
 | [AI for Earth Sciences](https://atlas-science.github.io/ML-Workshops_atlas/ai4earth/) | AI for Earth Sciences Workshop | 2020, 2022 | 56 |
 | [AI for Social Good](https://atlas-science.github.io/ML-Workshops_atlas/aisg/) | AI for Social Good | 2019 | 20 |
 | [AI4ABM](https://atlas-science.github.io/ML-Workshops_atlas/ai4abm/) | AI for Agent-Based Modelling | 2022-2023 | 16 |
@@ -31,6 +31,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [EIML](https://atlas-science.github.io/ML-Workshops_atlas/eiml/) | Epistemic Intelligence in Machine Learning | 2026 | 10 |
 | [EMC2](https://atlas-science.github.io/ML-Workshops_atlas/emc2/) | Workshop on Energy Efficient Machine Learning and Cognitive Computing | 2019 | 16 |
 | [EmeCom](https://atlas-science.github.io/ML-Workshops_atlas/emecom/) | Emergent Communication Workshop | 2022 | 14 |
+| [EvalEval](https://atlas-science.github.io/ML-Workshops_atlas/evaleval/) | Workshop on Evaluating Evaluations | 2024, 2026 | 48 |
 | [Evaluation Methods](https://atlas-science.github.io/ML-Workshops_atlas/evalml/) | Workshop on Evaluation Methods for Machine Learning | 2008 | 11 |
 | [Extreme Classification](https://atlas-science.github.io/ML-Workshops_atlas/xc/) | Extreme Classification: Multi-class and Multi-label Learning in Extremely Large Label Spaces | 2013, 2015-2017, 2020 | 9 |
 | [FL@FM (SpicyFL)](https://atlas-science.github.io/ML-Workshops_atlas/flfm/) | International Workshop on Federated Learning (Data Privacy and Confidentiality; Scalability, Privacy, and Security; Federated Foundation Models) | 2019-2021, 2023-2024 | 78 |
@@ -46,6 +47,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [HiLL](https://atlas-science.github.io/ML-Workshops_atlas/hill/) | Human in the Loop Learning Workshop | 2019-2022 | 86 |
 | [HOO](https://atlas-science.github.io/ML-Workshops_atlas/hoo/) | Order Up! The Benefits of Higher-Order Optimization in Machine Learning | 2019-2022 | 30 |
 | [ICBINB](https://atlas-science.github.io/ML-Workshops_atlas/icbinb/) | I Can't Believe It's Not Better! | 2020-2023, 2025-2026 | 186 |
+| [InterNLP](https://atlas-science.github.io/ML-Workshops_atlas/internlp/) | Workshop on Interactive Learning for Natural Language Processing | 2021-2022 | 10 |
 | [LaReL](https://atlas-science.github.io/ML-Workshops_atlas/larel/) | Language and Reinforcement Learning | 2020, 2022 | 17 |
 | [LatinX in AI](https://atlas-science.github.io/ML-Workshops_atlas/lxai/) | LatinX in AI (LXAI) Research Workshop | 2020-2022, 2024-2026 | 130 |
 | [LLD](https://atlas-science.github.io/ML-Workshops_atlas/lld/) | Learning from Limited Labeled Data | 2019 | 48 |
@@ -78,7 +80,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [TGL](https://atlas-science.github.io/ML-Workshops_atlas/tgl/) | Temporal Graph Learning Workshop | 2022-2023 | 44 |
 | [Time Series](https://atlas-science.github.io/ML-Workshops_atlas/tsw/) | Time Series Workshop | 2015-2017, 2019, 2021 | 10 |
 | [TPDP](https://atlas-science.github.io/ML-Workshops_atlas/tpdp/) | Theory and Practice of Differential Privacy | 2021-2022 | 86 |
-| [TRL](https://atlas-science.github.io/ML-Workshops_atlas/trl/) | Table Representation Learning Workshop | 2022-2024 | 125 |
+| [TRL](https://atlas-science.github.io/ML-Workshops_atlas/trl/) | Table Representation Learning Workshop | 2022-2025 | 146 |
 | [TS4H](https://atlas-science.github.io/ML-Workshops_atlas/ts4h/) | Learning from Time Series for Health | 2022, 2024-2025 | 186 |
 | [TSALM](https://atlas-science.github.io/ML-Workshops_atlas/tsalm/) | Time Series in the Age of Large Models | 2024, 2026 | 147 |
 | [TTU (MAT, PUT)](https://atlas-science.github.io/ML-Workshops_atlas/ttu/) | Test-Time Updates | 2024-2026 | 108 |

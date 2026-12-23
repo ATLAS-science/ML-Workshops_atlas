@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/ML-Workshops_atlas/**
 
-Maps of the people of 82 workshops on machine learning that were held together with several conferences: NeurIPS, ICLR,
+Maps of the people of 84 workshops on machine learning that were held together with several conferences: NeurIPS, ICLR,
 ICML or others. Machine learning means that a computer learns from examples instead of following rules
 written by hand. Each workshop has its own organizers and programme committee, so each has a map of its own.
 
@@ -16,19 +16,20 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 
 ## What is inside
 
-The editions held with NeurIPS (2007-2026), ICML (2005-2026) and ICLR (2019-2026), and one held with CVPR (2024):
-papers, invited talks, panels and organizers. The editions held with other conferences are not here yet.
+The editions held with NeurIPS (2007-2026), ICML (2005-2026) and ICLR (2019-2026), four held with ACL
+(2021-2026) and one held with CVPR (2024): papers, invited talks, panels and organizers. The editions held with other conferences are not here yet.
 
 ## Where the data come from
 
 - The pages of the workshops on [neurips.cc](https://neurips.cc/), [icml.cc](https://icml.cc/) and
   [iclr.cc](https://iclr.cc/), the sites of the conferences, and the accepted papers on [openreview.net](https://openreview.net/) they link to.
+- [ACL Anthology](https://aclanthology.org/), the open library of ACL: the workshops held with ACL.
 - [dblp](https://dblp.org/), the computer science bibliography (licence CC0). It gives every author an id of their own,
   so two people with the same name stay two circles. Where a workshop has a book of its own in dblp, its papers come from there.
 
 ## What is missing
 
-- The editions held with other conferences than NeurIPS, ICML and ICLR.
+- The editions held with other conferences than NeurIPS, ICML, ICLR and ACL.
 - The papers of some editions held with ICLR: their pages do not name them (the page of the workshop says which years).
 - NeurIPS and ICML: the people of the talks and papers before 2020: the pages of those years name only the titles and the organizers.
   The papers of 2015-2019 whose title is in dblp are here.
