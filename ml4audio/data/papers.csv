@@ -1,38 +1,134 @@
 edition,year,kind,title,people,session,track,programme
 1,2017,session,Organizers,,,,ml4audio2017.txt
 1,2017,talk,Organizing committee,Hendrik Purwins (organizer); Bob L. Sturm (organizer); Mark Plumbley (organizer),Organizers,,ml4audio2017.txt
-2,2023,paper,Explainable AI for Audio via Virtual Inspection Layers,Johanna Vielhaben; Sebastian Lapuschkin; Grégoire Montavon; Wojciech Samek,,,ml4audio2023.txt
-2,2023,paper,Self-Supervised Speech Enhancement using Multi-Modal Data,Yu-Lin Wei; Rajalaxmi Rajagopalan; Bashima Islam; Romit Roy Choudhury,,,ml4audio2023.txt
-2,2023,paper,Zero-shot audio captioning with audio-language model guidance and audio context keywords,Leonard Salewski; Stefan Fauth; A. Sophia Koepke; Zeynep Akata,,,ml4audio2023.txt
-2,2023,paper,EDMSound: Spectrogram Based Diffusion Models for Efficient and High-Quality Audio Synthesis,Ge Zhu; Yutong Wen; Marc-André Carbonneau; Zhiyao Duan,,,ml4audio2023.txt
-2,2023,paper,Towards Generalizable SER: Soft Labeling and Data Augmentation for Modeling Temporal Emotion Shifts in Large-Scale Multilingual Speech,Mohamed Osman; Tamer Nadeem; Ghada khoriba,,,ml4audio2023.txt
-2,2023,paper,Audio Personalization through Human-in-the-loop Optimization,Rajalaxmi Rajagopalan; Yu-Lin Wei; Romit Roy Choudhury,,,ml4audio2023.txt
-2,2023,paper,Audio classification with Dilated Convolution with Learnable Spacings,Ismail Khalfaoui Hassani; Timothée Masquelier; Thomas Pellegrini,,,ml4audio2023.txt
-2,2023,paper,Creative Text-to-Audio Generation via Synthesizer Programming,Nikhil Singh; Manuel Cherep; Jessica Shand,,,ml4audio2023.txt
-2,2023,paper,Jointly Recognizing Speech and Singing Voices Based on Multi-Task Audio Source Separation,Ye Bai; Chenxing Li; Xiaorui Wang; Yuanyuan Zhao; Hao Li,,,ml4audio2023.txt
-2,2023,paper,Leveraging Content-based Features from Multiple Acoustic Models for Singing Voice Conversion,Xueyao Zhang; Yicheng Gu; Haopeng Chen; Zihao Fang; Lexiao Zou; Liumeng Xue; Zhizheng Wu,,,ml4audio2023.txt
-2,2023,paper,Diffusion Models as Masked Audio-Video Learners,Elvis Nunez; Yanzi Jin; Mohammad Rastegari; Sachin Mehta; Maxwell Horton,,,ml4audio2023.txt
-2,2023,paper,InstrumentGen: Generating Sample-Based Musical Instruments From Text,Shahan Nercessian; Johannes Imort,,,ml4audio2023.txt
-2,2023,paper,Multi-Resolution Audio-Visual Feature Fusion for Temporal Action Localization,Edward Fish; Jon Weinbren; Andrew Gilbert,,,ml4audio2023.txt
-2,2023,paper,Composing and Validating Large-Scale Datasets for Training Open Foundation Models for Audio,Marianna Nezhurina; Ke Chen; Yusong Wu; Tianyu Zhang; Haohe Liu; Yuchen Hui; Taylor Berg-Kirkpatrick; Shlomo Dubnov; Jenia Jitsev,,,ml4audio2023.txt
-2,2023,paper,Unsupervised Musical Object Discovery from Audio,Joonsu Gha; Vincent Herrmann; Benjamin F. Grewe; Jürgen Schmidhuber; Anand Gopalakrishnan,,,ml4audio2023.txt
-2,2023,paper,Data is Overrated: Perceptual Metrics Can Lead Learning in the Absence of Training Data,Tashi Namgyal; Alexander Hepburn; Raul Santos-Rodriguez; Valero Laparra; Jesús Malo,,,ml4audio2023.txt
-2,2023,paper,Improved sound quality human-inspired DNN-based audio applications,Chuan Wen; Sarah Verhulst,,,ml4audio2023.txt
-2,2023,paper,Synthia's Melody: A Benchmark Framework for Unsupervised \\Domain Adaptation in Audio,Harry Coppock; Chia-Hsin Lin,,,ml4audio2023.txt
-2,2023,paper,AttentionStitch: How Attention Solves the Speech Editing Problem,Antonios Alexos; Pierre Baldi,,,ml4audio2023.txt
-2,2023,paper,MusT3: Unified Multi-Task Model for Fine-Grained Music Understanding,Martin Kukla; Minz Won; Yun-Ning Hung; Duc Le,,,ml4audio2023.txt
-2,2023,paper,Benchmarks and deep learning models for localizing rodent vocalizations in social interactions,Ralph Peterson; Aramis Tanelus; Aman Choudhri; Violet Ivan; Aaditya Prasad; David Schneider; Dan Sanes; Alex Williams,,,ml4audio2023.txt
-2,2023,paper,The Song Describer Dataset: a Corpus of Audio Captions for Music-and-Language Evaluation,Ilaria Manco; Benno Weck; Seungheon Doh; Yixiao Zhang; Dmitry Bogdanov; Yusong Wu; Ke Chen; Philip Tovstogan; Emmanouil Benetos; Elio Quinton; George Fazekas; Juhan Nam; Minz Won,,,ml4audio2023.txt
-2,2023,paper,ScripTONES: Sentiment-Conditioned Music Generation for Movie Scripts,Vishruth Veerendranath; Vibha Masti; Utkarsh Gupta; Hrishit Chaudhuri; Gowri Srinivasa,,,ml4audio2023.txt
-2,2023,paper,Self-Supervised Music Source Separation Using Vector-Quantized Source Category Estimates,Stefan Lattner; Marco Pasini,,,ml4audio2023.txt
-2,2023,paper,Deep Generative Models of Music Expectation,Ninon Lizé Masclef; Andy Keller,,,ml4audio2023.txt
-2,2023,paper,mir_ref: A Representation Evaluation Framework for Music Information Retrieval Tasks,Christos Plachouras; Dmitry Bogdanov; Pablo Alonso-Jiménez,,,ml4audio2023.txt
-2,2023,session,Talks and panels,,,,ml4audio2023.txt
-2,2023,talk,Computer Audition Disrupted 2.0: The Foundation Models Era,Bjoern Schuller,Talks and panels,,ml4audio2023.txt
-2,2023,talk,A multi-view approach for audio-based speech emotion recognition,Dimitra Emmanouilidou,Talks and panels,,ml4audio2023.txt
-2,2023,talk,Audio Language Models,Neil Zeghidour,Talks and panels,,ml4audio2023.txt
-2,2023,talk,Lark: A Multimodal Foundation Model for Music,Rachel Bittner,Talks and panels,,ml4audio2023.txt
-2,2023,talk,Uninformative Gradients: Optimisation pathologies in differentiable digital signal processing,Ben Hayes,Talks and panels,,ml4audio2023.txt
-2,2023,talk,Multi-channel speech enhancement for moving sources,Shoko Araki,Talks and panels,,ml4audio2023.txt
-2,2023,session,Organizers,,,,ml4audio2023.txt
-2,2023,talk,Organizing committee,Brian Kulis (organizer); Sadie Allen (organizer); Sander Dieleman (organizer); Shrikanth Narayanan (organizer); Rachel Manzelli (organizer); Alice Baird (organizer); Alan Cowen (organizer),Organizers,,ml4audio2023.txt
+2,2022,paper,DiffWave: A Versatile Diffusion Model for Audio Synthesis,Zhifeng Kong; Wei Ping; Jiaji Huang; Kexin Zhao; Bryan Catanzaro,,,ml4audio2022.txt
+2,2022,paper,DiffGAN-TTS: High-Fidelity and Efficient Text-to-Speech with Denoising Diffusion GANs,Songxiang Liu; Dan Su; Dong Yu,,,ml4audio2022.txt
+2,2022,session,Talks and panels,,,,ml4audio2022.txt
+2,2022,talk,"A hierarchical representation learning approach for source separation, transcription, and music generation",Gus xia,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Frontiers and challenges in music audio generation,Chris Donahue,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Generating Detailed Music Datasets with Neural Audio Synthesis,Yusong Wu,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Adversarial Audio Synthesis with Complex-valued Polynomial Networks,Grigorios Chrysos,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Cooperative conversational AI,Mirco Ravanelli,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Self-supervised learning for speech generation,Wei-Ning Hsu,Talks and panels,,ml4audio2022.txt
+2,2022,talk,Speech De-warping: Unsupervised Pre-training for Data-Efficient Text-to-Speech on Low Resource Languages,MYOUNGSEO SONG,Talks and panels,,ml4audio2022.txt
+2,2022,panel,Panel discussion,Mirco Ravanelli; Chris Donahue; Zhifeng Kong; Wei-Ning Hsu; Rachel Manzelli; Sadie Allen,Talks and panels,,ml4audio2022.txt
+2,2022,session,Organizers,,,,ml4audio2022.txt
+2,2022,talk,Organizing committee,Rachel Manzelli (organizer); Brian Kulis (organizer); Sadie Allen (organizer); Sander Dieleman (organizer); Yu Zhang (organizer),Organizers,,ml4audio2022.txt
+3,2023,paper,Explainable AI for Audio via Virtual Inspection Layers,Johanna Vielhaben; Sebastian Lapuschkin; Grégoire Montavon; Wojciech Samek,,,ml4audio2023.txt
+3,2023,paper,Self-Supervised Speech Enhancement using Multi-Modal Data,Yu-Lin Wei; Rajalaxmi Rajagopalan; Bashima Islam; Romit Roy Choudhury,,,ml4audio2023.txt
+3,2023,paper,Zero-shot audio captioning with audio-language model guidance and audio context keywords,Leonard Salewski; Stefan Fauth; A. Sophia Koepke; Zeynep Akata,,,ml4audio2023.txt
+3,2023,paper,EDMSound: Spectrogram Based Diffusion Models for Efficient and High-Quality Audio Synthesis,Ge Zhu; Yutong Wen; Marc-André Carbonneau; Zhiyao Duan,,,ml4audio2023.txt
+3,2023,paper,Towards Generalizable SER: Soft Labeling and Data Augmentation for Modeling Temporal Emotion Shifts in Large-Scale Multilingual Speech,Mohamed Osman; Tamer Nadeem; Ghada khoriba,,,ml4audio2023.txt
+3,2023,paper,Audio Personalization through Human-in-the-loop Optimization,Rajalaxmi Rajagopalan; Yu-Lin Wei; Romit Roy Choudhury,,,ml4audio2023.txt
+3,2023,paper,Audio classification with Dilated Convolution with Learnable Spacings,Ismail Khalfaoui Hassani; Timothée Masquelier; Thomas Pellegrini,,,ml4audio2023.txt
+3,2023,paper,Creative Text-to-Audio Generation via Synthesizer Programming,Nikhil Singh; Manuel Cherep; Jessica Shand,,,ml4audio2023.txt
+3,2023,paper,Jointly Recognizing Speech and Singing Voices Based on Multi-Task Audio Source Separation,Ye Bai; Chenxing Li; Xiaorui Wang; Yuanyuan Zhao; Hao Li,,,ml4audio2023.txt
+3,2023,paper,Leveraging Content-based Features from Multiple Acoustic Models for Singing Voice Conversion,Xueyao Zhang; Yicheng Gu; Haopeng Chen; Zihao Fang; Lexiao Zou; Liumeng Xue; Zhizheng Wu,,,ml4audio2023.txt
+3,2023,paper,Diffusion Models as Masked Audio-Video Learners,Elvis Nunez; Yanzi Jin; Mohammad Rastegari; Sachin Mehta; Maxwell Horton,,,ml4audio2023.txt
+3,2023,paper,InstrumentGen: Generating Sample-Based Musical Instruments From Text,Shahan Nercessian; Johannes Imort,,,ml4audio2023.txt
+3,2023,paper,Multi-Resolution Audio-Visual Feature Fusion for Temporal Action Localization,Edward Fish; Jon Weinbren; Andrew Gilbert,,,ml4audio2023.txt
+3,2023,paper,Composing and Validating Large-Scale Datasets for Training Open Foundation Models for Audio,Marianna Nezhurina; Ke Chen; Yusong Wu; Tianyu Zhang; Haohe Liu; Yuchen Hui; Taylor Berg-Kirkpatrick; Shlomo Dubnov; Jenia Jitsev,,,ml4audio2023.txt
+3,2023,paper,Unsupervised Musical Object Discovery from Audio,Joonsu Gha; Vincent Herrmann; Benjamin F. Grewe; Jürgen Schmidhuber; Anand Gopalakrishnan,,,ml4audio2023.txt
+3,2023,paper,Data is Overrated: Perceptual Metrics Can Lead Learning in the Absence of Training Data,Tashi Namgyal; Alexander Hepburn; Raul Santos-Rodriguez; Valero Laparra; Jesús Malo,,,ml4audio2023.txt
+3,2023,paper,Improved sound quality human-inspired DNN-based audio applications,Chuan Wen; Sarah Verhulst,,,ml4audio2023.txt
+3,2023,paper,Synthia's Melody: A Benchmark Framework for Unsupervised \\Domain Adaptation in Audio,Harry Coppock; Chia-Hsin Lin,,,ml4audio2023.txt
+3,2023,paper,AttentionStitch: How Attention Solves the Speech Editing Problem,Antonios Alexos; Pierre Baldi,,,ml4audio2023.txt
+3,2023,paper,MusT3: Unified Multi-Task Model for Fine-Grained Music Understanding,Martin Kukla; Minz Won; Yun-Ning Hung; Duc Le,,,ml4audio2023.txt
+3,2023,paper,Benchmarks and deep learning models for localizing rodent vocalizations in social interactions,Ralph Peterson; Aramis Tanelus; Aman Choudhri; Violet Ivan; Aaditya Prasad; David Schneider; Dan Sanes; Alex Williams,,,ml4audio2023.txt
+3,2023,paper,The Song Describer Dataset: a Corpus of Audio Captions for Music-and-Language Evaluation,Ilaria Manco; Benno Weck; Seungheon Doh; Yixiao Zhang; Dmitry Bogdanov; Yusong Wu; Ke Chen; Philip Tovstogan; Emmanouil Benetos; Elio Quinton; George Fazekas; Juhan Nam; Minz Won,,,ml4audio2023.txt
+3,2023,paper,ScripTONES: Sentiment-Conditioned Music Generation for Movie Scripts,Vishruth Veerendranath; Vibha Masti; Utkarsh Gupta; Hrishit Chaudhuri; Gowri Srinivasa,,,ml4audio2023.txt
+3,2023,paper,Self-Supervised Music Source Separation Using Vector-Quantized Source Category Estimates,Stefan Lattner; Marco Pasini,,,ml4audio2023.txt
+3,2023,paper,Deep Generative Models of Music Expectation,Ninon Lizé Masclef; Andy Keller,,,ml4audio2023.txt
+3,2023,paper,mir_ref: A Representation Evaluation Framework for Music Information Retrieval Tasks,Christos Plachouras; Dmitry Bogdanov; Pablo Alonso-Jiménez,,,ml4audio2023.txt
+3,2023,session,Talks and panels,,,,ml4audio2023.txt
+3,2023,talk,Computer Audition Disrupted 2.0: The Foundation Models Era,Bjoern Schuller,Talks and panels,,ml4audio2023.txt
+3,2023,talk,A multi-view approach for audio-based speech emotion recognition,Dimitra Emmanouilidou,Talks and panels,,ml4audio2023.txt
+3,2023,talk,Audio Language Models,Neil Zeghidour,Talks and panels,,ml4audio2023.txt
+3,2023,talk,Lark: A Multimodal Foundation Model for Music,Rachel Bittner,Talks and panels,,ml4audio2023.txt
+3,2023,talk,Uninformative Gradients: Optimisation pathologies in differentiable digital signal processing,Ben Hayes,Talks and panels,,ml4audio2023.txt
+3,2023,talk,Multi-channel speech enhancement for moving sources,Shoko Araki,Talks and panels,,ml4audio2023.txt
+3,2023,session,Organizers,,,,ml4audio2023.txt
+3,2023,talk,Organizing committee,Brian Kulis (organizer); Sadie Allen (organizer); Sander Dieleman (organizer); Shrikanth Narayanan (organizer); Rachel Manzelli (organizer); Alice Baird (organizer); Alan Cowen (organizer),Organizers,,ml4audio2023.txt
+4,2025,paper,BLAB: Brutally Long Audio Bench,Orevaoghene M Ahia; Martijn Bartelds; KABIR AHUJA; Hila Gonen; Valentin Hofmann; Siddhant Arora; Stella Li; Vishal Puttagunta; Mofetoluwa Adeyemi; Charishma Buchireddy; Ben Walls; Noah Bennett; Shinji Watanabe; Noah Smith; Yulia Tsvetkov; Sachin Kumar,,,ml4audio2025.txt
+4,2025,paper,KAD: No More FAD! An Effective and Efficient Evaluation Metric for Audio Generation,Yoonjin Chung; Pilsun Eu; Junwon Lee; Keunwoo Choi; Juhan Nam; Ben Sangbae Chon,,,ml4audio2025.txt
+4,2025,paper,MMMG: A Comprehensive and Reliable Evaluation Suite for Multitask Multimodal Generation,Jihan Yao; Yushi Hu; Yujie Yi; Bin Han; Shangbin Feng; Guang Yang; Bingbing Wen; Ranjay Krishna; Lucy Lu Wang; Yulia Tsvetkov; Noah Smith; Banghua Zhu,,,ml4audio2025.txt
+4,2025,paper,Koel-TTS: Enhancing LLM based Speech Generation with Preference Alignment and Classifier Free Guidance,Shehzeen Hussain; Paarth Neekhara; Xuesong Yang; Edresson Casanova; Subhankar Ghosh; Roy Fejgin; Mikyas Desta; Rafael Valle; Jason Li,,,ml4audio2025.txt
+4,2025,paper,Large-Scale Training Data Attribution for Music Generative Models via Unlearning,Woosung Choi; Junghyun Koo; Kin Wai Cheuk; Joan Serrà; Marco Martínez-Ramírez; Yukara Ikemiya; Naoki Murata; Yuhta Takida; WeiHsiang Liao; Yuki Mitsufuji,,,ml4audio2025.txt
+4,2025,paper,UmbraTTS: Adapting Text-to-Speech to Environmental Contexts with Flow Matching,Neta Glazer; Aviv Navon; yael segal; Aviv Shamsian; Hilit Segev; Asaf Buchnick; Menachem Pirchi; Gil Hetz; Joseph Keshet,,,ml4audio2025.txt
+4,2025,paper,"Score Distillation Sampling for Audio: Source Separation, Synthesis, and Beyond",Jessie Richter-Powell; Antonio Torralba; Jonathan Lorraine,,,ml4audio2025.txt
+4,2025,paper,"I am bad”: Interpreting Stealthy, Universal and Robust Audio Jailbreaks in Audio-Language Models",Isha Gupta; David Khachaturov; Robert Mullins,,,ml4audio2025.txt
+4,2025,paper,SpeechPrune: Context-aware Token Pruning for Speech Information Retrieval,Yueqian Lin; Yuzhe Fu; Jingyang Zhang; Yudong Liu; Jianyi Zhang; Jingwei Sun; Hai Li; Yiran Chen,,,ml4audio2025.txt
+4,2025,paper,Audio-Visual Speech Separation via Bottleneck Iterative Network,Sidong Zhang; Shiv Shankar; Trang Nguyen; Andrea Fanelli; Madalina Fiterau,,,ml4audio2025.txt
+4,2025,paper,ViRN: Variational Inference and Distribution Trilateration for Long-Tailed Continual Representation Learning,Hao Dai; Chong Tang; Jagmohan Chauhan,,,ml4audio2025.txt
+4,2025,paper,Fine-tuning Speech Models on Brain Responses Strengthens Semantic Content,Nishitha Vattikonda; Aditya Vaidya; Richard Antonello; Alexander Huth,,,ml4audio2025.txt
+4,2025,paper,Early Attentive Sparsification Accelerates Neural Speech Transcription,Zifei Xu; Sayeh Sharify; Hesham Mostafa; Tristan Webb; Wanzin Yazar; Xin Wang,,,ml4audio2025.txt
+4,2025,paper,Unsupervised Multi-channel Speech Dereverberation via Diffusion,Yulun Wu; Zhongweiyang Xu; Jianchong Chen; Zhong-Qiu Wang; Romit Roy Choudhury,,,ml4audio2025.txt
+4,2025,paper,The Sound of Syntax: Finetuning and Comprehensive Evaluation of Language Models for Speech Pathology,Fagun Patel; Duc Nguyen; Sang Truong; Jody Vaynshtok; Sanmi Koyejo; Nick Haber,,,ml4audio2025.txt
+4,2025,paper,WildFX: A DAW-Powered Pipeline for In-the-Wild Audio FX Graph Modeling,Qihui Yang; Taylor Berg-Kirkpatrick; Julian McAuley; Zachary Novack,,,ml4audio2025.txt
+4,2025,paper,Bridging the Language Gap: Synthetic Voice Diversity via Latent Mixup for Equitable Speech Recognition,Wesley Bian; Xiaofeng Lin; Guang Cheng,,,ml4audio2025.txt
+4,2025,paper,ALAS: Measuring Latent Speech-Text Alignment For Spoken Language Understanding In Multimodal LLMs,Pooneh Mousavi; Yingzhi Wang; Mirco Ravanelli; Cem Subakan,,,ml4audio2025.txt
+4,2025,paper,Broadband Ground Motion Synthesis by Diffusion Model with Minimal Condition,Jaehyuk Lee; Jaeheun Jung; Yeajin Lee; ChangHae Jung; Donghun Lee,,,ml4audio2025.txt
+4,2025,paper,Visual and Aural Explanations for Transformer-Based Deepfake Detection,Georgia Channing; Juil Sock; Phil Torr; Christian Schroeder de Witt,,,ml4audio2025.txt
+4,2025,paper,Evaluation of Neural Surrogates for Physical Modelling Synthesis of Nonlinear Elastic Plates,Carlos De La Vega Martin; Rodrigo Diaz Fernandez; Mark B. Sandler,,,ml4audio2025.txt
+4,2025,session,Organizers,,,,ml4audio2025.txt
+4,2025,talk,Organizing committee,Alice Baird (organizer); Sander Dieleman (organizer); Chris Donahue (organizer); Brian Kulis (organizer); David Liu (organizer); Rachel Manzelli (organizer); Shrikanth Narayanan (organizer),Organizers,,ml4audio2025.txt
+5,2026,paper,Flow Fake: Parametric Efficient Alternative for Transformers,Divyansh Sharma; Shivaay Dhondiyal; Dinesh Kumar Vishwakarma,,,ml4audio2026.txt
+5,2026,paper,PianoKontext: Expressive Performance Rendering from Deadpan Context,Dmitrii Gavrilev,,,ml4audio2026.txt
+5,2026,paper,Prosodic Differences Between Child-Directed and Adult-Directed Speech in Text-to-Speech Generation,Jinyoung Jo; Katherine Nguyen; Sean Choi,,,ml4audio2026.txt
+5,2026,paper,Few-Shot Synthetic Accented Speech for ASR Fine-Tuning: What Helps and When?,Yurii Halychanskyi; Nimet Beyza Bozdag; Mark Hasegawa-Johnson; Dilek Hakkani-Tür; Volodymyr Kindratenko,,,ml4audio2026.txt
+5,2026,paper,Autoregressive Zero-Shot Voice Conversion,Luca Lanzendörfer; Frédéric Berdoz; Antonis Asonitis; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,Decoding Insect Song: A Multitask Semisupervised Orthoptera Bioacoustic Classifier,Olga Isupova; Danil Kuzin; Ella Browning; Tom Mills; Steven Reece,,,ml4audio2026.txt
+5,2026,paper,Multilingual Speech Editing,Antonis Asonitis; Luca Lanzendörfer; Frédéric Berdoz; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,RCbench: Benchmarking Retrospective Clarification in ASR,Wei-Ting Huang; Chin-Yuan Yeh; De-Nian Yang; Ming-Syan Chen,,,ml4audio2026.txt
+5,2026,paper,StethoLM: Audio Language Model for Cardiopulmonary Analysis Across Clinical Tasks,Yishan Wang; Tsai-Ning Wang; Mathias Funk; Aaqib Saeed,,,ml4audio2026.txt
+5,2026,paper,Multi-task Learning is Not Enough: Representational Entanglement in Dual-output Second Language Speech Recognition,Seung Hwan Cho; Young-Min Kim,,,ml4audio2026.txt
+5,2026,paper,ERM-MinMaxGAP: Benchmarking and Mitigating Gender Bias in Multilingual Multimodal Speech-LLM Emotion Recognition,Zi Haur Pang; Xiaoxue Gao; Tatsuya Kawahara; Nancy Chen,,,ml4audio2026.txt
+5,2026,paper,RIME: Enabling Large-Scale Agentic Music Post-Production,Noah Schaffer; Nikhil Singh,,,ml4audio2026.txt
+5,2026,paper,Drift-Augmented Scoring: Text-Derived Noise Robustness for Zero-Shot Audio–Language Classification,Tu Vo; Sheir Zaheer; Chan Youn Park,,,ml4audio2026.txt
+5,2026,paper,The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions,Piotr Kitłowski; Dominik Wiącek; Mateusz Modrzejewski,,,ml4audio2026.txt
+5,2026,paper,Probing Token Spaces under Generator Shift in AI-Generated Music Detection,Joonyong Park; Jungwoo Kim; Junyoung Koh; Yuki Saito,,,ml4audio2026.txt
+5,2026,paper,SpeakStream: Streaming TTS with Interleaved Data,He Bai; Tatiana Likhomanenko; Zijin Gu; Navdeep Jaitly,,,ml4audio2026.txt
+5,2026,paper,AV-JEPA: Extending LeJEPA to Audio-Visual Self-Supervised Learning,Benjamin Robson; Santeri Mentu; Wenshuai Zhao; Arno Solin,,,ml4audio2026.txt
+5,2026,paper,SpokenUS: A Spoken User Simulator for Task-Oriented Dialogue,Jonggeun Lee; Junseong Pyo; Yohan Jo,,,ml4audio2026.txt
+5,2026,paper,Focus Then Listen: An Empirical Study of Plug-and-Play Audio Enhancer for Noise-Robust Large Audio Language Models,Han Yin; Yang Xiao; Younghoo Kwon; Ting Dang; Jung-Woo Choi,,,ml4audio2026.txt
+5,2026,paper,Stacking Complementary CLAP Embeddings for Improving Text-Audio Alignment Correspondence Scoring,Sheng Li; Jiyi Li; Takahiro Shinozaki,,,ml4audio2026.txt
+5,2026,paper,Towards Truly Multilingual ASR: Generalizing Code-Switching ASR to Unseen Language Pairs,Gio Paik; Hyunseo Shin; Soungmin Lee,,,ml4audio2026.txt
+5,2026,paper,DialBGM: A Benchmark for Background Music Recommendation from Everyday Multi-Turn Dialogues,JoonHyeok Shin; Jaehoon Kang; Yujun Lee; Hanna Lee; Yejin Lee; Yoonji Park; Kyuhong Shim,,,ml4audio2026.txt
+5,2026,paper,Probing Warmth-Mediated Harm in Speech-Enabled LLMs for Mental-Health Conversations,Eugenia Kim; Bolor-Erdene Jagdagdorj; Dina Pekelis; Leah Zulas; Amanda Minnich,,,ml4audio2026.txt
+5,2026,paper,How Small Can a Tandem Speech Front-End Be? Diagnosing Front-End Capacity with Layer Removal,Manato Yaguchi; So Kuroki,,,ml4audio2026.txt
+5,2026,paper,Representation Matters in Randomized Smoothing for Audio Classification,Jong-Ik Park; Shreyas Chaudhari; Jose Moura; Carlee Joe-Wong,,,ml4audio2026.txt
+5,2026,paper,Prior Dominance in Audio-Visual LLMs: When Generative Models Memorize Over Reasoning Under Cross-modal Conflict,Adarsh Sudheer; David Li; Omar El-Banna; Ishaan Kodarapu; Arjun Bahuguna,,,ml4audio2026.txt
+5,2026,paper,Beyond Binary Instrument QA: Probing Instrument Grounding in Music Audio-Language Models,Yujun Lee; JoonHyeok Shin; Hyoeun Kim; Kyuhong Shim,,,ml4audio2026.txt
+5,2026,paper,A Geometric Perspective on Composable Emotion Steering in Text-to-Speech Models,Siyi Wang; James Bailey; Ting Dang,,,ml4audio2026.txt
+5,2026,paper,Titans-as-a-Layer: Test-Time Memory for Conversational Speech Emotion Recognition,Daniel Chen; Qicong Hu; Yang Xiao; Ting Dang; Hong Jia,,,ml4audio2026.txt
+5,2026,paper,Evaluating Open-Weight Audio Models for Privacy Verification in Clinical Speech Redaction,Joseph Colonel; Adam Davidson; Guillermo Cecchi; Baihan Lin,,,ml4audio2026.txt
+5,2026,paper,What Matters for Music-Centered Recognition in Audio-Language Models?,Wenye Ma; Ichiro Fujinaga,,,ml4audio2026.txt
+5,2026,paper,AVENUE: Audio-Video EditiNg Understanding and Evaluation,HAYEON KIM; Yoojin Jang; Jaejun Yoo,,,ml4audio2026.txt
+5,2026,paper,Benchmarking Diarization Models,Luca Lanzendörfer; Florian Grötschla; Cesare Blaser; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,Cinematic Source Separation with Dialogue-Driven Sidechain Ducking,Atoof Shakir; Florian Grötschla; Luca Lanzendörfer; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,Mechanistic Insights into Audio-Language Models for Impaired Speech,Pehuén Moure; Bilal Bounajma; Niclas Pokel; Yingqiang Gao; Roman Boehringer; Longbiao Cheng; Gonçalo Guiomar; Shih-Chii Liu,,,ml4audio2026.txt
+5,2026,paper,Speaker Separation via Audio Language Modeling,Luca Lanzendörfer; Constantin Pinkl; Florian Grötschla; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,Flow Matching-Based Speech Source Separation with Best-of-N Biometric Sampling,Anastasia Zorkina; Alexandr Anikin; Nikita Khmelev; Anastasiya Korenevskaya; Sergey Novoselov; Vladimir Volokhov; Maxim Korenevsky; Yuri Matveev,,,ml4audio2026.txt
+5,2026,paper,Blind Audio Restoration using Contrastive Diffusion Guidance,Sattwik Basu; Chaitanya Amballa; Zhongweiyang Xu; Jorge V Sampedro; Srihari Nelakuditi; Romit Roy Choudhury,,,ml4audio2026.txt
+5,2026,paper,Physically Grounded Video-to-Audio Generation,Hyun-Bin Oh; Yuhta Takida; Toshimitsu Uesaka; Tae-Hyun Oh; Yuki Mitsufuji,,,ml4audio2026.txt
+5,2026,paper,Evaluating Pretrained Music Embeddings for Cross-Performance Jazz Standard Recognition,Çagri Eser,,,ml4audio2026.txt
+5,2026,paper,Alethia: A Foundational Encoder for Voice Deepfakes,Yi Zhu; Brahmi Dwivedi; Jayaram Raghuram; Surya Koppisetti,,,ml4audio2026.txt
+5,2026,paper,Post-Training Speech Enhancement Language Models with Perceptual Rewards,Frédéric Berdoz; Luca Lanzendörfer; Antonis Asonitis; Roger Wattenhofer,,,ml4audio2026.txt
+5,2026,paper,Multimodal Video-to-Music Recommendation via Semantic Retrieval and Temporal Reranking,Seungheon Doh; Minhee Lee; Sangmoon Lee; Ben Sangbae Chon; Juhan Nam,,,ml4audio2026.txt
+5,2026,paper,ListenCare: Encounter-Grounded Audio Question Answering for Long-Form Clinical Conversation Speech,Seongsu Bae; Chaeeun Shim; Sungbae Park; Edward Choi,,,ml4audio2026.txt
+5,2026,paper,Where to Read a Frozen Audio Encoder: Objective-Induced Geometry and Zero-Label Layer Selection,Arnesh Batra; Aniket Khandelwal; Arush Gumber; Krish Thukral,,,ml4audio2026.txt
+5,2026,paper,"Faithful Is Not Interpretable: Sparse Features, Circuits, and Robustness in Frozen Audio Encoders",Arnesh Batra; Aniket Khandelwal; Arush Gumber; Krish Thukral,,,ml4audio2026.txt
+5,2026,paper,Best-of-N TTS Evaluation is Confounded by ASR Family Alignment,Taehyung Yu; Seongjae Kang,,,ml4audio2026.txt
+5,2026,paper,Expressive Hindi Audiobook Generation with CLAP-Based Retrieval,William Xing; Kiran Raja; Pranav Anuraag; Arjun Bahuguna; Vasu Sharma,,,ml4audio2026.txt
+5,2026,paper,Testing Audio Captioning Metrics with Controlled Semantic Perturbations,Assel Yermekova; Vadim Popov; Tasnima Sadekova; Georgii Aparin,,,ml4audio2026.txt
+5,2026,paper,PCL: Partitioned Continual Learning via Unsupervised Latent Experts for Audio Classification,Gautham Krishna Gudur; Mohit Malu; Tanmay Khandait; Reza Rahimi Azghan; Anirudh Rayas; Pavan Turaga; Joydeep Ghosh; Hassan Ghasemzadeh; Edison Thomaz; Giulia Pedrielli,,,ml4audio2026.txt
+5,2026,session,Talks and panels,,,,ml4audio2026.txt
+5,2026,talk,Talk,Heiga Zen,Talks and panels,,ml4audio2026.txt
+5,2026,talk,Animal Language Processing: AI to decode communication beyond humans,Marius Miron,Talks and panels,,ml4audio2026.txt
+5,2026,talk,MondegreensEval: A Phonetic Benchmark for Measuring Language-model Bias in Automatic Speech Recognition,Wan Ju Kang,Talks and panels,,ml4audio2026.txt
+5,2026,talk,Probing-Based Test-Time Steering of Music Diffusion Transformers,Junyoung Koh,Talks and panels,,ml4audio2026.txt
+5,2026,talk,Learning to Hear Motion Before Naming It,Katerina Vinciguerra,Talks and panels,,ml4audio2026.txt
+5,2026,talk,Residual Stream Contrast: A Training-Free Counterfactual Listening Test for Whisper Hallucinations,Arnesh Batra,Talks and panels,,ml4audio2026.txt
+5,2026,talk,Behavioral World Models as Missing Infrastructure for Responsible Generative Audio,Brownsatfford Abraham,Talks and panels,,ml4audio2026.txt
+5,2026,session,Organizers,,,,ml4audio2026.txt
+5,2026,talk,Organizing committee,Alice Baird (organizer); Chris Donahue (organizer); Sander Dieleman (organizer); Brian Kulis (organizer); David Liu (organizer); Rachel Manzelli (organizer); Shrikanth Narayanan (organizer),Organizers,,ml4audio2026.txt

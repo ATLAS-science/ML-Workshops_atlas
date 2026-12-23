@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2019, dates: "May 6-9, 2019", place: "New Orleans, LA, USA", web: "https://aiforsocialgood.github.io/iclr2019/", program: "aisg2019.txt", checked: true, host: iclr}
+- {n: 1, year: 2019, dates: "May 6-9, 2019", place: "New Orleans, LA, USA", web: "https://aiforsocialgood.github.io/iclr2019/", program: "aisg2019iclr.txt", checked: true, host: iclr}
+- {n: 2, year: 2019, dates: "June 9-15, 2019", place: "Long Beach, CA, USA", web: "https://icml.cc/Conferences/2019/Schedule?showEvent=3505", program: "aisg2019icml.txt", checked: true, host: icml}

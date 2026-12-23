@@ -11,4 +11,7 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2017, dates: "December 4-9, 2017", place: "Long Beach, CA, USA", web: "https://neurips.cc/Conferences/2017/Schedule?showEvent=8790", program: "ml4audio2017.txt", checked: true, host: neurips}
-- {n: 2, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66516", program: "ml4audio2023.txt", checked: true, host: neurips}
+- {n: 2, year: 2022, dates: "July 17-23, 2022", place: "Baltimore, MD, USA", web: "https://icml.cc/virtual/2022/workshop/13468", program: "ml4audio2022.txt", checked: true, host: icml}
+- {n: 3, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66516", program: "ml4audio2023.txt", checked: true, host: neurips}
+- {n: 4, year: 2025, dates: "July 13-19, 2025", place: "Vancouver, Canada", web: "https://icml.cc/virtual/2025/workshop/39973", program: "ml4audio2025.txt", checked: true, host: icml}
+- {n: 5, year: 2026, dates: "July 6-11, 2026", place: "Seoul, South Korea", web: "https://icml.cc/virtual/2026/workshop/54087", program: "ml4audio2026.txt", checked: true, host: icml}

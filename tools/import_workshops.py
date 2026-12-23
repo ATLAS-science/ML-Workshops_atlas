@@ -6,7 +6,7 @@ folder of this repository, for example mlsb/ for MLSB, with its data in mlsb/dat
 (build: ATLAS_SUB=mlsb). Its editions say with which conference they were held (`host: neurips`).
 
 The same tool works in several repositories:
-- NeurIPS_atlas, ICLR_atlas ...: the workshops held only together with this one conference;
+- NeurIPS_atlas, ICLR_atlas, ICML_atlas ...: the workshops held only together with this one conference;
 - ML-Workshops_atlas: the workshops held with more than one of them (NeurIPS, ICLR, ICML ...).
 
 It reads these tables of data/sources/ (TAB-separated; the first lines of every table explain it):
@@ -34,7 +34,8 @@ MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand be
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
 READ = {"neurips": "2026-12-22"}         # the day the pages of a conference were read
 READ_ELSE = "2026-12-23"
-PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v|openreview\.net|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
+TITLES_ONLY = {("neurips", y) for y in range(2006, 2020)} | {("icml", y) for y in range(2017, 2020)}   # pages without the people of the talks
+PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v\d+/\w|openreview\.net|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|editorial|organizing committee|program committee|"
                    r"welcome|(an )?introduction to the \d|workshop on [\w\s]+$)", re.I)
@@ -121,7 +122,7 @@ def write_programme(path, label, year, conf, host, items, who):
         head.append(f"# source: https://openreview.net/ (the accepted papers of the workshop, read {read})")
     if any(i[3] for i in items):
         head.append(f"# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read {read})")
-    if conf == "neurips" and year < 2020 and not any(i[3] for i in items):
+    if (conf, year) in TITLES_ONLY and not any(i[3] for i in items):
         head.append("# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the"
                     " organizers and the papers whose title is in dblp.")
     elif not lines["paper"]:
@@ -144,9 +145,9 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
     held_text = " and ".join(f"{hosts[h][0]}, the {hosts[h][1]} ({spans(y)})" for h, y in held.items())
     common = repo == "ML-Workshops_atlas"
     missing = []
-    if "neurips" in held:
+    if any((e["host"], e["year"]) in TITLES_ONLY for e in eds):
         missing.append("the workshops before 2020 (their pages name the organizers, but not the people of the talks)")
-    empty = spans({e["year"] for e in eds if e["host"] != "neurips" and not e["papers"]})
+    empty = spans({e["year"] for e in eds if (e["host"], e["year"]) not in TITLES_ONLY and not e["papers"]})
     if empty:
         missing.append(f"the papers of {empty} (the page of the workshop does not name them or their authors)")
     gaps = "Not complete yet: " + ", ".join(missing) if missing else ""
@@ -282,7 +283,8 @@ def main():
             count = write_programme(sub / "programs" / prog, short.split(" (")[0], year, conf, hosts[conf][0], items, who)
             papers += count
             links = [i[4] for i in items if i[4]]
-            web = next((k for k in links if f"{conf}.cc" in k), None) or next((k for k in links if not PAPER_LINK.search(k)), "")
+            web = next((k for k in links if f"{conf}.cc" in k), None) or next((k for k in links if not PAPER_LINK.search(k)), "") \
+                or next((i[4] for i in items if i[0] == "organizer"), "")      # the book of the workshop
             eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
                         "web": web, "program": prog, "papers": count})
         total += papers

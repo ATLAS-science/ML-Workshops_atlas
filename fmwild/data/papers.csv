@@ -1,13 +1,110 @@
 edition,year,kind,title,people,session,track,programme
-1,2025,paper,Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning,Yuxiao Qu; Matthew Y. R. Yang; Amrith Setlur; Lewis Tunstall; Edward Emanuel Beeching; Ruslan Salakhutdinov; Aviral Kumar,,,fmwild2025.txt
-1,2025,paper,CARROT: A Cost Aware Rate Optimal Router,Seamus Somerstep; Felipe Maia Polo; Allysson Flavio Melo de Oliveira; Prattyush Mangal; Mírian Silva; Onkar Bhardwaj; Mikhail Yurochkin; Subha Maity,,,fmwild2025.txt
-1,2025,paper,DeltaProduct: Increasing the Expressivity of DeltaNet Through Products of Householders,Julien Siems; Timur Carstensen; Arber Zela; Frank Hutter; Massimiliano Pontil; Riccardo Grazzi,,,fmwild2025.txt
-1,2025,paper,Reliable and Efficient Amortized Model-based Evaluation,Sang T. Truong; Yuheng Tu; Percy Liang; Bo Li; Sanmi Koyejo,,,fmwild2025.txt
-1,2025,paper,Demystifying Long Chain-of-Thought Reasoning in LLMs,Edward Y. Chang; Yuxuan Tong; Morry Niu; Graham Neubig; Xiang Yue,,,fmwild2025.txt
-1,2025,paper,Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation,Mufei Li; Siqi Miao; Pan Li,,,fmwild2025.txt
-1,2025,paper,RoboMorph: Evolving Robot Morphology using Large Language Models,Kevin Qiu; Krzysztof Ciebiera; Pawel Fijalkowski; Marek Cygan; Lukasz Kucinski,,,fmwild2025.txt
-1,2025,paper,Geneshift: Impact of different scenario shift on Jailbreaking LLM,Tianyi Wu; Zhiwei Xue; Yue Liu; Jiaheng Zhang; Bryan Hooi; See-Kiong Ng,,,fmwild2025.txt
-1,2025,session,Talks and panels,,,,fmwild2025.txt
-1,2025,talk,Talk,René Vidal,Talks and panels,,fmwild2025.txt
-1,2025,session,Organizers,,,,fmwild2025.txt
-1,2025,talk,Organizing committee,Xinyu Yang (organizer); Huaxiu Yao (organizer); Mohit Bansal (organizer); Beidi Chen (organizer); Junlin Han (organizer); Pavel Izmailov (organizer); Jinqi Luo (organizer); Pang Wei Koh (organizer); Weijia Shi (organizer); Philip Torr (organizer); Songlin Yang (organizer); Luke Zettlemoyer (organizer); Jiaheng Zhang (organizer),Organizers,,fmwild2025.txt
+1,2024,paper,Vision-Language Models Provide Promptable Representations for Reinforcement Learning,William Chen; Oier Mees; Aviral Kumar; Sergey Levine,,,fmwild2024.txt
+1,2024,paper,When Do Language Models Need to Be Large?,Zhixun Chen; Yali Du; David Mguni,,,fmwild2024.txt
+1,2024,paper,Inference Performance Optimization for Large Language Models on CPUs,Pujiang He; Shan Zhou; Wenhuan Huang; Changqing Li; Duyi Wang; Bin Guo; Chen Meng; Sheng Gui; Weifei Yu; Yi Xie,,,fmwild2024.txt
+1,2024,paper,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data,Matthias Gerstgrasser; Rylan Schaeffer; Apratim Dey; Rafael Rafailov; Tomasz Korbak; Henry Sleight; Rajashree Agrawal; John Hughes; Dhruv Pai; Andrey Gromov; Dan Roberts; Diyi Yang; David Donoho; Sanmi Koyejo,,,fmwild2024.txt
+1,2024,paper,PLUTO: Pathology-Universal Transformer,Dinkar Juyal; Harshith Padigela; Chintan Shah; Daniel Shenker; Natalia Harguindeguy; Yi Liu; Blake Martin; Yibo Zhang; Michael Nercessian; Miles Markey; Isaac Finberg; Kelsey Luu; Daniel Borders; Syed Ashar Javed; Emma Krause; Raymond Biju; Aashish Sood; Allen Ma; Jackson Nyman; John Shamshoian; Guillaume Chhor; Darpan Sanghavi; Marc Thibault; Limin Yu; Fedaa Najdawi; Jennifer Hipp; Darren Fahy; Benjamin Glass; Eric Walk; John Abel; Harsha pokkalla; Andrew Beck; Sean Grullon,,,fmwild2024.txt
+1,2024,paper,Unsupervised Feature Extraction from a Foundation Model Zoo for Cell Similarity Search in Oncological Microscopy Across Devices,Gabriel Kalweit; Anusha Klett; Mehdi Naouar; Jens Rahnfeld; Yannick Vogt; Diana Ramirez; Rebecca Berger; Jesus Afonso; Tanja Hartmann; Marie Follo; Michael Luebbert; Roland Mertelsmann; Evelyn Ullrich; Joschka Boedecker; Maria Kalweit,,,fmwild2024.txt
+1,2024,paper,The Effect of Data Corruption on Multimodal Long Form Responses,Daniel Kaplan; Alexis Roger; Mohamed Osman; Irina Rish,,,fmwild2024.txt
+1,2024,paper,Pretrained Hybrids with MAD Skills,Nicholas Roberts; Samuel Guo; Zhiqi Gao; Satya Sai Srinath Namburi GNVV; Sonia Cromp; Chengjun Wu; Chengyu Duan; Frederic Sala,,,fmwild2024.txt
+1,2024,paper,Model Breadcrumbs: Scalable Upcycling of Finetuned Foundation Models via Sparse Task Vectors Merging,MohammadReza Davari; Eugene Belilovsky,,,fmwild2024.txt
+1,2024,paper,Strong Copyright Protection for Language Models via Adaptive Model Fusion,Javier Abad; Konstantin Donhauser; Francesco Pinto; Fanny Yang,,,fmwild2024.txt
+1,2024,paper,FoMu-SSL: Foundation Model-Guided Multi-Sensor Self-Supervised Learning for Remote Sensing,Da Bin Seo; Haeji Jung; Jinkyu Kim,,,fmwild2024.txt
+1,2024,paper,A Critical Look At Tokenwise Reward-Guided Text Generation,Ahmad Rashid; Ruotian Wu; Julia Grosse; Agustinus Kristiadi; Pascal Poupart,,,fmwild2024.txt
+1,2024,paper,GROD: Enhancing Generalization of Transformer with Out-of-Distribution Detection,Yijin Zhou; Yu Guang Wang,,,fmwild2024.txt
+1,2024,paper,It Takes Two: On the Seamlessness between Reward and Policy Model in RLHF,TaiMing Lu; Lingfeng Shen; Xinyu Yang; Weiting Tan; Beidi Chen; Huaxiu Yao,,,fmwild2024.txt
+1,2024,paper,Open LLMs are Necessary for Private Adaptations and Outperform their Closed Alternatives,Vincent Hanke; Tom Blanchard; Franziska Boenisch; Iyiola Emmanuel Olatunji; Michael Backes; Adam Dziedzic,,,fmwild2024.txt
+1,2024,paper,Waterfall: Framework for Robust and Scalable Text Watermarking,Gregory Kang Ruey Lau; Xinyuan Niu; Hieu Dao; Jiangwei Chen; Chuan-Sheng Foo; Bryan Kian Hsiang Low,,,fmwild2024.txt
+1,2024,paper,OTTER: Effortless Label Distribution Adaptation of Zero-shot Models,Changho Shin; Jitian Zhao; Sonia Cromp; Harit Vishwakarma; Frederic Sala,,,fmwild2024.txt
+1,2024,paper,Towards Safe Large Language Models for Medicine,Tessa Han; Aounon Kumar; Chirag Agarwal; Himabindu Lakkaraju,,,fmwild2024.txt
+1,2024,paper,POST: A Framework for Privacy of Soft-prompt Transfer,Xun Wang; Jing Xu; Franziska Boenisch; Michael Backes; Adam Dziedzic,,,fmwild2024.txt
+1,2024,paper,Two-Level Test-Time Adaptation in Multimodal Learning,Jixiang Lei; Franz Pernkopf,,,fmwild2024.txt
+1,2024,paper,Jogging the Memory of Unlearned Models Through Targeted Relearning Attacks,Shengyuan Hu; Yiwei Fu; Steven Wu; Virginia Smith,,,fmwild2024.txt
+1,2024,paper,End-To-End Causal Effect Estimation from Unstructured Natural Language Data,Nikita Dhawan; Leonardo Cotta; Karen Ullrich; Rahul G. Krishnan; Chris Maddison,,,fmwild2024.txt
+1,2024,paper,On the Privacy Risks of Post-Hoc Explanations of Foundation Models,Catherine Huang; Martin Pawelczyk; Himabindu Lakkaraju,,,fmwild2024.txt
+1,2024,paper,An Empirical Study into Clustering of Unseen Datasets with Self-Supervised Foundation Models,Scott C. Lowe; Joakim Haurum; Sageev Oore; Thomas Moeslund; Graham Taylor,,,fmwild2024.txt
+1,2024,paper,Estimating Probability Densities of Tabular Data using a Transformer Model combined with Denoising Diffusion,Henry Leung; Jo Bovy; Joshua Speagle,,,fmwild2024.txt
+1,2024,paper,RouteFinder: Towards Foundation Models for Vehicle Routing Problems,Federico Berto; Chuanbo HUA; Nayeli Gast Zepeda; André Hottung; Niels Wouda; Leon Lan; Kevin Tierney; Jinkyoo Park,,,fmwild2024.txt
+1,2024,paper,TriLM vs FloatLM: Ternary LLMs are more Performant than Quantized FP16 LLMs,Ayush Kaushal; Tejas Vaidhya; Tejas Pandey; Aaryan Bhagat; Irina Rish,,,fmwild2024.txt
+1,2024,paper,Adaptive Concept Bottleneck for Foundation Models,Jihye Choi; Jayaram Raghuram; Sharon Li; Suman Banerjee; Somesh Jha,,,fmwild2024.txt
+1,2024,paper,Recursive Introspection: Teaching LLM Agents How to Self-Improve,Yuxiao Qu; Tianjun Zhang; Naman Garg; Aviral Kumar,,,fmwild2024.txt
+1,2024,paper,Domain-Aware Fine-Tuning of Foundation Models,Ugur Kaplan; Yumeng Li; Margret Keuper; Anna Khoreva; Dan Zhang,,,fmwild2024.txt
+1,2024,paper,Adversarially Robust CLIP Models Induce Better (Robust) Perceptual Metrics,Francesco Croce; Christian Schlarmann; Naman Singh; Matthias Hein,,,fmwild2024.txt
+1,2024,paper,Self-Control of LLM Behaviors by Compressing Suffix Gradient into Prefix Controller,Min Cai; Yuchen Zhang; Shichang Zhang; Fan Yin; Difan Zou; Yisong Yue; ziniu hu,,,fmwild2024.txt
+1,2024,paper,Instruction Tuning With Loss Over Instructions,zhengxiang shi; Adam Yang; Bin Wu; Laurence Aitchison; Emine Yilmaz; Aldo Lipani,,,fmwild2024.txt
+1,2024,paper,LoRD: Low-Rank Decomposition of Monolingual Code LLMs for One-Shot Compression,Ayush Kaushal; Tejas Vaidhya; Irina Rish,,,fmwild2024.txt
+1,2024,paper,On the Discrepancy and Connection between Memorization and Generation in Diffusion Models,Hanyu Wang; Yujin Han; Difan Zou,,,fmwild2024.txt
+1,2024,paper,Semantic Entropy Probes: Robust and Cheap Hallucination Detection in LLMs,Jiatong Han; Jannik Kossen; Muhammed Razzak; Lisa Schut; Shreshth Malik; Yarin Gal,,,fmwild2024.txt
+1,2024,paper,Test-Time Prototype Evolution for Generalizable Vision-Language Models,Ce Zhang; Simon Stepputtis; Katia Sycara; Yaqi Xie,,,fmwild2024.txt
+1,2024,paper,Bilingual Adaptation of Monolingual Foundation Models,Gurpreet Gosal; Yishi Xu; Gokulakrishnan Ramakrishnan; Rituraj Joshi; Avraham Sheinin; Zhiming Chen; Biswajit Mishra; Sunil Sahu; Neha Sengupta; Natalia Vassilieva; Joel Hestness; Samujjwal Ghosh; Bokang Jia; Onkar Pandit; Satheesh Katipomu; Samta Kamboj; Rahul Pal; Parvez Mullah; Soundar Doraiswamy; Karim Chami; Preslav Nakov,,,fmwild2024.txt
+1,2024,paper,$\mathbb{X}$-Sample Contrastive Loss: Improving Contrastive Learning with Sample Similarity Graphs,Vlad Sobal; Mark Ibrahim; Randall Balestriero; Vivien Cabannnes; Diane Bouchacourt; Pietro Astolfi; Kyunghyun Cho; Yann LeCun,,,fmwild2024.txt
+1,2024,paper,CARES: A Comprehensive Benchmark of Trustworthiness in Medical Vision Language Models,Peng Xia; Ze Chen; Juanxi Tian; Gong Yangrui; Ruibo Hou; Yue Xu; Zhenbang Wu; Zhiyuan Fan; Yiyang Zhou; Kangyu Zhu; Wenhao Zheng; Zhaoyang Wang; Xiao Wang; Xuchao Zhang; Chetan Bansal; Marc Niethammer; Junzhou Huang; Hongtu Zhu; Yun Li; Jimeng Sun; Zongyuan Ge; Gang Li; James Zou; Huaxiu Yao,,,fmwild2024.txt
+1,2024,paper,SEE-2-SOUND: Zero-Shot Spatial Environment-to-Spatial Sound,Rishit Dagli; Shivesh Prakash; Robert Wu; Houman Khosravani,,,fmwild2024.txt
+1,2024,paper,LLM Task Interference: Impact of Task-Switch in Conversational History,Akash Gupta; Ivaxi Sheth; Vyas Raina; Mark Gales; Mario Fritz,,,fmwild2024.txt
+1,2024,paper,Projected Language Models: A Large Model Pre-Segmented Into Smaller Ones,David Grangier; Angelos Katharopoulos; Pierre Ablin; Awni Hannun,,,fmwild2024.txt
+1,2024,paper,Private Fine-tuning of Large Language Models with Zeroth-order Optimization,Xinyu Tang; Ashwinee Panda; Milad Nasr; Saeed Mahloujifar; Prateek Mittal,,,fmwild2024.txt
+1,2024,paper,BUILD: Buffer-free Incremental Learning with OOD Detection for the Wild,Srishti Gupta; Daniele Angioni; Lea Schönherr; Ambra Demontis; Battista Biggio,,,fmwild2024.txt
+1,2024,paper,Improving GFlowNets for Text-to-Image Diffusion Alignment,Dinghuai Zhang; Yizhe Zhang; Jiatao Gu; Ruixiang ZHANG; Joshua M Susskind; Navdeep Jaitly; Shuangfei Zhai,,,fmwild2024.txt
+1,2024,paper,Zero-Shot Generalization of GNNs over Distinct Attribute Domains,Yangyi Shen; Beatrice Bevilacqua; Joshua Robinson; Charilaos Kanatsoulis; Jure Leskovec; Bruno Ribeiro,,,fmwild2024.txt
+1,2024,paper,Improving Graph-Language Alignment with Hierarchical Graph Tokenization,Yongqiang Chen; QUANMING YAO; Juzheng Zhang; James Cheng; Yatao Bian,,,fmwild2024.txt
+1,2024,paper,Federated Fine-Tuning of Vision Foundation Models via Probabilistic Masking,Vasileios Tsouvalas; Yuki Asano; Aaqib Saeed,,,fmwild2024.txt
+1,2024,paper,Benchmarking Robust Self-Supervised Learning Across Diverse Downstream Tasks,Antoni Kowalczuk; Jan Dubiński; Atiyeh Ashari; yi sui; George Stein; Jiapeng Wu; Jesse Cresswell; Franziska Boenisch; Adam Dziedzic,,,fmwild2024.txt
+1,2024,paper,Black-Box Detection of Language Model Watermarks,Thibaud Gloaguen; Nikola Jovanović; Robin Staab; Martin Vechev,,,fmwild2024.txt
+1,2024,paper,ExPLoRA: Parameter-Efficient Extended Pre-Training to Adapt Vision Transformers under Domain Shifts,Samar Khanna; Medhanie Irgau; David Lobell; Stefano Ermon,,,fmwild2024.txt
+1,2024,paper,AdaptiveBackdoor: Backdoored Language Model Agents that Detect Human Overseers,Heng Wang; Ruiqi Zhong; Jiaxin Wen; Jacob Steinhardt,,,fmwild2024.txt
+1,2024,paper,Language Model-In-The-Loop: Data Optimal Approach to Recommend Actions in Text Games,Arjun V SS; Prasanna Parthasarathi; Janarthanan Rajendran; Sarath Chandar,,,fmwild2024.txt
+1,2024,paper,Understanding the Role of Functional Diversity in Weight-Ensembling with Ingredient Selection and Multidimensional Scaling,Alex Rojas; David Alvarez-Melis,,,fmwild2024.txt
+1,2024,paper,ContextCite: Attributing Model Generation to Context,Benjamin Cohen-Wang; Harshay Shah; Kristian Georgiev; Aleksander Madry,,,fmwild2024.txt
+1,2024,paper,"DistilDIRE: A Small, Fast, Cheap and Lightweight Diffusion Synthesized Deepfake Detection",Yewon Lim; Changyeon Lee; Ah Young Kim; Oren Etzioni,,,fmwild2024.txt
+1,2024,paper,An Auditing Test to Detect Behavioral Shift in Language Models,Leo Richter; Nitin Agrawal; Xuanli He; Pasquale Minervini; Matt Kusner,,,fmwild2024.txt
+1,2024,paper,Quantum 3D Visual Grounding: A Step Towards Quantum-inspired AI-Visualization,Adib Bazgir; Rama Madugula; Yuwen Zhang,,,fmwild2024.txt
+1,2024,paper,Adapting LLM Agents with Universal Feedback in Communication,Kuan Wang; Yadong Lu; Michael Santacroce; Yeyun Gong; Chao Zhang; Yelong Shen,,,fmwild2024.txt
+1,2024,paper,Code Agents are State of The Art Software Testers,Niels Mündler; Mark Müller; Jingxuan He; Martin Vechev,,,fmwild2024.txt
+1,2024,paper,Out-Of-Context Prompting Boosts Fairness and Robustness in Large Language Model Predictions,Leonardo Cotta; Chris Maddison,,,fmwild2024.txt
+1,2024,paper,Evaluation of RAG Metrics for Question Answering in the Telecom Domain,Sujoy Roychowdhury; Sumit Soman; Ranjani H G; Neeraj Gunda; Vansh Chhabra; Sai Krishna Bala,,,fmwild2024.txt
+1,2024,paper,Extracting Training Data from Document-Based VQA Models,Francesco Pinto; Nathalie Rauschmayr; Florian Tramer; Phil Torr; Federico Tombari,,,fmwild2024.txt
+1,2024,paper,Privacy Auditing of Large Language Models,Ashwinee Panda; Xinyu Tang; Milad Nasr; Christopher A. Choquette Choo; Prateek Mittal,,,fmwild2024.txt
+1,2024,paper,"USCILab3D: A Large-scale, Long-term, Semantically Annotated Outdoor Dataset",Kiran Lekkala; Henghui Bao; Peixu Cai; Wei Lim; Chen Liu; Laurent Itti,,,fmwild2024.txt
+1,2024,paper,Merging Improves Self-Critique Against Jailbreak Attacks,Víctor Gallego,,,fmwild2024.txt
+1,2024,paper,CharED: Character-wise Ensemble Decoding for Large Language Models,Kevin Gu; Eva Tuecke; Dmitriy Katz; Raya Horesh; David Alvarez-Melis; Mikhail Yurochkin,,,fmwild2024.txt
+1,2024,paper,MJ-Bench: Is Your Multimodal Reward Model Really a Good Judge?,Zhaorun Chen; Yichao Du; Zichen Wen; Yiyang Zhou; Chenhang Cui; Zhenzhen Weng; Haoqin Tu; Chaoqi Wang; Zhengwei Tong; Leria HUANG; Canyu Chen; Qinghao Ye; Zhihong Zhu; Yuqing Zhang; Jiawei Zhou; Zhuokai Zhao; Rafael Rafailov; Chelsea Finn; Huaxiu Yao,,,fmwild2024.txt
+1,2024,paper,Extrapolative Protein Design through Triplet-based Preference Learning,Mostafa Karimi; Sharmi Banerjee; Tommi Jaakkola; Bella Dubrov; Shang Shang; Ron Benson,,,fmwild2024.txt
+1,2024,paper,LIFTED: Multimodal Mixture-of-Experts for Clinical Trial Outcome Prediction,Wenhao Zheng; Dongshen Peng; Hongxia Xu; Yun Li; Hongtu Zhu; Tianfan Fu; Huaxiu Yao,,,fmwild2024.txt
+1,2024,paper,RNR: Teaching Large Language Models to Follow Roles and Rules,Kuan Wang; Alexander Bukharin; Haoming Jiang; Qingyu Yin; Zhengyang Wang; Tuo Zhao; Jingbo Shang; Chao Zhang; Bing Yin; Xian Li; Jianshu Chen; Shiyang Li,,,fmwild2024.txt
+1,2024,paper,Unveiling CLIP Dynamics: Linear Mode Connectivity and Generalization,Alireza Abdollahpourrostam; Amartya Sanyal; Seyed-Mohsen Moosavi-Dezfooli,,,fmwild2024.txt
+1,2024,paper,TimeDiT: General-purpose Diffusion Transformers for Time Series Foundation Model,Defu Cao; Wen Ye; Yan Liu,,,fmwild2024.txt
+1,2024,paper,Rapid Switching and Multi-Adapter Fusion via Sparse High Rank Adapters,Kartikeya Bhardwaj; Nilesh Prasad Pandey; Sweta Priyadarshi; Viswanath Ganapathy; Rafael Esteves; Shreya Kadambi; Shubhankar Borse; Paul Whatmough; Risheek Garrepalli; Marinus van Baalen; Harris Teague; Markus Nagel,,,fmwild2024.txt
+1,2024,paper,"Split, Unlearn, Merge: Leveraging Data Attributes for More Effective Unlearning in LLMs",Swanand Kadhe; Farhan Ahmed; Dennis Wei; Nathalie Baracaldo; Inkit Padhi,,,fmwild2024.txt
+1,2024,paper,Efficient Evolutionary Search over Chemical Space with Large Language Models,Haorui Wang; Marta Skreta; Yuanqi Du; Wenhao Gao; Lingkai Kong; Cher-Tian Ser; Felix Strieth-Kalthoff; Chenru Duan; Yuchen Zhuang; Yue Yu; Yanqiao Zhu; Alan Aspuru-Guzik; Kirill Neklyudov; Chao Zhang,,,fmwild2024.txt
+1,2024,paper,Evaluating Self-Supervised Foundation Models in Holographic Imaging,Silas Dietler; Yanick Zeder; Elias Graf; Kilian Koch; Andreas Schwendimann; Tommaso Bendinelli,,,fmwild2024.txt
+1,2024,paper,In Search of Forgotten Domain Generalization,Prasanna Mayilvahanan; Roland S. Zimmermann; Thaddäus Wiedemer; Evgenia Rusak; Attila Juhos; Matthias Bethge; Wieland Brendel,,,fmwild2024.txt
+1,2024,paper,Calibrated Self-Rewarding Vision Language Models,Yiyang Zhou; Zhiyuan Fan; Dongjie Cheng; Sihan Yang; Zhaorun Chen; Chenhang Cui; xiyao wang; Yun Li; Linjun Zhang; Huaxiu Yao,,,fmwild2024.txt
+1,2024,paper,MoRe Fine-Tuning with 10x Fewer Parameters,Wenxuan Tan; Nicholas Roberts; Tzu-Heng Huang; Jitian Zhao; John Cooper; Samuel Guo; Chengyu Duan; Frederic Sala,,,fmwild2024.txt
+1,2024,paper,Leveraging Generative Foundation Models for Domain Generalization,Sobhan Hemati; Mahdi Beitollahi; Amir Estiri; Bassel Al Omari; Xi Chen; Guojun Zhang,,,fmwild2024.txt
+1,2024,paper,Dual Risk Minimization for Robust Fine-tuning of Zero-Shot Models,Kaican Li; Weiyan XIE; Ricardo Silva; Nevin Zhang,,,fmwild2024.txt
+1,2024,paper,In-Context Learning Improves Compositional Understanding of Vision-Language Models,Matteo Nulli; Anesa Ibrahimi; Avik Pal; Hoshe Lee; Ivona Najdenkoska,,,fmwild2024.txt
+1,2024,paper,Combining Pre-trained LoRA Modules Improves Few-shot Adaptation of Foundation Models to New Tasks,Nader Asadi; Mahdi Beitollahi; Yasser Khalil; Yinchuan Li; Guojun Zhang; Xi Chen,,,fmwild2024.txt
+1,2024,paper,Not Just Pretty Pictures: Toward Interventional Data Augmentation Using Text-to-Image Generators,Jianhao Yuan; Francesco Pinto; Adam Davies; Phil Torr,,,fmwild2024.txt
+1,2024,paper,DigiRL: Training In-The-Wild Device-Control Agents with Autonomous Reinforcement Learning,Hao Bai; Yifei Zhou; Mert Cemri; Jiayi Pan; Alane Suhr; Sergey Levine; Aviral Kumar,,,fmwild2024.txt
+1,2024,paper,InstructBooth: Instruction-following Personalized Text-to-Image Generation,Daewon Chae; Nokyung Park; Jinkyu Kim; Kimin Lee,,,fmwild2024.txt
+1,2024,paper,Finding NeMo: Localizing Neurons Responsible For Memorization in Diffusion Models,Lukas Struppek; Dominik Hintersdorf; Kristian Kersting; Adam Dziedzic; Franziska Boenisch,,,fmwild2024.txt
+1,2024,paper,"PanSAM: Zero-Shot, Prompt-Free Pancreas Segmentation in CT Imaging",Abolfazl Malekahmadi; Mohammad T. Teimuri Jervakani; Armin Behnamnia; Zahra Dehghanian; Amir Shamloo; Hamid R Rabiee,,,fmwild2024.txt
+1,2024,paper,Geometric Median Matching for Robust Data Pruning,Anish Acharya; Inderjit Dhillon; Sujay Sanghavi,,,fmwild2024.txt
+1,2024,paper,Data Mixture Inference: What do BPE Tokenizers Reveal about their Training Data?,Jonathan Hayase; Alisa Liu; Yejin Choi; Sewoong Oh; Noah Smith,,,fmwild2024.txt
+1,2024,paper,Parameter-Efficient Quantized Mixture-of-Experts Meets Vision-Language Instruction Tuning for Semiconductor Electron Micrograph Analysis,Sagar Srinivas Sakhinana; Sannidhi Geethan; Chidaksh Ravuru; Venkataramana Runkana,,,fmwild2024.txt
+1,2024,paper,Generalization vs. Memorization: Tracing Language Models' Capabilities Back to Pretraining Data,Antonis Antoniades; Xinyi Wang; Yanai Elazar; Alfonso Amayuelas; Alon Albalak; Kexun Zhang; William Wang,,,fmwild2024.txt
+1,2024,paper,VFA: Vision Frequency Analysis of Foundation Models and Human,Javad Bayazi; Md Rifat Arefin; Jocelyn Faubert; Irina Rish,,,fmwild2024.txt
+1,2024,session,Organizers,,,,fmwild2024.txt
+1,2024,talk,Organizing committee,Xinyu Yang (organizer); Bilge Acun (organizer); Kamalika Chaudhuri (organizer); Beidi Chen (organizer); Giulia Fanti (organizer); Junlin Han (organizer); Lianhui Qin (organizer); Shengbang Tong (organizer); Phil Torr (organizer); Hao Wang (organizer); Cathy Wu (organizer); Huaxiu Yao (organizer); James Zou (organizer),Organizers,,fmwild2024.txt
+2,2025,paper,Optimizing Test-Time Compute via Meta Reinforcement Fine-Tuning,Yuxiao Qu; Matthew Y. R. Yang; Amrith Setlur; Lewis Tunstall; Edward Emanuel Beeching; Ruslan Salakhutdinov; Aviral Kumar,,,fmwild2025.txt
+2,2025,paper,CARROT: A Cost Aware Rate Optimal Router,Seamus Somerstep; Felipe Maia Polo; Allysson Flavio Melo de Oliveira; Prattyush Mangal; Mírian Silva; Onkar Bhardwaj; Mikhail Yurochkin; Subha Maity,,,fmwild2025.txt
+2,2025,paper,DeltaProduct: Increasing the Expressivity of DeltaNet Through Products of Householders,Julien Siems; Timur Carstensen; Arber Zela; Frank Hutter; Massimiliano Pontil; Riccardo Grazzi,,,fmwild2025.txt
+2,2025,paper,Reliable and Efficient Amortized Model-based Evaluation,Sang T. Truong; Yuheng Tu; Percy Liang; Bo Li; Sanmi Koyejo,,,fmwild2025.txt
+2,2025,paper,Demystifying Long Chain-of-Thought Reasoning in LLMs,Edward Y. Chang; Yuxuan Tong; Morry Niu; Graham Neubig; Xiang Yue,,,fmwild2025.txt
+2,2025,paper,Simple is Effective: The Roles of Graphs and Large Language Models in Knowledge-Graph-Based Retrieval-Augmented Generation,Mufei Li; Siqi Miao; Pan Li,,,fmwild2025.txt
+2,2025,paper,RoboMorph: Evolving Robot Morphology using Large Language Models,Kevin Qiu; Krzysztof Ciebiera; Pawel Fijalkowski; Marek Cygan; Lukasz Kucinski,,,fmwild2025.txt
+2,2025,paper,Geneshift: Impact of different scenario shift on Jailbreaking LLM,Tianyi Wu; Zhiwei Xue; Yue Liu; Jiaheng Zhang; Bryan Hooi; See-Kiong Ng,,,fmwild2025.txt
+2,2025,session,Talks and panels,,,,fmwild2025.txt
+2,2025,talk,Talk,René Vidal,Talks and panels,,fmwild2025.txt
+2,2025,session,Organizers,,,,fmwild2025.txt
+2,2025,talk,Organizing committee,Xinyu Yang (organizer); Huaxiu Yao (organizer); Mohit Bansal (organizer); Beidi Chen (organizer); Junlin Han (organizer); Pavel Izmailov (organizer); Jinqi Luo (organizer); Pang Wei Koh (organizer); Weijia Shi (organizer); Phil Torr (organizer); Songlin Yang (organizer); Luke Zettlemoyer (organizer); Jiaheng Zhang (organizer),Organizers,,fmwild2025.txt

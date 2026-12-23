@@ -10,4 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66499", program: "realml2023.txt", checked: true, host: neurips}
+- {n: 1, year: 2020, dates: "July 13-18, 2020", place: "online", web: "https://icml.cc/virtual/2020/workshop/5745", program: "realml2020.txt", checked: true, host: icml}
+- {n: 2, year: 2022, dates: "July 17-23, 2022", place: "Baltimore, MD, USA", web: "https://icml.cc/virtual/2022/workshop/13456", program: "realml2022.txt", checked: true, host: icml}
+- {n: 3, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66499", program: "realml2023.txt", checked: true, host: neurips}

@@ -1,22 +1,50 @@
 edition,year,kind,title,people,session,track,programme
-1,2023,paper,Towards Evology: a Market Ecology Agent-Based Model of US Equity Mutual Funds II,Aymeric Vié; J. Doyne Farmer,,,ai4abm2023.txt
-1,2023,paper,About latent roles in forecasting players in team sports,Luca Scofano; Alessio Sampieri; Giuseppe Re; Matteo Almanza; Alessandro Panconesi; Fabio Galasso,,,ai4abm2023.txt
-1,2023,paper,Bayesian calibration of differentiable agent-based models,Arnau Quera-Bofarull; Ayush Chopra; Anisoara Calinescu; Michael J. Wooldridge; Joel Dyer,,,ai4abm2023.txt
-1,2023,paper,Agent Performing Autonomous Stock Trading under Good and Bad Situations,Yunfei Luo; Zhangqi Duan,,,ai4abm2023.txt
-1,2023,paper,Interpretable Reinforcement Learning via Neural Additive Models for Inventory Management,Julien Siems; Maximilian Schambach; Sebastian Schulze; Johannes S. Otterbach,,,ai4abm2023.txt
-1,2023,paper,Understanding the World to Solve Social Dilemmas using Multi-Agent Reinforcement Learning,Manuel Ríos; Nicanor Quijano; Luis Felipe Giraldo,,,ai4abm2023.txt
-1,2023,paper,SynthPop++: A Hybrid Framework for Generating A Country-scale Synthetic Population,Bhavesh Neekhra; Kshitij Kapoor; Debayan Gupta,,,ai4abm2023.txt
-1,2023,paper,Combining search strategies to improve performance in the calibration of economic ABMs,Aldo Glielmo; Marco Favorito; Debmallya Chanda; Domenico Delli Gatti,,,ai4abm2023.txt
-1,2023,session,Talks and panels,,,,ai4abm2023.txt
-1,2023,talk,Talk by Prof. Doyne Farmer (University of Oxford),Doyne Farmer,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Talk by Prof. Christopher Summerfield (University of Oxford / Google DeepMind) - Building a Sustainable Economy with Deep Reinforcement Learning,Christopher Summerfield,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Agent-based model introspection using differentiable probabilistic surrogates,Joel Dyer,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Robust Multi-Agent Reinforcement Learning Considering State Uncertainties,Sihong He,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Proposed Reinforcement Learning Microfoundations of Behavioral Phenomena Project,Brandon Kaplowitz,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Talk by Dr. Priya Donti (MIT / CCAI),Priya Donti,Talks and panels,,ai4abm2023.txt
-1,2023,talk,"Talk by Dr. Chris Rackauckas (MIT, Julia Computing)",Chris Rackauckas,Talks and panels,,ai4abm2023.txt
-1,2023,talk,"Talk by Dr Joshua E. Epstein (NYU) - Agent_Zero, Generative Social Science, and the Rational Actor",Joshua Epstein,Talks and panels,,ai4abm2023.txt
-1,2023,talk,Talk by Prof. Manuela Veloso (Carnegie Mellon University / JP Morgan),Manuela Veloso,Talks and panels,,ai4abm2023.txt
-1,2023,talk,A Robust and Constrained Multi-Agent Reinforcement Learning Method for Electric Vehicle Rebalancing in AMoD Systems,Sihong He,Talks and panels,,ai4abm2023.txt
-1,2023,session,Organizers,,,,ai4abm2023.txt
-1,2023,talk,Organizing committee,Christian Schroeder de Witt (organizer); Sumitra Ganesh (organizer); Anisoara Calinescu (organizer); Yang Zhang (organizer); Ayush Chopra (organizer); Swapneel Mehta (organizer); Pablo Samuel Castro (organizer); Jakob Foerster (organizer),Organizers,,ai4abm2023.txt
+1,2022,paper,Generating Diverse Cooperative Agents by Learning Incompatible Policies,Rujikorn Charakorn; Poramate Manoonpong; Nat Dilokthanakul,,,ai4abm2022.txt
+1,2022,paper,High Performance Simulation for Scalable Multi-Agent Reinforcement Learning,Jordan Langham-Lopez; Sebastian M. Schmon; Patrick Cannon,,,ai4abm2022.txt
+1,2022,paper,Calibrating Agent-based Models to Microdata with Graph Neural Networks,Joel Dyer; Patrick Cannon; J. Doyne Farmer; Sebastian M. Schmon,,,ai4abm2022.txt
+1,2022,paper,Low-Loss Subspace Compression for Clean Gains against Multi-Agent Backdoor Attacks,Siddhartha Datta; Nigel Shadbolt,,,ai4abm2022.txt
+1,2022,paper,Deep Learning-based Spatially Explicit Emulation of an Agent-Based Simulator for Pandemic in a City,Varun Madhavan; Adway Mitra; Partha Pratim Chakrabarti,,,ai4abm2022.txt
+1,2022,paper,Convergence and Price of Anarchy Guarantees of the Softmax Policy Gradient in Markov Potential Games,Dingyang Chen; Qi Zhang; Thinh T. Doan,,,ai4abm2022.txt
+1,2022,paper,A Variational Approach to Mutual Information-Based Coordination for Multi-Agent Reinforcement Learning,Woojun Kim; Whiyoung Jung; Myungsik Cho; Youngchul Sung,,,ai4abm2022.txt
+1,2022,paper,Risk Perspective Exploration in Distributional Reinforcement Learning,Jihwan Oh; Joonkee Kim; Se-Young Yun,,,ai4abm2022.txt
+1,2022,session,Talks and panels,,,,ai4abm2022.txt
+1,2022,talk,What will be the ImageNet moment for ABMs?,Stephan Zheng,Talks and panels,,ai4abm2022.txt
+1,2022,talk,The intersection of simulation-based inference and agent based modelling,Kyle Cranmer,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Reservoir Computing for Predicting Complex Network Dynamics,Michelle Girvan,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Adding AI to Agent-Based Models – Applications in infectious disease epidemiology,Theresa Reiker,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Evology: an Empirically-Calibrated Market Ecology Agent-Based Model for Trading Strategy Search,Aymeric Vie,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Exploring social theory integration in agent-based modelling using multi-objective grammatical evolution,Tuong Manh Vu,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Differentiable agent-based epidemiological modeling for end-to-end learning,Ayush Chopra,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Estimating Policy Functions in Payments Systems Using Reinforcement Learning,Pablo Samuel Castro,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Latent state estimation for agent-based models using data assimilation,Blas Kolic,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Physics-infused learning with ABM,Alexander Lavin,Talks and panels,,ai4abm2022.txt
+1,2022,talk,The StarCraft Multi-Agent Challenges+ : Learning of Sub-tasks and Environmental Benefits without Precise Reward Functions,Mingyu Kim,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Estimating the Impact of Coordinated Inauthentic Behavior on Content Recommendations in Social Networks,Swapneel Mehta,Talks and panels,,ai4abm2022.txt
+1,2022,talk,The AI Macroeconomy: A New Set of Benchmarks for Multiagent Reinforcement Learning Models,Brandon Kaplowitz,Talks and panels,,ai4abm2022.txt
+1,2022,talk,The Robustness of Inverse Reinforcement Learning,Ezgi Korkmaz,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Introducing our mentee,Aymeric Vie,Talks and panels,,ai4abm2022.txt
+1,2022,talk,Introducing our mentor,Yongli Zhu,Talks and panels,,ai4abm2022.txt
+1,2022,panel,Panel discussion,Christian Schroeder de Witt,Talks and panels,,ai4abm2022.txt
+1,2022,session,Organizers,,,,ai4abm2022.txt
+1,2022,talk,Organizing committee,Christian Schroeder (organizer); Yang Zhang (organizer); Anisoara Calinescu (organizer); Dylan Radovic (organizer); Prateek Gupta (organizer); Jakob Foerster (organizer),Organizers,,ai4abm2022.txt
+2,2023,paper,Towards Evology: a Market Ecology Agent-Based Model of US Equity Mutual Funds II,Aymeric Vie; J. Doyne Farmer,,,ai4abm2023.txt
+2,2023,paper,About latent roles in forecasting players in team sports,Luca Scofano; Alessio Sampieri; Giuseppe Re; Matteo Almanza; Alessandro Panconesi; Fabio Galasso,,,ai4abm2023.txt
+2,2023,paper,Bayesian calibration of differentiable agent-based models,Arnau Quera-Bofarull; Ayush Chopra; Anisoara Calinescu; Michael J. Wooldridge; Joel Dyer,,,ai4abm2023.txt
+2,2023,paper,Agent Performing Autonomous Stock Trading under Good and Bad Situations,Yunfei Luo; Zhangqi Duan,,,ai4abm2023.txt
+2,2023,paper,Interpretable Reinforcement Learning via Neural Additive Models for Inventory Management,Julien Siems; Maximilian Schambach; Sebastian Schulze; Johannes S. Otterbach,,,ai4abm2023.txt
+2,2023,paper,Understanding the World to Solve Social Dilemmas using Multi-Agent Reinforcement Learning,Manuel Ríos; Nicanor Quijano; Luis Felipe Giraldo,,,ai4abm2023.txt
+2,2023,paper,SynthPop++: A Hybrid Framework for Generating A Country-scale Synthetic Population,Bhavesh Neekhra; Kshitij Kapoor; Debayan Gupta,,,ai4abm2023.txt
+2,2023,paper,Combining search strategies to improve performance in the calibration of economic ABMs,Aldo Glielmo; Marco Favorito; Debmallya Chanda; Domenico Delli Gatti,,,ai4abm2023.txt
+2,2023,session,Talks and panels,,,,ai4abm2023.txt
+2,2023,talk,Talk by Prof. Doyne Farmer (University of Oxford),Doyne Farmer,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Talk by Prof. Christopher Summerfield (University of Oxford / Google DeepMind) - Building a Sustainable Economy with Deep Reinforcement Learning,Christopher Summerfield,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Agent-based model introspection using differentiable probabilistic surrogates,Joel Dyer,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Robust Multi-Agent Reinforcement Learning Considering State Uncertainties,Sihong He,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Proposed Reinforcement Learning Microfoundations of Behavioral Phenomena Project,Brandon Kaplowitz,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Talk by Dr. Priya Donti (MIT / CCAI),Priya Donti,Talks and panels,,ai4abm2023.txt
+2,2023,talk,"Talk by Dr. Chris Rackauckas (MIT, Julia Computing)",Chris Rackauckas,Talks and panels,,ai4abm2023.txt
+2,2023,talk,"Talk by Dr Joshua E. Epstein (NYU) - Agent_Zero, Generative Social Science, and the Rational Actor",Joshua Epstein,Talks and panels,,ai4abm2023.txt
+2,2023,talk,Talk by Prof. Manuela Veloso (Carnegie Mellon University / JP Morgan),Manuela Veloso,Talks and panels,,ai4abm2023.txt
+2,2023,talk,A Robust and Constrained Multi-Agent Reinforcement Learning Method for Electric Vehicle Rebalancing in AMoD Systems,Sihong He,Talks and panels,,ai4abm2023.txt
+2,2023,session,Organizers,,,,ai4abm2023.txt
+2,2023,talk,Organizing committee,Christian Schroeder de Witt (organizer); Sumitra Ganesh (organizer); Anisoara Calinescu (organizer); Yang Zhang (organizer); Ayush Chopra (organizer); Swapneel Mehta (organizer); Pablo Samuel Castro (organizer); Jakob Foerster (organizer),Organizers,,ai4abm2023.txt

@@ -12,4 +12,7 @@
 
 - {n: 1, year: 2015, dates: "December 7-12, 2015", place: "Montreal, Canada", web: "https://neurips.cc/Conferences/2015/Schedule?showEvent=4938", program: "tsw2015.txt", checked: true, host: neurips}
 - {n: 2, year: 2016, dates: "December 5-10, 2016", place: "Barcelona, Spain", web: "https://neurips.cc/Conferences/2016/Schedule?showEvent=6229", program: "tsw2016.txt", checked: true, host: neurips}
-- {n: 3, year: 2017, dates: "December 4-9, 2017", place: "Long Beach, CA, USA", web: "https://neurips.cc/Conferences/2017/Schedule?showEvent=8750", program: "tsw2017.txt", checked: true, host: neurips}
+- {n: 3, year: 2017, dates: "August 6-11, 2017", place: "Sydney, Australia", web: "https://icml.cc/Conferences/2017/Schedule?showEvent=17", program: "tsw2017icml.txt", checked: true, host: icml}
+- {n: 4, year: 2017, dates: "December 4-9, 2017", place: "Long Beach, CA, USA", web: "https://neurips.cc/Conferences/2017/Schedule?showEvent=8750", program: "tsw2017neurips.txt", checked: true, host: neurips}
+- {n: 5, year: 2019, dates: "June 9-15, 2019", place: "Long Beach, CA, USA", web: "https://icml.cc/Conferences/2019/Schedule?showEvent=3525", program: "tsw2019.txt", checked: true, host: icml}
+- {n: 6, year: 2021, dates: "July 18-24, 2021", place: "online", web: "https://icml.cc/virtual/2021/workshop/8375", program: "tsw2021.txt", checked: true, host: icml}

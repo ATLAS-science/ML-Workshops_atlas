@@ -1,0 +1,30 @@
+# AI4ABM 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13470 (read 2026-12-23)
+Generating Diverse Cooperative Agents by Learning Incompatible Policies | Rujikorn Charakorn {Rujikorn Charakorn Dblpcfhxdabf}; Poramate Manoonpong {Poramate Manoonpong Dblpihxcaba}; Nat Dilokthanakul {Nat Dilokthanakul Dblpbhjxcdbb}
+High Performance Simulation for Scalable Multi-Agent Reinforcement Learning | Jordan Langham-Lopez {Jordan Langham-Lopez Dblpdcexccde}; Sebastian M. Schmon {Sebastian M. Schmon Dblpcecxddce}; Patrick Cannon {Patrick Cannon Dblpdbdxcjih}
+Calibrating Agent-based Models to Microdata with Graph Neural Networks | Joel Dyer {Joel Dyer Dblpchbxidbf}; Patrick Cannon {Patrick Cannon Dblpdbdxcjih}; J. Doyne Farmer {J. Doyne Farmer Dblpecxbah}; Sebastian M. Schmon {Sebastian M. Schmon Dblpcecxddce}
+Low-Loss Subspace Compression for Clean Gains against Multi-Agent Backdoor Attacks | Siddhartha Datta {Siddhartha Datta Dblpehxcaih}; Nigel Shadbolt {Nigel Shadbolt Dblpsxnigelshadbolt}
+Deep Learning-based Spatially Explicit Emulation of an Agent-Based Simulator for Pandemic in a City | Varun Madhavan {Varun Madhavan Dblpcijxgbed}; Adway Mitra {Adway Mitra Dblpbcaxgibc}; Partha Pratim Chakrabarti {Partha Pratim Chakrabarti Dblpcxppchakrabarti}
+Convergence and Price of Anarchy Guarantees of the Softmax Policy Gradient in Markov Potential Games | Dingyang Chen {Dingyang Chen Dblpcbcxhfecyb}; Qi Zhang {Qi Zhang Dblpfcxdcdydi}; Thinh T. Doan {Thinh T. Doan Dblpbjdxdeab}
+A Variational Approach to Mutual Information-Based Coordination for Multi-Agent Reinforcement Learning | Woojun Kim {Woojun Kim Dblpcdgxejhe}; Whiyoung Jung {Whiyoung Jung Dblpcfgxbgec}; Myungsik Cho {Myungsik Cho Dblpcddxdjfj}; Youngchul Sung {Youngchul Sung Dblpbhxghji}
+Risk Perspective Exploration in Distributional Reinforcement Learning | Jihwan Oh {Jihwan Oh Dblpcahxheib}; Joonkee Kim {Joonkee Kim Dblpdcdxeggb}; Se-Young Yun {Se-Young Yun Dblpcdxiigc}
+@session Talks and panels |
+@talk What will be the ImageNet moment for ABMs? | Stephan Zheng {Stephan Zheng Dblpbhjxcedd}
+@talk The intersection of simulation-based inference and agent based modelling | Kyle Cranmer {Kyle Cranmer Dblpcgxdcjc}
+@talk Reservoir Computing for Predicting Complex Network Dynamics | Michelle Girvan {Michelle Girvan Dblpbdbxggdc}
+@talk Adding AI to Agent-Based Models – Applications in infectious disease epidemiology | Theresa Reiker
+@talk Evology: an Empirically-Calibrated Market Ecology Agent-Based Model for Trading Strategy Search | Aymeric Vie {Aymeric Vie Dblpbcfxhgci}
+@talk Exploring social theory integration in agent-based modelling using multi-objective grammatical evolution | Tuong Manh Vu {Tuong Manh Vu Dblpbecxebhd}
+@talk Differentiable agent-based epidemiological modeling for end-to-end learning | Ayush Chopra {Ayush Chopra Dblpbjfxfgac}
+@talk Estimating Policy Functions in Payments Systems Using Reinforcement Learning | Pablo Samuel Castro {Pablo Samuel Castro Dblpafxfeff}
+@talk Latent state estimation for agent-based models using data assimilation | Blas Kolic {Blas Kolic Dblpchbxieib}
+@talk Physics-infused learning with ABM | Alexander Lavin {Alexander Lavin Dblpbgdxbiai}
+@talk The StarCraft Multi-Agent Challenges+ : Learning of Sub-tasks and Environmental Benefits without Precise Reward Functions | Mingyu Kim {Mingyu Kim Dblpgexbagceyc}
+@talk Estimating the Impact of Coordinated Inauthentic Behavior on Content Recommendations in Social Networks | Swapneel Mehta {Swapneel Mehta Dblpccexhbdc}
+@talk The AI Macroeconomy: A New Set of Benchmarks for Multiagent Reinforcement Learning Models | Brandon Kaplowitz {Brandon Kaplowitz Dblpdffxeddj}
+@talk The Robustness of Inverse Reinforcement Learning | Ezgi Korkmaz {Ezgi Korkmaz Dblpdaaxhida}
+@talk Introducing our mentee | Aymeric Vie {Aymeric Vie Dblpbcfxhgci}
+@talk Introducing our mentor | Yongli Zhu {Yongli Zhu Dblphgxbhja}
+@panel Panel discussion | Christian Schroeder de Witt {Christian Schroeder de Witt Dblpbeexhide}
+@session Organizers |
+@talk Organizing committee | Christian Schroeder {Christian Schroeder Dblphhxhiib} [organizer]; Yang Zhang {Yang Zhang Dblpagxghif} [organizer]; Anisoara Calinescu {Anisoara Calinescu Dblphhxccah} [organizer]; Dylan Radovic [organizer]; Prateek Gupta {Prateek Gupta Dblpccxcbc} [organizer]; Jakob Foerster {Jakob Foerster Dblpbhgxfajf} [organizer]

@@ -1,6 +1,7 @@
 # Days and places of the conferences the workshops were held with.
 # conference	short	name	year	dates	place
 neurips	NeurIPS	Conference on Neural Information Processing Systems	2007	December 3-6, 2007	Vancouver, Canada
+neurips	NeurIPS	Conference on Neural Information Processing Systems	2013	December 5-8, 2013	Lake Tahoe, NV, USA
 neurips	NeurIPS	Conference on Neural Information Processing Systems	2014	December 8-13, 2014	Montreal, Canada
 neurips	NeurIPS	Conference on Neural Information Processing Systems	2015	December 7-12, 2015	Montreal, Canada
 neurips	NeurIPS	Conference on Neural Information Processing Systems	2016	December 5-10, 2016	Barcelona, Spain
@@ -22,4 +23,16 @@ iclr	ICLR	International Conference on Learning Representations	2023	May 1-5, 202
 iclr	ICLR	International Conference on Learning Representations	2024	May 7-11, 2024	Vienna, Austria
 iclr	ICLR	International Conference on Learning Representations	2025	April 24-28, 2025	Singapore
 iclr	ICLR	International Conference on Learning Representations	2026	April 23-27, 2026	Rio de Janeiro, Brazil
+icml	ICML	International Conference on Machine Learning	2005	August 7-11, 2005	Bonn, Germany
+icml	ICML	International Conference on Machine Learning	2008	July 5-9, 2008	Helsinki, Finland
+icml	ICML	International Conference on Machine Learning	2015	July 6-11, 2015	Lille, France
+icml	ICML	International Conference on Machine Learning	2017	August 6-11, 2017	Sydney, Australia
+icml	ICML	International Conference on Machine Learning	2019	June 9-15, 2019	Long Beach, CA, USA
+icml	ICML	International Conference on Machine Learning	2020	July 13-18, 2020	online
+icml	ICML	International Conference on Machine Learning	2021	July 18-24, 2021	online
+icml	ICML	International Conference on Machine Learning	2022	July 17-23, 2022	Baltimore, MD, USA
+icml	ICML	International Conference on Machine Learning	2023	July 23-29, 2023	Honolulu, HI, USA
+icml	ICML	International Conference on Machine Learning	2024	July 21-27, 2024	Vienna, Austria
+icml	ICML	International Conference on Machine Learning	2025	July 13-19, 2025	Vancouver, Canada
+icml	ICML	International Conference on Machine Learning	2026	July 6-11, 2026	Seoul, South Korea
 cvpr	CVPR	IEEE/CVF Conference on Computer Vision and Pattern Recognition	2024	June 16-22, 2024	Seattle, WA, USA

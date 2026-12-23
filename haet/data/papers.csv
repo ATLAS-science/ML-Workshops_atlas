@@ -1,3 +1,30 @@
 edition,year,kind,title,people,session,track,programme
 1,2021,session,Organizers,,,,haet2021.txt
-1,2021,talk,Organizing committee,Ghouthi Boukli Hacene (organizer); Vincent Gripon (organizer); François Leduc-Primeau (organizer); Vahid Partovi Nia (organizer); Fan Yang (organizer); Andreas Moshovos (organizer); Yoshua Bengio (organizer),Organizers,,haet2021.txt
+1,2021,talk,Organizing committee,Ghouthi BOUKLI HACENE (organizer); Vincent Gripon (organizer); François Leduc-Primeau (organizer); Vahid Partovi Nia (organizer); Fan Yang (organizer); Andreas Moshovos (organizer); Yoshua Bengio (organizer),Organizers,,haet2021.txt
+2,2022,paper,Not All Lotteries Are Made Equal,Surya Kant Sahu; Sai Mitheran; Somya Suhans Mahapatra,,,haet2022.txt
+2,2022,paper,Revisiting Architecture-aware Knowledge Distillation: Smaller Models and Faster Search,Taehyeon Kim; Heesoo Myeong; Se-Young Yun,,,haet2022.txt
+2,2022,paper,Efficient Fine-Tuning of Compressed Language Models with Learners,Danilo Vucetic; Mohammadreza Tayaranian; Maryam Zia; James J. Clark; Brett Meyer; Warren Gross,,,haet2022.txt
+2,2022,paper,Cut Inner Layers: A Structured Pruning Strategy for Efficient U-Net GANs,Bo-Kyeong Kim; Shinkook Choi; Hancheol Park,,,haet2022.txt
+2,2022,paper,A 28nm 8-bit Floating-Point CNN Training Processor with Hardware-Efficient Dynamic Sparsification and 4.7X Training Speedup,Shreyas Kolala Venkataramanaiah; Jian Meng; Han-Sok Suh; Injune Yeo; Jyotishman Saikia; Sai Kiran Cherupally; Yichi Zhang; Zhiru Zhang; Jae-sun Seo,,,haet2022.txt
+2,2022,paper,MobileTL: On-device Transfer Learning with Inverted Residual Blocks,Hung-Yueh Chiang; Natalia Frumkin; Feng Liang; Diana Marculescu,,,haet2022.txt
+2,2022,paper,Low-Bit DNN Training with Hardware-Efficient Stochastic Rounding Unit Design,Sung-En Chang; Geng Yuan; Alec Lu; Mengshu Sun; Yanyu Li; Xiaolong Ma; Yanyue Xie; Minghai Qin; Xue Lin; Zhenman Fang; Yanzhi Wang,,,haet2022.txt
+2,2022,paper,Investigating the Not-So-Obvious Effects of Structured Pruning,Hugo Tessier; Vincent Gripon; Mathieu Léonardon; Matthieu Arzel; David Bertrand; Thomas Hannagan,,,haet2022.txt
+2,2022,paper,OSDP: Optimal Sharded Data Parallel for Distributed Deep Learning,Youhe Jiang; Xupeng Miao; Xiaonan Nie; Bin Cui,,,haet2022.txt
+2,2022,paper,Studying the impact of magnitude pruning on contrastive learning methods,Francesco Corti; Rahim Entezari; Sara Hooker; Davide Bacciu; Olga Saukh,,,haet2022.txt
+2,2022,paper,RevBiFPN: The Fully Reversible Bidirectional Feature Pyramid Network,Vitaliy Chiley; Vithursan Thangarasa; Abhay Gupta; Anshul Samar; Joel Hestness; Dennis DeCoste,,,haet2022.txt
+2,2022,paper,Finding Structured Winning Tickets with Early Pruning,Udbhav Bamba; Devin Kwok; Gintare Karolina Dziugaite; David Rolnick,,,haet2022.txt
+2,2022,paper,Rethinking Pareto Frontier for Performance Evaluation of Deep Neural Networks,Vahid Partovi Nia; Alireza Ghaffari; Mahdi Zolnouri; Yvon Savaria,,,haet2022.txt
+2,2022,paper,GroupBERT: Enhanced Transformer Architecture with Efficient GroupedStructures,Ivan Chelombiev; Daniel Justus; Douglas Orr; Anastasia Dietrich; Frithjof Gressmann; Alexandros Koliousis; Carlo Luschi,,,haet2022.txt
+2,2022,paper,Principal Component Networks: Parameter Reduction Early in Training,Roger Waleffe; Theodoros Rekatsinas,,,haet2022.txt
+2,2022,paper,TT-PINN: A Tensor-Compressed Neural PDE Solver for Edge Computing,Ziyue Liu; Xinling Yu; Zheng Zhang,,,haet2022.txt
+2,2022,paper,Get the Random Number on the fly: A Low-Precision DNN Training Framework using Stochastic Rounding without the Random Number Generator,Geng Yuan; Sung-En Chang; Alec Lu; Jun Liu; Yanyu Li; Yushu Wu; Zhenglun Kong; Yanyue Xie; Peiyan Dong; Minghai Qin; Xiaolong Ma; Zhenman Fang; Yanzhi Wang,,,haet2022.txt
+2,2022,paper,Efficient Training of Deep Equilibrium Models,Bac Nguyen; Lukas Mauch,,,haet2022.txt
+2,2022,paper,Locally Supervised Learning with Periodic Global Guidance,Hasnain Irshad Bhatti; Jaekyun Moon,,,haet2022.txt
+2,2022,paper,TrimBERT: Tailoring BERT for Trade-offs,Sharath Nittur Sridhar; Anthony Sarah; Sairam Sundaresan,,,haet2022.txt
+2,2022,paper,QReg: On Regularization Effects of Quantization,MohammadHossein AskariHemmat; Reyhane Askari Hemmat; Alexander Hoffman; Ivan Lazarevich; Ehsan Saboori; Olivier Mastropietro; Sudhakar Sah; Yvon Savaria; Jean-Pierre David,,,haet2022.txt
+2,2022,paper,MCTensor: A High-Precision Deep Learning Library with Multi-Component Floating-Point,Tao Yu; Wentao Guo; Canal Li; Tiancheng Yuan; Christopher De Sa,,,haet2022.txt
+2,2022,paper,FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness,Tri Dao; Daniel Y Fu; Stefano Ermon; Atri Rudra; Christopher Re,,,haet2022.txt
+2,2022,session,Talks and panels,,,,haet2022.txt
+2,2022,talk,Energy-aware Network Operator Search in Deep Neural Networks,Shamma Nasrin,Talks and panels,,haet2022.txt
+2,2022,session,Organizers,,,,haet2022.txt
+2,2022,talk,Organizing committee,Gonçalo Mordido (organizer); Yoshua Bengio (organizer); Ghouthi BOUKLI HACENE (organizer); Vincent Gripon (organizer); François Leduc-Primeau (organizer); Vahid Partovi Nia (organizer); Julie Grollier (organizer),Organizers,,haet2022.txt

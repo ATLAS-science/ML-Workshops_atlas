@@ -1,0 +1,36 @@
+# SRML 2021, held with ICML 2021
+# source: https://icml.cc/virtual/2021/workshop/8347 (read 2026-12-23)
+Detecting and Quantifying Malicious Activity with Simulation-based Inference | Andrew Gambardella {Andrew Gambardella Dblpcdjxebjg}; Naeemullah Khan {Naeemullah Khan Dblpbgjxehjb}; Phil Torr {Phil Torr Dblptxphiliphstorr}; Atilim Gunes Baydin {Atilim Gunes Baydin Dblpdhxdcfi}
+Flexible Interpretability through Optimizable Counterfactual Explanations for Tree Ensembles | Ana Lucic {Ana Lucic Dblpbgaxhgbb}; Harrie Oosterhuis {Harrie Oosterhuis Dblpbggxdaeb}; Hinda Haned {Hinda Haned Dblpceexcach}; Maarten de Rijke {Maarten de Rijke Dblprxmdrijke}
+Have the Cake and Eat It Too? Higher Accuracy and Less Expense when Using Multi-label ML APIs Online | Lingjiao Chen {Lingjiao Chen Dblpbdbxggdi}; James Zou {James Zou Dblphcxidjj}; Matei Zaharia {Matei Zaharia Dblpdgxcbdd}
+Diverse and Amortised Counterfactual Explanations for Uncertainty Estimates | Dan Ley {Dan Ley Dblpcjaxbdgj}; Umang Bhatt {Umang Bhatt Dblpcahxhjff}; Adrian Weller {Adrian Weller Dblphdxidce}
+Strategic Instrumental Variable Regression: Recovering Causal Relationships From Strategic Responses | Keegan Harris {Keegan Harris Dblpcjexfaee}; Dung Ngo {Dung Ngo Dblpcjgxidhj}; Logan Stapleton {Logan Stapleton Dblpcebxjhid}; Hoda Heidari {Hoda Heidari Dblpahxjdhh}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Stateful Strategic Regression | Keegan Harris {Keegan Harris Dblpcjexfaee}; Hoda Heidari {Hoda Heidari Dblpahxjdhh}; Steven Wu {Steven Wu Dblpbdhxidfa}
+Machine Learning API Shift Assessments: Change is Coming! | Lingjiao Chen {Lingjiao Chen Dblpbdbxggdi}; James Zou {James Zou Dblphcxidjj}; Matei Zaharia {Matei Zaharia Dblpdgxcbdd}
+Improving Adversarial Robustness in 3D Point Cloud Classification via Self-Supervisions | Jiachen Sun {Jiachen Sun Dblpbhexjjgh}; yulong cao {yulong cao Dblpcahxgfhg}; Christopher Choy; Zhiding Yu {Zhiding Yu Dblpghxfdig}; Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}; Zhuoqing Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}
+Fairness in Missing Data Imputation | Yiliang Zhang {Yiliang Zhang Dblpcgixcgej}; Qi Long {Qi Long Dblpehxhdca}
+Towards a Unified Framework for Fair and Stable Graph Representation Learning | Chirag Agarwal {Chirag Agarwal Dblpbhdxiicb}; Hima Lakkaraju {Hima Lakkaraju Dblpgixjdhg}; Marinka Zitnik {Marinka Zitnik Dblpfdxbbchh}
+Stateful Performative Gradient Descent | Zachary Izzo {Zachary Izzo Dblpcfjxcbbh}; James Zou {James Zou Dblphcxidjj}; Lexing Ying {Lexing Ying Dblpgixdjef}
+FERMI: Fair Empirical Risk Minimization Via Exponential Rényi Mutual Information | Andrew Lowy {Andrew Lowy Dblpcifxfdbe}; Rakesh Pavan {Rakesh Pavan Dblpcigxfdcb}; Sina Baharlouei {Sina Baharlouei Dblpcedxgjha}; Meisam Razaviyayn {Meisam Razaviyayn Dblpedxifhh}; Ahmad Beirami {Ahmad Beirami Dblpebxjdgh}
+Robust Counterfactual Explanations for Privacy-Preserving SVM | Rami Mochaourab {Rami Mochaourab Dblpgexgech}; Panagiotis Papapetrou {Panagiotis Papapetrou Dblpfjxdibe}
+Auditing AI models for Verified Deployment under Semantic Specifications | Homanga Bharadhwaj {Homanga Bharadhwaj Dblpccdxfiec}; De-An Huang {De-An Huang Dblpbbjxaddf}; Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}; Anima Anandkumar {Anima Anandkumar Dblpcfxbfcj}; Animesh Garg {Animesh Garg Dblpbcdxfhci}
+Towards Quantifying the Carbon Emissions of Differentially Private Machine Learning | Rakshit Naidu {Rakshit Naidu Dblpcgixfiai}; Harshita Diddee {Harshita Diddee Dblpciaxiiii}; Ajinkya Mulay {Ajinkya Mulay Dblpdbaxbfcb}; Vardhan Aleti; Krithika Ramesh {Krithika Ramesh Dblpcffxcbdg}; Ahmed Zamzam {Ahmed Zamzam Dblpbfixehgf}
+Delving into the Remote Adversarial Patch in Semantic Segmentation | yulong cao {yulong cao Dblpcahxgfhg}; Jiachen Sun {Jiachen Sun Dblpbhexjjgh}; Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}; Qi Chen; Zhuoqing Morley Mao {Zhuoqing Morley Mao Dblpjbxfie}
+Do Humans Trust Advice More if it Comes from AI? An Analysis of Human-AI Interactions | Kailas Vodrahalli {Kailas Vodrahalli Dblpcdaxifgh}; James Zou {James Zou Dblphcxidjj}
+Towards Explainable and Fair Supervised Learning | Aarshee Mishra {Aarshee Mishra Dblpccjxajif}; Nicholas Perello {Nicholas Perello Dblpdajxgbde}; Przemyslaw Grabowicz
+Are You Man Enough? Even Fair Algorithms Conform to Societal Norms | Myra Cheng {Myra Cheng Dblpccgxhagh}; Maria De-Arteaga {Maria De-Arteaga Dblpbfaxfbee}; Lester Mackey {Lester Mackey Dblpafxcjgb}; Adam Tauman Kalai {Adam Tauman Kalai Dblpkxadamtaumankalai}
+Margin-distancing for safe model explanation | Tom Yan {Tom Yan Dblpcbdxhdcd}; Chicheng Zhang {Chicheng Zhang Dblpbejxceac}
+CrossWalk: Fairness-enhanced Node Representation Learning | Ahmad Khajehnejad {Ahmad Khajehnejad Dblpcjcxdgja}; Moein Khajehnejad {Moein Khajehnejad Dblpbiixgcdi}; Krishna Gummadi {Krishna Gummadi Dblpgxpkrishnagummadi}; Adrian Weller {Adrian Weller Dblphdxidce}; Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}
+An Empirical Investigation of Learning from Biased Toxicity Labels | Neel Nanda {Neel Nanda Dblpcifxgdij}; Jonathan Uesato {Jonathan Uesato Dblpbjixbcji}; Sven Gowal {Sven Gowal Dblphfxidgi}
+Statistical Guarantees for Fairness Aware Plug-In Algorithms | Drona Khurana {Drona Khurana Dblpchexaicj}; Srinivasan Ravichandran {Srinivasan Ravichandran Dblpchexbbcb}; Sparsh Jain {Sparsh Jain Dblpcjixafdi}; Narayanan Edakunni {Narayanan Edakunni Dblpdaxhbid}
+Adversarial Stacked Auto-Encoders for Fair Representation Learning | Patrik Joslin Kenfack {Patrik Joslin Kenfack Dblpcgexbiag}; Adil Khan {Adil Khan Dblpffxgidhyb}; Rasheed Hussain {Rasheed Hussain Dblpgixhgda}
+@session Talks and panels |
+@talk Anima Anandkumar. Opening remarks | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Jun Zhu. Understand and Benchmark Adversarial Robustness of Deep Learning | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Olga Russakovsky. Revealing, Quantifying, Analyzing and Mitigating Bias in Visual Recognition | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Nicolas Papernot. What Does it Mean for ML to be Trustworthy | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Machine Learning API Shift Assessments | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Kai-Wei Chang. Societal Bias in Language Generation | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh}
+@talk Should Altruistic Benchmarks be the Default in Machine Learning? | Marius Hobbhahn {Marius Hobbhahn Dblpcgaxaadj}
+@session Organizers |
+@talk Organizing committee | Chaowei Xiao {Chaowei Xiao Dblpbfaxddbh} [organizer]; Animashree Anandkumar {Anima Anandkumar Dblpcfxbfcj} [organizer]; Mingyan Liu {Mingyan Liu Dblpjhxfhcf} [organizer]; Dawn Song {Dawn Song Dblpsxdxsong} [organizer]; Raquel Urtasun {Raquel Urtasun Dblpuxraquelurtasun} [organizer]; Jieyu Zhao {Jieyu Zhao Dblpfjxcdhjyb} [organizer]; Xueru Zhang {Xueru Zhang Dblpfbxihgb} [organizer]; Cihang Xie {Cihang Xie Dblpbhfxddgg} [organizer]; Xinyun Chen {Xinyun Chen Dblpadxiejf} [organizer]; Bo Li {Bo Li Dblpfaxdeacycg} [organizer]

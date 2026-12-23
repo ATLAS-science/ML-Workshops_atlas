@@ -10,7 +10,7 @@ site: https://atlas-science.github.io/ML-Workshops_atlas/aiwild/
 intro: >-
   Every circle is a person who took part in AIWILD (Agents in the Wild: Safety, Security, and Beyond).
   It is about safety of programs that act alone.
-  It was held together with ICLR, the International Conference on Learning Representations (2026), and has its own organizers and programme committee.
+  It was held together with ICLR, the International Conference on Learning Representations (2026) and ICML, the International Conference on Machine Learning (2026), and has its own organizers and programme committee.
   A line joins two people who wrote a paper together; a thicker line means more joint papers.
   The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
   dblp, the computer science bibliography, which gives every author an id of their own.
@@ -18,7 +18,7 @@ intro: >-
 # the page shows it only when the button "Suggestions & corrections" is pressed
 contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
 gaps: >-
-  Not complete yet: the workshops held with other conferences than ICLR.
+  Not complete yet: the workshops held with other conferences than ICLR and ICML.
 talks_note: >-
   Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
   see in the list “Show”.

@@ -1,0 +1,18 @@
+# EIML 2026, held with ICML 2026
+# source: https://icml.cc/virtual/2026/workshop/54075 (read 2026-12-23)
+What Does Disagreement Mean? A Semantic Identifiability Frontier for Pairwise Preference Learning | Manoj Saravanan {Manoj Saravanan Dblpecfxcbgh}; Rohit Kumar Salla {Rohit Kumar Salla Dblpecfxaagg}; Shrikar R Kota {Shrikar R Kota Dblpecexihea}
+On the Epistemic Uncertainty of Overparametrized Neural Networks | David Rügamer {David Rügamer Dblpccaxffga}
+Decomposing Epistemic Uncertainty for Causal Decision Making | Md Musfiqur Rahman {Md Musfiqur Rahman Dblpcejxcdgj}; Ziwei Jiang {Ziwei Jiang Dblpccjxgeai}; Hilaf Hasson {Hilaf Hasson Dblpbifxbiei}; Murat Kocaoglu {Murat Kocaoglu Dblphexbbded}
+Robust Learning to Rank from Incomplete Rankings under Positional Censoring | Cristiano Migali {Cristiano Migali Dblpeecxgbdb}; Gianmarco Genalti {Gianmarco Genalti Dblpdcgxehfe}; Alberto Maria Metelli {Alberto Maria Metelli Dblpcajxejeb}; Marco Mussi {Marco Mussi Dblpdcbxahfg}
+Task-Aware Calibration: Provably Optimal Decoding in LLMs | Tim Tomov {Tim Tomov Dblpecaxjefj}; Dominik Fuchsgruber {Dominik Fuchsgruber Dblpdhhxddbe}; Rajeev Verma {Rajeev Verma Dblpigxddcc}; Stephan Günnemann {Stephan Günnemann Dblpedxdabb}
+Diffusion as Prior Construction: A Bayesian View of Communication in Multi-Agent POMDPs | Muhyun Byun {Muhyun Byun Dblpdgixbhef}; Eunae Lee {Eunae Lee Dblpcbbxfede}; Jahun Oh; Seok Joo Doo {Seok Joo Doo Dblpjixfdae}
+Leveraging Class Similarity for Enhanced Conformal Prediction | Ariel Fargion {Ariel Fargion Dblpecdxficf}; Lahav Dabah {Lahav Dabah Dblpdgixegig}; Tom Tirer {Tom Tirer Dblpbhfxeiie}
+What Shapes Emergent Misalignment? | Yuchen Zhang {Yuchen Zhang Dblpajxfggb}; Diego Garcia-Olano {Diego Garcia-Olano Dblpbggxfaba}; Maksym Andriushchenko {Maksym Andriushchenko Dblpcaaxiigf}
+The Posterior–Prior Epistemic Gap: When World Model Imagination Fails to Carry Task-Relevant Signals | JAEROCK KWON {JAEROCK KWON Dblpejxdhje}; Elahe Delavari {Elahe Delavari Dblpdhexfagj}; Haewoon Nam {Haewoon Nam Dblpjfxdadj}
+Rethinking Uncertainty Evaluation in Large Language Models | Krish Matta {Krish Matta Dblpcifxffdh}; Atharv Naphade {Atharv Naphade Dblpecgxiefa}; Andy Zou {Andy Zou Dblpchexcdgc}
+@session Talks and panels |
+@talk MMD-Balls as Credal Sets: A PAC-Bayesian Framework for Epistemic Uncertainty in Test-Time Adaptation | Ahanaf Ariq
+@talk A Tale of Two Uncertainties: Global–Local Attribution for Conformal Prediction | Sanghack Lee {Sanghack Lee Dblpcaxbbdd}
+@talk Epistemic Gatekeeper: Training-Free One-Shot Gating for Open-World Industrial Anomaly Detection | Suk-Ju Kang {Suk-Ju Kang Dblpjjxhajg}
+@session Organizers |
+@talk Organizing committee | Siu Lun Chau {Siu Lun Chau Dblpcgexjicd} [organizer]; Shireen Kudukkil Manchingal {Shireen Kudukkil Manchingal Dblpdccxfhdg} [organizer]; Michele Caprio {Michele Caprio Dblpdccxjagh} [organizer]; Arnaud Doucet {Arnaud Doucet Dblpgixbgci} [organizer]; Sahar Abdelnabi {Sahar Abdelnabi Dblpceixhjhj} [organizer]; Krikamol Muandet {Krikamol Muandet Dblpdexbcea} [organizer]

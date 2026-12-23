@@ -1,3 +1,274 @@
 edition,year,kind,title,people,session,track,programme
-1,2024,session,Organizers,,,,dmlr2024.txt
-1,2024,talk,Organizing committee,Manil Maskey (organizer); Lilith Bat-Leah (organizer); Danilo Brajovic (organizer); Paolo Climaco (organizer); Alicia Parrish (organizer); Chanjun Park (organizer); Xiaozhe Yao (organizer); Holger Caesar (organizer); Bernard Koch (organizer); Fatimah Alzamzami (organizer); Zhangyang Wang (organizer); Jerone Andrews (organizer); Praveen Paritosh (organizer); Steffen Vogler (organizer); Mayee Chen (organizer); Sang Truong (organizer); Bolei Ma (organizer),Organizers,,dmlr2024.txt
+1,2021,paper,Benchmarks and Challenges,Vijay Janapa Reddi; Cody Coleman,,,dmlr2021.txt
+1,2021,paper,Challenge Problems and Theory,Vijay Janapa Reddi; Carole-Jean Wu,,,dmlr2021.txt
+1,2021,paper,Responsibility and Ethics,Sharon Zhou; Carole-Jean Wu,,,dmlr2021.txt
+1,2021,session,Talks and panels,,,,dmlr2021.txt
+1,2021,talk,Workshop Overview,Lora Aroyo,Talks and panels,,dmlr2021.txt
+1,2021,talk,Human Computer Interaction and Crowdsourcing for Data Centric AI,Michael Bernstein,Talks and panels,,dmlr2021.txt
+1,2021,talk,Past and Future of data centric AI,Olga Russakovsky,Talks and panels,,dmlr2021.txt
+1,2021,talk,Data Centric AI Competition,Lynn He,Talks and panels,,dmlr2021.txt
+1,2021,talk,DataPerf - Peter Mattson and Praveen Paritosh,Peter Mattson,Talks and panels,,dmlr2021.txt
+1,2021,talk,Facebook - Data Centric Infrastructure,Douwe Kiela,Talks and panels,,dmlr2021.txt
+1,2021,talk,Alex Ratner and Chris Re - The Future of Data Centric AI,Christopher Ré,Talks and panels,,dmlr2021.txt
+1,2021,talk,Technical Debt in ML: A Data-Centric View,D. Sculley,Talks and panels,,dmlr2021.txt
+1,2021,talk,Data Synthesis and Datasets,Carole-Jean Wu,Talks and panels,,dmlr2021.txt
+1,2021,talk,Talk,Curtis Northcutt,Talks and panels,,dmlr2021.txt
+1,2021,talk,Data Quality and Iteration,Greg Diamos,Talks and panels,,dmlr2021.txt
+1,2021,talk,Talk,Anima Anandkumar,Talks and panels,,dmlr2021.txt
+1,2021,talk,Data Labeling,Carole-Jean Wu,Talks and panels,,dmlr2021.txt
+1,2021,session,Organizers,,,,dmlr2021.txt
+1,2021,talk,Organizing committee,Andrew Ng (organizer); Lora Aroyo (organizer); Greg Diamos (organizer); Cody Coleman (organizer); Vijay Janapa Reddi (organizer); Joaquin Vanschoren (organizer); Carole-Jean Wu (organizer); Sharon Zhou (organizer); Lynn He (organizer),Organizers,,dmlr2021.txt
+2,2022,paper,DataPerf Challenges,Cody Coleman; Mark Mazumder; Colby Banbury,,,dmlr2022.txt
+2,2022,paper,Quality Not Quantity: On the Interaction between Dataset Design and Robustness of CLIP,Thao Nguyen; Gabriel Ilharco; Mitchell Wortsman; Sewoong Oh; Ludwig Schmidt,,,dmlr2022.txt
+2,2022,paper,Metadata Representations for Queryable ML Model Zoos,Ziyu Li; Rihan Hai; Alessandro Bozzon; Asterios Katsifodimos,,,dmlr2022.txt
+2,2022,paper,Metadata Archaeology: Unearthing Data Subsets by Leveraging Training Dynamics,Shoaib Ahmed Siddiqui; Nitarshan Rajkumar; Tegan Maharaj; David Krueger; Sara Hooker,,,dmlr2022.txt
+2,2022,paper,Interpretable Distribution Shift Detection using Optimal Transport,Neha Hulkund; Nicolò Fusi; Jennifer Wortman Vaughan; David Alvarez-Melis,,,dmlr2022.txt
+2,2022,paper,Data Budgeting for Machine Learning,Weixin Liang; James Zou,,,dmlr2022.txt
+2,2022,paper,Data Sculpting: Interpretable Algorithm for End-to-End Cohort Selection,Ruishan Liu; James Zou,,,dmlr2022.txt
+2,2022,paper,Beyond Hard Labels: Investigating data label distributions,Vasco Grossmann; Lars Schmarje; Reinhard Koch,,,dmlr2022.txt
+2,2022,paper,An Empirical Study of Modular Bias Mitigators and Ensembles,Michael Feffer; Martin Hirzel,,,dmlr2022.txt
+2,2022,paper,A Self-Supervised Automatic Post-Editing Data Generation Tool,Hyeonseok Moon; Chanjun Park; Sugyeong Eo; Jaehyung Seo; Seungjun Lee; HEUISEOK LIM,,,dmlr2022.txt
+2,2022,paper,Robustar: Interactive Toolbox Supporting Precise Data Annotation for Robust Vision Learning,Chonghan Chen; Haohan Wang; Leyang Hu; Yuhao Zhang; Shuguang Lyu; Jingcheng Wu; Xinnuo Li; Linjing Sun; Eric P. Xing,,,dmlr2022.txt
+2,2022,paper,Not All Poisons are Created Equal: Robust Training against Data Poisoning,Yu Yang; Baharan Mirzasoleiman,,,dmlr2022.txt
+2,2022,paper,An Adaptive Deep Clustering Pipeline to Inform Text Labeling at Scale,Xinyu Chen; Ian Beaver,,,dmlr2022.txt
+2,2022,paper,Open Coding for Machine Learning Data,Magdalena Price; Dylan Hadfield-Menell,,,dmlr2022.txt
+2,2022,paper,Learning from Training Dynamics: Identifying Mislabeled Data Beyond Manually Designed Features,Qingrui Jia; Xuhong Li,,,dmlr2022.txt
+2,2022,paper,FORML: Learning to Reweight Data for Fairness,Bobby Yan; Skyler Seto; Nicholas Apostoloff,,,dmlr2022.txt
+2,2022,paper,GSCLIP : A Framework for Explaining Distribution Shifts in Natural Language,Zhiying Zhu; Weixin Liang; James Zou,,,dmlr2022.txt
+2,2022,paper,MRCLens: an MRC Dataset Bias Detection Toolkit,Yifan Zhong; Haohan Wang; Eric P. Xing,,,dmlr2022.txt
+2,2022,paper,FairGen: Fair Synthetic Data Generation,Bhushan Chaudhari; Aakash Agarwal,,,dmlr2022.txt
+2,2022,paper,Infinite Recommendation Networks: A Data-Centric Approach,Noveen Sachdeva; Carole-Jean Wu; Julian McAuley,,,dmlr2022.txt
+2,2022,paper,Revisiting Hotels-50K and Hotel-ID,Aarash Feizi; Arantxa Casanova; Adriana Romero-Soriano; Reihaneh Rabbany,,,dmlr2022.txt
+2,2022,paper,GreenDB - A Data Set and Benchmark for Extraction of Sustainability Information of Consumer Goods,Alexander Flick; Sebastian Jäger; Jessica Adriana Sanchez Garcia; Kaspar von den Driesch; Karl Brendel; Felix Biessmann,,,dmlr2022.txt
+2,2022,paper,DrugOOD: Out-of-Distribution (OOD) Dataset Curator and Benchmark for AI-aided Drug Discovery -- A Focus on Affinity Prediction Problems with Noise Annotations,Yuanfeng Ji; Lu Zhang; Jiaxiang Wu; Bingzhe Wu; Long-Kai Huang; Tingyang Xu; Yu Rong; Lanqing Li; Jie Ren; Ding Xue; Houtim Lai; Shaoyong Xu; Jing Feng; Wei Liu; Ping Luo; Shuigeng Zhou; Junzhou Huang; Peilin Zhao; Yatao Bian,,,dmlr2022.txt
+2,2022,session,Talks and panels,,,,dmlr2022.txt
+2,2022,talk,The Data-Centric AI Competition,Andrew Ng,Talks and panels,,dmlr2022.txt
+2,2022,talk,Open Images: Lessons Learned from Collecting and Annotating 9M images,Jordi Pont-Tuset,Talks and panels,,dmlr2022.txt
+2,2022,talk,Did We Forget about the Canonical Source of Variance in Machine Learning Pipelines?,Xavier Bouthillier,Talks and panels,,dmlr2022.txt
+2,2022,talk,Embracing Subjectivity In Machine Learning Benchmarks,Kurt Bollacker,Talks and panels,,dmlr2022.txt
+2,2022,talk,Responsible Evaluation Framework,mona Diab,Talks and panels,,dmlr2022.txt
+2,2022,talk,Data Excellence for Responsible AI,Lora Aroyo,Talks and panels,,dmlr2022.txt
+2,2022,talk,DataPerf Effort,Praveen Paritosh,Talks and panels,,dmlr2022.txt
+2,2022,talk,Data Augmentation Techniques for Speech Error Correction,James Ren,Talks and panels,,dmlr2022.txt
+2,2022,talk,Data-Centric AI Infra 2.0,Nikon Rasumov-Rahe,Talks and panels,,dmlr2022.txt
+2,2022,talk,An Operational Metrics Framework for ML Data,Anoop Sinha,Talks and panels,,dmlr2022.txt
+2,2022,talk,Toolbox for Visualizing Effects of Data Instances on Decision Boundaries,Danilo Brajovic,Talks and panels,,dmlr2022.txt
+2,2022,talk,"An Open Conversation about Joint Data and Model Quality: Metrics, Tools, Practices",Besmira Nushi,Talks and panels,,dmlr2022.txt
+2,2022,talk,Evaluation of ML in Health/Science,James Zou,Talks and panels,,dmlr2022.txt
+2,2022,talk,Time Value of Data and AI Strategy,Ehsan Valavi,Talks and panels,,dmlr2022.txt
+2,2022,talk,Assessing Quality of Information without Ground Truth,Yiling Chen,Talks and panels,,dmlr2022.txt
+2,2022,talk,Ethical Challenges of Data Collection & Use in Machine Learning Research,Deborah Raji,Talks and panels,,dmlr2022.txt
+2,2022,talk,Challenges and Opportunities in Handling Data Distributional Shift,Sharon Li,Talks and panels,,dmlr2022.txt
+2,2022,talk,Less Data Can Be More!,Baharan Mirzasoleiman,Talks and panels,,dmlr2022.txt
+2,2022,talk,What Can Data-Centric AI Learn from Data Engineering?,Matei Zaharia,Talks and panels,,dmlr2022.txt
+2,2022,talk,Dynabench <3 DataPerf,Douwe Kiela,Talks and panels,,dmlr2022.txt
+2,2022,talk,Data Valuation,Newsha Ardalani,Talks and panels,,dmlr2022.txt
+2,2022,talk,Datasets 2030,Peter Mattson,Talks and panels,,dmlr2022.txt
+2,2022,talk,Model-Agnostic Label Quality Scoring to Detect Real-World Label Errors,Jonas Mueller,Talks and panels,,dmlr2022.txt
+2,2022,talk,Radically Lower Data-Labeling Costs for Document Extraction Models with Selective Labeling,Yichao Zhou,Talks and panels,,dmlr2022.txt
+2,2022,talk,Robust Synthetic GNN Benchmarks with GraphWorld,John Palowitch,Talks and panels,,dmlr2022.txt
+2,2022,talk,Stochastic Perturbations of Tabular Features for Non-Deterministic Inference with Automunge,Nicholas Teague,Talks and panels,,dmlr2022.txt
+2,2022,talk,LAVA: Language Audio Vision Alignment for Data-Efficient Contrastive Learning on Video Data,Sumanth Gurram,Talks and panels,,dmlr2022.txt
+2,2022,talk,TMED 2: A Dataset for Semi-Supervised Classification of Echocardiograms,Michael Hughes,Talks and panels,,dmlr2022.txt
+2,2022,session,Organizers,,,,dmlr2022.txt
+2,2022,talk,Organizing committee,Lora Aroyo (organizer); Newsha Ardalani (organizer); Colby Banbury (organizer); Gregory Diamos (organizer); William Gaviria Rojas (organizer); Tzu-Sheng Kuo (organizer); Mark Mazumder (organizer); Peter Mattson (organizer); Praveen Paritosh (organizer),Organizers,,dmlr2022.txt
+3,2023,paper,Data-centric Ecosystem: Croissant and Dataperf - Peter Mattson (Google & MLCommons),Peter Mattson; Praveen Paritosh,,,dmlr2023.txt
+3,2023,paper,Training on Thin Air: Improve Image Classification with Generated Data,Yongchao Zhou; Hshmat Sahak; Jimmy Ba,,,dmlr2023.txt
+3,2023,paper,DMOps: Data Management Operations and Recipes,Eujeong Choi; Chanjun Park,,,dmlr2023.txt
+3,2023,paper,Transcending Traditional Boundaries: Leveraging Inter-Annotator Agreement (IAA) for Enhancing Data Management Operations (DMOps),Damrin Kim; NamHyeok Kim; Chanjun Park; Harksoo Kim,,,dmlr2023.txt
+3,2023,paper,To Aggregate or Not? Learning with Separate Noisy Labels,Jiaheng Wei; Zhaowei Zhu; Tianyi Luo; Ehsan Amid; Abhishek Kumar; Yang Liu,,,dmlr2023.txt
+3,2023,paper,On the Trade-off of Intra-/Inter-class Diversity for Supervised Pre-training,Jieyu Zhang; Bohan Wang; zhengyu hu; Pang Wei Koh; Alex Ratner,,,dmlr2023.txt
+3,2023,paper,Inter-Annotator Agreement in the Wild: Uncovering Its Emerging Roles and Considerations in Real-World Scenarios,NamHyeok Kim; Chanjun Park,,,dmlr2023.txt
+3,2023,paper,Algorithm Selection for Deep Active Learning with Imbalanced Datasets,Jifan Zhang; Shuai Shao; Saurabh Verma; Robert Nowak,,,dmlr2023.txt
+3,2023,paper,How to Improve Imitation Learning Performance with Sub-optimal Supplementary Data?,Ziniu Li; Tian Xu; Zeyu Qin; Yang Yu; Zhiquan Luo,,,dmlr2023.txt
+3,2023,paper,DoReMi: Optimizing Data Mixtures Speeds Up Language Model Pretraining,Sang Michael Xie; Hieu Pham; Xuanyi Dong; Nan Du; Hanxiao Liu; Yifeng Lu; Percy Liang; Quoc Le; Tengyu Ma; Adams Wei Yu,,,dmlr2023.txt
+3,2023,paper,How to Cope with Gradual Data Drift?,Rasool Fakoor; Jonas Mueller; Zachary Lipton; Pratik Chaudhari; Alex Smola,,,dmlr2023.txt
+3,2023,paper,Synthetic Alone: Exploring the Dark Side of Synthetic Data for Grammatical Error Correction,Chanjun Park; Seonmin Koo; Seolhwa Lee; Jaehyung Seo; Sugyeong Eo; Hyeonseok Moon; HEUISEOK LIM,,,dmlr2023.txt
+3,2023,paper,Programmable Synthetic Tabular Data Generation,Mark Vero; Mislav Balunovic; Martin Vechev,,,dmlr2023.txt
+3,2023,paper,"Unitail: A Benchmark for Detecting, Reading, and Matching in Retail Scene",Fangyi Chen; Han Zhang; Hao Chen; Kai Hu; Jiachen Dou; zaiwang li; Chenchen Zhu; Marios Savvides,,,dmlr2023.txt
+3,2023,paper,Understanding Unfairness via Training Concept Influence,Yuanshun Yao; Yang Liu,,,dmlr2023.txt
+3,2023,paper,Promises and Pitfalls of Threshold-based Auto-labeling,Harit Vishwakarma; Heguang Lin; Frederic Sala; Ramya Vinayak,,,dmlr2023.txt
+3,2023,paper,Detecting Dataset Drift and Non-IID Sampling via k-Nearest Neighbors,Jesse Cummings; Jonas Mueller; Elías Snorrason,,,dmlr2023.txt
+3,2023,paper,Data-Driven Approach for Formality-Sensitive Machine Translation: Language-Specific Handling and Synthetic Data Generation,Seungjun Lee; Hyeonseok Moon; Chanjun Park; HEUISEOK LIM,,,dmlr2023.txt
+3,2023,paper,Prioritized Trajectory Replay: A Replay Memory for Data-driven Reinforcement Learning,Jinyi Liu; Yi Ma; Jianye Hao; Yujing Hu; Yan Zheng; Tangjie Lv; Changjie Fan,,,dmlr2023.txt
+3,2023,paper,CD-GraB: Coordinating Distributed Example Orders for Provably Accelerated Training,A. Feder Cooper; Wentao Guo; Duc Khiem Pham; Tiancheng Yuan; Charlie Ruan; Yucheng Lu; Chris De Sa,,,dmlr2023.txt
+3,2023,paper,Data-Centric Defense: Shaping Loss Landscape with Augmentations to Counter Model Inversion,Si Chen; Feiyang Kang; Nikhil Abhyankar; Ming Jin; Ruoxi Jia,,,dmlr2023.txt
+3,2023,paper,Probing Heterogeneous Pretraining Datasets with Small Curated Datasets,Gregory Yauney; Emily Reif; David Mimno,,,dmlr2023.txt
+3,2023,paper,Dataset Interfaces: Diagnosing Model Failures Using Controllable Counterfactual Generation,Joshua Vendrow; Saachi Jain; Logan Engstrom; Aleksander Madry,,,dmlr2023.txt
+3,2023,paper,EPIC: Graph Augmentation with Edit Path Interpolation via Learnable Cost,Jaeseung Heo; Seungbeom Lee; Sungsoo Ahn; Dongwoo Kim,,,dmlr2023.txt
+3,2023,paper,Toward Practical Automatic Speech Recognition and Post-Processing: a Call for Explainable Error Benchmark Guideline,Seonmin Koo; Chanjun Park; Jinsung Kim; Jaehyung Seo; Sugyeong Eo; Hyeonseok Moon; HEUISEOK LIM,,,dmlr2023.txt
+3,2023,paper,Contrastive clustering of tabular data,Piotr Przemielewski; Witold Wydmański; Marek Śmieja,,,dmlr2023.txt
+3,2023,paper,Investigating minimizing the training set fill distance in machine learning regression,Paolo Climaco; Jochen Garcke,,,dmlr2023.txt
+3,2023,paper,Repeated Random Sampling for Minimizing the Time-to-Accuracy of Learning,Patrik Okanovic; Roger Waleffe; Vasileios Mageirakos; Konstantinos Nikolakakis; Amin Karbasi; Dionysios Kalogerias; Nezihe Merve Gürel; Theodoros Rekatsinas,,,dmlr2023.txt
+3,2023,paper,Evaluating the Capabilities of Multi-modal Reasoning Models with Synthetic Task Data,Nathan Vaska; Victoria Helus,,,dmlr2023.txt
+3,2023,paper,Addressing Discrepancies in Semantic and Visual Alignment in Neural Networks,Natalie Abreu; Nathan Vaska; Victoria Helus,,,dmlr2023.txt
+3,2023,paper,Fair Machine Unlearning: Data Removal while Mitigating Disparities,Alex Oesterling; Jiaqi Ma; Flavio Calmon; Hima Lakkaraju,,,dmlr2023.txt
+3,2023,paper,TMARS: Improving Visual Representations by Circumventing Text Feature Learning,Pratyush Maini; Sachin Goyal; Zachary Lipton; Zico Kolter; Aditi Raghunathan,,,dmlr2023.txt
+3,2023,paper,Do Machine Learning Models Learn Statistical Rules Inferred from Data?,Aaditya Naik; Yinjun Wu; Mayur Naik; Eric Wong,,,dmlr2023.txt
+3,2023,paper,Knowledge Graph-Augmented Korean Generative Commonsense Reasoning,Dahyun Jung; Jaehyung Seo; Jaewook Lee; Chanjun Park; HEUISEOK LIM,,,dmlr2023.txt
+3,2023,paper,Accelerating Batch Active Learning Using Continual Learning Techniques,Gantavya Bhatt; Arnav M Das; Rui Yang; Vianne Gao; Jeff Bilmes,,,dmlr2023.txt
+3,2023,paper,RewriteLM: An Instruction-Tuned Large Language Model for Text Rewriting,Liangchen Luo; Lei Shu; Jayakumar Hoskere; Yun Zhu; Canoee Liu; Simon Tong; Jindong Chen; Lei Meng,,,dmlr2023.txt
+3,2023,paper,Data Similarity is Not Enough to Explain Language Model Performance,Gregory Yauney; Emily Reif; David Mimno,,,dmlr2023.txt
+3,2023,paper,Enhancing Time Series Forecasting Models under Concept Drift by Data-centric Online Ensembling,Yi-Fan Zhang; Qingsong Wen; Xue Wang; Weiqi Chen; Liang Sun; Zhang Zhang; Liang Wang; Rong Jin; Tieniu Tan,,,dmlr2023.txt
+3,2023,paper,A Privacy-Friendly Approach to Data Valuation,Jiachen Wang; Yuqing Zhu; Yu-Xiang Wang; Ruoxi Jia; Prateek Mittal,,,dmlr2023.txt
+3,2023,paper,Performance Scaling via Optimal Transport: Enabling Data Selection from Partially Revealed Sources,Feiyang Kang; Hoang Anh Just; Anit Kumar Sahu; Ruoxi Jia,,,dmlr2023.txt
+3,2023,paper,Improve Model Inference Cost with Image Gridding,Shreyas Krishnaswamy; Lisa Dunlap; Lingjiao Chen; Matei Zaharia; James Zou; Joseph Gonzalez,,,dmlr2023.txt
+3,2023,paper,THOS: A Benchmark Dataset for Targeted Hate and Offensive Speech,Saad Almohaimeed; Saleh Almohaimeed; Ashfaq Ali Shafin; Bogdan Carbunar; Ladislau Boloni,,,dmlr2023.txt
+3,2023,paper,On Robustness-Accuracy Characterization of Large Language Models using Synthetic Datasets,Ching-Yun Ko; Pin-Yu Chen; Payel Das; Yung-Sung Chuang; Luca Daniel,,,dmlr2023.txt
+3,2023,paper,Partial Label Learning meets Active Learning: Enhancing Annotation Efficiency through Binary Questioning,Shivangana Rawat; Chaitanya Devaguptapu; Vineeth N Balasubramanian,,,dmlr2023.txt
+3,2023,paper,Towards an Efficient Algorithm for Time Series Forecasting with Anomalies,Hao Cheng; Qingsong Wen; Yang Liu; Liang Sun,,,dmlr2023.txt
+3,2023,paper,Towards Declarative Systems for Data-Centric Machine Learning,Stefan Grafberger; Bojan Karlaš; Paul Groth; Sebastian Schelter,,,dmlr2023.txt
+3,2023,paper,Data Banzhaf: A Robust Data Valuation Framework for Machine Learning,Jiachen Wang; Ruoxi Jia,,,dmlr2023.txt
+3,2023,paper,No Imputation without Representation,Oliver Lenz; Daniel Peralta,,,dmlr2023.txt
+3,2023,paper,L3Cube-MahaSent-MD: A Multi-domain Marathi Sentiment Analysis Dataset and Transformer Models,Aabha Pingle; Aditya Vyawahare; Isha Joshi; Rahul Tangsali; Raviraj Joshi,,,dmlr2023.txt
+3,2023,paper,Point Cloud Classification with ModelNet40: What is left?,Jarne Van den Herrewegen; Tom Tourwé; Francis Wyffels,,,dmlr2023.txt
+3,2023,paper,Does Progress On Object Recognition Benchmarks Improve Real-World Generalization?,Megan Richards; Diane Bouchacourt; Mark Ibrahim; Polina Kirichenko,,,dmlr2023.txt
+3,2023,paper,In or Out? Fixing ImageNet Out-of-Distribution Detection Evaluation,Julian Bitterwolf; Maximilian Müller; Matthias Hein,,,dmlr2023.txt
+3,2023,paper,Localized Data Work as a Precondition for Data-Centric ML: A Case Study of Full Lifecycle Crop Disease Identification in Ghana,Darlington Akogo; Issah Samori; Cyril Akafia; Harriet Fiagbor; Andrews Kangah; Donald Donald; Kwabena Fuachie; Luis Oala,,,dmlr2023.txt
+3,2023,paper,On the Reproducibility of Data Valuation under Learning Stochasticity,Jiachen Wang; Feiyang Kang; Chiyuan Zhang; Ruoxi Jia; Prateek Mittal,,,dmlr2023.txt
+3,2023,paper,On the Usefulness of Synthetic Tabular Data Generation,Dionysis Manousakas; Sergul Aydore,,,dmlr2023.txt
+3,2023,paper,Bayesian Optimisation Against Climate Change: Applications and Benchmarks,Sigrid Passano Hellan; Chris Lucas; Nigel Goddard,,,dmlr2023.txt
+3,2023,paper,Suboptimal Data Can Bottleneck Scaling,Jacob Buckman; Kshitij Gupta; Ethan Caballero; Rishabh Agarwal; Marc Bellemare,,,dmlr2023.txt
+3,2023,paper,Speech Wikimedia: A 77 Language Multilingual Speech Dataset,Rafael Mosquera Gómez; Julian Eusse; Juan Ciro; Daniel Galvez; Ryan Hileman; Kurt Bollacker; David Kanter,,,dmlr2023.txt
+3,2023,paper,Data-Efficient Contrastive Self-supervised Learning: Most Beneficial Examples for Supervised Learning Contribute the Least,Siddharth Joshi; Baharan Mirzasoleiman,,,dmlr2023.txt
+3,2023,paper,Active learning for time instant classification,Nauman Ahad; Namrata Nadagouda; Eva Dyer; Mark Davenport,,,dmlr2023.txt
+3,2023,paper,Prediction without Preclusion Recourse Verification with Reachable Sets,Avni Kothari; Berk Ustun; Lily Weng; Bogdan Kulynych,,,dmlr2023.txt
+3,2023,paper,Skill-it! A Data-Driven Skills Framework for Understanding and Training Language Models,Mayee Chen; Nicholas Roberts; Kush Bhatia; Jue Wang; Ce Zhang; Frederic Sala; Christopher Ré,,,dmlr2023.txt
+3,2023,paper,Birds of an Odd Feather: Guaranteed Out-of-Distribution (OOD) Novel Category Detection,Yoav Wald; Suchi Saria,,,dmlr2023.txt
+3,2023,paper,Mobile Internet Quality Estimation using Self-Tuning Kernel Regression,Hanyang Jiang; Yao Xie; Ellen Zegura; Elizabeth Belding; Shaowu Yuchi,,,dmlr2023.txt
+3,2023,paper,Estimating label quality and errors in semantic segmentation data via any model,Vedang Lad; Jonas Mueller,,,dmlr2023.txt
+3,2023,paper,STG-MTL: Scalable Task Grouping for Multi-Task Learning Using Data Maps,Ammar Sherif; Abubakar Abid; Mustafa Elattar; Mohamed ElHelw,,,dmlr2023.txt
+3,2023,paper,Detecting Errors in Numerical Data via any Regression Model,Hang Zhou; Jonas Mueller; Mayank Kumar; Jane-Ling Wang; Jing Lei,,,dmlr2023.txt
+3,2023,paper,ObjectLab: Automated Diagnosis of Mislabeled Images in Object Detection Data,Ulyana Tkachenko; Aditya Thyagarajan; Jonas Mueller,,,dmlr2023.txt
+3,2023,paper,Characterizing Risk Regimes for Safe Deployment of Deep Regression Models,Jayaraman J. Thiagarajan; Vivek Narayanaswamy; Puja Trivedi; Rushil Anirudh,,,dmlr2023.txt
+3,2023,paper,Offline Reinforcement Learning with Imbalanced Datasets,Li Jiang; Sijie Cheng; Jielin Qiu; Victor Chan; Ding Zhao,,,dmlr2023.txt
+3,2023,paper,Beyond Scale: the Diversity Coefficient as a Data Quality Metric Demonstrates LLMs are Pre-trained on Formally Diverse Data,Alycia Lee; Brando Miranda; Sanmi Koyejo,,,dmlr2023.txt
+3,2023,paper,Large Language Model as Attributed Training Data Generator: A Tale of Diversity and Bias,Yue Yu; Yuchen Zhuang; Jieyu Zhang; Yu Meng; Alex Ratner; Ranjay Krishna; Jiaming Shen; Chao Zhang,,,dmlr2023.txt
+3,2023,paper,Is Pre-training Truly Better Than Meta-Learning?,Brando Miranda; Patrick Yu; Saumya Goyal; Yu-Xiong Wang; Sanmi Koyejo,,,dmlr2023.txt
+3,2023,paper,Characterizing the Impacts of Semi-supervised Learning for Weak Supervision,Jeffrey Li; Jieyu Zhang; Ludwig Schmidt; Alex Ratner,,,dmlr2023.txt
+3,2023,paper,A Skew-Sensitive Evaluation Framework for Imbalanced Data Classification,Min Du; Nesime Tatbul; Brian Rivers; Akhilesh Kumar Gupta; Lucas Hu; Wei Wang; Ryan Marcus; Shengtian Zhou; Insup Lee; Justin Gottschlich,,,dmlr2023.txt
+3,2023,paper,Learning pipeline-invariant representation for robust brain phenotype prediction,Xinhui Li; Alex Fedorov; Mrinal Mathur; Anees Abrol; Gregory Kiar; Sergey Plis; Vince Calhoun,,,dmlr2023.txt
+3,2023,paper,Improving multimodal datasets with image captioning,Thao Nguyen; Gabriel Ilharco; Sewoong Oh; Ludwig Schmidt,,,dmlr2023.txt
+3,2023,paper,Adaptive Aggregated Drift Detector,Beverly Quon; Jean-Luc Gaudiot,,,dmlr2023.txt
+3,2023,paper,On Estimating the Epistemic Uncertainty of Graph Neural Networks using Stochastic Centering,Puja Trivedi; Mark Heimann; Rushil Anirudh; Danai Koutra; Jayaraman J. Thiagarajan,,,dmlr2023.txt
+3,2023,paper,Identifying Implicit Social Biases in Vision-Language Models,Kimia Hamidieh; Haoran Zhang; Thomas Hartvigsen; Marzyeh Ghassemi,,,dmlr2023.txt
+3,2023,paper,SemDeDup: Data-efficient learning at web-scale through semantic deduplication,Amro Abbas; Daniel Simig; Surya Ganguli; Ari Morcos; Kushal Tirumala,,,dmlr2023.txt
+3,2023,paper,LabelBench: A Comprehensive Framework for Benchmarking Label-Efficient Learning,Jifan Zhang; Yifang Chen; Gregory Canal; Stephen Mussmann; Yinglun Zhu; Simon Du; Kevin Jamieson; Robert Nowak,,,dmlr2023.txt
+3,2023,paper,Internet Explorer: Targeted Representation Learning on the Open Web,Alexander Li; Ellis Brown; Alexei Efros; Deepak Pathak,,,dmlr2023.txt
+3,2023,paper,Graphtester: Exploring Theoretical Boundaries of GNNs on Graph Datasets,M. Eren Akbiyik; Florian Grötschla; Beni Egressy; Roger Wattenhofer,,,dmlr2023.txt
+3,2023,paper,Early Experiments in Scalable Dataset Selection for Self-Supervised Learning in Geospatial Imagery Models,Muhammed Razzak; Anthony Ortiz; Caleb Robinson,,,dmlr2023.txt
+3,2023,paper,Uncovering Neural Scaling Law in Molecular Representation Learning,Dingshuo Chen; Yanqiao Zhu; Jieyu Zhang; Yuanqi Du; Zhixun Li; Qiang Liu; Shu Wu; Liang Wang,,,dmlr2023.txt
+3,2023,paper,MultiLegalPile: A 689GB Multilingual Legal Corpus,Joel Niklaus; Veton Matoshi; Matthias Stürmer; Ilias Chalkidis; Daniel Ho,,,dmlr2023.txt
+3,2023,paper,On Memorization and Privacy risks of Sharpness Aware Minimization,Young In Kim; Pratiksha Agrawal; Johannes Royset; RAJIV KHANNA,,,dmlr2023.txt
+3,2023,paper,Evaluating the Evaluators: Are Current Few-Shot Learning Benchmarks Fit for Purpose?,Luísa Shimabucoro; Timothy Hospedales; Henry Gouk,,,dmlr2023.txt
+3,2023,paper,Can Expert Demonstration Guarantee Offline Performance in Sparse Reward Environment?,Jeyeon Eo; Dongsu Lee; Minhae Kwon,,,dmlr2023.txt
+3,2023,paper,The Matrix Reloaded: A Counterfactual Perspective on Bias in Machine Learning,Andre Carreiro; Mariana Pinto; Pedro Madeira; Alberto Lopez; Hugo Gamboa,,,dmlr2023.txt
+3,2023,paper,D4: Document Deduplication and Diversification,Kushal Tirumala; Daniel Simig; Armen Aghajanyan; Ari Morcos,,,dmlr2023.txt
+3,2023,paper,On Data Quality and Speed of Training: Bad Data Slows Training,Newsha Ardalani; Mostafa Elhoushi; Carole-Jean Wu,,,dmlr2023.txt
+3,2023,paper,Decoupled Graph Label Denoising for Robust Semi-Supervised Node Classification,Kaize Ding; Yancheng Wang; Huan Liu,,,dmlr2023.txt
+3,2023,paper,Ensemble Fractional Imputation for Incomplete Categorical Data with a Graphical Model,Yonghyun Kwon; Jae-kwang Kim,,,dmlr2023.txt
+3,2023,paper,Put on your detective hat: What's wrong in this video?,Rohith Peddi; Shivvrat Arya; Bharath Challa; Likhitha Pallapothula; Akshay Vyas; Qifan Zhang; Jikai Wang; Vasundhara Komaragiri; Eric Ragan; Nicholas Ruozzi; Yu Xiang; Vibhav Gogate,,,dmlr2023.txt
+3,2023,paper,Data-OOB: Out-of-bag Estimate as a Simple and Efficient Data Value,Yongchan Kwon; James Zou,,,dmlr2023.txt
+3,2023,paper,Regularizing Neural Networks with Meta-Learning Generative Models,Shin'ya Yamaguchi; Daiki Chijiwa; Sekitoshi Kanai; Atsutoshi Kumagai; Hisashi Kashima,,,dmlr2023.txt
+3,2023,paper,Taming Small-sample Bias in Low-budget Active Learning,Linxin Song; Jieyu Zhang; Xiaotian Lu; Tianyi Zhou,,,dmlr2023.txt
+3,2023,paper,Training with Low-Label-Quality Data: Rank Pruning and Multi-Review,Yue Xing; Ashutosh Pandey; David Yan; Fei Wu; Michael Fronda; Pamela Bhattacharya,,,dmlr2023.txt
+3,2023,paper,DataCI: A Platform for Data-Centric AI on Streaming Data,Huaizheng Zhang; Liao Chang; Yuanming Li,,,dmlr2023.txt
+3,2023,paper,Participatory Personalization in Classification,Hailey Joren; Chirag Nagpal; Katherine Heller; Berk Ustun,,,dmlr2023.txt
+3,2023,paper,Making Scalable Meta Learning Practical,Sang Keun Choe; Sanket Vaibhav Mehta; Hwijeen Ahn; Willie Neiswanger; Pengtao Xie; Emma Strubell; Eric P. Xing,,,dmlr2023.txt
+3,2023,paper,Learning Better with Less: Effective Augmentation for Sample-Efficient Visual Reinforcement Learning,Guozheng Ma; Haoyu Wang; Lu Li; Zilin Wang; Zhen Wang; Li Shen; Xueqian Wang; Dacheng Tao,,,dmlr2023.txt
+3,2023,paper,Data Integration for Driver Telematics with Selection Biases,Hashan Peiris; Himchan Jeong; Jae-kwang Kim,,,dmlr2023.txt
+3,2023,paper,Self-supervised Autoencoder for Correlation-Preserving in Tabular GANs,Siddarth Ramesh; Surgan Jandial; Gauri Gupta; Piyush Gupta; Balaji Krishnamurthy,,,dmlr2023.txt
+3,2023,paper,Why Do Self-Supervised Models Transfer? On Data Augmentation and Feature Properties,Linus Ericsson; Henry Gouk; Timothy Hospedales,,,dmlr2023.txt
+3,2023,paper,Principlism Guided Responsible Data Curation,Jerone Andrews; Dora Zhao; William Thong; Apostolos Modas; Orestis Papakyriakopoulos; Alice Xiang,,,dmlr2023.txt
+3,2023,session,Talks and panels,,,,dmlr2023.txt
+3,2023,invited,Talk,Andrew Ng,Talks and panels,,dmlr2023.txt
+3,2023,invited,Reality-Centric AI,Mihaela van der Schaar,Talks and panels,,dmlr2023.txt
+3,2023,invited,Talk,Olga Russakovsky; Vikram V Ramaswamy,Talks and panels,,dmlr2023.txt
+3,2023,invited,Data distribution shift,Masashi Sugiyama,Talks and panels,,dmlr2023.txt
+3,2023,invited,Towards Data-Centric AutoML,Isabelle Guyon,Talks and panels,,dmlr2023.txt
+3,2023,invited,Data for Agriculture,Dina Machuve,Talks and panels,,dmlr2023.txt
+3,2023,talk,Announcement and open discussion on DMLR (Selected members of DMLR Advisory Board),Ce Zhang,Talks and panels,,dmlr2023.txt
+3,2023,talk,Predicting Article Time Periods with Text2Time: A Transformer-based Approach,KARTHICK GUNASEKARAN,Talks and panels,,dmlr2023.txt
+3,2023,talk,"PhysicsCAP: Natural Scene Understanding By Semantic Segmentation, CLIP And Physical Models Through Refined and Enriched Captions",Hidetomo Sakaino,Talks and panels,,dmlr2023.txt
+3,2023,panel,Panel discussion,Megan Ansdell; Nathan Lambert; Ludwig Schmidt; Praveen Paritosh; Sang Michael Xie,Talks and panels,,dmlr2023.txt
+3,2023,session,Organizers,,,,dmlr2023.txt
+3,2023,talk,Organizing committee,Ce Zhang (organizer); Praveen Paritosh (organizer); Newsha Ardalani (organizer); Nezihe Merve Gürel (organizer); William Gaviria Rojas (organizer); Yang Liu (organizer); Rotem Dror (organizer); Manil Maskey (organizer); Lilith Bat-Leah (organizer); Tzu-Sheng Kuo (organizer); Luis Oala (organizer); Max Bartolo (organizer); Ludwig Schmidt (organizer); Alicia Parrish (organizer); Daniel Kondermann (organizer); Najoung Kim (organizer),Organizers,,dmlr2023.txt
+4,2024,session,Organizers,,,,dmlr2024iclr.txt
+4,2024,talk,Organizing committee,Manil Maskey (organizer); Lilith Bat-Leah (organizer); Danilo Brajovic (organizer); Paolo Climaco (organizer); Alicia Parrish (organizer); Chanjun Park (organizer); Xiaozhe Yao (organizer); Holger Caesar (organizer); Bernard Koch (organizer); Fatimah Alzamzami (organizer); Zhangyang Wang (organizer); Jerone Andrews (organizer); Praveen Paritosh (organizer); Steffen Vogler (organizer); Mayee Chen (organizer); Sang Truong (organizer); Bolei Ma (organizer),Organizers,,dmlr2024iclr.txt
+5,2024,paper,Natural Language to Class-level Code Generation by Iterative Tool-augmented Reasoning over Repository,Ajinkya Deshpande; Anmol Agarwal; Shashank Shet; Arun Iyer; Aditya Kanade; Ramakrishna Bairi; Suresh Iyengar,,,dmlr2024icml.txt
+5,2024,paper,Dataset distillation for offline reinforcement learning,Jonathan Light; Yuanzhe Liu; ziniu hu,,,dmlr2024icml.txt
+5,2024,paper,Understanding Bias in Visual Datasets,Boya Zeng; Yida Yin; Zhuang Liu,,,dmlr2024icml.txt
+5,2024,paper,Weak-to-Strong Generalization Through the Data-Centric Lens,Changho Shin; John Cooper; Dyah Adila; Frederic Sala,,,dmlr2024icml.txt
+5,2024,paper,DeepRod: A human-in-the-loop system for automatic rodent behavior analysis,Adrian Christoph Loy; Miha Garafolj; Heike Schauerte; Hanna Behnke; Cyrille Charnier; Philipp Schwarz; Kathrin Eschmann; Georg Rast; Thomas Wollmann,,,dmlr2024icml.txt
+5,2024,paper,Is Model Collapse Inevitable? Breaking the Curse of Recursion by Accumulating Real and Synthetic Data,Matthias Gerstgrasser; Rylan Schaeffer; Apratim Dey; Rafael Rafailov; Tomasz Korbak; Henry Sleight; Rajashree Agrawal; John Hughes; Dhruv Pai; Andrey Gromov; Dan Roberts; Diyi Yang; David Donoho; Sanmi Koyejo,,,dmlr2024icml.txt
+5,2024,paper,Brevity is the soul of wit: Pruning long files for code generation,Aaditya Singh; Yu Yang; Kushal Tirumala; Mostafa Elhoushi; Ari Morcos,,,dmlr2024icml.txt
+5,2024,paper,A data-centric approach for assessing progress of Graph Neural Networks,Tianqi Zhao; Thi Ngan Dong; Alan Hanjalic; Megha Khosla,,,dmlr2024icml.txt
+5,2024,paper,Major TOM: Expandable Datasets for Earth Observation,Mikolaj Czerkawski; Alistair Francis,,,dmlr2024icml.txt
+5,2024,paper,Collaboratively Learning Robust Models from Noisy Decentralized Data,Haoyuan Li; Mathias Funk; Nezihe Merve Gürel; Aaqib Saeed,,,dmlr2024icml.txt
+5,2024,paper,STENCIL: Submodular Mutual Information Based Weak Supervision for Cold-Start Active Learning,Nathan Beck; Adithya Iyer; Rishabh Iyer,,,dmlr2024icml.txt
+5,2024,paper,The Tug-of-War Between Deepfake Generation and Detection,Hannah Lee; Changyeon Lee; Kevin Farhat; Lin Qiu; Steve Geluso; Ah Young Kim; Oren Etzioni,,,dmlr2024icml.txt
+5,2024,paper,Datasets for Time Series Foundation Models,Arjun Choudhry; Konrad Szafer; Mononito Goswami; Yifu Cai; Artur Dubrawski,,,dmlr2024icml.txt
+5,2024,paper,A Comparative Analysis of Influence Signals for Data Debugging,Nikolaos Myrtakis; Ioannis Tsamardinos; VASSILIS CHRISTOPHIDES,,,dmlr2024icml.txt
+5,2024,paper,AraTrust: An Evaluation of Trustworthiness for LLMs in Arabic,Emad Alghamdi; Reem Masoud; Deema Alnuhait; Afnan Alomairi; Ahmed Ashraf; Mohamed Zaytoon,,,dmlr2024icml.txt
+5,2024,paper,Large-Scale Dataset Pruning in Adversarial Training through Data Importance Extrapolation,Björn Nieth; Thomas Altstidl; Leo Schwinn; Bjoern Eskofier,,,dmlr2024icml.txt
+5,2024,paper,FAIntbench: A Holistic and Precise Benchmark for Bias Evaluation in Text-to-Image Models,Hanjun Luo; Ziye Deng; Ruizhe Chen; Zuozhu Liu,,,dmlr2024icml.txt
+5,2024,paper,Spurious Correlations in Machine Learning: A Survey,Wenqian Ye; Guangtao Zheng; Xu Cao; Yunsheng Ma; Aidong Zhang,,,dmlr2024icml.txt
+5,2024,paper,Resource Efficient Datasets for Inferring Parameters of Differential Equations,Antanas Murelis; Mojmir Mutny; Lenart Treven; Ugne Sakenyte; Andreas Krause,,,dmlr2024icml.txt
+5,2024,paper,Why Has Predicting Downstream Capabilities of Frontier AI Models with Scale Remained Elusive?,Rylan Schaeffer; Hailey Schoelkopf; Brando Miranda; Gabriel Mukobi; Varun Madan; Adam Ibrahim; Herbie Bradley; Stella Biderman; Sanmi Koyejo,,,dmlr2024icml.txt
+5,2024,paper,Evaluating $n$-Gram Novelty of Language Models,William Merrill; Noah Smith; Yanai Elazar,,,dmlr2024icml.txt
+5,2024,paper,Evaluating Large Language Models on Time Series Feature Understanding: A Comprehensive Taxonomy and Benchmark,Elizabeth M Fons Etcheverry; Rachneet Kaur; Soham Palande; Zhen Zeng; Svitlana Vyetrenko; Tucker Balch,,,dmlr2024icml.txt
+5,2024,paper,BioinformaticsBench: A collaboratively built large language model benchmark for Bioinformatics reasoning,Varuni Sarwal; Seungmo Lee; Rosemary He; Aingela Kattapuram; Xiaoxuan Wang; Yijia Xiao; Serghei Mangul; Wei Wang,,,dmlr2024icml.txt
+5,2024,paper,Evaluating Music Understanding in Multimodal Audio-Language Models,Benno Weck; Ilaria Manco; Emmanouil Benetos; Elio Quinton; George Fazekas; Dmitry Bogdanov,,,dmlr2024icml.txt
+5,2024,paper,Understanding Hallucinations in Diffusion Models through Mode Interpolation,Sumukh K Aithal; Pratyush Maini; Zachary Lipton; Zico Kolter,,,dmlr2024icml.txt
+5,2024,paper,Many Perception Tasks are Highly Redundant Functions of their Input Data,Rahul Ramesh; Anthony Bisulco; Ronald Di Tullio; Linran Wei; Vijay Balasubramanian; Kostas Daniilidis; Pratik Chaudhari,,,dmlr2024icml.txt
+5,2024,paper,Truthful Dataset Valuation by Pointwise Mutual Information,SHURAN ZHENG; Yongchan Kwon; Xuan Qi; James Zou,,,dmlr2024icml.txt
+5,2024,paper,On Evaluation of Vision Datasets and Models using Human Competency Frameworks,Rahul Ramachandran; Tejal Kulkarni; Charchit Sharma; Deepak Vijaykeerthy; Vineeth N Balasubramanian,,,dmlr2024icml.txt
+5,2024,paper,Data pruning and neural scaling laws: fundamental limitations of score-based algorithms,Fadhel Ayed; Soufiane Hayou,,,dmlr2024icml.txt
+5,2024,paper,AdaEmbed: Semi-supervised Domain Adaptation in the Embedding Space,Ali Mottaghi; Muhammad Abdullah Jamal; Serena Yeung; Omid Mohareri,,,dmlr2024icml.txt
+5,2024,paper,VideoPhy: Evaluating Physical Commonsense In Video Generation,Hritik Bansal; Zongyu Lin; Tianyi Xie; Zeshun Zong; Chenfanfu Jiang; Yizhou Sun; Kai-Wei Chang; Aditya Grover,,,dmlr2024icml.txt
+5,2024,paper,Multilingual Diversity Improves Vision-Language Representations,Thao Nguyen; Matthew Wallingford; Sebastin Santy; Wei-Chiu Ma; Sewoong Oh; Ludwig Schmidt; Pang Wei Koh; Ranjay Krishna,,,dmlr2024icml.txt
+5,2024,paper,Benchmark Inflation: Revealing LLM Performance Gaps Using Retro-Holdouts,Jacob Haimes; Cenny Wenner; Kunvar Thaman; Vassil Tashev; Clement Neo; Esben Kran; Jason Schreiber né Hoelscher-Obermaier,,,dmlr2024icml.txt
+5,2024,paper,Robust 6DoF Pose Estimation Against Depth Noise and a Comprehensive Evaluation on a Mobile Dataset,Zixun Huang; Keling Yao; Seth Zhao; Chuanyu Pan; Chenfeng Xu; Kathy Zhuangs; Tianjian Xu; Weiyu Feng; Allen Yang,,,dmlr2024icml.txt
+5,2024,paper,Data Generation using Large Language Models for Text Classification: An Empirical Case Study,Yinheng Li; Rogerio Bonatti; Sara Abdali; Justin Wagle; Kazuhito Koishida,,,dmlr2024icml.txt
+5,2024,paper,Towards Bridging Classical and Neural Computation through a Read-Eval-Print Loop,David Zhang; Michaël Defferrard; Corrado Rainone; Roland Memisevic,,,dmlr2024icml.txt
+5,2024,paper,Automated Data Curation for Robust Language Model Fine-Tuning,Jiuhai Chen; Jonas Mueller,,,dmlr2024icml.txt
+5,2024,paper,Towards Ontology-Enhanced Representation Learning for Large Language Models,Francesco Ronzano; Jay Nanavati,,,dmlr2024icml.txt
+5,2024,paper,In Search of Forgotten Domain Generalization,Prasanna Mayilvahanan; Roland S. Zimmermann; Thaddäus Wiedemer; Evgenia Rusak; Attila Juhos; Matthias Bethge; Wieland Brendel,,,dmlr2024icml.txt
+5,2024,paper,Comparing Bad Apples to Good Oranges: Aligning Large Language Models via Joint Preference Optimization,Hritik Bansal; Ashima Suvarna; Gantavya Bhatt; Nanyun Peng; Kai-Wei Chang; Aditya Grover,,,dmlr2024icml.txt
+5,2024,paper,The CLRS-Text Algorithmic Reasoning Benchmark,Larisa Markeeva; Sean McLeish; Borja Ibarz; Wilfried Bounsi; Olga Kozlova; Alex Vitvitskyi; Charles Blundell; Tom Goldstein; Avi Schwarzschild; Petar Veličković,,,dmlr2024icml.txt
+5,2024,paper,Data Mixture Inference Attack: BPE Tokenizers Reveal Training Data Compositions,Jonathan Hayase; Alisa Liu; Yejin Choi; Sewoong Oh; Noah Smith,,,dmlr2024icml.txt
+5,2024,paper,Quantifying Spuriousness of Biased Datasets Using Partial Information Decomposition,Barproda Halder; Faisal Hamman; Sachindra P Dissanayake; Richard Zhang; Ilia Sucholutsky; Sanghamitra Dutta,,,dmlr2024icml.txt
+5,2024,paper,Data Shapley in One Training Run,Jiachen Wang; Prateek Mittal; Dawn Song; Ruoxi Jia,,,dmlr2024icml.txt
+5,2024,paper,What is the Right Notion of Distance between Predict-then-Optimize Tasks?,Paula Rodriguez-Diaz; Kai Wang; David Alvarez-Melis; Milind Tambe,,,dmlr2024icml.txt
+5,2024,paper,Helpful or Harmful Data? Fine-tuning-free Shapley Attribution for Explaining Language Model Predictions,Jingtan Wang; Xiaoqiang Lin; Rui Qiao; Chuan-Sheng Foo; Bryan Kian Hsiang Low,,,dmlr2024icml.txt
+5,2024,paper,Compute-efficient LLM Training via Online Batch Selection,Jiachen Wang; Tong Wu; Dawn Song; Prateek Mittal; Ruoxi Jia,,,dmlr2024icml.txt
+5,2024,paper,Does your data spark joy? Performance gains from domain upsampling at the end of training,Cody Blakeney; Mansheej Paul; Brett Larsen; Sean Owen; Jonathan Frankle,,,dmlr2024icml.txt
+5,2024,paper,Is Aligned Data the Optimal Training Data?,Elyas Obbad; Brando Miranda,,,dmlr2024icml.txt
+5,2024,paper,No Filter: Cultural and Socioeconomic Diversity in Contrastive Vision–Language Models,Angéline Pouget; Lucas Beyer; Emanuele Bugliarello; Xiao Wang; Andreas Steiner; Xiaohua Zhai; Ibrahim Alabdulmohsin,,,dmlr2024icml.txt
+5,2024,paper,CLIPLoss and Norm-Based Data Selection Methods for Multimodal Contrastive Learning,Yiping Wang; Yifang Chen; Wendan Yan; Alex Fang; Wenjing Zhou; Kevin Jamieson; Simon Du,,,dmlr2024icml.txt
+5,2024,paper,The Neglected Tails in Vision-Language Models,Shubham Parashar; Zhiqiu Lin; Tian Liu; Xiangjue Dong; Yanan Li; Deva Ramanan; James Caverlee; Shu Kong,,,dmlr2024icml.txt
+5,2024,paper,Efficient and Accurate Explanation Estimation with Distribution Compression,Hubert Baniecki; Giuseppe Casalicchio; Bernd Bischl; Przemyslaw Biecek,,,dmlr2024icml.txt
+5,2024,paper,Stronger Than You Think: Benchmarking Weak Supervision on Realistic Tasks,Tianyi Zhang; Linrong Cai; Nicholas Roberts; Jeffrey Li; Neel Guha; Frederic Sala,,,dmlr2024icml.txt
+5,2024,paper,COBRA: COmBinatorial Retrieval Augmentation for Few-Shot Learning,Arnav M Das; Gantavya Bhatt; Lilly Kumari; Sahil Verma; Jeff Bilmes,,,dmlr2024icml.txt
+5,2024,paper,Training-free Design of Augmentations with Data-centric Principles,Jieke Wu; Wei Huang; Mingyuan Bai; Xiaoling Hu; Yi Duan; Wuyang Chen,,,dmlr2024icml.txt
+5,2024,paper,HyperINF: Scaling-up Accurate Approximation of Influence Functions by the Hyperpower Method,xinyu Zhou; Simin Fan; Martin Jaggi,,,dmlr2024icml.txt
+5,2024,paper,Learning to Reason by Failing: Offline RL on Sub-optimal Rollouts Scales Synthetic Data by 8x,Amrith Setlur; Saurabh Garg; Xinyang Geng; Naman Garg; Virginia Smith; Aviral Kumar,,,dmlr2024icml.txt
+5,2024,paper,Efficient Ensembles Improve Training Data Attribution,Junwei Deng; Ting-Wei Li; Shichang Zhang; Jiaqi Ma,,,dmlr2024icml.txt
+5,2024,paper,Understanding the Gains from Repeated Self-Distillation,Divyansh Pareek; Simon Du; Sewoong Oh,,,dmlr2024icml.txt
+5,2024,paper,Open Artificial Knowledge,Vadim Borisov; Richard Schreiber,,,dmlr2024icml.txt
+5,2024,paper,CONTEXTUAL: Evaluating Context-Sensitive Text-Rich Visual Reasoning in Large Multimodal Models,Rohan Wadhawan; Hritik Bansal; Kai-Wei Chang; Nanyun Peng,,,dmlr2024icml.txt
+5,2024,paper,Community search signatures as foundation features for human-centered geospatial modeling,Mimi Sun; Chaitanya Kamath; MOHIT AGARWAL; Arbaaz Muslim; Yangli Yee; David Schottlander; Shailesh Bavadekar; Niv Efron; SHRAVYA SHETTY; Gautam Prasad,,,dmlr2024icml.txt
+5,2024,paper,Automatic Data Curation for Self-Supervised Learning: A Clustering-Based Approach,Van Huy Vo; Vasil Khalidov; Timothée Darcet; Théo Moutakanni; Nikita Smetanin; Marc Szafraniec; Hugo Touvron; Camille Couprie; Maxime Oquab; Armand Joulin; Herve Jegou; Patrick Labatut; Piotr Bojanowski,,,dmlr2024icml.txt
+5,2024,paper,PabLO: Improving Semi-Supervised Learning with Pseudolabeling Optimization,Harit Vishwakarma; Yi Chen; Satya Sai Srinath Namburi GNVV; Sui Jiet Tay; Ramya Vinayak; Frederic Sala,,,dmlr2024icml.txt
+5,2024,paper,Is Your Model Really A Good Math Reasoner? Evaluating Mathematical Reasoning with Checklist,Zihao Zhou; Shudong Liu; Maizhen Ning; Wei Liu; Derek Wong; Jindong Wang; Qiufeng Wang; Kaizhu Huang,,,dmlr2024icml.txt
+5,2024,paper,Pearls from Pebbles: Improved Confidence Functions for Auto-labeling,Harit Vishwakarma; Yi Chen; Sui Jiet Tay; Satya Sai Srinath Namburi GNVV; Frederic Sala; Ramya Vinayak,,,dmlr2024icml.txt
+5,2024,paper,"What Data-Centric AI Can Do For k-means: a Faster, Robust kmeans-d",PARICHIT SHARMA; HASAN KURBAN; Mehmet Dalkilic,,,dmlr2024icml.txt
+5,2024,session,Talks and panels,,,,dmlr2024icml.txt
+5,2024,invited,Talk,Aditi Raghunathan,Talks and panels,,dmlr2024icml.txt
+5,2024,invited,Talk,Stella Biderman,Talks and panels,,dmlr2024icml.txt
+5,2024,invited,Talk,Lucas Beyer,Talks and panels,,dmlr2024icml.txt
+5,2024,talk,KPC-cF: Korean Aspect-Based Sentiment Analysis via NLI-Based Pseudo-Classifier with Corpus Filtering,Kibeom Nam,Talks and panels,,dmlr2024icml.txt
+5,2024,talk,The AI Disguise: Applying Advanced Tokenization and POS Techniques for Text Authenticity,Andrew Zhang,Talks and panels,,dmlr2024icml.txt
+5,2024,talk,Bayesian Data Selection,Julian Rodemann,Talks and panels,,dmlr2024icml.txt
+5,2024,session,Organizers,,,,dmlr2024icml.txt
+5,2024,talk,Organizing committee,Adam Mahdi (organizer); Ludwig Schmidt (organizer); Alexandros Dimakis (organizer); Rotem Dror (organizer); Georgia Gkioxari (organizer); Sang Truong (organizer); Lilith Bat-Leah (organizer); Fatimah Alzamzami (organizer); Georgios Smyrnis (organizer); Thao Nguyen (organizer); Nezihe Merve Gürel (organizer); Paolo Climaco (organizer); Luis Oala (organizer); Hailey Schoelkopf (organizer); Andrew M. Bean (organizer); Berivan Isik (organizer); Vaishaal Shankar (organizer); Mayee Chen (organizer); Achal Dave (organizer),Organizers,,dmlr2024icml.txt

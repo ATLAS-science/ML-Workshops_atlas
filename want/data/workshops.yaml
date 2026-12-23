@@ -11,3 +11,4 @@
 #          touches the galaxies of its hosts
 
 - {n: 1, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66493", program: "want2023.txt", checked: true, host: neurips}
+- {n: 2, year: 2024, dates: "July 21-27, 2024", place: "Vienna, Austria", web: "https://icml.cc/virtual/2024/workshop/29972", program: "want2024.txt", checked: true, host: icml}

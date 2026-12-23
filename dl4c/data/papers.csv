@@ -136,7 +136,7 @@ edition,year,kind,title,people,session,track,programme
 4,2025,paper,The Complexity Trap: Simple Observation Masking Is as Efficient as LLM Summarization for Agent Context Management,Tobias Lindenbauer; Igor Slinko; Ludwig Felder; Egor Bogomolov; Yaroslav Zharov,,,dl4c2025neurips.txt
 4,2025,paper,CodeARC: Benchmarking Reasoning Capabilities of LLM Agents for Inductive Program Synthesis,Anjiang Wei; Tarun Suresh; Jiannan Cao; Naveen Kannan; Yuheng Wu; Kai Yan; Thiago Teixeira; Ke Wang; Alex Aiken,,,dl4c2025neurips.txt
 4,2025,paper,SQL-of-Thought: Multi-agentic Text-to-SQL with Guided Error Correction,Saumya Chaturvedi; Aman Chadha; Laurent Bindschaedler,,,dl4c2025neurips.txt
-4,2025,paper,Beyond Accuracy: Realistic and Diagnostic Evaluation of Code Generation Models,Pareesa Golnari; Adarsh Kumarappan; Wen Wen; Xiaoyu Liu; Gabriel Ryan; Yuting Sun; Shengyu Fu; Elsie Nallipogu,,,dl4c2025neurips.txt
+4,2025,paper,Beyond Accuracy: Realistic and Diagnostic Evaluation of Code Generation Models,Pareesa A Golnari; Adarsh Kumarappan; Wen Wen; Xiaoyu Liu; Gabriel Ryan; Yuting Sun; Shengyu Fu; Elsie Nallipogu,,,dl4c2025neurips.txt
 4,2025,paper,Is Your Benchmark Still Useful? Dynamic Benchmarking for Code Language Models,Batu Guan; Xiao Wu; Yuanyuan Yuan; Shaohua Li,,,dl4c2025neurips.txt
 4,2025,paper,"Schema Lineage Extraction at Scale: Multilingual Pipelines, Composite Evaluation, and Language-Model Benchmarks",Jiaqi Yin; Yi-Wei Chen; MENG-LUNG LEE; Xiya Liu,,,dl4c2025neurips.txt
 4,2025,paper,DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code,Shriyansh Agrawal; Aidan Lau; Sanyam Shah; Ahan M R; Kevin Zhu; Sunishchal Dev; Vasu Sharma,,,dl4c2025neurips.txt
@@ -166,3 +166,95 @@ edition,year,kind,title,people,session,track,programme
 4,2025,talk,SubtaskEval: Benchmarking LLMs on Competitive Programming Subtasks,Samik Goyal,Talks and panels,,dl4c2025neurips.txt
 4,2025,session,Organizers,,,,dl4c2025neurips.txt
 4,2025,talk,Organizing committee,Zijian Wang (organizer); Giovanni Zappella (organizer); Qian Liu (organizer); Zora Zhiruo Wang (organizer); Wen-Ding Li (organizer); Wasi Uddin Ahmad (organizer); Binyuan Hui (organizer),Organizers,,dl4c2025neurips.txt
+5,2026,paper,ProgramBench: Can Language Models Rebuild Programs From Scratch?,John Yang; Kilian Lieret; Jeffrey Ma; Parth Thakkar; Dmitrii Pedchenko; Sten Sootla; Emily McMilin; Pengcheng Yin; Rui Hou; Gabriel Synnaeve; Diyi Yang; Ofir Press,,,dl4c2026.txt
+5,2026,paper,Hawkeye: Hardware-Aware GPU Kernel Optimization with Minimal Supervision,Arya Tschand; Kesavan Ramakrishnan; Alexander Ingare; Simon Guo; Jeffrey Ma; Zishen Wan; Simran Arora; Azalia Mirhoseini; Vijay Janapa Reddi,,,dl4c2026.txt
+5,2026,paper,Systematic LLM Translation of Legacy Scientific Code to Differentiable Frameworks: Application to a Land Surface Model,Aya Lahlou; Linnia R Hawkins; Pierre Gentine,,,dl4c2026.txt
+5,2026,paper,DevBench: An Interaction-Grounded Benchmark for Code Completion Models,Adarsh Kumarappan; Pareesa A Golnari; Wen Wen; Xiaoyu Liu; Gabriel Ryan; Yuting Sun; Shengyu Fu; Elsie Nallipogu,,,dl4c2026.txt
+5,2026,paper,"Coding With ""Enemy"": Can Human Developers Detect AI Agent Sabotage?",Jingheng Ye; Huiqi Zou; Simon Yu; Weiyan Shi,,,dl4c2026.txt
+5,2026,paper,Agentic Neural Architecture Search,Seokhoon Jeong; Mijung Kim; Taehwan Kim,,,dl4c2026.txt
+5,2026,paper,Detecting Functional Memorization in Code Language Models,Matthieu Meeus; Anil Ramakrishna; Matthew Grange; Zheng Xu; Luca Melis,,,dl4c2026.txt
+5,2026,paper,GameDevBench: Evaluating Agentic Capabilities Through Game Development,Wayne Chi; Yixiong Fang; Arnav Yayavaram; Siddharth Yayavaram; Seth Karten; Qiuhong Anna Wei; Runkun Chen; Alexander Wang; Valerie Chen; Ameet Talwalkar; Chris Donahue,,,dl4c2026.txt
+5,2026,paper,Comparing Developer and LLM Biases in Code Evaluation,Ryan Shar; Aditya Mittal; Zichu Wu; Shyam Agarwal; Sherry Wu; Chris Donahue; Ameet Talwalkar; Wayne Chi; Valerie Chen,,,dl4c2026.txt
+5,2026,paper,Back to the Beginning of Heuristic Design: Bridging Code and Knowledge with LLMs,Tuan-Kiet Nguyen-Viet; Pham Bui Dinh; Tung Dao; Cong D Tran; Huynh Thi Thanh Binh,,,dl4c2026.txt
+5,2026,paper,Metal-Sci: A Scientific Compute Benchmark for Evolutionary LLM Kernel Search on Apple Silicon,Víctor Gallego,,,dl4c2026.txt
+5,2026,paper,Execution-Grounded Agents: Enforcing Physical Constraints in AI Code Generation via Oracle Search,Hugo G Grañena; Cilicia U Perez,,,dl4c2026.txt
+5,2026,paper,VeriBench: An End-to-End Formal Verification Benchmark for AI Coding Agents in Lean 4,Brando Miranda; Srivatsava Daruru; Ethan S Hersch; Zhanke Zhou; Allen Nie; Daneshvar Amrollahi; Leni Aniva; Iddah Mlauzi; Kirill Acharya; Elyas Obbad; Dilara Soylu; Weston Kirk; Zixiao Jolene Wang; Kai Fronsdal; Ying Li; Donald Poindexter; Rakshit Kaushik; Shurui Liu; Yegor Denisov-Blanch; Steven Dillmann; Simon Obstbaum; Santiago Cuellar; John Sarracino; Rylan Schaeffer; Mo Tiwari; Donghyun Lee; Bo Han; Sanmi Koyejo,,,dl4c2026.txt
+5,2026,paper,SFT Overtraining Predicts Rank Inversion via Entropy Collapse Under RLVR,Siddharth Aphale; Kelly Liu,,,dl4c2026.txt
+5,2026,paper,CodeCast: Context-Conditional Code Generation for Multimodal Time Series Forecasting,Xiyuan Zhang; Boran Han; Abdul Fatir Ansari; Andreas Auer; Rui Wang; Mononito Goswami; Alexander Zhang; Hao Wang; Michael Bohlke-Schneider; Yuyang Wang,,,dl4c2026.txt
+5,2026,paper,SLEEP: Simulated Future Learning Environments for Automated Evolution of Heuristic Portfolios,Tuan-Kiet Nguyen-Viet; Nguyen Huu Duc; Cong D Tran; Trong Duc Bui; Huynh Thi Thanh Binh,,,dl4c2026.txt
+5,2026,paper,"SynKer: Synthesize, Kernelize, Reinforce - Teaching GPU Kernel Generation to Small Language Models",Qi Sun; Robert Lange; Alex Zhang,,,dl4c2026.txt
+5,2026,paper,V1: Unifying Generation and Self-Verification for Parallel Reasoners,Harman Singh; Xiuyu Li; Kusha Sareen; Monishwaran Maheswaran; Sijun Tan; Xiaoxia Wu; Junxiong Wang; Alpay Ariyak; Qingyang Wu; Samir Khaki; Rishabh Tiwari; Long Lian; Yucheng Lu; Boyi Li; Alane Suhr; Ben Athiwaratkun; Kurt Keutzer,,,dl4c2026.txt
+5,2026,paper,Test-Time Scaling with Weak Verifiers via Self-Play,Akira Yoshiyama; Akmal Ashirmatov; Jonas Hübotter; Ido Hakimi; Andreas Krause,,,dl4c2026.txt
+5,2026,paper,SpIDER: Spatially Informed Dense Embedding Retrieval for Software Issue Localization,Shravan S Chaudhari; Rahul T Jacob; Mononito Goswami; Jiajun Cao; Muhammad Shihab Rashid; Christian Bock,,,dl4c2026.txt
+5,2026,paper,The Scaffold Effect in Coding Agents: Harness Choice as a Hidden Variable in Coding-Agent Evaluation,Naman Vats; Oleg Golev,,,dl4c2026.txt
+5,2026,paper,VibeSWEBench: Can AI Co-Worker Agents Do Real-World Software Engineering by Vibe Coding?,Md. Ashraful Islam; Mohammed Eunus Ali; Xiaoning Du; Md Rizwan Parvez,,,dl4c2026.txt
+5,2026,paper,Talk,Daria Ozerova; Ekaterina Trofimova,,,dl4c2026.txt
+5,2026,paper,Interpreting Code Correctness in Language Models through Activation Steering,Aditya Narendra; Shubham Kamble; Subhankar Panda; Kanav Benipuri; vibha mishra; Chandresh K Maurya,,,dl4c2026.txt
+5,2026,paper,Bridging Online and Offline RL: Contextual Bandit Learning for Multi-Turn Code Generation,Ziru Chen; Dongdong Chen; Ruinan Jin; Yingbin LIANG; Yujia Xie; Huan Sun,,,dl4c2026.txt
+5,2026,paper,Improving Code Efficiency with Iterative Refinement using LLMs,Chulin Xie; Badih Ghazi; Pritish Kamath; Ravi Kumar; Pasin Manurangsi; Da Yu; Chiyuan Zhang,,,dl4c2026.txt
+5,2026,paper,VibeServe: Can AI Agents Build Bespoke LLM Serving Systems?,Keisuke Kamahori; Shihang Li; Simon Peter; Baris Kasikci,,,dl4c2026.txt
+5,2026,paper,Adversarial Review: Structured Disagreement for Grounded Agentic Code Review,Eric S. Qiu; Joyce Gill,,,dl4c2026.txt
+5,2026,paper,How Should Agents Read Demonstrations? Hierarchical Structure Beats Flat Action Logs,Honjar Xing; Jeff Lin; Henry Lieberman,,,dl4c2026.txt
+5,2026,paper,"Beyond Problem Solving: UOJ-Bench for Evaluating Code Generation, Hacking, and Repair in Competitive Programming",Tingqiang Xu; Hangrui Zhou; Tianle Cai; Alex Gu; Kaifeng Lyu,,,dl4c2026.txt
+5,2026,paper,Certifying the Judge: Falsifiable Properties for LLM-Based Evaluation of Formal Code,Ethan S Hersch; Brando Miranda; Elyas Obbad; Srivatsava Daruru; Kirill Acharya; Zixiao Jolene Wang; Steven Dillmann; Yegor Denisov-Blanch; Sanmi Koyejo,,,dl4c2026.txt
+5,2026,paper,Loop or Leap? Benchmarking Iterative vs Recursive Reasoning in Code LLMs with LRLBench,Ishaan Bansal; Atharv Gupta; Pratham Singla; Shivank Garg; VIHAN SINGH,,,dl4c2026.txt
+5,2026,paper,Extracting Recurring Vulnerabilities from Black-Box LLM-Generated Software,Tomer Kordonsky; Amit LeVi; Maayan Yamin; Noam Benzimra; Avi Mendelson,,,dl4c2026.txt
+5,2026,paper,BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization,Iris Xu; Guangtao Zeng; Zexue He; Charles Jin; Aldo Pareja; Dan Gutfreund; Chuang Gan; Zhang-Wei Hong,,,dl4c2026.txt
+5,2026,paper,Self-Distillation Zero: Self-Revision Turns Binary Rewards into Dense Supervision,Yinghui He; Simran Kaur; Adithya Bhaskar; Yongjin Yang; Jiarui Liu; Narutatsu Ri; Liam Fowl; Abhishek Panigrahi; Danqi Chen; Sanjeev Arora,,,dl4c2026.txt
+5,2026,paper,Don’t Claim Benchmark-Oriented Optimization Improves General Coding Capability — Diverse Evaluation Is Required,Egor Shibaev; Vera Kudrevskaia; Timur Galimzyanov; Mikhail Evtikhiev; Ana Țerna; Rastislav Rabatin; Timur Kudashev; Timofey Bryksin; Arina Puchkova; Patrik Bartak; Egor Bogomolov; Sergey Titov,,,dl4c2026.txt
+5,2026,paper,Evolutionary Multi-Task Optimization for LLM-Guided Discovery,Halil Alperen Gozeten; Xuechen Zhang; Muhammed Emrullah Ildiz; Ege Onur Taga; Tara Javidi; Samet Oymak,,,dl4c2026.txt
+5,2026,paper,Matching Decompilation as a Verifier-Guided Task for Human-Centered Coding Agents,Muhtasham Oblokulov; Amgad Al-Zamkan; Hamze Al-Zamkan,,,dl4c2026.txt
+5,2026,paper,KForge: A Multi-Agent System for Cross-Platform Kernel Synthesis,Taras Sereda; Burak Bartan; Ankita Nayak; Tom St. John; Natalie Serrino; Zain Asgar,,,dl4c2026.txt
+5,2026,paper,Do AI Agents Write Less Maintainable Code Than Human Developers?,Shaswat P Patel; Betty L Hou; Arun Purohit; Kai Xu; Jane Pan; He He; Valerie Chen,,,dl4c2026.txt
+5,2026,paper,SkillFlow: Scalable and Efficient Agent Skill Retrieval System,Fangzhou Li; Pagkratios Tagkopoulos; Ilias Tagkopoulos,,,dl4c2026.txt
+5,2026,paper,Steerability via constraints: a substrate for scalable oversight of coding agents,Thomas Winninger,,,dl4c2026.txt
+5,2026,paper,Orchestrating LLMs as Hierarchical Multi-Agent Reinforcement Learning System for Automotive Software Development,R Raghav; Mohammed Farag,,,dl4c2026.txt
+5,2026,paper,LibEvoBench: Probing Temporal Knowledge Stratification in Code Generation Models,Daniele Cipollone; Sergey Titov; Maliheh Izadi; Egor Bogomolov; Arie v Deursen,,,dl4c2026.txt
+5,2026,paper,Frozen Inner Looping Is Brittle for Code Generation with BitNet b1.58,Suhyeong Shin; Jisujeong; Yeongwook Yang,,,dl4c2026.txt
+5,2026,paper,Step Rejection Fine-Tuning: A Practical Distillation Recipe,Igor Slinko; Ilia Zavidnyi; Egor Bogomolov; Yaroslav Zharov,,,dl4c2026.txt
+5,2026,paper,Towards Evaluation of Implicit Software World Models in Coding LLMs,Egor Bogomolov; Yaroslav Zharov,,,dl4c2026.txt
+5,2026,paper,JAXBench: Benchmarking Autonomous TPU Kernel Optimization,Arya Tschand; Charles Hong; Julian Walker; Shengnan Cai; Shangkun Wang; Suvinay Subramanian; Sundar Dev; Vijay Janapa Reddi; Amir Yazdanbakhsh; Sethuraman Sankaran,,,dl4c2026.txt
+5,2026,paper,NKI-Agent: Domain-Specific Fine-Tuning and Agentic Tool Use for Neuron Kernel Generation,Junjie Tang; Jun Huan; Hao Zhou; Yuhao Zhang; Lin Wang,,,dl4c2026.txt
+5,2026,paper,"Rapid Fixes, Gradual Failures: Exploring Iterative Self-Correction Dynamics in Large Language Models for Program Synthesis",Tyler Holloway; Nada Amin,,,dl4c2026.txt
+5,2026,paper,How can we assess human-agent interactions? Case studies in software agent design,Valerie Chen; Rohit Malhotra; Xingyao Wang; Juan Michelini; Xuhui Zhou; Aditya Bharat Soni; Hoang Tran; Calvin Smith; Ameet Talwalkar; Graham Neubig,,,dl4c2026.txt
+5,2026,paper,TritonRL: Training LLMs to Think and Code Triton Without Cheating,Jiin Woo; Shaowei Zhu; Allen Nie; Zhen Jia; Yida Wang; Youngsuk Park,,,dl4c2026.txt
+5,2026,paper,Language-based Trial and Error Falls Behind in the Era of Experience,Haoyu Wang; Guozheng Ma; Shugang Cui; Yilun Kong; Haotian Luo; Li Shen; Mengya Gao; Yichao Wu; Xiaogang Wang; Dacheng Tao,,,dl4c2026.txt
+5,2026,paper,Don't Let Gains FADE: Breaking Down Policy Gradient Weights in RL,Juliette Decugis; Sean O'Brien; Francis Bach; Gabriel Synnaeve; Taco Cohen,,,dl4c2026.txt
+5,2026,paper,An Empirical Study of Proactive Coding Assistants in Real-World Software Development,Lehui Li; Ruixuan Jia; Guo-Ye Yang; Jia Li,,,dl4c2026.txt
+5,2026,paper,Making Execution Time a Trainable Reward for Code Generation,Pierre Chambon; Kunhao Zheng; Juliette Decugis; Benoît Sagot; Gabriel Synnaeve,,,dl4c2026.txt
+5,2026,paper,DeRL-SWE: Decoupled Reinforcement Learning with Nested Credit Assignment for Software Engineering,Fuxiang Zhang; Xinyu Guan; Jujie He; Liang Zeng; Jiacheng Xu; Yang Liu; Bo An,,,dl4c2026.txt
+5,2026,paper,Teaching LLMs Program Semantics via Symbolic Execution Traces,Jonas Bayer; Stefan Zetzsche; Olivier Bouissou; Rémi Delmas; Michael Tautschnig; Soonho Kong,,,dl4c2026.txt
+5,2026,paper,"AI Coding Benchmarks Need Proofs, Not Just Tests",Daneshvar Amrollahi; Mahyar Karimi; Brando Miranda; Leni Aniva; Chuyue Sun; Clark Barrett; Sanmi Koyejo,,,dl4c2026.txt
+5,2026,paper,Understanding and supporting how developers prompt for LLM-powered code editing in practice,Daye Nam; Ahmed Omran; Saksham Thakur; Vincent Hellendoorn; Satish Chandra,,,dl4c2026.txt
+5,2026,paper,MultiVulnBench: A Large-Scale Benchmark for Count Bias in LLM-Based Multi-Vulnerability Detection,Manan Gupta; Chinmay Pushkar; Sanchit Kabra; Dhruv Kumar; Jagat S Challa,,,dl4c2026.txt
+5,2026,paper,Kernel-Smith: A Unified Recipe for Evolutionary Kernel Optimization,He Du; Qiming Ge; Jiakai Hu; Aijun Yang; Zheng Cai; Zixian Huang; Sheng Yuan; QinXiu Cheng; XIE Xinchen; Yicheng Chen; Yining Li; Jiaxing xie; Huanan Dong; Yaguang Wu; Xiangjun Huang; jian yang; Hui Wang; Bowen Zhou; Bowen Li; Qipeng Guo; Kai Chen,,,dl4c2026.txt
+5,2026,paper,SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution,Mohit Raghavendra; Soham Dan; Miguel Romero Calvo; Yannis Yiming He; Johannes B Mols; Gautam Anand; Cole McCollum; Edgar Arakelyan; Vijay Bharadwaj; Andrew Park; Jeff Da; MohammadHossein Rezaei; Bing Liu; Brad Kenstler; Yunzhong He,,,dl4c2026.txt
+5,2026,paper,Beyond Pass@k: Developing Human-Centric Evaluation Metrics for AI Pair Programmers,Matthew Park; Aidan Chang,,,dl4c2026.txt
+5,2026,paper,Safety Drift in Human-Centered Coding Agents: Suppression vs. Representation Shaping After Benign Adaptation,Mohammed Talha Alam; Fakhri Karray,,,dl4c2026.txt
+5,2026,paper,SWE-chat: Coding Agent Interactions From Real Users in the Wild,Joachim Baumann; Vishakh Padmakumar; Xiang Li; John Yang; Diyi Yang; Sanmi Koyejo,,,dl4c2026.txt
+5,2026,paper,LLM-Based Rust Code Generation with On-the-Fly Compiler Feedback,Hristo Venev; Niels Mündler; Jingxuan He; Dawn Song; Martin Vechev,,,dl4c2026.txt
+5,2026,paper,On Data Engineering for Scaling LLM Terminal Capabilities,Renjie Pi; Grace Lam; Mohammad Shoeybi; Pooya Jannaty; Bryan Catanzaro; Wei Ping,,,dl4c2026.txt
+5,2026,paper,Benchmarks as Software: A Case Study on Terminal-Bench,Estefany Kelly Buchanan; Scott Linderman; Christopher Re,,,dl4c2026.txt
+5,2026,paper,SWE-Router: Routing in Multi-turn Agentic Software Engineering Tasks,Seongho Son; Sangwoong Yoon; Jiahua Tang; Shuhan Wang; Lorenz Wolf; Ilija Bogunovic,,,dl4c2026.txt
+5,2026,paper,kAgent: An execution-guided crash resolution agent for the Linux kernel,Alex Mathai; Chenxi Huang; Suwei Ma; Jihwan Kim; Hailie Mitchell; Aleksandr Nogikh; Petros Maniatis; Franjo Ivancic; Junfeng Yang; Baishakhi Ray,,,dl4c2026.txt
+5,2026,paper,ExVerus: Verus Proof Repair via Counterexample Reasoning,Jun Yang; Yuechun Sun; Yi Wu; Rodrigo Caridad; Yongwei Yuan; Jianan Yao; Shan Lu; Kexin Pei,,,dl4c2026.txt
+5,2026,paper,Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality,Maria Ivanova; Vitaly Kadulin; Dmitrii Babaev,,,dl4c2026.txt
+5,2026,paper,optimize_anything: Unified Text Optimization can Outperform Specialized Systems,Lakshya A Agrawal; Donghyun Lee; Shangyin Tan; Wenjie Ma; Karim Elmaaroufi; Rohit Sandadi; Sanjit Seshia; Koushik Sen; Dan Klein; Ion Stoica; Joseph E Gonzalez; Omar Khattab; Alex Dimakis; Matei Zaharia,,,dl4c2026.txt
+5,2026,paper,Beyond Lexical Similarity: A Benchmark for Evaluating Code Documentation Agents,Andrey Getmanov; Timofey Karyagin; Ulyanova Alekseevna; Adamenko Pavel; Ilya Sokolov; Pavel Zadorozhny; Rodion Levichev; Nikolay Nikitin; Dmitrii Babaev,,,dl4c2026.txt
+5,2026,paper,ATLAS: Automated Toolkit for Large-Scale Verified Code Synthesis,Mantas Baksys; Stefan Zetzsche; Rémi Delmas; Soonho Kong; Olivier Bouissou; Sean B Holden,,,dl4c2026.txt
+5,2026,paper,Nexus: Execution-Grounded Multi-Agent Test Oracle Synthesis,Dong Huang; Mingzhe Du; Jie Zhang; Zheng Lin; Meng Luo; Qianru Zhang; See-Kiong Ng,,,dl4c2026.txt
+5,2026,paper,Why Solve It Twice? Hierarchical Accumulation of Skills for Transfer-Efficient ML Engineering,Yongbin Kim; Yashar Talebirad; Osmar Zaiane,,,dl4c2026.txt
+5,2026,paper,ParallelKernelBench: Can LLMs Write Fast Multi-GPU Kernels?,Willy Chan; Nathan Paek; Simon Guo; Simran Arora; Daniel Y Fu,,,dl4c2026.txt
+5,2026,paper,Scalable and Transparent Attribution for Human-AI Collaborative Code,Arnesh Batra; Dev Sharma; Krish Thukral; Aniket Khandelwal; Arush Gumber,,,dl4c2026.txt
+5,2026,paper,Learning Bug Context for PyTorch-to-JAX Translation with LLMs,Hung D Phan; Son Le Vu; Tuan A Dinh; Nesreen Ahmed; Ali Payani; Ali Jannesari,,,dl4c2026.txt
+5,2026,paper,Beyond Isolated Tasks: A Framework for Evaluating Coding Agents on Sequential Software Evolution,ajay shastry; Ganesh S; Shrey Satapara; Pranoy Panda; Chaitanya Devaguptapu,,,dl4c2026.txt
+5,2026,paper,Domain-Adaptable Reinforcement Learning for Code Generation with Dense Rewards,Erfan A Jolfaei; Daniel Maninger; Abhinav Anand; Mert Tiftikci; Mira Mezini,,,dl4c2026.txt
+5,2026,session,Talks and panels,,,,dl4c2026.txt
+5,2026,talk,QuantumSemEval: Benchmarking LLMs' Understanding of Quantum Programs via Semantic Equivalence Checking,Niloy Kumar Mondal,Talks and panels,,dl4c2026.txt
+5,2026,talk,Selective Code Generation under Correctness and Security Risk,Ahmad A. Rushdi,Talks and panels,,dl4c2026.txt
+5,2026,talk,CRCA-Context: Counterfactual Robustness of Repository Context Retrieval Under Equivalent Issue Descriptions,Sarthak Tayal,Talks and panels,,dl4c2026.txt
+5,2026,talk,Can LLMs Detect Benchmark Defects? A Meta-Benchmark from Benchmark Updates,Jongwon Park,Talks and panels,,dl4c2026.txt
+5,2026,talk,Interactive Benchmarking of Scientific Coding Agents for Spatial Transcriptomics Alignment,Yiqun Chen,Talks and panels,,dl4c2026.txt
+5,2026,talk,RepoGuardBench: Repository-Borne Prompt Injection Attacks and Lightweight Defenses for Local Coding Agents,Daoyuan Li,Talks and panels,,dl4c2026.txt
+5,2026,session,Organizers,,,,dl4c2026.txt
+5,2026,talk,Organizing committee,Terry Yue Zhuo (organizer); Zora Zhiruo Wang (organizer); Wen-Ding Li (organizer); Giovanni Zappella (organizer); Qian Liu (organizer); Zijian Wang (organizer),Organizers,,dl4c2026.txt

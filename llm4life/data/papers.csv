@@ -1,57 +1,156 @@
 edition,year,kind,title,people,session,track,programme
-1,2025,paper,Hyperbolic Multimodal Representation Learning for Biological Taxonomies,ZeMing Gong; Chuanqi Tang; Xiaoliang Huo; Nicholas Pellegrino; Austin T. Wang; Graham Taylor; Angel Chang; Scott C. Lowe; Joakim Bruslund Haurum,,,llm4life2025.txt
-1,2025,paper,FlashRNA: an efficient model for regulatory genomics,Andrew Jung; Jiexin Gao; Leo J Lee; Brendan Frey,,,llm4life2025.txt
-1,2025,paper,Horizon-Aware Vision–Language Forecasting of Diabetic Retinopathy with Text Prototypes,Gongyu Zhang; YT; Zengxiang Li; Timothy Jackson; Christos Bergeles,,,llm4life2025.txt
-1,2025,paper,Aligning Protein Language Models to Stability Preferences using 1M+ Experimental Mutant Effects,Niksa Praljak; Sung-Won Hwang; Cheng-Yen Lin; Allen Po-Chih Liu; Andrew Ferguson,,,llm4life2025.txt
-1,2025,paper,BaggingCPP: An Inductive PU-Learning Framework for Discovering Cell-Penetrating Peptides,Omri Yakir; Chieh Chang; Maayan Gal; Jerome Tubiana,,,llm4life2025.txt
-1,2025,paper,Multimodal Alignment Reveals Interpretable Gene–Morphology Links in Perineuronal Net Pathology,Wenjun Liu; Saeed Hassanpour,,,llm4life2025.txt
-1,2025,paper,Not all representations are equal: Comparing protein language models for antibody thermostability prediction,Rudrasis Chakraborty; Jacob Pettit; Mary Silva; Emily Lyon; Anastassya Davis; Emilia Solomon; Joseph Sanchez; Colin Kruse; Corey Quackenbush; Yuliya Kunde; Antonietta Lillo; Tavish McDonald; T.S. Jayram; Barry Chen; Daniel faissol; Ana De Oliveira Sales,,,llm4life2025.txt
-1,2025,paper,Mechanistic Interpretability of Semantic Abstraction in Biomedical Texts,Nikhil Gourisetty; Snata Mohanty; Vishnu Srinivas; Soumil Jain; Sunith Vallabhaneni; Kevin Zhu; Sunishchal Dev,,,llm4life2025.txt
-1,2025,paper,CHEMSETS: How Capable Are Chemistry LLMs?,Christoph Bartmann; Mykyta Ielanskyi; Johannes Schimunek; Philipp Seidl; Günter Klambauer; Sohvi Luukkonen,,,llm4life2025.txt
-1,2025,paper,DeepSpot2Cell: Predicting Virtual Single-Cell Spatial Transcriptomics from H&E images using Spot-Level Supervision,Kalin Nonchev; Glib Manaiev; Viktor Koelzer; Gunnar Rätsch,,,llm4life2025.txt
-1,2025,paper,Quantifying the Role of OpenFold Components in Protein Structure Prediction,Tyler Hayes; Giri Krishnan,,,llm4life2025.txt
-1,2025,paper,From Base Pairs to Functions: Rich RNA Representations via Multimodal Language Modeling,Joel Bonnie; Tin Vlasic; Mile Sikic,,,llm4life2025.txt
-1,2025,paper,HIP-HOP: Invariants for 2D Tilings with Biomedical Case Study,Madhava Gaikwad; Ashwini Doke,,,llm4life2025.txt
-1,2025,paper,Predicting and generating antibiotics against future pathogens with ApexOracle,Tianang Leng; Fangping Wan; Marcelo Der Torossian Torres; Cesar de la Fuente-Nunez,,,llm4life2025.txt
-1,2025,paper,Thin Bridges for Drug Text Alignment: Lightweight Contrastive Learning for Target Specific Drug Retrieval,Mallikarjuna Tupakula,,,llm4life2025.txt
-1,2025,paper,CellSpliceNet: Explainable Multimodal Transformers for Splicing in C. elegans Neurons,Arman Afrasiyabi; Jake Kovalic; Chen Liu; Egbert Castro; Alexis Weinreb; Erdem Varol; David Miller; Marc Hammarlund; Smita Krishnaswamy,,,llm4life2025.txt
-1,2025,paper,Improved Therapeutic Antibody Reformatting through Multimodal Machine Learning,Jiayi Xin; Aniruddh Raghu; Nicholas Bhattacharya; Adam Carr; Melanie Montgomery; Hunter Elliott,,,llm4life2025.txt
-1,2025,paper,g-DPO: Scalable Preference Optimization for Protein Language Models,Constance Ferragu; Cradle Team,,,llm4life2025.txt
-1,2025,paper,Learning In-Silico Maps of Transcription Factor Binding and Cooperativity interactions,Ruben Solozabal; Albert Baichorov; Tamir Avioz; Le Song; Ariel Afek; Martin Takac,,,llm4life2025.txt
-1,2025,paper,Learning to Align Molecules and Proteins: A Geometry-Aware Approach to Binding Affinity,Mohammad Saleh Refahi; Bahrad Sokhansanj; James R Brown; Gail Rosen,,,llm4life2025.txt
-1,2025,paper,A Comparative Study of Semi-supervised Deep Anomaly Detection and LLMs for Monitoring Patients with Severe Health Status Undergoing Radiotherapy,Yan Yang; Xinglei Shen; Ronald Chen; Hao Gao; Chen Zhao; Guihong Wan; Yi He; Zhong Chen,,,llm4life2025.txt
-1,2025,paper,Benchmarking Biomolecular Foundation Models for Cross-Modal Genomics-Proteomics,Joseph Wakim; Vinayak Gupta; Jose Marti; Jonathan Allen; Brian Bartoldson; Bhavya Kailkhura,,,llm4life2025.txt
-1,2025,paper,Beyond Labels: Explanatory Collapse due to Instruction Tuning in Protein LLMs,Yining Yang; Ruihong Huang; Yang Shen,,,llm4life2025.txt
-1,2025,paper,Challenges in Leveraging Functional Information to Evaluate Predicted Protein-Ligand Interactions,Joseph Wakim; Jose Marti; Jonathan Allen; Adam Zemla,,,llm4life2025.txt
-1,2025,paper,Harnessing biomedical foundation models for genomic feature engineering to investigate patient drug response,Laura-Jayne Gardiner; Jennifer Kelly; Stephen Checkley; Karen Bingham; Graeme Macluskie; David Bunton,,,llm4life2025.txt
-1,2025,paper,GLM-Prior: A Genomic Language Model for Sequence-Derived Prior Knowledge in GRN Inference,Claudia Skok Gibbs; Angelica Chen; Richard Bonneau; Kyunghyun Cho,,,llm4life2025.txt
-1,2025,paper,Decoding Histone Modification Signatures of Non-Coding RNAs via Foundation Models,Nishant Sharma; Mohammad Atif Quamar; Pengtao Xie,,,llm4life2025.txt
-1,2025,paper,A multi-domain EHR foundation model for predicting Hepatitis B liver disease: a clinical perspective,Caroline Weis; Max Horn; Max Burg; Filippo Grazioli; Adam Kania; Giovanni Visonà; Jonathan Golob; Patrick Schwab,,,llm4life2025.txt
-1,2025,paper,Predicting cellular responses to perturbation across diverse contexts with State,Abhinav Adduri; Dhruv Gautam; Beatrice Bevilacqua; Alishba Imran; Rohan Shah; Mohsen Naghipourfar; Noam Teyssier; Rajesh Ilango; Sanjay Nagaraj; Chiara Ricci-Tam; Chris Carpenter; Vishvak Subramanyam; Aidan Winters; Mingze Dong; Sravya Tirukkovalur; Jeremy Sullivan; Brian Plosky; Basak Eraslan; Nick Youngblut; Jure Leskovec; Luke Gilbert; Silvana Konermann; Patrick Hsu; Alexander Dobin; Dave Burke; Hani Goodarzi; Yusuf Roohani,,,llm4life2025.txt
-1,2025,paper,Motif-aware Tokenization of the Genome: Towards Interpretable Modeling of Gene Regulation,Parmida Davarmanesh; Adityanarayanan Radhakrishnan; Ashia Wilson; Ruochi Zhang; Jimin Tan; Joshua Pereira; Bo Xia,,,llm4life2025.txt
-1,2025,paper,Position: Adjacent Technologies Are the Key Enablers of Scalable and Safe Clinical MLLM Deployment,Azmine Toushik Wasi; Iqramul Hoque,,,llm4life2025.txt
-1,2025,paper,Disentangling Protein Family Signals in Protein Language Models: Composition or Motifs?,Sohel Bashar; M Rahman,,,llm4life2025.txt
-1,2025,paper,Multimodal Survival Analysis with Locally Deployable Large Language Models,Moritz Gögl; Peter Watkinson; Christopher Yau,,,llm4life2025.txt
-1,2025,paper,Revealing bias in antibody language models through systematic training data processing with OAS-explore,Wiona Glänzer; Sai Reddy; Alexander Yermanos,,,llm4life2025.txt
-1,2025,paper,BiDoRA: Bi-level Optimization-Based Weight-Decomposed Low-Rank Adaptation for Overfitting-Resilient Fine-Tuning of Biological Foundation Models,Peijia Qin; Ruiyi Zhang; Pengtao Xie,,,llm4life2025.txt
-1,2025,paper,Token-Level Guided Discrete Diffusion for Membrane Protein Design,Shrey Goel; Peregrine Schray; Yinuo Zhang; Sophia Vincoff; Huong Kratochvil; Pranam Chatterjee,,,llm4life2025.txt
-1,2025,paper,LLMGEN: Evolving Interpretable Surrogate Programs for Genomics with LLMs,Chandana Rajesh; Wilson Ho; Ziqi Tang; Peter Koo; Thomas Pierrot,,,llm4life2025.txt
-1,2025,paper,LINKER: Learning Interactions Between Functional Groups and Residues With Chemical Knowledge-Enhanced Reasoning and Explainability,Phuc Pham; Viet Nguyen; Truong-Son Hy,,,llm4life2025.txt
-1,2025,paper,Multitask Asynchronous Bidirectional Multimodal Agent for Personalized Treatment Companions,Muhamad Iqbal Januadi Putra; Raka Abdurrahman; Vincent Alexander,,,llm4life2025.txt
-1,2025,paper,Learning monosemantic features in multitask DNA regulatory sequence models via sparse autoencoder decomposition,Anya Korsakova; David Kelley,,,llm4life2025.txt
-1,2025,paper,LLM-Integrated Representative Path Selection for Context-Aware Drug Repurposing on Biomedical Knowledge Graphs,HAERIN SONG; Dongmin Bang; Bonil Koo; Sun Kim; Sangseon Lee,,,llm4life2025.txt
-1,2025,paper,Multi-Modal Foundation Models for Computational Pathology: A Survey,Dong Li; Guihong Wan; Xintao Wu; Xinyu Wu; Xiaohui Chen; Yi He; Zhong Chen; Ninghui Hao; Chen Zhao,,,llm4life2025.txt
-1,2025,paper,A Multi-Modal Deep Learning Model for Drug Potency Prediction: Leveraging Features from Physics-Based Docking and Advanced Co-Folding Methods,Claire Suen; BoRam Lee; Matthew Adrian; Jeffery Zhou; Hyeyun Jung; David He; Gean Hu; Kelly Hui; Aditi Jain; Qamil Mirza Bin Abdullah; Milena Novakovic; Joseph Park; Winston Qian; Aarav Shah; Xina Wang; Yunsie Chung; Alan Cheng,,,llm4life2025.txt
-1,2025,paper,MolVision: Molecular Property Prediction with Vision Language Models,Deepan Adak; Yogesh Rawat; Shruti Vyas,,,llm4life2025.txt
-1,2025,paper,Uncertainty-Guided Model Selection for Tabular Foundation Models in Biomolecule Efficacy Prediction,Jie Li; Andrew McCarthy; Zhizhuo Zhang,,,llm4life2025.txt
-1,2025,paper,BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning,Jianyang Gu; Sam Stevens; Elizabeth Campolongo; Matthew Thompson; Net Zhang; Jiaman Wu; Andrei Kopanev; Zheda Mai; Alexander White; James Balhoff; Wasila Dahdul; Daniel Rubenstein; Hilmar Lapp; Tanya Berger-Wolf; Wei-Lun (Harry) Chao; Yu Su,,,llm4life2025.txt
-1,2025,paper,MoAgent: A Hypothesis-Driven Multi-Agent Framework for Drug Mechanism of Action Discovery,Jun Hyeong Kim; Seokhyun Moon; SEONGHWAN KIM; Junhyeok Jeon; Taein Kim; Jisu Seo; Songmi Kim; Woo Youn Kim,,,llm4life2025.txt
-1,2025,paper,GRAM-DTI: Adaptive Multimodal Representation Learning for Drug–Target Interaction Prediction,Feng Jiang; Maolaaisha Aminanmu; Hehuan Ma; Tommaso Mansi; Junzhou Huang; Mangal Prakash; Rui Liao,,,llm4life2025.txt
-1,2025,session,Talks and panels,,,,llm4life2025.txt
-1,2025,talk,The Exposome Interpreter: A Multi-Modal Framework for Personalized Autoimmune Care,Kritika Chugh,Talks and panels,,llm4life2025.txt
-1,2025,talk,Predicting Influenza Reassortment Potential Using Foundation Models and Genetic Algorithms for Pandemic Preparedness,Seeraja Konnur,Talks and panels,,llm4life2025.txt
-1,2025,talk,Boundary Guidance for Efficient 3D CT Vision–Language Reasoning,Soo Kim,Talks and panels,,llm4life2025.txt
-1,2025,talk,A Multi-Modal Foundation Model Across Species for Interpreting Gene Functions,Tianyu Liu,Talks and panels,,llm4life2025.txt
-1,2025,talk,Explainable Insulin Pump Control with LLM Controllers for Type 1 Diabetes,Maya Sarkar,Talks and panels,,llm4life2025.txt
-1,2025,session,Organizers,,,,llm4life2025.txt
-1,2025,talk,Organizing committee,Pengtao Xie (organizer); James Zou (organizer); Le Song (organizer); Ruishan Liu (organizer); Aidong Zhang (organizer); Eran Segal (organizer); Wei Wang (organizer); Li Zhang (organizer),Organizers,,llm4life2025.txt
+1,2025,session,Organizers,,,,llm4life2025icml.txt
+1,2025,talk,Organizing committee,Pengtao Xie (organizer); James Zou (organizer); Le Song (organizer); Aidong Zhang (organizer); Danielle Grotjahn (organizer); Linda Awdishu (organizer); Eran Segal (organizer); Wei Wang (organizer); Ruiyi Zhang (organizer),Organizers,,llm4life2025icml.txt
+2,2025,paper,Hyperbolic Multimodal Representation Learning for Biological Taxonomies,ZeMing Gong; Chuanqi Tang; Xiaoliang Huo; Nicholas Pellegrino; Austin T. Wang; Graham Taylor; Angel Chang; Scott C. Lowe; Joakim Bruslund Haurum,,,llm4life2025neurips.txt
+2,2025,paper,FlashRNA: an efficient model for regulatory genomics,Andrew Jung; Jiexin Gao; Leo J Lee; Brendan Frey,,,llm4life2025neurips.txt
+2,2025,paper,Horizon-Aware Vision–Language Forecasting of Diabetic Retinopathy with Text Prototypes,Gongyu Zhang; YT; Zengxiang Li; Timothy Jackson; Christos Bergeles,,,llm4life2025neurips.txt
+2,2025,paper,Aligning Protein Language Models to Stability Preferences using 1M+ Experimental Mutant Effects,Niksa Praljak; Sung-Won Hwang; Cheng-Yen Lin; Allen Po-Chih Liu; Andrew Ferguson,,,llm4life2025neurips.txt
+2,2025,paper,BaggingCPP: An Inductive PU-Learning Framework for Discovering Cell-Penetrating Peptides,Omri Yakir; Chieh Chang; Maayan Gal; Jerome Tubiana,,,llm4life2025neurips.txt
+2,2025,paper,Multimodal Alignment Reveals Interpretable Gene–Morphology Links in Perineuronal Net Pathology,Wenjun Liu; Saeed Hassanpour,,,llm4life2025neurips.txt
+2,2025,paper,Not all representations are equal: Comparing protein language models for antibody thermostability prediction,Rudrasis Chakraborty; Jacob Pettit; Mary Silva; Emily Lyon; Anastassya Davis; Emilia Solomon; Joseph Sanchez; Colin Kruse; Corey Quackenbush; Yuliya Kunde; Antonietta Lillo; Tavish McDonald; T.S. Jayram; Barry Chen; Daniel faissol; Ana De Oliveira Sales,,,llm4life2025neurips.txt
+2,2025,paper,Mechanistic Interpretability of Semantic Abstraction in Biomedical Texts,Nikhil Gourisetty; Snata Mohanty; Vishnu Srinivas; Soumil Jain; Sunith Vallabhaneni; Kevin Zhu; Sunishchal Dev,,,llm4life2025neurips.txt
+2,2025,paper,CHEMSETS: How Capable Are Chemistry LLMs?,Christoph Bartmann; Mykyta Ielanskyi; Johannes Schimunek; Philipp Seidl; Günter Klambauer; Sohvi Luukkonen,,,llm4life2025neurips.txt
+2,2025,paper,DeepSpot2Cell: Predicting Virtual Single-Cell Spatial Transcriptomics from H&E images using Spot-Level Supervision,Kalin Nonchev; Glib Manaiev; Viktor H Koelzer; Gunnar Ratsch,,,llm4life2025neurips.txt
+2,2025,paper,Quantifying the Role of OpenFold Components in Protein Structure Prediction,Tyler Hayes; Giri Krishnan,,,llm4life2025neurips.txt
+2,2025,paper,From Base Pairs to Functions: Rich RNA Representations via Multimodal Language Modeling,Joel Bonnie; Tin Vlasic; Mile Sikic,,,llm4life2025neurips.txt
+2,2025,paper,HIP-HOP: Invariants for 2D Tilings with Biomedical Case Study,Madhava Gaikwad; Ashwini Doke,,,llm4life2025neurips.txt
+2,2025,paper,Predicting and generating antibiotics against future pathogens with ApexOracle,Tianang Leng; Fangping Wan; Marcelo Der Torossian Torres; Cesar de la Fuente-Nunez,,,llm4life2025neurips.txt
+2,2025,paper,Thin Bridges for Drug Text Alignment: Lightweight Contrastive Learning for Target Specific Drug Retrieval,Mallikarjuna Tupakula,,,llm4life2025neurips.txt
+2,2025,paper,CellSpliceNet: Explainable Multimodal Transformers for Splicing in C. elegans Neurons,Arman Afrasiyabi; Jake Kovalic; Chen Liu; Egbert Castro; Alexis Weinreb; Erdem Varol; David Miller; Marc Hammarlund; Smita Krishnaswamy,,,llm4life2025neurips.txt
+2,2025,paper,Improved Therapeutic Antibody Reformatting through Multimodal Machine Learning,Jiayi Xin; Aniruddh Raghu; Nicholas Bhattacharya; Adam Carr; Melanie Montgomery; Hunter Elliott,,,llm4life2025neurips.txt
+2,2025,paper,g-DPO: Scalable Preference Optimization for Protein Language Models,Constance Ferragu; Cradle Team,,,llm4life2025neurips.txt
+2,2025,paper,Learning In-Silico Maps of Transcription Factor Binding and Cooperativity interactions,Ruben Solozabal; Albert Baichorov; Tamir Avioz; Le Song; Ariel Afek; Martin Takac,,,llm4life2025neurips.txt
+2,2025,paper,Learning to Align Molecules and Proteins: A Geometry-Aware Approach to Binding Affinity,Mohammad Saleh Refahi; Bahrad Sokhansanj; James R Brown; Gail Rosen,,,llm4life2025neurips.txt
+2,2025,paper,A Comparative Study of Semi-supervised Deep Anomaly Detection and LLMs for Monitoring Patients with Severe Health Status Undergoing Radiotherapy,Yan Yang; Xinglei Shen; Ronald Chen; Hao Gao; Chen Zhao; Guihong Wan; Yi He; Zhong Chen,,,llm4life2025neurips.txt
+2,2025,paper,Benchmarking Biomolecular Foundation Models for Cross-Modal Genomics-Proteomics,Joseph Wakim; Vinayak Gupta; Jose Marti; Jonathan Allen; Brian Bartoldson; Bhavya Kailkhura,,,llm4life2025neurips.txt
+2,2025,paper,Beyond Labels: Explanatory Collapse due to Instruction Tuning in Protein LLMs,Yining Yang; Ruihong Huang; Yang Shen,,,llm4life2025neurips.txt
+2,2025,paper,Challenges in Leveraging Functional Information to Evaluate Predicted Protein-Ligand Interactions,Joseph Wakim; Jose Marti; Jonathan Allen; Adam Zemla,,,llm4life2025neurips.txt
+2,2025,paper,Harnessing biomedical foundation models for genomic feature engineering to investigate patient drug response,Laura-Jayne Gardiner; Jennifer Kelly; Stephen Checkley; Karen Bingham; Graeme Macluskie; David Bunton,,,llm4life2025neurips.txt
+2,2025,paper,GLM-Prior: A Genomic Language Model for Sequence-Derived Prior Knowledge in GRN Inference,Claudia Skok Gibbs; Angelica Chen; Richard Bonneau; Kyunghyun Cho,,,llm4life2025neurips.txt
+2,2025,paper,Decoding Histone Modification Signatures of Non-Coding RNAs via Foundation Models,Nishant Sharma; Mohammad Atif Quamar; Pengtao Xie,,,llm4life2025neurips.txt
+2,2025,paper,A multi-domain EHR foundation model for predicting Hepatitis B liver disease: a clinical perspective,Caroline Weis; Max Horn; Max Burg; Filippo Grazioli; Adam Kania; Giovanni Visonà; Jonathan Golob; Patrick Schwab,,,llm4life2025neurips.txt
+2,2025,paper,Predicting cellular responses to perturbation across diverse contexts with State,Abhinav Adduri; Dhruv Gautam; Beatrice Bevilacqua; Alishba Imran; Rohan Shah; Mohsen Naghipourfar; Noam Teyssier; Rajesh Ilango; Sanjay Nagaraj; Chiara Ricci-Tam; Chris Carpenter; Vishvak Subramanyam; Aidan Winters; Mingze Dong; Sravya Tirukkovalur; Jeremy Sullivan; Brian Plosky; Basak Eraslan; Nick Youngblut; Jure Leskovec; Luke Gilbert; Silvana Konermann; Patrick Hsu; Alexander Dobin; Dave Burke; Hani Goodarzi; Yusuf Roohani,,,llm4life2025neurips.txt
+2,2025,paper,Motif-aware Tokenization of the Genome: Towards Interpretable Modeling of Gene Regulation,Parmida Davarmanesh; Adityanarayanan Radhakrishnan; Ashia Wilson; Ruochi Zhang; Jimin Tan; Joshua Pereira; Bo Xia,,,llm4life2025neurips.txt
+2,2025,paper,Position: Adjacent Technologies Are the Key Enablers of Scalable and Safe Clinical MLLM Deployment,Azmine Toushik Wasi; Iqramul Hoque,,,llm4life2025neurips.txt
+2,2025,paper,Disentangling Protein Family Signals in Protein Language Models: Composition or Motifs?,Sohel Bashar; M Rahman,,,llm4life2025neurips.txt
+2,2025,paper,Multimodal Survival Analysis with Locally Deployable Large Language Models,Moritz Gögl; Peter Watkinson; Christopher Yau,,,llm4life2025neurips.txt
+2,2025,paper,Revealing bias in antibody language models through systematic training data processing with OAS-explore,Wiona Glänzer; Sai Reddy; Alexander Yermanos,,,llm4life2025neurips.txt
+2,2025,paper,BiDoRA: Bi-level Optimization-Based Weight-Decomposed Low-Rank Adaptation for Overfitting-Resilient Fine-Tuning of Biological Foundation Models,Peijia Qin; Ruiyi Zhang; Pengtao Xie,,,llm4life2025neurips.txt
+2,2025,paper,Token-Level Guided Discrete Diffusion for Membrane Protein Design,Shrey Goel; Peregrine Schray; Yinuo Zhang; Sophia Vincoff; Huong Kratochvil; Pranam Chatterjee,,,llm4life2025neurips.txt
+2,2025,paper,LLMGEN: Evolving Interpretable Surrogate Programs for Genomics with LLMs,Chandana Rajesh; Wilson Ho; Ziqi Tang; Peter Koo; Thomas Pierrot,,,llm4life2025neurips.txt
+2,2025,paper,LINKER: Learning Interactions Between Functional Groups and Residues With Chemical Knowledge-Enhanced Reasoning and Explainability,Phuc Pham; Viet Nguyen; Truong-Son Hy,,,llm4life2025neurips.txt
+2,2025,paper,Multitask Asynchronous Bidirectional Multimodal Agent for Personalized Treatment Companions,Muhamad Iqbal Januadi Putra; Raka Abdurrahman; Vincent Alexander,,,llm4life2025neurips.txt
+2,2025,paper,Learning monosemantic features in multitask DNA regulatory sequence models via sparse autoencoder decomposition,Anya Korsakova; David Kelley,,,llm4life2025neurips.txt
+2,2025,paper,LLM-Integrated Representative Path Selection for Context-Aware Drug Repurposing on Biomedical Knowledge Graphs,HAERIN SONG; Dongmin Bang; Bonil Koo; Sun Kim; Sangseon Lee,,,llm4life2025neurips.txt
+2,2025,paper,Multi-Modal Foundation Models for Computational Pathology: A Survey,Dong Li; Guihong Wan; Xintao Wu; Xinyu Wu; Xiaohui Chen; Yi He; Zhong Chen; Ninghui Hao; Chen Zhao,,,llm4life2025neurips.txt
+2,2025,paper,A Multi-Modal Deep Learning Model for Drug Potency Prediction: Leveraging Features from Physics-Based Docking and Advanced Co-Folding Methods,Claire Suen; BoRam Lee; Matthew Adrian; Jeffery Zhou; Hyeyun Jung; David He; Gean Hu; Kelly Hui; Aditi Jain; Qamil Mirza Bin Abdullah; Milena Novakovic; Joseph Park; Winston Qian; Aarav Shah; Xina Wang; Yunsie Chung; Alan Cheng,,,llm4life2025neurips.txt
+2,2025,paper,MolVision: Molecular Property Prediction with Vision Language Models,Deepan Adak; Yogesh Rawat; Shruti Vyas,,,llm4life2025neurips.txt
+2,2025,paper,Uncertainty-Guided Model Selection for Tabular Foundation Models in Biomolecule Efficacy Prediction,Jie Li; Andrew McCarthy; Zhizhuo Zhang,,,llm4life2025neurips.txt
+2,2025,paper,BioCLIP 2: Emergent Properties from Scaling Hierarchical Contrastive Learning,Jianyang Gu; Sam Stevens; Elizabeth Campolongo; Matthew Thompson; Net Zhang; Jiaman Wu; Andrei Kopanev; Zheda Mai; Alexander White; James Balhoff; Wasila Dahdul; Daniel Rubenstein; Hilmar Lapp; Tanya Berger-Wolf; Wei-Lun (Harry) Chao; Yu Su,,,llm4life2025neurips.txt
+2,2025,paper,MoAgent: A Hypothesis-Driven Multi-Agent Framework for Drug Mechanism of Action Discovery,Jun Hyeong Kim; Seokhyun Moon; SEONGHWAN KIM; Junhyeok Jeon; Taein Kim; Jisu Seo; Songmi Kim; Woo Youn Kim,,,llm4life2025neurips.txt
+2,2025,paper,GRAM-DTI: Adaptive Multimodal Representation Learning for Drug–Target Interaction Prediction,Feng Jiang; Maolaaisha Aminanmu; Hehuan Ma; Tommaso Mansi; Junzhou Huang; Mangal Prakash; Rui Liao,,,llm4life2025neurips.txt
+2,2025,session,Talks and panels,,,,llm4life2025neurips.txt
+2,2025,talk,The Exposome Interpreter: A Multi-Modal Framework for Personalized Autoimmune Care,Kritika Chugh,Talks and panels,,llm4life2025neurips.txt
+2,2025,talk,Predicting Influenza Reassortment Potential Using Foundation Models and Genetic Algorithms for Pandemic Preparedness,Seeraja Konnur,Talks and panels,,llm4life2025neurips.txt
+2,2025,talk,Boundary Guidance for Efficient 3D CT Vision–Language Reasoning,Soo Kim,Talks and panels,,llm4life2025neurips.txt
+2,2025,talk,A Multi-Modal Foundation Model Across Species for Interpreting Gene Functions,Tianyu Liu,Talks and panels,,llm4life2025neurips.txt
+2,2025,talk,Explainable Insulin Pump Control with LLM Controllers for Type 1 Diabetes,Maya Sarkar,Talks and panels,,llm4life2025neurips.txt
+2,2025,session,Organizers,,,,llm4life2025neurips.txt
+2,2025,talk,Organizing committee,Pengtao Xie (organizer); James Zou (organizer); Le Song (organizer); Ruishan Liu (organizer); Aidong Zhang (organizer); Eran Segal (organizer); Wei Wang (organizer); Li Zhang (organizer),Organizers,,llm4life2025neurips.txt
+3,2026,paper,Contrastive Learning for Gene Set Enrichment Analysis Post-Processing,Leonardo Biral; Sandeep Dave,,,llm4life2026.txt
+3,2026,paper,How Do Medical MLLMs Fail? A Study on Visual Grounding in Medical Images,Guimeng Liu; Tianze Yu; Somayeh Ebrahimkhani; Lin Z Shawn; Kok P Ng; Ngai-Man Cheung,,,llm4life2026.txt
+3,2026,paper,Do Clinical VLMs Need Dense Visual Tokens? Probing Spatial Grounding in Radiology Report Generation,L. Julián Lechuga López; Tim G. J. Rudner; Farah E. Shamout,,,llm4life2026.txt
+3,2026,paper,ProtSent: Protein Sentence Transformers,Dan Ofer; Oriel perets; Michal Linial; Nadav Rappoport,,,llm4life2026.txt
+3,2026,paper,Retrieval-Augmented Foundation Model Enhances Risk Prediction Using Electronic Health Records,Saeed Shurrab; Mariam Al-Omari; Dana E Samad; Farah E. Shamout,,,llm4life2026.txt
+3,2026,paper,Neuro-Anatomy–Informed Self-Supervised Learning for Structural Brain MRI,Sean C Jiale; Tianze Yu; Somayeh Ebrahimkhani; Lin Z Shawn; Kok P Ng; Ngai-Man Cheung,,,llm4life2026.txt
+3,2026,paper,ProteinJEPA: Latent prediction complements protein language models,Dan Ofer; Dafna Shahaf; Michal Linial,,,llm4life2026.txt
+3,2026,paper,PROTEUS: Predicting How Post-Translational Modifications Alter Drug Binding Affinity,Bryan Cheng; Austin Jin; Jasper Zhang; Arnav Pemmaraju; Joshua Chang; Brendan Lo,,,llm4life2026.txt
+3,2026,paper,PaCX-MAE: Physiology-Augmented Chest X-Ray Masked Autoencoder,Yancheng Liu; Kenichi Maeda; Manan Pancholy,,,llm4life2026.txt
+3,2026,paper,Empirical Observations on Parameter Scaling in Chemical Language Models,Artur Safrastyan; Hrant Khachatrian,,,llm4life2026.txt
+3,2026,paper,PerturbDiff: Functional Diffusion for Single-Cell Perturbation Modeling,Xinyu Yuan; Xixian Liu; Ya Shi Zhang; Zuobai Zhang; Hongyu Guo; Jian Tang,,,llm4life2026.txt
+3,2026,paper,Mechanistic Synergy in Multi-Modal VEP: DNA Context Complements PLMs under Biophysical Constraints,Yoojin Kim; Doyeon Ha,,,llm4life2026.txt
+3,2026,paper,"Probing, Fusion, and Trustworthiness: A Systematic Evaluation of Foundation Model Representations for Multimodal Cancer Analysis",Jingyu Hu; Giuseppe Tripodi; Reed Naidoo; Sarah F McGough; Tapabrata Chakraborti,,,llm4life2026.txt
+3,2026,paper,SIGMMA: Hierarchical Graph-Based Multi-Scale Multi-modal Contrastive Alignment of Histopathology Image and Spatial Transcriptome,Dabin Jeong; Amirhossein Vahidi; Ciro Ramírez-Suástegui; Marie Moullet; Kevin Ly; Mohammad V Sanian; Sebastian Birk; Yinshui Chang; Adam Boxall; Daniyal Jafree; Lloyd Steele; Vijaya Baskar; Muzlifah Haniffa; Mohammad Lotfollahi,,,llm4life2026.txt
+3,2026,paper,VirtualCeLLM: A Comprehensive Benchmark and Guidance for Large Language Models in Cellular Biology,Jingbo Zhou; Zhongqi Wang; Zhen Lei; Stan Z Li; Chang Yu,,,llm4life2026.txt
+3,2026,paper,Medmarks: An Open-Source LLM Benchmark Suite for Medical Tasks,Benjamin Warner; Ratna Grandhi; Max Kieffer; Aymane Ouraq; Saurav Panigrahi; Geetu Ambwani; Kunal Bagga; Nikhil Khandekar; Arya Hariharan; Nishant Mishra; Manish Ram; Shamus Zi Yang Sim; Ahmed Essouaied; Adepoju J Moyondafoluwa; Robert Scholz; Bofeng Huang; Molly Beavers; Srishti Gureja; Anish Mahishi; Sameed Khan; Maxime Griot; Hunar Batra; Jean-Benoit Delbrouck; Siddhant Bharadwaj; Ronald Clark; Ashish Vashist; Anas Zafar; Leema K Murali; Harsh Deshpande; Ameen Patel; William Brown; Johannes Hagemann; Connor Lane; Paul Scotti; Tanishq Abraham,,,llm4life2026.txt
+3,2026,paper,HealthBot: An Open-Source AI Assistant for Longitudinal Personal Health Management,Zheng Yu; Yanyuan Qiao; Qi Wu; Yutong Xie,,,llm4life2026.txt
+3,2026,paper,DrugAgent: Reliable Multi-Agent Aggregation under Conflicting Biomedical Evidence,Yoshitaka Inoue; Tianci Song; Xinling Wang; Augustin Luna; Tianfan Fu,,,llm4life2026.txt
+3,2026,paper,Transcriptomics-Conditioned Virtual Tissue Synthesis via Diffusion Transformers,Pantelis Vlachas; Kalin Nonchev; Viktor H Koelzer; Gunnar Ratsch,,,llm4life2026.txt
+3,2026,paper,"ERVNet: A Three-Module Framework for Predicting Endogenous Retrovirus Reactivation, Gene Propagation, and Immunogenicity",Bryan Cheng; Austin Jin; Jasper Zhang; Brendan Lo; Arnav Pemmaraju; Joshua Chang,,,llm4life2026.txt
+3,2026,paper,Synergy-Aware Contrastive Pretraining for Co-recorded Physiological Signals,lei Chen; Junetae Kim,,,llm4life2026.txt
+3,2026,paper,AMR-Bench-mini: A Diagnostic Benchmark for Agentic Mechanistic AMR Reasoning under Evidence Insufficiency,Ali Ihsan Nergiz; Erva N Cinar,,,llm4life2026.txt
+3,2026,paper,The Hallucination Dependence Index: A Cross-Condition Diagnostic for Clinical-LLM Faithfulness,Ishan Gonehal; Hanson Wen; Bowman Novey,,,llm4life2026.txt
+3,2026,paper,ARO: Aligned Representation learning for multi-Omics data,Amogh Singh; Yash Shah; Chiara D Ercoli; Arash Mehrjou; Patrick Schwab; Timothy Jones; Pietro Lió,,,llm4life2026.txt
+3,2026,paper,Predicting host-pathogen interactions using a proteome-scale language model,Cyril Malbranke; Cecilia Fruet; Anne-Florence Bitbol,,,llm4life2026.txt
+3,2026,paper,DELBERT-2: Pretrained Fingerprint Language Models for DEL Protein Binder Prediction,Bing Hu; Sun Sun; salman basha; Anita Layton; Helen Chen,,,llm4life2026.txt
+3,2026,paper,MolEmb: Multimodal Large Language Models Can Be Strong Molecular Embedding Models,Xinjian Zhao; Xiangru Jian; Yaoyao Xu; Xiaozhuang Song; Wei Pang; LEI BAI; Tianshu Yu,,,llm4life2026.txt
+3,2026,paper,LLMs Can Learn the Language of the Microbiome,Neythen Treloar; Jenny Yang; Saif Ur-Rehman,,,llm4life2026.txt
+3,2026,paper,E1: Retrieval-Augmented Protein Encoder Models,Sarthak Jain; Joel Beazer; Jeffrey Ruffolo; Aadyot Bhatnagar; Ali Madani,,,llm4life2026.txt
+3,2026,paper,Transferable Lesion-Supervised Speech Representations for Post-Stroke Modelling,Giulia Sanguedolce; Niamh Parkinson; Fatemeh Geranmayeh; Patrick Naylor,,,llm4life2026.txt
+3,2026,paper,"Position: Multi-Omics Foundation Models Need a Modality Identifiability Standard, Not Just Aggregate Accuracy",Zezheng Lin; Fengming Liu,,,llm4life2026.txt
+3,2026,paper,Lightweight Alignment of Unimodal Foundation Models for Metabolite Identification,Paul KRZAKALA; Gabriel Melo; Camille Lançon; Charlotte Laclau; Rémi Flamary; Etienne A. Thévenot; Florence d'Alché-Buc,,,llm4life2026.txt
+3,2026,paper,"What Makes a Virtual Cell a World Model? Three Gaps, Three Axes, and a Roadmap",Chang Yu; Jingbo Zhou; Zhongqi Wang; Zhen Lei; Stan Z Li,,,llm4life2026.txt
+3,2026,paper,ProtQueSt: Query-Conditioned Retrieval-Augmented Generation for Protein Function Annotation,Linrui Ma; Yiwei Liang; Yishu Yu; Chuhan J Qi,,,llm4life2026.txt
+3,2026,paper,SCXM: Single Cell Cross-Modal Transfer by Adversarial Fine-Tuning of Foundation Models,Joseph Boyd; Matthew Lyon; Martino Mansoldo; Christian J Hurry; Finnian Firth,,,llm4life2026.txt
+3,2026,paper,"Position: Saturation in Single-Cell Foundation Model Benchmarks Signals Identifiability Failure, Not Solved Capability",Zezheng Lin; Fengming Liu,,,llm4life2026.txt
+3,2026,paper,Exploring Set-Aggregated Genome Embeddings for Microbiome Abundance Prediction,Younhun Kim; Georg Gerber; Travis Gibson,,,llm4life2026.txt
+3,2026,paper,Few-Shot Biomedical Image Classification by Alignment of Independently Pretrained Encoders,Daniel Shalam; Simon Korman,,,llm4life2026.txt
+3,2026,paper,OmicsLM: A Multimodal Large Language Model for Multi-Sample Omics Reasoning,Maciej Sypetkowski; Joanna Krawczyk; Łukasz Smoliński; Remigiusz Kinas; Przemysław Pietrzak; Tomasz Jetka; Rafal Powalski,,,llm4life2026.txt
+3,2026,paper,Auditing a Multi-Modal Chromatin Foundation Model with Sparse Autoencoders,Nicole Ching; Ayushi Mehrotra,,,llm4life2026.txt
+3,2026,paper,"Position: Multi-Modal LLMs for Video Behavioral Coding in High-Stakes Decision-Making Are Bounded by Polysemy, Not by Model Scale",Zezheng Lin; Jinhao Gan,,,llm4life2026.txt
+3,2026,paper,PaSTel: Anchoring Histology in Spatial Transcriptomics via Multi-Scale Hierarchical Bio-Prior Contrastive Pretraining,Azim Dehghani Amirabad; Junchao Zhu; Pushpak Pati; Walid Abdelmoula; Tommaso Mansi; Rui Liao,,,llm4life2026.txt
+3,2026,paper,GeneZip: Region-Aware Compression for Long Context DNA Modeling,Jianan Zhao; Xixian Liu; Zhihao Zhan; Xinyu Yuan; Hongyu Guo; Jian Tang,,,llm4life2026.txt
+3,2026,paper,Position: AI for Drug Discovery Models Often Do Not Learn as Expected and How to Diagnose These Failure Modes,Nikhil Branson; Aaron Wenteler; Guy Durant; Charlotte Deane,,,llm4life2026.txt
+3,2026,paper,ProteomeLM: A Proteome-Scale Language Model Enables Accurate and Rapid Prediction of Protein-Protein Interactions and Gene Essentiality Across Taxa,Cyril Malbranke; Gionata P Zalaffi; Anne-Florence Bitbol,,,llm4life2026.txt
+3,2026,paper,Generalization of Protein Foundation Models for Engineered Fluorescent Biosensors,Anirudh Palutla; Caroline Malin-Mayor; John N Koberstein; Alison G Tebo; Srinivas C Turaga,,,llm4life2026.txt
+3,2026,paper,MESH-HR: Multimodal Fusion of Somatic DNA Profiles and Histopathology for Continuous Breast Cancer Receptor Subtyping via LLM-Assisted Annotation,Shaye Carver; Kodi Taraszka; Intae Moon; Alexander Gusev,,,llm4life2026.txt
+3,2026,paper,Detecting Sparse Colorectal Cancer Signals from Multi-Modal Cell-Free DNA Representations Using Modern Hopfield Attention,Michael Widrich; Anooj Patel; Elisabeth Rumetshofer; Peter Ulz; Kaitlyn Coil; Thomas Royce; Cheng-Ho J Lin; Richard Bourgon; Anindita Dutta,,,llm4life2026.txt
+3,2026,paper,Marking the Wrong Symptoms: Evaluating LLM Watermarks in Medical Texts,Melanie Rieff; Robin Staab; Thibaud Gloaguen; Stefan Hegselmann; Martin Vechev,,,llm4life2026.txt
+3,2026,paper,Virtual Cell Models Inflate Perturbation Effect Sizes and Undermine Causal Gene Regulatory Network Recovery,Aayan Alwani; Ethan Y Wang,,,llm4life2026.txt
+3,2026,paper,AgriPerceiver: A Parameter-Efficient Vision-Language Model for Structured Macroscopic Crop Phenotyping,Vatsal Khanna; Davinder Singh,,,llm4life2026.txt
+3,2026,paper,"Search, Edit, and Fold: LLM-Guided MSA Optimization for Protein Conformation Prediction",YU PEI; Jiangtao Feng; Hao Wang; Dongyu Xue; Keyue Qiu; Hao Zhou; Wei-Ying Ma,,,llm4life2026.txt
+3,2026,paper,Gene-Embedding Perturbation Operators for Zero-Shot and Transferable Prediction of Transcriptional Responses,Bryan Cheng; Austin Jin; Jasper Zhang,,,llm4life2026.txt
+3,2026,paper,Uncovering evolutionarily remote and highly potent antimicrobial peptides with protein language models,Qinze Yu; Yu Li,,,llm4life2026.txt
+3,2026,paper,HistoTx: Early fusion of H&E images and spatial transcriptomics at varying spatial transcriptomics resolution with self-supervised learning,Alice Driessen; Steffen Wolf; Emil Malmsten; Bernd Illing; Isinsu Katircioglu; Adriano Martinelli; Raphael Gottardo; Marianna Rapsomaniki; Fei Tang,,,llm4life2026.txt
+3,2026,paper,WACA-DTA: Water-Aware Geometric Biases for Structure-Conditioned Drug-Target Affinity Prediction,khan huang; Chang Li,,,llm4life2026.txt
+3,2026,paper,SaNano - Structure Aware Transfer Learning For Data Limited Protein Modality,Hugo Frelin; Andrei Kamenski; Paolo Marcatili,,,llm4life2026.txt
+3,2026,paper,Bolek: A Multimodal Language Model for Molecular Reasoning,Frederic Grabowski; Jacek Szczerbiński; Maciej Jaśkowski; Kalina Jasinska-Kobus; Pawel Dabrowski-Tumanski; Tomasz Jetka; Bartosz Topolski,,,llm4life2026.txt
+3,2026,paper,Mode-Aware Phenotype Profiling from Korean Clinical Reports: An LLM-Derived Two-Layer Fingerprint for Autism Characterization,Yeojin Ryu; Miae Oh; Joon-Yong An,,,llm4life2026.txt
+3,2026,paper,Pre-training on noncovalent interactions from synthetic protein-ligand structures to better predict binding affinity,Arun Raja; Garrett A Stevenson; Garrett Morris; Jonathan Allen; Hyojin Kim,,,llm4life2026.txt
+3,2026,paper,ProSAM: Modular and Energy-Guided Fine-Tuning of Protein Language Models for Structure Prediction,Yiyang Zheng; Zhiguo Tao,,,llm4life2026.txt
+3,2026,paper,Group Contrastive Learning for Weakly Paired Multimodal Data,Aditya Gorla; Hugues Van Assel; Jan-Christian Huetter; Heming Yao; Kyunghyun Cho; Aviv Regev; Russell Littman,,,llm4life2026.txt
+3,2026,paper,PerturbReason: A Knowledge-Grounded Benchmark and Framework for Cell-State–Conditioned Mechanistic Reasoning of Perturbation Effects,Dongkwan Kim; Yiming Gao; Yining Yang; Yang Shen,,,llm4life2026.txt
+3,2026,paper,Cell Painting Generates Single-Cell Transcriptomics via Conditional Diffusion,Reed Naidoo; Jingyu Hu; Giuseppe Tripodi; Chris Bakal; Tapabrata Chakraborti,,,llm4life2026.txt
+3,2026,paper,ImmunoFoundation: A Multimodal Foundation Model for Immunogenicity Prediction and Peptide Optimization,João Felipe Rocha; Hiren Madhu; Jenny Y Liu; Apurva Mishra; Chen Liu; Rishabh Anand; ZHITAO YING; Smita Krishnaswamy,,,llm4life2026.txt
+3,2026,paper,PRIMA: a bidirectional state-space architecture and training approach for sequence modelling of protein-protein interactions,Arturo Fiorellini-Bernardis; Sebastien Boyer; Jean QUENTIN; Ghassene Jebali; Oliver Bent,,,llm4life2026.txt
+3,2026,paper,Structural Bottleneck Reasoning: Efficient Medical VQA via Concept Alignment,Hoang Nguyen; Tran Anh Dang Le; Ta Duc Huy; Nguyen Bui Ngoc Han; Vy Dang; Duy Duong-Tran; Khoa Doan; Anji Liu; Li Shen; Pengtao Xie; Mathias Niepert; Duy Nguyen; James Zou; Daniel Sonntag,,,llm4life2026.txt
+3,2026,paper,Learning Protein Fitness Landscapes with Multimodal Stability Priors,Shannon Zhang; Yunan Luo,,,llm4life2026.txt
+3,2026,paper,Auditing Generative Graph Foundation Models for Connectomics: A Score × Predictor × Sampler Decomposition on Real Sparse Directed Connectomes,Ethan Y Wang; Aayan Alwani,,,llm4life2026.txt
+3,2026,paper,Is PEFT Enough for Cell Segmentation? An Empirical No-Go Result on Frozen Foundation Models,Joonsuk Hwang; Hyowon Woo; Hyobin Seok; Jangwon Seo; Jeong H Lee,,,llm4life2026.txt
+3,2026,paper,Cross-modal transfer learning for mapping bulk transcriptomes at cellular level,Aarthi Venkat; Zhiwen Jiang; Daniel Marbach; Nir Hacohen; Marinka Zitnik,,,llm4life2026.txt
+3,2026,paper,GFETM: Genome Foundation-based Embedded Topic Model for scATAC-seq Modeling,Yimin Fan; Yu Li; Jun Ding; Yue Li,,,llm4life2026.txt
+3,2026,paper,Local-Atlas Control-Anchored Flow Matching for Unpaired Single-Cell Perturbation Prediction,khan huang; Chang Li,,,llm4life2026.txt
+3,2026,paper,Beyond Nativeness: Viral Proteins in Protein Language Models,Arthur Bigot; Harmon Bhasin; Dianzhuo Wang; Eugene Shakhnovich,,,llm4life2026.txt
+3,2026,paper,TriFit: Trimodal Fusion with Protein Dynamics for Mutation Fitness Prediction,Seungik Cho,,,llm4life2026.txt
+3,2026,paper,Causal-IQD-DTA: Counterfactual Interaction-Quality Disentanglement for Robust Drug–Target Affinity Prediction,khan huang; Chang Li,,,llm4life2026.txt
+3,2026,paper,ConfPert: Distribution-Free Conformal Coverage for Single-Cell Perturbation Predictors,Aayan Alwani; Ethan Y Wang,,,llm4life2026.txt
+3,2026,paper,VFUSE: Virulent Feature Understanding with Sparse autoEncoders,Michael Yu; Matthew L Olson,,,llm4life2026.txt
+3,2026,session,Talks and panels,,,,llm4life2026.txt
+3,2026,invited,Talk,Emily Fox,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Zhiyong Lu,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Maria Brbic,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Ruiyi Zhang,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Le Song,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Hoifung Poon,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Ruijiang Li,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Haider Warraich,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Jinbo Xu,Talks and panels,,llm4life2026.txt
+3,2026,invited,Talk,Mohammed AlQuraishi,Talks and panels,,llm4life2026.txt
+3,2026,invited,Ziga Avsec (Remote),Žiga Avsec,Talks and panels,,llm4life2026.txt
+3,2026,talk,esm-bind: How much protein–RNA binding signal is already in frozen ESM-2 + RNA-FM representations?,Ethan B Arnold,Talks and panels,,llm4life2026.txt
+3,2026,talk,Survival-Relevant Directional Pathology–Omics Discordance from Frozen Whole-Slide Foundation Embeddings,KuanTing Wu,Talks and panels,,llm4life2026.txt
+3,2026,talk,Biophysics-Guided Genomic Foundation Models via Attention Gating,Bryan Cheng,Talks and panels,,llm4life2026.txt
+3,2026,talk,OmicsDefense: The First Unified Framework for Defending Against Backdoor Attacks in Single-cell Foundation Models,Peiting Shi,Talks and panels,,llm4life2026.txt
+3,2026,talk,Selective Benefits of Sequence-Drug Multimodal Learning for Antimicrobial Resistance Prediction,Mateusz Wlodarski,Talks and panels,,llm4life2026.txt
+3,2026,session,Organizers,,,,llm4life2026.txt
+3,2026,talk,Organizing committee,Pengtao Xie (organizer); James Zou (organizer); Le Song (organizer); Ruishan Liu (organizer); Eran Segal (organizer); Wei Wang (organizer); Marinka Zitnik (organizer); Han Guo (organizer),Organizers,,llm4life2026.txt

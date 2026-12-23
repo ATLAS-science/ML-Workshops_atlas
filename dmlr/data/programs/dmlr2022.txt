@@ -1,0 +1,56 @@
+# DMLR 2022, held with ICML 2022
+# source: https://icml.cc/virtual/2022/workshop/13477 (read 2026-12-23)
+DataPerf Challenges | Cody Coleman {Cody Coleman Dblpcccxbiej}; Mark Mazumder {Mark Mazumder Dblpbdbxfdfi}; Colby Banbury
+Quality Not Quantity: On the Interaction between Dataset Design and Robustness of CLIP | Thao Nguyen {Thao Nguyen Dblphhxcjcc}; Gabriel Ilharco {Gabriel Ilharco Dblpcejxcgbg}; Mitchell Wortsman {Mitchell Wortsman Dblpcdcxcchd}; Sewoong Oh {Sewoong Oh Dblpiaxedgg}; Ludwig Schmidt {Ludwig Schmidt Dblpbebxchca}
+Metadata Representations for Queryable ML Model Zoos | Ziyu Li {Ziyu Li Dblpbhhxdafh}; Rihan Hai {Rihan Hai Dblpbgdxaiabyb}; Alessandro Bozzon {Alessandro Bozzon Dblpbcxcjca}; Asterios Katsifodimos {Asterios Katsifodimos Dblpgexhejh}
+Metadata Archaeology: Unearthing Data Subsets by Leveraging Training Dynamics | Shoaib Ahmed Siddiqui {Shoaib Ahmed Siddiqui Dblpcaixdbbb}; Nitarshan Rajkumar {Nitarshan Rajkumar Dblpcghxcjej}; Tegan Maharaj {Tegan Maharaj Dblpbicxccif}; David Krueger {David Krueger Dblpbecxcheb}; Sara Hooker {Sara Hooker Dblpcbaxcgbb}
+Interpretable Distribution Shift Detection using Optimal Transport | Neha Hulkund {Neha Hulkund Dblpcjhxfcgd}; Nicolò Fusi {Nicolò Fusi Dblpigxbajjf}; Jennifer Wortman Vaughan {Jennifer Wortman Vaughan Dblpwxjenniferwortman}; David Alvarez-Melis {David Alvarez-Melis Dblpbgixicff}
+Data Budgeting for Machine Learning | Weixin Liang {Weixin Liang Dblpcdbxbiad}; James Zou {James Zou Dblphcxidjj}
+Data Sculpting: Interpretable Algorithm for End-to-End Cohort Selection | Ruishan Liu {Ruishan Liu Dblpbghxjfhf}; James Zou {James Zou Dblphcxidjj}
+Beyond Hard Labels: Investigating data label distributions | Vasco Grossmann {Vasco Grossmann Dblpfgxbbdda}; Lars Schmarje {Lars Schmarje Dblpcaaxhjae}; Reinhard Koch {Reinhard Koch Dblpffxgfhh}
+An Empirical Study of Modular Bias Mitigators and Ensembles | Michael Feffer {Michael Feffer Dblpcccxhaed}; Martin Hirzel {Martin Hirzel Dblpdexgedb}
+A Self-Supervised Automatic Post-Editing Data Generation Tool | Hyeonseok Moon {Hyeonseok Moon Dblpcjfxdbie}; Chanjun Park {Chanjun Park Dblpcgixbdhj}; Sugyeong Eo {Sugyeong Eo Dblpcjfxdfac}; Jaehyung Seo {Jaehyung Seo Dblpcjixhhcb}; Seungjun Lee {Seungjun Lee Dblpedxghha}; Heuiseok Lim {HEUISEOK LIM Dblpbchxeiib}
+Robustar: Interactive Toolbox Supporting Precise Data Annotation for Robust Vision Learning | Chonghan Chen {Chonghan Chen Dblpdccxiefe}; Haohan Wang {Haohan Wang Dblpbdcxeagg}; Leyang Hu {Leyang Hu Dblpdcexijhj}; Yuhao Zhang {Yuhao Zhang Dblpbdjxfihg}; Shuguang Lyu {Shuguang Lyu Dblpdcexihdd}; Jingcheng Wu {Jingcheng Wu Dblpccjxcjib}; Xinnuo Li {Xinnuo Li Dblpdcexifhe}; Linjing Sun {Linjing Sun Dblpbhfxhhfj}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+Not All Poisons are Created Equal: Robust Training against Data Poisoning | Yu Yang {Yu Yang Dblpbgxefafyh}; Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}
+An Adaptive Deep Clustering Pipeline to Inform Text Labeling at Scale | Xinyu Chen {Xinyu Chen Dblpjgxddhe}; Ian Beaver {Ian Beaver Dblpbdaxdggj}
+Open Coding for Machine Learning Data | Magdalena Price {Magdalena Price Dblpcgexiahh}; Dylan Hadfield-Menell {Dylan Hadfield-Menell Dblpbdfxiddc}
+Learning from Training Dynamics: Identifying Mislabeled Data Beyond Manually Designed Features | Qingrui Jia {Qingrui Jia Dblpddgxedgi}; Xuhong Li {Xuhong Li Dblphgxfddayc}
+FORML: Learning to Reweight Data for Fairness | Bobby Yan {Bobby Yan Dblpcghxfeif}; Skyler Seto {Skyler Seto Dblpbhdxfdig}; Nicholas Apostoloff {Nicholas Apostoloff Dblpjcxdhjd}
+GSCLIP : A Framework for Explaining Distribution Shifts in Natural Language | Zhiying Zhu {Zhiying Zhu Dblpbjhxgbeb}; Weixin Liang {Weixin Liang Dblpcdbxbiad}; James Zou {James Zou Dblphcxidjj}
+MRCLens: an MRC Dataset Bias Detection Toolkit | Yifan Zhong {Yifan Zhong Dblpcchxahcg}; Haohan Wang {Haohan Wang Dblpbdcxeagg}; Eric P. Xing {Eric P. Xing Dblpdgxdiff}
+FairGen: Fair Synthetic Data Generation | Bhushan Chaudhari {Bhushan Chaudhari Dblpddbxifcd}; Aakash Agarwal {Aakash Agarwal Dblpdabxdbej}
+Infinite Recommendation Networks: A Data-Centric Approach | Noveen Sachdeva {Noveen Sachdeva Dblpcbgxhcja}; Carole-Jean Wu {Carole-Jean Wu Dblpcgxjgff}; Julian McAuley {Julian McAuley Dblpcjxdeid}
+Revisiting Hotels-50K and Hotel-ID | Aarash Feizi {Aarash Feizi Dblpchfxdicd}; Arantxa Casanova {Arantxa Casanova Dblpbjdxgebf}; Adriana Romero-Soriano {Adriana Romero-Soriano Dblpcdfxfiif}; Reihaneh Rabbany {Reihaneh Rabbany Dblpjexjace}
+GreenDB - A Data Set and Benchmark for Extraction of Sustainability Information of Consumer Goods | Alexander Flick {Alexander Flick Dblpdcexiied}; Sebastian Jäger {Sebastian Jäger Dblpagxjhgb}; Jessica Adriana Sanchez Garcia {Jessica Adriana Sanchez Garcia Dblpdcexighj}; Kaspar von den Driesch {Kaspar von den Driesch Dblpdcexidff}; Karl Brendel {Karl Brendel Dblpcdxggdi}; Felix Biessmann {Felix Biessmann Dblpafxdjgb}
+DrugOOD: Out-of-Distribution (OOD) Dataset Curator and Benchmark for AI-aided Drug Discovery -- A Focus on Affinity Prediction Problems with Noise Annotations | Yuanfeng Ji {Yuanfeng Ji Dblpcchxeeii}; Lu Zhang {Lu Zhang Dblpicxbagajyga}; Jiaxiang Wu {Jiaxiang Wu Dblpbbjxghjjyb}; Bingzhe Wu {Bingzhe Wu Dblpcahxeied}; Long-Kai Huang {Long-Kai Huang Dblpbddxcaag}; Tingyang Xu {Tingyang Xu Dblpbfhxajea}; Yu Rong {Yu Rong Dblpcexbaadgyb}; Lanqing Li {Lanqing Li Dblpchfxjjhj}; Jie Ren {Jie Ren Dblpbibxciih}; Ding Xue {Ding Xue Dblpdbcxfiaj}; Houtim Lai {Houtim Lai Dblpcggxhefe}; Shaoyong Xu {Shaoyong Xu Dblpdbcxeedh}; Jing Feng {Jing Feng Dblpgjxgdca}; Wei Liu {Wei Liu Dblpejxdcidyf}; Ping Luo {Ping Luo Dblpfexejijyc}; Shuigeng Zhou {Shuigeng Zhou Dblpfcxghee}; Junzhou Huang {Junzhou Huang Dblpccxbbha}; Peilin Zhao {Peilin Zhao Dblpiexiebb}; Yatao Bian {Yatao Bian Dblpcccxcgje}
+@session Talks and panels |
+@talk The Data-Centric AI Competition | Andrew Ng {Andrew Ng Dblpnxandrewyng}
+@talk Open Images: Lessons Learned from Collecting and Annotating 9M images | Jordi Pont-Tuset {Jordi Pont-Tuset Dblpbexgggb}
+@talk Did We Forget about the Canonical Source of Variance in Machine Learning Pipelines? | Xavier Bouthillier {Xavier Bouthillier Dblpbdhxibca}
+@talk Embracing Subjectivity In Machine Learning Benchmarks | Kurt Bollacker {Kurt Bollacker Dblpgexefhb}
+@talk Responsible Evaluation Framework | mona Diab {mona Diab Dblpbfxedaf}
+@talk Data Excellence for Responsible AI | Lora Aroyo {Lora Aroyo Dblpecxgbaa}
+@talk DataPerf Effort | Praveen Paritosh
+@talk Data Augmentation Techniques for Speech Error Correction | James Ren {James Ren Dblpcaxega}
+@talk Data-Centric AI Infra 2.0 | Nikon Rasumov-Rahe {Nikon Rasumov-Rahe Dblpdffxdbih}
+@talk An Operational Metrics Framework for ML Data | Anoop Sinha {Anoop Sinha Dblpecaxhega}
+@talk Toolbox for Visualizing Effects of Data Instances on Decision Boundaries | Danilo Brajovic {Danilo Brajovic Dblpdcjxegbc}
+@talk An Open Conversation about Joint Data and Model Quality: Metrics, Tools, Practices | Besmira Nushi {Besmira Nushi Dblpbbhxejch}
+@talk Evaluation of ML in Health/Science | James Zou {James Zou Dblphcxidjj}
+@talk Time Value of Data and AI Strategy | Ehsan Valavi {Ehsan Valavi Dblpjcxifib}
+@talk Assessing Quality of Information without Ground Truth | Yiling Chen {Yiling Chen Dblphcxdhgcyb}
+@talk Ethical Challenges of Data Collection & Use in Machine Learning Research | Deborah Raji {Deborah Raji Dblpceaxedbj}
+@talk Challenges and Opportunities in Handling Data Distributional Shift | Sharon Li {Sharon Li Dblpbeexgaihyb}
+@talk Less Data Can Be More! | Baharan Mirzasoleiman {Baharan Mirzasoleiman Dblpfcxbaahf}
+@talk What Can Data-Centric AI Learn from Data Engineering? | Matei Zaharia {Matei Zaharia Dblpdgxcbdd}
+@talk Dynabench <3 DataPerf | Douwe Kiela {Douwe Kiela Dblpbdgxjbea}
+@talk Data Valuation | Newsha Ardalani {Newsha Ardalani Dblpfdxhjbd}
+@talk Datasets 2030 | Peter Mattson {Peter Mattson Dblpehxhdj}
+@talk Model-Agnostic Label Quality Scoring to Detect Real-World Label Errors | Jonas Mueller {Jonas Mueller Dblpbhixdcfa}
+@talk Radically Lower Data-Labeling Costs for Document Extraction Models with Selective Labeling | Yichao Zhou {Yichao Zhou Dblpbegxjigc}
+@talk Robust Synthetic GNN Benchmarks with GraphWorld | John Palowitch {John Palowitch Dblpbhfxbcdb}
+@talk Stochastic Perturbations of Tabular Features for Non-Deterministic Inference with Automunge | Nicholas Teague
+@talk LAVA: Language Audio Vision Alignment for Data-Efficient Contrastive Learning on Video Data | Sumanth Gurram {Sumanth Gurram Dblpdcexfehf}
+@talk TMED 2: A Dataset for Semi-Supervised Classification of Echocardiograms | Michael Hughes {Michael Hughes Dblpfgxhdhb}
+@session Organizers |
+@talk Organizing committee | Lora Aroyo {Lora Aroyo Dblpecxgbaa} [organizer]; Newsha Ardalani {Newsha Ardalani Dblpfdxhjbd} [organizer]; Colby Banbury [organizer]; Gregory Diamos {Gregory Diamos Dblpeefxcihj} [organizer]; William Gaviria Rojas {William Gaviria Rojas Dblpdbhxhajj} [organizer]; Tzu-Sheng Kuo {Tzu-Sheng Kuo Dblpccgxcegg} [organizer]; Mark Mazumder {Mark Mazumder Dblpbdbxfdfi} [organizer]; Peter Mattson {Peter Mattson Dblpehxhdj} [organizer]; Praveen Paritosh [organizer]

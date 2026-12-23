@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/virtual/2025/workshop/23989", program: "fmwild2025.txt", checked: true, host: iclr}
+- {n: 1, year: 2024, dates: "July 21-27, 2024", place: "Vienna, Austria", web: "https://icml.cc/virtual/2024/workshop/29954", program: "fmwild2024.txt", checked: true, host: icml}
+- {n: 2, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/virtual/2025/workshop/23989", program: "fmwild2025.txt", checked: true, host: iclr}

@@ -56,3 +56,84 @@ edition,year,kind,title,people,session,track,programme
 1,2024,talk,Value pluralism and AI value alignment,Atoosa Kasirzadeh,Talks and panels,,plural2024.txt
 1,2024,session,Organizers,,,,plural2024.txt
 1,2024,talk,Organizing committee,Mikhail Terekhov (organizer); Moksh Jain (organizer); Ruyuan Wan (organizer); Maarten Sap (organizer); Mitchell Gordon (organizer); Dongyeop Kang (organizer); Caglar Gulcehre (organizer); Amy Zhang (organizer); He He (organizer),Organizers,,plural2024.txt
+2,2026,paper,The Wedge Questions: Latent Cultural Boundaries in LLMs via Persona Projection Divergence,Yejin Son; Yongjin Yang; Ryan Faulkner; Matt Ratto; Seungwon Lim; Youngjae Yu; Zhijing Jin,,,plural2026.txt
+2,2026,paper,Toward Deployable Pluralistic Alignment in Robotics: Learning Similarity-Grouped Rewards from Diverse Human Preferences,Taehyung Kim; Gwangmo Lee; Jonghak Bae; dongjae kim; Jaewoong Han; Jongeun Choi,,,plural2026.txt
+2,2026,paper,The Language of Bargaining: Linguistic Effects in LLM Negotiations,Stuti Sinha; Himanshu Kumar; Aryan R Mandapati; Rakshit Sakhuja; Dhruv Kumar,,,plural2026.txt
+2,2026,paper,Position: Aggregate Preference Optimization Hides a Posterior Identifiability Failure for Pluralistic Alignment,Zezheng Lin; Jinhao Gan,,,plural2026.txt
+2,2026,paper,Changing Tunes: A Longitudinal Study of Political Drift in LLMs,Bruno Nogueira; Jost Große Perdekamp; Leon Swazinna; Elisabeth Kirsten; Nils C Köbis; Juhi Kulshrestha; Markus Pauly; Muhammad Bilal Zafar,,,plural2026.txt
+2,2026,paper,What Aggregate Accuracy Hides: Cultural Affective Inequity in Multilingual LLMs,Youngjin Lee; HAYOUNG OH,,,plural2026.txt
+2,2026,paper,Pluralistic AI Alignment Requires Inference-Time Multi-Objective Control,Weichen Li; Mislav Stojanović; Daniel Neider; Marius Kloft; Sophie Fellenz,,,plural2026.txt
+2,2026,paper,Data Mixing for Group Preference Heterogeneity in Collaborative Filtering,David Liu; Haruka Kiyohara; Sarah Dean,,,plural2026.txt
+2,2026,paper,HEARSAYBENCH: Can LLMs Navigate from Abstract Human Rights to Lived Lives?,Sobhan Lotfi; Ava Iranmanesh; Ali Iranmanesh; Liwei Jiang,,,plural2026.txt
+2,2026,paper,Reasoning Models Generate Societies of Thought,Junsol Kim; Shiyang Lai; Nino Scherrer; Blaise Agüera y Arcas; James Evans,,,plural2026.txt
+2,2026,paper,"Same Facts, Different Updates: Inference Setup Shapes LLM Behavior in Medical Allocation",Spencer Gibson; Tyler Crosse; Magnus Saebo; Achyutha Menon; Eyon Jang; Diogo Cruz,,,plural2026.txt
+2,2026,paper,Efficient Rashomon Set Approximation for Decision Trees,Zakk Heile; Hayden McTavish; Varun Babbar; Margo Seltzer; Cynthia Rudin,,,plural2026.txt
+2,2026,paper,Universal Alignment Fails in Global Classrooms: Cross-Cultural Blind Spots in EdTech AI,Zijin Wu; David Scott Lewis,,,plural2026.txt
+2,2026,paper,RouterJudge: Preference-Based Evaluation of LLM Routers under Pluralistic User Preferences,Guannan Lai; Haoran Hu; Han-Jia Ye,,,plural2026.txt
+2,2026,paper,Directional Influence and Consensus Formation in Multi-Agent Systems,Prisha Priyadarshini; Aryan Shrivastava,,,plural2026.txt
+2,2026,paper,Side Effects of Character Training: Quantifying Cross-Constitution Drift in LLMs,Bhagyesh Kumar; Ananya Sutradhar; Saurav Panigrahi; Jonathn Chang; Lionel Levine,,,plural2026.txt
+2,2026,paper,Reducing Supervision Uncertainty Induces Model Miscalibration,Leixin Zhang; Cagri Coltekin,,,plural2026.txt
+2,2026,paper,It’s Up to Interpretation: Aligning to One’s Ever-Shifting Internal State,Tiffany Wang; Vincent Huang,,,plural2026.txt
+2,2026,paper,Diversifying Multiple Generative Agents by Aligning with Human Populations,Manh Hung Nguyen; Sebastian Tschiatschek; Adish Singla,,,plural2026.txt
+2,2026,paper,Algorithmic Approaches to Opinion Selection for Online Deliberation: A Comparative Study,Salim Hafid; Manon Berriche; Jean-Philippe Cointet,,,plural2026.txt
+2,2026,paper,Adaptive Pluralistic Alignment: a pipeline for dynamic artificial democracy,Rachel Freedman,,,plural2026.txt
+2,2026,paper,Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment,Subramanyam Sahoo,,,plural2026.txt
+2,2026,paper,Do LLMs Acknowledge Disputed Facts? A Benchmark for Factual Pluralism in LLMs,Enfa Fane; Mihai Surdeanu,,,plural2026.txt
+2,2026,paper,ThoughtTrace: Understanding User Thoughts in Real-World LLM Interactions,Chuanyang Jin; Binze Li; Haopeng Xie; Cathy Mengying Fang; Tianjian Li; Shayne Longpre; Hongxiang Gu; Maximillian Chen; Tianmin Shu,,,plural2026.txt
+2,2026,paper,Rethinking Scaffolding in LLM Tutors: The Interactional Mismatch Between Benchmarks and Real-World Deployments,Alexandra Neagu; Jeffrey T. H. Wong; Marcus Messer; Peter B Johnson; Rhodri Nelson,,,plural2026.txt
+2,2026,paper,Response-Aware User Memory Selection for LLM Personalization,Jillian Fisher; Jennifer Neville; Chan Young Park,,,plural2026.txt
+2,2026,paper,Rethinking AI Alignment: From Static Rewards to Social Reinforcement Learning,Majid Ghasemi; Mark Crowley,,,plural2026.txt
+2,2026,paper,Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction,Sejun Park; Yoonah Park; Jongwon Lim; Yohan Jo,,,plural2026.txt
+2,2026,paper,Mission Impossible: Universal Moral Alignment,Saimun Habib; Xiao Xiao; Meng Fang; Fengxiang He,,,plural2026.txt
+2,2026,paper,FRAGILE: Benchmarking Framing Sensitivity in High-Stakes Decision-Making,SEOJIN HWANG; Minju Kim; Junhyuk Choi; Hwanhee Lee,,,plural2026.txt
+2,2026,paper,Inference-Time Alignment Control for Diffusion Models with Reinforcement Learning Guidance,Luozhijie Jin; Zijie Qiu; Zijie Diao; Lifeng Qiao; Ning Ding; Alex Lamb; Xipeng Qiu,,,plural2026.txt
+2,2026,paper,PEBS: Per-rater Empirical-Bayes Shrinkage for RLHF Reward-Model Calibration,Arnav Raj,,,plural2026.txt
+2,2026,paper,PRISM: When Agents Provably Learn from Pluralistic Human Feedback,Shuo Yang; Zhen Chen; Sujay Sanghavi,,,plural2026.txt
+2,2026,paper,LLM Human Response Alignment: A Multi-Sample Debiasing Framework,Li Jiang; Xiao Liu,,,plural2026.txt
+2,2026,paper,Pedagogical Games: Paths to Generalisation for Agentic Moral Alignment,Krish Sen; Nikhil Narayanan; Luca Franceschetti; Jonathan Robinson; Yadnyesh Chakane; Shobhit Aggarwal; Dylan Waldner; Elizaveta Tennant,,,plural2026.txt
+2,2026,paper,"Bosses, Kings, and the Commons: Cooperation Under Power Asymmetry in LLM Societies",Abhilekh Borah,,,plural2026.txt
+2,2026,paper,When We Don’t See The Same Picture: Aligning Agents with Divergent Visual Spaces,Gul Zain Khan; Stephan Alaniz; Eric Schulz; Zeynep Akata,,,plural2026.txt
+2,2026,paper,Steerable Cultural Preference Optimization of Reward Models,Minsik Oh; Advit Deepak; Sophie Wu; Douwe Kiela; Ekaterina Shutova,,,plural2026.txt
+2,2026,paper,Learning Unanimously Acceptable Lotteries via Queries,Davin Choo; Paul Goldberg; Nicholas Teh,,,plural2026.txt
+2,2026,paper,Provably Efficient Regularized Online RLHF with Generalized Bilinear Preferences,Junghyun Lee; Minju Hong; Kwang-Sung Jun; Chulhee Yun; Se-Young Yun,,,plural2026.txt
+2,2026,paper,ConstitutionMAS-EC: Peer Constitutional Critique for Aligned Emergent Communication in Decentralized Multi-Agent LLMs,Rishi Ashish Shah; Priyanshu Banik; RAHUL KATARYA; Himanshu Nandanwar,,,plural2026.txt
+2,2026,paper,Pluralistic On-Policy Self-Distillation,Yiran Shen; Yu Xia; Liuyi Yao; Prithviraj Ammanabrolu,,,plural2026.txt
+2,2026,paper,Majority Vote Silences Minority Values: Annotator Disagreement at the Hate/Offensive Boundary in HateXplain,JOSHUA MUHUMUZA; Joab E Agaba; Mercy R Amiyo,,,plural2026.txt
+2,2026,paper,Modeling diverse preferences in movie artwork personalization with large language models,Hyunji Nam; Sejoon Oh; Emma Y Kong; Yesu Feng; Moumita Bhattacharya,,,plural2026.txt
+2,2026,paper,AI Pluralism and the Worlds It Misses,Rashid Mushkani,,,plural2026.txt
+2,2026,paper,Position: Why LLMs Should Be Reasonably Morally Inconsistent,Jakob Stenseke; Aidan Kierans; Itamar Pres; Dylan Hadfield-Menell,,,plural2026.txt
+2,2026,paper,"Personalization, Personas, and Forecasting in Value Alignment",James Wedgwood; Pratiksha Thaker; Neil Kale; Virginia Smith,,,plural2026.txt
+2,2026,paper,What Does the AI Doctor Value? Auditing Pluralism in the Clinical Ethics of Language Models,Payal Chandak; Victoria Alkin; David Wu; Maya Dagan; Taposh Dutta Roy; Maria C Menezes; Ayush Noori; Nirali Somia; John S Brownstein; Ran Balicer; Rebecca W Brendel; Noa Dagan; Isaac S Kohane; Gabriel A Brat,,,plural2026.txt
+2,2026,paper,"For Questions of Ought, AI Could Use Some SAGE Advice",Smitha Milli; Ratip Emin Berker; Sonja Kraiczy; Claudia Shi; Jack Kussman; Avinandan Bose; Edith Elkind; Himaghna Bhattacharjee; Ariel Procaccia; Maximilian Nickel,,,plural2026.txt
+2,2026,paper,Investigating Alignment Conflicts in Tool-Calling Enabled LLMs,Aryan Vinod Keluskar; Amrita Bhattacharjee; huan liu,,,plural2026.txt
+2,2026,paper,Does AI Assistance Preserve or Collapse Disagreement? A Study of Pre-Annotations in Ambiguous Video Labeling,Juan Gutiérrez; Víctor Gutiérrez-García; Jose L Blanco-Murillo,,,plural2026.txt
+2,2026,paper,Benchmarking Pluralistic Alignment Through Persona-Conditioned Behavioral Evaluation,Archie Chaudhury; Shikhar Shiromani; Ayushi Mehta,,,plural2026.txt
+2,2026,paper,Where Models Concentrate and Humans Spread: A Coverage Framework for Distributional Pluralism in Open-Ended Generation,Zini Yang; Emily Wenger; Richard J So,,,plural2026.txt
+2,2026,paper,"Position: Align AI to Our Aspirations, Not Our Flaws",Nikita Kazeev; Bui Nhat Huyen Phan,,,plural2026.txt
+2,2026,paper,To Whom Do Language Models Align? Measuring Principal Hierarchies Under High-Stakes Competing Demands,Fangyi Yu; Nabeel Seedat; Jonathan Richard Schwarz; Andrew M. Bean,,,plural2026.txt
+2,2026,paper,"Innocuous-Seeming Data, Latent Ideology: Ideological Generalisation in Finetuned LLMs",Robert Graham; Edward Stevinson; Yariv Barsheshat,,,plural2026.txt
+2,2026,paper,PIPE: Personalized Image-generation via Preference Encoding,Moonkyung Ryu; Chih-wei Hsu; Avinab Saha; Ofir Nabati; Guy Tennenholtz; Junfeng He; Craig Boutilier,,,plural2026.txt
+2,2026,paper,Does Privacy Always Harm Fairness? Data-Dependent Trade-offs via Chernoff Information Neural Estimation,Arjun Nichani; Hsiang Hsu; Chun-Fu Chen; Haewon Jeong,,,plural2026.txt
+2,2026,paper,Event-Driven Reinforcement Learning for Pluralistic Alignment,Soyoung Yun; HAYOUNG OH,,,plural2026.txt
+2,2026,paper,Dual Mechanisms of Value Expression: Intrinsic vs. Prompted Values in Large Language Models,Jongwook Han; Jongwon Lim; Injin Kong; Yohan Jo,,,plural2026.txt
+2,2026,paper,The Persona Fidelity Gap: Behaviorally Grounded LLM Personas Still Compress Real-User Preference Diversity,Rishav Kumar; Atul Dev; Shivank Garg,,,plural2026.txt
+2,2026,paper,Evaluating Pluralism in LLMs through Latent Perspectives,Laura Majer; Jan Šnajder; Martin Tutek,,,plural2026.txt
+2,2026,paper,Whose Alignment? Comparing LLM Process Alignment Across Diverse Organizational Decision Contexts,Niklas Weller; Emilio Barkett,,,plural2026.txt
+2,2026,paper,Rethinking Diversity-Preserving RL for Pluralistic Alignment: Empirical Evidence from Rubric-Grounded Moral Reasoning,Zhaowei Zhang; Xiaohan Liu; Xuekai Zhu; Junchao Huang; Ceyao Zhang; Xiang Liu; ZhiYuan Feng; Yaodong Yang; Xiaoyuan Yi; Xing Xie,,,plural2026.txt
+2,2026,paper,Playing Devil’s Advocate: Off-the-Shelf Persona Vectors Rival Targeted Steering for Sycophancy,Ishaan Kelkar; Nebras Alam; Vikram Kakaria; Madhur Panwar; Vasu Sharma; Maheep Chaudhary,,,plural2026.txt
+2,2026,paper,EGGROLL-IPO: Pluralistic Alignment via Decentralised Post-Training with Population Preferences,Alfie Lamerton; Bidipta Sarkar; Roberto-Rafael Maura-Rivero; Jakob Foerster,,,plural2026.txt
+2,2026,paper,Beyond the Mean: Three-Axis Fidelity for Aligning LLM-Based Survey Simulators from Small Pilot Data,Eun Cheol Choi; Youngrae Kim; Prabhu Pugalenthi; Hong-En Chen; Bo-Ruei Huang,,,plural2026.txt
+2,2026,paper,Pluralistic Preference Alignment via Sortition-Weighted RLHF,Suvadip Sana; Jinzhou Wu; Martin Wells,,,plural2026.txt
+2,2026,paper,Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models,Utkarsh Agarwal; Monojit Choudhury,,,plural2026.txt
+2,2026,paper,Deference by Design: Pluralistic Alignment Is an Interface Problem,Steven Molotnikov; Cathy Mengying Fang; Pattie Maes,,,plural2026.txt
+2,2026,paper,RobotValues: Evaluating Household Robots When Human Values Conflict,Jongwook Han; Hyeongjin Kim; Yohan Jo,,,plural2026.txt
+2,2026,session,Talks and panels,,,,plural2026.txt
+2,2026,talk,Position: LLM alignment data should be regulated as mass media,João Fernando Ferreira Gonçalves,Talks and panels,,plural2026.txt
+2,2026,talk,"When Disagreement Matters: Friction, Pluralistic Alignment, and National-Security AI",Morgan Livingston,Talks and panels,,plural2026.txt
+2,2026,talk,"Moral Orientation and Calibration: Coupled in Human Annotators, Separable in Judge LLMs",Youngsam Chun,Talks and panels,,plural2026.txt
+2,2026,talk,The Homogenization Problem in LLMs: Towards Meaningful Diversity in AI Safety,Ian Rios-Sialer,Talks and panels,,plural2026.txt
+2,2026,talk,Helpful or Safe? UltraFeedback's Binarized Labels Encode a Value Tradeoff,Jingyi Zhang,Talks and panels,,plural2026.txt
+2,2026,talk,Memetic Drift in Multi-Agent LLMs: Scaling Laws for Consensus Under Pluralistic Uncertainty,Hidenori Tanaka,Talks and panels,,plural2026.txt
+2,2026,talk,Separating Value Disagreement from Data Uncertainty in Pluralistic Preference Data,Ahmad A. Rushdi,Talks and panels,,plural2026.txt
+2,2026,session,Organizers,,,,plural2026.txt
+2,2026,talk,Organizing committee,JinYeong Bak (organizer); Yohan Jo (organizer); Ruyuan Wan (organizer); Liwei Jiang (organizer); Maarten Sap (organizer); Dongyeop Kang (organizer); Taylor Sorensen (organizer); Kshitish Ghate (organizer); Amy Zhang (organizer),Organizers,,plural2026.txt
