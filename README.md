@@ -15,7 +15,7 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 
 ## What is inside
 
-The editions held with NeurIPS (2006-2026) and ICLR (2019-2026), and one held with CVPR (2024): papers, invited talks,
+The editions held with NeurIPS (2007-2026) and ICLR (2019-2026), and one held with CVPR (2024): papers, invited talks,
 panels and organizers. The editions held with other conferences are not here yet.
 
 ## Where the data come from
