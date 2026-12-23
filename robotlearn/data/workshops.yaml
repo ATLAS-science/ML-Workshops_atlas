@@ -16,4 +16,5 @@
 - {n: 4, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/virtual/2021/workshop/21846", program: "robotlearn2021.txt", checked: true, host: neurips}
 - {n: 5, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/49997", program: "robotlearn2022.txt", checked: true, host: neurips}
 - {n: 6, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66511", program: "robotlearn2023.txt", checked: true, host: neurips}
-- {n: 7, year: 2026, dates: "December 6-13, 2026", place: "Sydney, Australia; Atlanta, GA, USA; Paris, France", web: "https://neurips.cc/virtual/2026/workshop/137517", program: "robotlearn2026.txt", checked: true, host: neurips}
+- {n: 7, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/virtual/2025/workshop/23997", program: "robotlearn2025.txt", checked: true, host: iclr}
+- {n: 8, year: 2026, dates: "December 6-13, 2026", place: "Sydney, Australia; Atlanta, GA, USA; Paris, France", web: "https://neurips.cc/virtual/2026/workshop/137517", program: "robotlearn2026.txt", checked: true, host: neurips}

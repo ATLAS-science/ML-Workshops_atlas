@@ -5,16 +5,16 @@ galaxy of its own in the joint atlas, and a page of its own. It has no repositor
 folder of this repository, for example mlsb/ for MLSB, with its data in mlsb/data/ and its page in docs/mlsb/
 (build: ATLAS_SUB=mlsb). Its editions say with which conference they were held (`host: neurips`).
 
-The same tool works in two repositories:
-- NeurIPS_atlas: the workshops held only together with NeurIPS;
-- ML-Workshops_atlas: the workshops held with NeurIPS and also with other conferences (ICML, ICLR ...).
+The same tool works in several repositories:
+- NeurIPS_atlas, ICLR_atlas ...: the workshops held only together with this one conference;
+- ML-Workshops_atlas: the workshops held with more than one of them (NeurIPS, ICLR, ICML ...).
 
 It reads these tables of data/sources/ (TAB-separated; the first lines of every table explain it):
 - workshop-series.tsv    the workshops: id, short name, full name, what it is about;
 - workshop-items.tsv     what was given at every workshop: papers, talks, panels, organizers, with the people;
 - hosts.tsv              days and places of the conferences.
 
-Run:  python3 tools/import_workshops.py --repo NeurIPS_atlas
+Run:  python3 tools/import_workshops.py --repo ICLR_atlas
 It writes, for every workshop, <id>/data/atlas.yaml, workshops.yaml, programs/<id><year>.txt and the dblp ids of
 its people at the end of <id>/data/people.yaml. After it, build every workshop: tools/build_workshops.sh
 """
@@ -32,7 +32,9 @@ REPO = pathlib.Path(__file__).resolve().parent.parent
 SRC = REPO / "data" / "sources"
 MARK = "# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)"
 CONTACT = "ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20="
-READ = "2026-12-22"
+READ = {"neurips": "2026-12-22"}         # the day the pages of a conference were read
+READ_ELSE = "2026-12-23"
+PAPER_LINK = re.compile(r"proceedings\.mlr\.press/v|openreview\.net|doi\.org|arxiv\.org|/hash/|ceur-ws\.org/.*pdf|\.pdf$")
 SUFFIX = re.compile(r"\s+\d{4}$")          # dblp homonym number: "Wei Zhang 0015"
 FRONT = re.compile(r"^(foreword|preface|front ?matter|message from|editorial|organizing committee|program committee|"
                    r"welcome|(an )?introduction to the \d|workshop on [\w\s]+$)", re.I)
@@ -94,7 +96,7 @@ def write_people(sub, pid_of):
     path.write_text(head + MARK + "\n" + "\n".join(body) + "\n", encoding="utf-8")
 
 
-def write_programme(path, label, year, host, items, who):
+def write_programme(path, label, year, conf, host, items, who):
     """the papers first, then the talks and panels, then the organizers"""
     lines, left, seen = collections.defaultdict(list), [], set()
     for kind, title, authors, _, _ in items:
@@ -112,11 +114,14 @@ def write_programme(path, label, year, host, items, who):
     if not lines:
         return 0
     head = [f"# {label} {year}, held with {host} {year}"]
-    for link in sorted({i[4] for i in items if "neurips.cc" in i[4]}):
-        head.append(f"# source: {link} (read {READ})")
+    read = READ.get(conf, READ_ELSE)
+    for link in sorted({i[4] for i in items if i[4] and not PAPER_LINK.search(i[4])}):
+        head.append(f"# source: {link} (read {read})")
+    if any("openreview.net" in i[4] for i in items):
+        head.append(f"# source: https://openreview.net/ (the accepted papers of the workshop, read {read})")
     if any(i[3] for i in items):
-        head.append(f"# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read {READ})")
-    if year < 2020 and not any(i[3] for i in items):
+        head.append(f"# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read {read})")
+    if conf == "neurips" and year < 2020 and not any(i[3] for i in items):
         head.append("# GAP: the page of the workshop names only the titles of the talks and papers, without the people. Here are the"
                     " organizers and the papers whose title is in dblp.")
     elif not lines["paper"]:
@@ -138,10 +143,18 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
     plain = name.split(" (")[0]
     held_text = " and ".join(f"{hosts[h][0]}, the {hosts[h][1]} ({spans(y)})" for h, y in held.items())
     common = repo == "ML-Workshops_atlas"
-    gaps = "Not complete yet: the workshops before 2020 (their pages name the organizers, but not the people of the talks)"
-    if common:
+    missing = []
+    if "neurips" in held:
+        missing.append("the workshops before 2020 (their pages name the organizers, but not the people of the talks)")
+    empty = spans({e["year"] for e in eds if e["host"] != "neurips" and not e["papers"]})
+    if empty:
+        missing.append(f"the papers of {empty} (the page of the workshop does not name them or their authors)")
+    gaps = "Not complete yet: " + ", ".join(missing) if missing else ""
+    if common and gaps:
         gaps += ", and the workshops held with other conferences than " + " and ".join(hosts[h][0] for h in held)
-    where = f"the folder {wid}/ of {'the atlas of machine learning workshops' if common else 'the NeurIPS atlas'}"
+    elif common:
+        gaps = "Not complete yet: the workshops held with other conferences than " + " and ".join(hosts[h][0] for h in held)
+    where = f"the folder {wid}/ of {'the atlas of machine learning workshops' if common else 'this conference atlas'}"
     (sub / "atlas.yaml").write_text(
         f"# Settings of the {label} atlas. It has no repository of its own: it lives in\n"
         f"# {where}, and its page is docs/{wid}/\n"
@@ -162,7 +175,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
         "# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;\n"
         "# the page shows it only when the button \"Suggestions & corrections\" is pressed\n"
         f"contact_code: {CONTACT}\n"
-        f"gaps: >-\n  {gaps}.\n"
+        + (f"gaps: >-\n  {gaps}.\n" if gaps else "gaps: \"\"\n") +
         "talks_note: >-\n"
         "  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to\n"
         "  see in the list “Show”.\n", encoding="utf-8")
@@ -184,7 +197,7 @@ def write_meta(sub, wid, short, name, about, eds, repo, hosts):
     (sub / "workshops.yaml").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 
-def write_list(index):
+def write_list(index, here):
     rows = "\n".join(f'<tr><td><a href="{w}/">{html.escape(s)}</a></td><td>{html.escape(n)}</td><td>{y}</td><td>{k}</td></tr>'
                      for s, n, w, y, k in index)
     (REPO / "docs" / "index.html").write_text(f"""<!DOCTYPE html>
@@ -207,7 +220,7 @@ td:first-child {{ font-weight: 600; }}
 <p>These {len(index)} workshops were held together with several machine learning conferences (NeurIPS, ICML, ICLR and others).
 Each has its own organizers and programme committee, so each has a map of its own: every circle is a person, and a line
 joins two people who wrote a paper together. Click a workshop to open its map.</p>
-<p>Here now: the workshops held with NeurIPS (2006-2026). All conferences on one map:
+<p>Here now: the workshops held with {here}. All conferences on one map:
 <a href="https://zebozebo702.github.io/Atlas_Science/">Atlas of Science Conferences</a>.</p>
 <table>
 <thead><tr><th>Workshop</th><th>Full name</th><th>Years</th><th>Papers</th></tr></thead>
@@ -264,10 +277,12 @@ def main():
         eds, papers = [], 0
         for (year, conf), items in sorted(held[wid].items()):
             prog = f"{wid}{year}{'' if sum(1 for y, _ in held[wid] if y == year) == 1 else conf}.txt"
-            papers += write_programme(sub / "programs" / prog, short.split(" (")[0], year, hosts[conf][0], items, who)
-            web = next((i[4] for i in items if "neurips.cc" in i[4]), items[0][4])
+            count = write_programme(sub / "programs" / prog, short.split(" (")[0], year, conf, hosts[conf][0], items, who)
+            papers += count
+            links = [i[4] for i in items if i[4]]
+            web = next((k for k in links if f"{conf}.cc" in k), None) or next((k for k in links if not PAPER_LINK.search(k)), "")
             eds.append({"year": year, "host": conf, "dates": when[conf, year][0], "place": when[conf, year][1],
-                        "web": web, "program": prog})
+                        "web": web, "program": prog, "papers": count})
         total += papers
         page = REPO / "docs" / wid / "index.html"
         if not page.exists():                  # the page is the same for every atlas
@@ -283,7 +298,12 @@ def main():
         "Made by tools/import_workshops.py.\n\n| Workshop | Full name | Years | Papers |\n|---|---|---|---|\n"
         + "\n".join(rows) + "\n", encoding="utf-8")
     if not (REPO / "data" / "atlas.yaml").exists():      # a repository of workshops only: its start page is the list
-        write_list(sorted(index, key=lambda r: r[0].lower()))
+        years = collections.defaultdict(set)
+        for conf, year, *_ in table("workshop-items.tsv", 8):
+            years[conf].add(int(year))
+        names = [f"{hosts[c][0]} ({min(y)}{'' if len(y) == 1 else f'-{max(y)}'})" for c, y in sorted(years.items(), key=lambda i: -len(i[1]))]
+        here = " and ".join([", ".join(names[:-1])] * (len(names) > 1) + names[-1:])
+        write_list(sorted(index, key=lambda r: r[0].lower()), here)
     print(f"{len(index)} workshops, {total} papers")
 
 

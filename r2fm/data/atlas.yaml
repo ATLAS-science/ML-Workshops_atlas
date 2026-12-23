@@ -1,0 +1,24 @@
+# Settings of the R2-FM atlas. It has no repository of its own: it lives in
+# the folder r2fm/ of the atlas of machine learning workshops, and its page is docs/r2fm/
+# (build: ATLAS_SUB=r2fm). Made by tools/import_workshops.py.
+id: r2fm
+short: "R2-FM"
+name: "Reliable and Responsible Foundation Models"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/r2fm/
+intro: >-
+  Every circle is a person who took part in R2-FM (Reliable and Responsible Foundation Models).
+  It is about big general models that can be trusted.
+  It was held together with ICLR, the International Conference on Learning Representations (2024), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than ICLR.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

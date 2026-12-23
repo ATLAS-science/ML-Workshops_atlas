@@ -14,3 +14,5 @@
 - {n: 2, year: 2020, dates: "December 6-12, 2020", place: "online", web: "https://neurips.cc/virtual/2020/workshop/16121", program: "lmrl2020.txt", checked: true, host: neurips}
 - {n: 3, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/virtual/2021/workshop/21870", program: "lmrl2021.txt", checked: true, host: neurips}
 - {n: 4, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/49966", program: "lmrl2022.txt", checked: true, host: neurips}
+- {n: 5, year: 2025, dates: "April 24-28, 2025", place: "Singapore", web: "https://iclr.cc/virtual/2025/workshop/23999", program: "lmrl2025.txt", checked: true, host: iclr}
+- {n: 6, year: 2026, dates: "April 23-27, 2026", place: "Rio de Janeiro, Brazil", web: "https://iclr.cc/virtual/2026/workshop/10000790", program: "lmrl2026.txt", checked: true, host: iclr}

@@ -1,0 +1,38 @@
+# AfricaNLP 2020, held with ICLR 2020
+# source: https://africanlp-workshop.github.io/ (read 2026-12-23)
+Towards Supervised and Unsupervised Neural Machine Translation Baselines for Nigerian Pidgin | Orevaoghene Ahia {Orevaoghene Ahia Dblpcffxfdhg}; Kelechi Ogueji {Kelechi Ogueji Dblpcffxfbca}
+Tunizi: A Tunisian Arabizi Sentiment Analysis Dataset | Chayma Fourati {Chayma Fourati Dblpcgdxjjhi}; Abir Messaoudi {Abir Messaoudi Dblpbdaxdgjb}; Hatem Haddad {Hatem Haddad Dblpadxejec}
+Unsupervised Pidgin Text Generation By Pivoting English Data and Self-Training | Ernie Chang {Ernie Chang Dblpbjixbcbb}; David Ifeoluwa Adelani {David Adelani Dblpcdaxgjhd}; Xiaoyu Shen {Xiaoyu Shen Dblpifxhgdeyb}; Vera Demberg {Vera Demberg Dblpiaxddae}
+A Hierarchical Transformer for Unsupervised Parsing | Ashok Thillaisundaram {Ashok Thillaisundaram Dblpceexcebi}
+On optimal transformer depth for low-resource language translation | Elan Van Biljon {Elan Van Biljon Dblpcdaxedgh}; Arnu Pretorius {Arnu Pretorius Dblpbiixedgi}; Julia Kreutzer {Julia Kreutzer Dblpbicxcbia}
+Combining Pretrained High-Resource Embeddings and Subword Representations for Low-Resource Languages | Machel Reid {Machel Reid Dblpcgaxgggi}; Edison Marrese-Taylor {Edison Marrese-Taylor Dblpbdhxgijj}; Yutaka Matsuo {Yutaka Matsuo Dblpmxymatsuo}
+Evaluating Amharic Machine Translation | Asmelash Teka Hadgu {Asmelash Teka Hadgu Dblpbchxbcfa}; Adam Beaudoin {Adam Beaudoin Dblpcgcxadjc}; Abel Aregawi {Abel Aregawi Dblpcgcxacjc}
+Using Punkt for Sentence Segmentation in non-Latin Scripts: Experiments on Kurdish (Sorani) Texts | Roshna Omer Abdulrahman {Roshna Omer Abdulrahman Dblpcejxfede}; Hossein Hassani {Hossein Hassani Dblpgdxhjbhyb}
+Tigrinya Neural Machine Translation with Transfer Learning for Humanitarian Response | Alp Öktem {Alp Öktem Dblpcagxijda}; Mirko Plitt {Mirko Plitt Dblpcjxbbedd}; Grace Tang {Grace Tang Dblpbgixjecf}
+Towards A Sign Language Gloss Representation Of Modern Standard Arabic | Salma El Anigri {Salma El Anigri Dblpcgexehie}; Mohamed Majid Himmi {Mohamed Majid Himmi Dblpbifxehcg}; Abdelhak Mahmoudi {Abdelhak Mahmoudi Dblpebxhhec}
+Investigating an approach for low resource language dataset creation, curation and classification: Setswana and Sepedi | Vukosi Marivate {Vukosi Marivate Dblphdxbdad}; Tshephisho Sefara {Tshephisho Sefara Dblpcehxahcc}; Vongani Chabalala {Vongani Chabalala Dblpcgaxgjgi}; Keamogetswe Makhaya {Keamogetswe Makhaya Dblpcgaxghha}; Tumisho B. Mokgonyane {Tumisho B. Mokgonyane Dblpcehxaibh}; Rethabile Mokoena {Rethabile Mokoena Dblpcgaxgfgf}; Abiodun Modupe {Abiodun Modupe Dblpdixbaibe}
+Neural Machine Translation for South Africa's Official Languages | Laura Martinus {Laura Martinus Dblpcdaxebaf}; Jason Webster {Jason Webster Dblpgexbbcce}; Joanne Moonsamy {Joanne Moonsamy Dblpcgfxfihd}; Moses Shaba Jnr {Moses Shaba Jnr Dblpcgfxfhbe}; Ridha Moosa {Ridha Moosa Dblpcgfxfjeb}; Robert Fairon {Robert Fairon Dblpcgfxfgfe}
+Low Resource Neural Machine Translation: A Benchmark for Five African Languages | Surafel Melaku Lakew {Surafel Melaku Lakew Dblpcajxcjab}; Matteo Negri {Matteo Negri Dblpjfxdghi}; Marco Turchi {Marco Turchi Dblpjgxeiig}
+Neurals Networks for Projecting Named Entities from English to Ewondo | Michael Franklin Mbouopda {Michael Franklin Mbouopda Dblpcffxdafa}; Paulin Melatagia Yonta {Paulin Melatagia Yonta Dblpcfxeajc}; Guy Stephane B. Fedim Lombo {Guy Stephane B. Fedim Lombo Dblpcgdxjihg}
+Towards Neural Machine Translation for Edoid Languages | Iroro Orife {Iroro Orife Dblpjdxjaaf}
+@session Talks and panels |
+@invited Masakhane, A Focus on Machine Translation for African Languages | Jade Abbott
+@invited Introduction to Multilingual Wikipedia Data for NLP | Isaac Johnson {Isaac Johnson Dblpbgfxdcac}
+@invited The Low-resource Natural Language Processing Toolbox, 2020 Version | Graham Neubig {Graham Neubig Dblpadxibff}
+@talk Distant Supervision and Noisy Label Learning for Low Resource Named Entity Recognition: A Study on Hausa and Yorùbá | David Adelani {David Adelani Dblpcdaxgjhd}
+@talk Crowdsourcing a Wolof ASR dataset using a custom built tool | Thierno Diop {Thierno Diop Dblpeehxbfgc}
+@talk The Modified Segmentation Algorithm for Recognition of Ancient Ge’ez Scripts Written on the Vellum | Girma Sisay
+@talk Using LSTM Networks to Translate from French to Senegalese Local Languages: Wolof as a Case Study | Alla Lo {Alla Lo Dblpcgdxjidj}
+@talk Amharic Abstractive Text Summarization | Amr Zaki
+@talk FFR V1.0: Fon-French Neural Machine Translation | Chris Emezue {Chris Emezue Dblpcgbxjifi}; Bonaventure Dossou {Bonaventure Dossou Dblpcgbxjfag}
+@talk Improving Yorùbá Diacritic Restoration | David Adelani {David Adelani Dblpcdaxgjhd}
+@talk Creating MT and ASR datasets from online sources | Dosseh Ameck Guy Max Desire
+@talk Pooled Embeddings for Unsupervised IndUTCion of Yorùbá Morphology | Olamilekan Wahab {Olamilekan Wahab Dblpcfaxjegj}
+@talk Assessing Human Translations from French to Bambara for Machine Learning: a Pilot Study | Allahsera Auguste Tapo {Allahsera Auguste Tapo Dblpcgcxdegc}
+@talk A Benchmark Dataset for Igbo-English Machine Translation | Ignatius Ezeani {Ignatius Ezeani Dblpbifxbdbb}
+@talk Bert Fine-tuning For Arabic Text Summarization | Khalid Elmadani {Khalid Elmadani Dblpcgdxjjbf}
+@talk Semantic Enrichment of Nigerian Pidgin English for Contextual Sentiment Classification | Wuraola Oyewusi {Wuraola Oyewusi Dblpcgbxjbbc}
+@talk Neural Machine Translation for African Languages | Xian Li
+@panel What are African NLP's Moonshot Problems? | Natalie Schluter {Natalie Schluter Dblpbbxedhf}; Sebastian Ruder {Sebastian Ruder Dblpbigxhagg}; Surafel Melaku Lakew {Surafel Melaku Lakew Dblpcajxcjab}; Jade Abbott
+@session Organizers |
+@talk Organizing committee | Kathleen Siminyu {Kathleen Siminyu Dblpcgbxjcci} [organizer]; Vukosi Marivate {Vukosi Marivate Dblphdxbdad} [organizer]; Davor Orlic {Davor Orlic Dblpbfdxbdce} [organizer]; Laura Martinus {Laura Martinus Dblpcdaxebaf} [organizer]

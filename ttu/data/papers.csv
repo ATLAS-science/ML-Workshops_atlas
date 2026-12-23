@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2024,paper,MixStyle-Based Contrastive Test-Time Adaptation: Pathway to Domain Generalization,Kota Yamashita; Kazuhiro Hotta,,,ttu2024.txt
+1,2024,paper,Fully Test-time Adaptation for Object Detection,Xiaoqian Ruan; Wei Tang,,,ttu2024.txt
+1,2024,paper,Test-time Specialization of Dynamic Neural Networks,Sam Leroux; Dewant Katare; Aaron Yi Ding; Pieter Simoens,,,ttu2024.txt
+1,2024,paper,ST2ST: Self-Supervised Test-time Adaptation for Video Action Recognition,Masud An Nur Islam Fahim; Mohammed Innat; Jani Boutellier,,,ttu2024.txt
+1,2024,paper,Unknown Sample Discovery for Source Free Open Set Domain Adaptation,Chowdhury Sadman Jahan; Andreas E. Savakis,,,ttu2024.txt
+2,2026,paper,Self-Improving Vision-Language-Action Models with Data Generation via Residual RL,Wenli Xiao; Haotian Lin; Andy Peng; Haoru Xue; Tairan He; Zhengyi Luo; Yuqi Xie; Fengyuan Hu; Linxi Fan; Guanya Shi; Yuke Zhu,,,ttu2026.txt
+2,2026,paper,DSL-Monkeys: Self-Generated In-Context Examples for Low-Resource GPU DSL Kernels,Nathan Paek; Simon Guo; Vishnu Sarukkai; Willy Chan; William Hu; Ethan Boneh; Simran Arora; Ludwig Schmidt; Kayvon Fatahalian; Azalia Mirhoseini,,,ttu2026.txt
+2,2026,paper,Efficient Test-Time Adaptation via Decoupled BN Update For Edge Devices,MA Xiao; Young D. Kwon; Dong Ma,,,ttu2026.txt
+2,2026,paper,An Optimal Transport View of Activation Steering In Masked Diffusion Models,Gert Lek; Chaoyi Zhu; Pin-Yu Chen; Robert Birke; Lydia Chen,,,ttu2026.txt
+2,2026,paper,On the Path Dependence of Gradient Ascent-Based Unlearning,Varun Sampath Kumar; Esmaeil S. Nadimi; Vinay Chakravarthi Gogineni,,,ttu2026.txt
+2,2026,paper,"When is Model Souping Tasty? Similarity, Transitivity, and Robustness",Pierre Mackenzie; Simon Ghyselincks; Evan Shelhamer,,,ttu2026.txt
+2,2026,paper,Reinforced Fast Weights with Next-Sequence Prediction,Hee Seung Hwang; Xindi Wu; Sanghyuk Chun; Olga Russakovsky,,,ttu2026.txt
+2,2026,paper,SimMerge: Learning to Select Merge Operators from Similarity Signals,Oliver Bolton; Aakanksha; Arash Ahmadian; Sara Hooker; Marzieh Fadaee; Beyza Ermis,,,ttu2026.txt
+2,2026,paper,Test-Time Planning for Robust Imitation: Learning to Search for Recovery in Autonomous Driving,Rajat Sahay; Volker Fischer; Thomas Brox,,,ttu2026.txt
+2,2026,paper,Leveraging RAG for Training-Free Alignment of LLMs,John Timothy Halloran,,,ttu2026.txt
+2,2026,paper,EoRA: Fine-tuning-free Compensation for Compressed LLM with Eigenspace Low-Rank Approximation,Shih-Yang Liu; Maksim Khadkevich; Nai Chit Fung; Charbel Sakr; Chao-Han Huck Yang; Chien-Yi Wang; Saurav Muralidharan; Hongxu Yin; Kwang-Ting Cheng; Jan Kautz; Yu-Chiang Frank Wang; Pavlo Molchanov; Min-Hung Chen,,,ttu2026.txt
+2,2026,paper,Self-Soupervision: Cooking and Seasoning Model Soups without Labels for Adaptation,Anthony Fuller; James R Green; Evan Shelhamer,,,ttu2026.txt
+2,2026,paper,Is Depth Heterogeneity a Barrier to Model Merging?,Nour Shaheen; Sarath Chandar; Boris Knyazev; Ekaterina Lobacheva,,,ttu2026.txt
+2,2026,paper,Persistent internal state helps maintain learning plasticity,Nabil Iqbal,,,ttu2026.txt
+2,2026,paper,TTQ: Activation-Aware Test-Time Quantization to Accelerate LLM Inference On The Fly,Toshiaki Koike-Akino; Jing Liu; Ye Wang,,,ttu2026.txt
+2,2026,paper,GradMem: Learning to Write Context into Memory with Test-Time Gradient Descent,Yuri Kuratov; Matvey Kairov; Aydar Bulatov; Ivan Rodkin; Mikhail Burtsev,,,ttu2026.txt
+2,2026,paper,"Retrieval, Refinement, and Ranking for Text-to-Video Generation via Prompt Optimization and Test-Time Scaling",Zillur Rahman; Alex Sheng; Cristian Meo,,,ttu2026.txt
+2,2026,paper,HiDRA: A Blazing Fast LM-Head Replacement,Satyajit Kumar; Henry Ndubuaku; Noah Cylich; Karen Mosoyan; Parkirat Sandhu; Justin H Lee; Jakub Mroz,,,ttu2026.txt
+2,2026,paper,EsoLang-Bench: Evaluating Genuine Reasoning in Large Language Models via Esoteric Programming Languages,Aman Sharma; Paras Chopra,,,ttu2026.txt
+2,2026,paper,Rethinking Machine Unlearning: Models Designed to Forget via Key Deletion,Sonia Laguna; Jorge da Silva Gonçalves; Moritz Vandenhirtz; Alain Ryser; Irene Cannistraci; Julia E Vogt,,,ttu2026.txt
+2,2026,paper,Challenges in Inference-Time Scaling with Uncertainty-Aware Tree Search,Jacopo Minniti; Neil Band; Tim G. J. Rudner,,,ttu2026.txt
+2,2026,paper,Test-Time Self-Distillation,Jonas Hübotter; Frederike Lübeck; Lejs Deen Behric; Anton Baumann; Marco Bagatella; Daniel Marta; Ido Hakimi; Idan Shenfeld; Thomas Kleine Buening; Carlos Guestrin; Andreas Krause,,,ttu2026.txt
+2,2026,paper,Probing and Steering Chain-of-Thought Unfaithfulness in Language Models,Giovanni Maria Occhipinti; Alessandro Abate; Nandi Schoots,,,ttu2026.txt
+2,2026,paper,Stochastic KV Routing: Enabling Adaptive Depth-Wise Cache Sharing,Anastasiia Filippova; David Grangier; Marco Cuturi; Joao Monteiro,,,ttu2026.txt
+2,2026,paper,Elbow-based MoE Routing: A Training-Free Inference Time Plugin for Expert Selection,Robin Pan; Raymond Liu; Adelina Andrei; Zhijin Fang; Rosa Wu,,,ttu2026.txt
+2,2026,paper,KVpop - Retrofitting LLMs with xLSTM-guided Token Eviction,Lukas Hauzenberger; Niklas Schmidinger; Anamaria-Roberta Hartl; David Stap; Thomas Schmied; Sebastian Böck; Günter Klambauer; Sepp Hochreiter,,,ttu2026.txt
+2,2026,paper,Test-Time Adaptation of High-Dimensional Simulation Surrogates via D-Optimal Statistics,Anna Zimmel; Paul Setinek; Gianluca Galletti; Johannes Brandstetter; Werner Zellinger,,,ttu2026.txt
+2,2026,paper,Terminator: Learning Optimal Exit Points for Early Stopping in Chain-of-Thought Reasoning,Alliot Nagle; Jakhongir Saydaliev; Dhia Garbaya; Ashok Vardhan Makkuva; Michael Gastpar; Hyeji Kim,,,ttu2026.txt
+2,2026,paper,Towards Reasoning Reuse: A New Paradigm in Model Collaboration,Zhengxi Li; Fuyuan Lyu; Qiyuan Zhang; Ye Yuan; Haolun Wu; Xue Liu,,,ttu2026.txt
+2,2026,paper,LookSharp: Attention Entropy Minimization for Test-Time Adaptation,Yash Mali; Evan Shelhamer,,,ttu2026.txt
+2,2026,paper,Reference-Guided Machine Unlearning,Jonas Mirlach; Sonia Laguna; Julia E Vogt,,,ttu2026.txt
+2,2026,paper,Test-time Graph Extrapolation via Progressive Anchor-Guided Expansion,Abele Mălan; Roberto Gheda; Robert Birke; Lydia Chen,,,ttu2026.txt
+2,2026,paper,MORPHEUS: Meta Test-Time Adaptation via Neural Collapse Geometry,Michal Danilowski; Alexander Murphy; Young D. Kwon; Abhirup Ghosh,,,ttu2026.txt
+2,2026,paper,ProtoTTA: Prototype-Guided Test-Time Adaptation,Mohammad Mahdi Abootorabi; Parvin Mousavi; Purang Abolmaesumi; Evan Shelhamer,,,ttu2026.txt
+2,2026,paper,Hyper Experts: Language Models With Inference-Time Layer Reallocation,Ilya Deriy; Edoardo Cetin,,,ttu2026.txt
+2,2026,paper,Semantic Anchor Transport: Robust Test-Time Adaptation for Vision-Language Models,Shambhavi Mishra; Julio Silva-Rodríguez; Ismail Ben Ayed; Marco Pedersoli; Jose Dolz,,,ttu2026.txt
+2,2026,paper,Refusal-Orthogonal Gated Editing for Safer Localized LLM Adaptation,Nayeema Nonta; Sirisha Rambhatla,,,ttu2026.txt
+2,2026,paper,Majority Voting For Code Generation,Tim Launer; Jonas Hübotter; Marco Bagatella; Ido Hakimi; Andreas Krause,,,ttu2026.txt
+2,2026,paper,On the Limits of Test-Time Compute: Sequential Reward Filtering for Better Inference,Yue Yu; Qiwei Di; Quanquan Gu; Dongruo Zhou,,,ttu2026.txt
+2,2026,paper,Directly Optimizing Calibrated Test-Time Uncertainty,Carlos Stein Brito,,,ttu2026.txt
+2,2026,paper,MMT: Achieving Exact Federated Unlearning with Improved Post-Unlearning Performance,Ze Yu Zhang; Nhung Bui; Arun Verma; Bolin Ding; Bryan Kian Hsiang Low,,,ttu2026.txt
+2,2026,paper,RDUMB++: DRIFT-AWARE CONTINUAL TEST-TIME ADAPTATION,Himanshu Mishra,,,ttu2026.txt
+2,2026,paper,Caravan: Asynchronous Test-Time Adaptation for Faster Inference,Jiayin Kralik; Ethan Zhao; Anrui Liu; Reto Achermann; Ivan Beschastnikh; Evan Shelhamer,,,ttu2026.txt
+2,2026,paper,Directional Textual Inversion for Personalized Text-to-Image Generation,Kunhee Kim; NaHyeon Park; Kibeom Hong; Hyunjung Shim,,,ttu2026.txt
+2,2026,paper,Dr.LLM: Dynamic Layer Routing in LLMs,Ahmed Heakl; Martin Gubri; Salman Khan; Sangdoo Yun; Seong Joon Oh,,,ttu2026.txt
+2,2026,paper,ZeroSiam: An Efficient Asymmetry for Test-Time Entropy Optimization without Collapse,Guohao Chen; Shuaicheng Niu; Deyu Chen; Jiahao Yang; Zitian Zhang; Mingkui Tan; Pengcheng Wu; Zhiqi Shen,,,ttu2026.txt
+2,2026,paper,Adapting in the Dark: Efficient and Stable Test-Time Adaptation for Black-Box Models,Yunbei Zhang; Shuaicheng Niu; Chengyi Cai; Feng Liu; Jihun Hamm,,,ttu2026.txt
+2,2026,paper,Joint Consistency: A Unified Test-Time Aggregation Framework with Pairwise Comparisons,Hongye Wang; Yunzhen Yao; Yahong Wang; Michael Gastpar; Bo Jiang; Lie He,,,ttu2026.txt
+2,2026,session,Organizers,,,,ttu2026.txt
+2,2026,talk,Organizing committee,Evan Shelhamer (organizer); Francesco Croce (organizer); Teresa Yeo (organizer); Shuaicheng Niu (organizer); Behzad Bozorgtabar (organizer); Xiaoxiao Li (organizer),Organizers,,ttu2026.txt

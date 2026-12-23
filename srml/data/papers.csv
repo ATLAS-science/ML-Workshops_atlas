@@ -1,0 +1,31 @@
+edition,year,kind,title,people,session,track,programme
+1,2022,paper,Lost In Translation: Generating Adversarial Examples Robust to Round-Trip Translation,Neel Bhandari; Pin-Yu Chen,,,srml2022.txt
+1,2022,paper,Debiasing Neural Networks using Differentiable Classification Parity Proxies,Ričards Marcinkevičs; Ece Ozkan; Julia Vogt,,,srml2022.txt
+1,2022,paper,FedER: Communication-Efficient Byzantine-Robust Federated Learning,Yukun Jiang; Xiaoyu Cao; Hao Chen; Neil Gong,,,srml2022.txt
+1,2022,paper,Evaluating the Adversarial Robustness for Fourier Neural Operators,Abolaji Adesoji; Pin-Yu Chen,,,srml2022.txt
+1,2022,paper,Robust and Accurate - Compositional Architectures for Randomized Smoothing,Miklós Horváth; Mark N Müller; Marc Fischer; Martin Vechev,,,srml2022.txt
+1,2022,paper,Towards Differentially Private Query Release for Hierarchical Data,Terrance Liu; Steven Wu,,,srml2022.txt
+1,2022,paper,Incentive Mechanisms in Strategic Learning,Kun Jin; Xueru Zhang; Mohammad Mahdi Khalili; Parinaz Naghizadeh; Mingyan Liu,,,srml2022.txt
+1,2022,paper,The Impacts of Labeling Biases on Fairness Criteria,Yiqiao Liao; Parinaz Naghizadeh,,,srml2022.txt
+1,2022,paper,Can non-Lipschitz networks be robust? The power of abstention and data-driven decision making for robust non-Lipschitz networks,Nina Balcan; Avrim Blum; Dravyansh Sharma; Hongyang Zhang,,,srml2022.txt
+1,2022,paper,Fair Machine Learning under Limited Demographically Labeled Data,Mustafa Ozdayi; Murat Kantarcioglu; Rishabh Iyer,,,srml2022.txt
+1,2022,paper,Improving Cooperative Game Theory-based Data Valuation via Data Utility Learning,Tianhao Wang; Yu Yang; Ruoxi Jia,,,srml2022.txt
+1,2022,paper,Provably Fair Federated Learning via Bounded Group Loss,Shengyuan Hu; Steven Wu; Virginia Smith,,,srml2022.txt
+1,2022,paper,Secure Aggregation for Privacy-Aware Federated Learning with Limited Resources,Irem Ergun; Hasin Us Sami; Basak Guler,,,srml2022.txt
+1,2022,paper,UNIREX: A Unified Learning Framework for Language Model Rationale Extraction,Aaron Chan; Maziar Sanjabi; Lambert Mathias; Liang Tan; Shaoliang Nie; Xiaochang Peng; Xiang Ren; Hamed Firooz,,,srml2022.txt
+1,2022,paper,Dynamic Positive Reinforcement for Long-Term Fairness,Bhagyashree Puranik; Upamanyu Madhow; Ramtin Pedarsani,,,srml2022.txt
+1,2022,paper,ModelNet40-C: A Robustness Benchmark for 3D Point Cloud Recognition under Corruption,Jiachen Sun; Qingzhao Zhang; Bhavya Kailkhura; Zhiding Yu; Zhuoqing Mao,,,srml2022.txt
+1,2022,paper,Differential Privacy Amplification in Quantum and Quantum-inspired Algorithms,Armando Angrisani; Mina Doosti; Elham Kashefi,,,srml2022.txt
+1,2022,paper,Learning Stabilizing Policies in Stochastic Control Systems,Đorđe Žikelić; Mathias Lechner; Thomas Henzinger; Krishnendu Chatterjee,,,srml2022.txt
+1,2022,paper,Disentangling Algorithmic Recourse,Martin Pawelczyk; Lea Tiyavorabun; Gjergji Kasneci,,,srml2022.txt
+1,2022,paper,Transfer Fairness under Distribution Shifts,Bang An; Zora Che; Mucong Ding; Furong Huang,,,srml2022.txt
+1,2022,paper,Towards learning to explain with concept bottleneck models: mitigating information leakage,Joshua Lockhart; Nicolas Marchesotti; Daniele Magazzeni; Manuela Veloso,,,srml2022.txt
+1,2022,paper,Few-Shot Unlearning,Youngsik Yoon; Jinhwan Nam; Dongwoo Kim; Jungseul Ok,,,srml2022.txt
+1,2022,paper,TOWARDS DATA-FREE MODEL STEALING IN A HARD LABEL SETTING,Sunandini Sanyal; Sravanti Addepalli; Venkatesh Babu Radhakrishnan,,,srml2022.txt
+1,2022,paper,Algorithmic Recourse in the Face of Noisy Human Responses,Martin Pawelczyk; Teresa Datta; Johannes van-den-Heuvel; Gjergji Kasneci; Himabindu Lakkaraju,,,srml2022.txt
+1,2022,paper,Perfectly Fair and Differentially Private Selection Using the Laplace Mechanism,Mina Samizadeh; Mohammad Mahdi Khalili,,,srml2022.txt
+1,2022,paper,Rationale-Inspired Natural Language Explanations with Commonsense,Bodhisattwa Prasad Majumder; Oana-Maria Camburu; Thomas Lukasiewicz; Julian McAuley,,,srml2022.txt
+1,2022,paper,Maximizing Predictive Entropy as Regularization for Supervised Classification,Amrith Setlur; Benjamin Eysenbach; Sergey Levine,,,srml2022.txt
+1,2022,paper,Data Augmentation via Wasserstein Geodesic Perturbation for Robust Electrocardiogram Prediction,Jiacheng Zhu; Jielin Qiu; Zhuolin Yang; Michael Rosenberg; Emerson Liu; Bo Li; Ding Zhao,,,srml2022.txt
+1,2022,session,Organizers,,,,srml2022.txt
+1,2022,talk,Organizing committee,Chaowei Xiao (organizer); Huan Zhang (organizer); Xueru Zhang (organizer); Hongyang Zhang (organizer); Cihang Xie (organizer); Beidi Chen (organizer); Xinchen Yan (organizer); Yuke Zhu (organizer); Bo Li (organizer); Zico Kolter (organizer); Dawn Song (organizer); Anima Anandkumar (organizer),Organizers,,srml2022.txt

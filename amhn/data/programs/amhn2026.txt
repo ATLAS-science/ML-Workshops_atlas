@@ -1,0 +1,54 @@
+# AMHN 2026, held with ICLR 2026
+# source: https://iclr.cc/virtual/2026/workshop/10000782 (read 2026-12-23)
+# source: https://openreview.net/ (the accepted papers of the workshop, read 2026-12-23)
+Adaptive Associative Memory with Differentiable Content-Addressable Memories for Online Learning | Sara Ameli {Sara Ameli Dblpdefxhhcf}; Ming-Jay Yang {Ming-Jay Yang Dblpdffxdhad}; Rishabh Mallik
+Generative Associative Memory via Equilibrium Matching | Adrian Rodriguez; Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc}; Yunhui Guo {Yunhui Guo Dblpbgfxdbaf}; Yilun Du {Yilun Du Dblpcaexedhj}
+Sparse Associative Memories Through the Lens of Compact Kernel Regression | Saul Santos {Saul Santos Dblpdbcxfjfj}; Nuno Gonçalves; Daniel C McNamee {Daniel C McNamee Dblpdaexiiig}; Marcos Vinicius Treviso {Marcos Vinicius Treviso Dblpbiixfjdi}; Andre Martins {Andre Martins Dblpmxandreftmartins}
+On low-dimensional representations and associative memory energy functions | David Lipshutz {David Lipshutz Dblpbhdxegfa}
+Towards Context-Based Retrieval in Associative Memories | Moulik Choraria {Moulik Choraria Dblpcfixaide}; Argyrios Gerogiannis {Argyrios Gerogiannis Dblpdjbxbcgc}; Vidhata Jayaraman; Ankur Mani {Ankur Mani Dblpgcxbehf}; Lav R. Varshney {Lav R. Varshney Dblpdgxeaci}
+Can Local Energy Geometry Predict Per-Pattern Retrieval Reliability in Dense Associative Memories? | Tatiana Petrova {Tatiana Petrova Dblpbigxbhff}
+The Key to State Reduction in Linear Attention: A Rank-based Perspective | Philipp Nazari {Philipp Nazari Dblpdfaxfdhb}; T. Konstantin Rusch {T. Konstantin Rusch Dblpcggxbfbj}
+Dense Associative Memories with Analog Circuits | Marc Gong Bacvanski {Marc Gong Bacvanski Dblpdiixafch}; Xincheng You {Xincheng You Dblpecexjbfe}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}
+Intrinsic Dense Associative Memory on Riemannian Manifolds | Zhaoyang Shi {Zhaoyang Shi Dblpbihxcaif}; Krishna Balasubramanian {Krishna Balasubramanian Dblpchxejhj}
+Dynamics of modern Hopfield networks | Sofiya Bogakovskaya; Vladimir Fanaskov {Vladimir Fanaskov Dblpdabxjcfj}; Ivan Oseledets {Ivan Oseledets Dblpfgxhbhf}
+Learning to learn dynamical associations with reward-gated local plasticity | Dimitra Maoutsa {Dimitra Maoutsa Dblpchexabjd}
+Boltzmann Routing for Energy-Compatible Mixture of Experts | Bharat Runwal {Bharat Runwal Dblpdbhxgjec}; Bishwajit Saha {Bishwajit Saha Dblpbfjxfbeh}; Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc}; Mauro Martino {Mauro Martino Dblpfaxhiei}; Nima Dehmamy {Nima Dehmamy Dblpbjixbddi}
+Rethinking Machine Unlearning: Models Designed to Forget via Key Deletion | Sonia Laguna {Sonia Laguna Dblpdbdxdbfg}; Jorge da Silva Gonçalves {Jorge da Silva Gonçalves Dblpdicxiegh}; Moritz Vandenhirtz {Moritz Vandenhirtz Dblpdeixhagb}; Alain Ryser {Alain Ryser Dblpcdaxdfja}; Irene Cannistraci {Irene Cannistraci Dblpdccxdfhi}; Julia E Vogt {Julia E Vogt Dblpbdxiebc}
+Training a Convergent Energy Transformer with Equilibrium Propagation | Rasmus Høier {Rasmus Høier Dblpedjxfdde}; Tugdual Kerjan {Tugdual Kerjan Dblpedjxidcc}; Benjamin Scellier {Benjamin Scellier Dblpbhgxffbd}
+Optimizing Remasking Schedules for Reasoning in Discrete Diffusion Models | Radostin Cholakov {Radostin Cholakov Dblpcjjxjagi}; Zeyneb N. Kaya {Zeyneb N. Kaya Dblpdiixafhd}; Nicole H. Ma
+Reasoning as Attractor Dynamics: Latent Memory Retrieval via Gibbs-Weighted Energy Minimization | Kanishk Awadhiya {Kanishk Awadhiya Dblpebexahbg}
+Sinkhorn based Associative Memory retrieval using Spherical Hellinger Kantorovich dynamics | Aratrika Mustafi {Aratrika Mustafi Dblpcidxhbje}; Soumya Mukherjee {Soumya Mukherjee Dblpbcbxdegc}
+To Keep or to Forget: Toward Context-Sensitive Memory in Large Language Models | Noor Ul Zain {Noor Ul Zain Dblpebjxhgag}; Ahsan Adeel {Ahsan Adeel Dblpbfbxeahc}
+Energy Landscapes of Truthfulness in LLM Attention | Sohum Mehta {Sohum Mehta Dblpecgxefef}; Shiv Narayan Rai
+Power-law feature statistics explain test reconstruction gaps in Associative Memories | Sergio E.G. Manfrin; Francesco D'Amico {Francesco D'Amico Dblpdaaxifch}; Marco Gherardi {Marco Gherardi Dblpbjhxhhgh}; Aurélien Decelle {Aurélien Decelle Dblpigxjcca}; Beatriz Seoane {Beatriz Seoane Dblpicxbbcgg}; Matteo Negri {Matteo Negri Dblpjfxdghi}
+Continuous-Time Heteroassociative Memory at Biological Timescales | Marc Gong Bacvanski {Marc Gong Bacvanski Dblpdiixafch}; Liu Ziyin {Liu Ziyin Dblpdjixdecayb}; Tomaso Poggio {Tomaso Poggio Dblpbcxffee}
+GradMem: Learning to Write Context into Memory with Test-Time Gradient Descent | Yuri Kuratov {Yuri Kuratov Dblpcccxjdaj}; Matvey Kairov {Matvey Kairov Dblpdiixejfa}; Aydar Bulatov {Aydar Bulatov Dblpdcexfcdc}; Ivan Rodkin {Ivan Rodkin Dblpddixfcjf}; Mikhail Burtsev {Mikhail Burtsev Dblpifxfecf}
+Plan-Aware Automated Context Engineering | Kamer Ali Yuksel {Kamer Ali Yuksel Dblpgdxhiei}; Hassan Sawaf {Hassan Sawaf Dblpegxhbi}
+A Dynamical Theory of Sequential Retrieval in Input-Driven Hopfield Networks | Simone Betteti {Simone Betteti Dblpdjdxefjg}; Sandro Zampieri {Sandro Zampieri Dblpdhxgjah}; Giacomo Baggio {Giacomo Baggio Dblpbcfxffeg}
+Interdomain Attention: Beyond Token-Level Key-Value Memory | Naoki Kiyohara {Naoki Kiyohara Dblpdjjxhfgc}; Harrison Bo Hua Zhu {Harrison Bo Hua Zhu Dblpdjjxhgjf}; Zhuo Sun {Zhuo Sun Dblpcaxhdfe}; Wenlong Chen {Wenlong Chen Dblpbcxbbdaa}; Samir Bhatt {Samir Bhatt Dblpbhgxifie}; Yingzhen Li {Yingzhen Li Dblpbbhxjcda}
+When Memories Collide: Associative Interference Dynamics in Lifelong Agent Memory | Zhaoxiang Feng {Zhaoxiang Feng Dblpebhxdjbd}; Mingyang Yao {Mingyang Yao Dblpebaxfeic}; David Scott Lewis
+Thermodynamic Binding: Freezing Chimeric States in Multi-Modal Associative Memories | Elena Agliari {Elena Agliari Dblpbixijah}; Adriano Barra {Adriano Barra Dblpejxijba}; Andrea Ladiana {Andrea Ladiana Dblpefcxefgg}; Andrea Lepre {Andrea Lepre Dblpefcxdeea}
+Deep Neural Networks as Finite-Step Hopfield Dynamics | Wooyul Jung {Wooyul Jung Dblpdgbxgebj}; Hochan Bang; HEE BIN YOO {HEE BIN YOO Dblpdhbxeejd}; Byoung-Tak Zhang {Byoung-Tak Zhang Dblpajxfgic}
+Extending LLM Context via Associative Recurrent Memory | Gleb Kuzmin {Gleb Kuzmin Dblpcgcxhbgi}; Ivan Rodkin {Ivan Rodkin Dblpddixfcjf}; Aydar Bulatov {Aydar Bulatov Dblpdcexfcdc}; Yuri Kuratov {Yuri Kuratov Dblpcccxjdaj}; Timothy Baldwin {Timothy Baldwin Dblpgfxeigd}; Mikhail Burtsev {Mikhail Burtsev Dblpifxfecf}; Artem Shelmanov {Artem Shelmanov Dblpbfdxeehd}
+Language Diffusion Models are Associative Memories | Bao Pham {Bao Pham Dblpcabxfeaf}; Mohammed J Zaki {Mohammed J Zaki Dblpzxmohammedjaveedzaki}; Luca Ambrogioni {Luca Ambrogioni Dblpbfbxjibd}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}; Matteo Negri {Matteo Negri Dblpjfxdghi}
+Energy Minimization for Training Dense Associative Memory | Bao Pham {Bao Pham Dblpcabxfeaf}; Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}
+Dyadic Learning in Asymmetric ConvNets | Timothy Nest {Timothy Nest Dblpccixjdic}; Rasmus Høier {Rasmus Høier Dblpedjxfdde}
+EnergyMap: Unraveling the Data Manifold with Energy-based Dimensionality Reduction | Alec Helbling {Alec Helbling Dblpcbhxdfjb}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}; Duen Horng Chau {Duen Horng Chau Dblpbaxcgha}; Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc}
+Dense Associative Memory for Gaussian Distributions | Chandan Tankala {Chandan Tankala Dblpdeaxfdae}; Krishna Balasubramanian {Krishna Balasubramanian Dblpchxejhj}
+Parallel Manifold Steering: Efficient Adaptation of Large Associative Memories via Residual Energy Shaping | Kanishk Awadhiya {Kanishk Awadhiya Dblpebexahbg}
+Graph Hopfield Networks: Energy-Based Node Classification with Associative Memory | Alex Wa {Alex Wa Dblpedbxifdc}; Abinav Rao {Abinav Rao Dblpedbxjcjj}; Rishi Athavale {Rishi Athavale Dblpcjjxjdhh}
+Mixture of Chapters: Scaling Learnt Memory in Transformers | Tasmay Pankaj Tibrewal {Tasmay Pankaj Tibrewal Dblpedcxjbbe}; Pritish Saha {Pritish Saha Dblpecgxejdg}; Ankit Meda {Ankit Meda Dblpeddxaecc}; Kunal Singh {Kunal Singh Dblpbgfxjhfe}; Pradeep Moturi {Pradeep Moturi Dblpdeixejba}
+Thermal Robustness of Retrieval in Dense Associative Memories: LSE vs LSR Kernels | Tatiana Petrova {Tatiana Petrova Dblpbigxbhff}
+ASSOCIATIVE RETRIEVAL AS TEST-TIME OPTIMIZATION IN TRANSFORMER ATTENTION | Mahule Roy {Mahule Roy Dblpecexfffa}; Subhas Roy {Subhas Roy Dblpeecxahcb}
+TACE: Token-Aware Chunked Encoding | Parkirat Sandhu {Parkirat Sandhu Dblpeecxjchb}; Henry Ndubuaku {Henry Ndubuaku Dblpeahxhagh}; Karen Mosoyan {Karen Mosoyan Dblpeecxjgcf}; Satyajit Kumar {Satyajit Kumar Dblpdchxjgch}; Justin Lee {Justin Lee Dblpcjxbfb}; Noah Cylich {Noah Cylich Dblpeedxaaca}; Jakub Mroz {Jakub Mroz Dblpeecxjcje}
+Sharp storage capacity of a simplified model of linear associative memory | Alessio Giorlandino {Alessio Giorlandino Dblpeajxajji}; Sebastian Goldt {Sebastian Goldt Dblpcdexijeb}; Antoine Maillard {Antoine Maillard Dblpcbfxfacj}
+Algorithmic Analysis of Dense Associative Memory: Finite-Size Guarantees and Adversarial Robustness | Madhava Gaikwad {Madhava Gaikwad Dblpchgxibbf}
+Beyond Scaling Laws: Understanding Transformer Performance with Associative Memory | Xueyan Niu {Xueyan Niu Dblpcejxhcagyb}; Bo Bai {Bo Bai Dblpbaxeaaiyb}; Lei Deng {Lei Deng Dblpjgxhffyb}; Wei Han {Wei Han Dblpicxbjbbye}
+Associative Memory and AI: past, present, and future | James McClelland {James McClelland Dblpejxfidb}; Dmitry Krotov {Dmitry Krotov Dblpbicxcdeb}; Parikshit Ram {Parikshit Ram Dblpjjxidbe}
+@session Talks and panels |
+@talk Memory for Self-Evolving Multimodal Agents | Paul Liang {Paul Liang Dblpcahxjhej}
+@talk From Theory to Throughput: Unifying Architectures and Scaling Deep Memory | Meisam Razaviyayn {Meisam Razaviyayn Dblpedxifhh}
+@talk Complementary Learning Systems in Brains and Machines | James McClelland {James McClelland Dblpejxfidb}
+@talk Analog Computing for Associative Memory | Jona Nagerl {Jona Nagerl Dblpebdxihfa}
+@session Organizers |
+@talk Organizing committee | Krishna Balasubramanian {Krishna Balasubramanian Dblpchxejhj} [organizer]; Benjamin Hoover {Benjamin Hoover Dblpcfaxjebc} [organizer]; Rogerio Feris {Rogerio Feris Dblpfxrogerioschmidtferis} [organizer]; Julia Kempe {Julia Kempe Dblpkxjuliakempe} [organizer]; Hilde Kuehne {Hilde Kuehne Dblpefxejgd} [organizer]; Zhaoyang Shi {Zhaoyang Shi Dblpbihxcaif} [organizer]

@@ -1,0 +1,56 @@
+edition,year,kind,title,people,session,track,programme
+1,2019,paper,SOSELETO: A Unified Approach to Transfer Learning and Training with Noisy Labels,Or Litany; Daniel Freedman,,,lld2019.txt
+1,2019,paper,Unsupervised Functional Dependency Discovery for Data Preparation,Zhihan Guo; Theodoros Rekatsinas,,,lld2019.txt
+1,2019,paper,Split Batch Normalization: a Simple Trick for Semi-Supervised Learning under Domain Shift,Michał Zając; Konrad Żołna; Stanisław Jastrzębski,,,lld2019.txt
+1,2019,paper,Efficient Off-Policy Meta-Reinforcement Learning via Probabilistic Context Variables,Kate Rakelly; Aurick Zhou; Deirdre Quillen; Chelsea Finn; Sergey Levine,,,lld2019.txt
+1,2019,paper,EDA: Easy Data Augmentation Techniques for Boosting Performance on Text Classification Tasks,Jason Wei; Kai Zou,,,lld2019.txt
+1,2019,paper,Learning Entity Representations for Few-Shot Reconstruction of Wikipedia Categories,Jeffrey Ling; Nicholas FitzGerald; Livio Baldini Soares; David Weiss; Tom Kwiatkowski,,,lld2019.txt
+1,2019,paper,Passage Ranking with Weak Supervision,Peng Xu; Xiaofei Ma; Ramesh Nallapati; Bing Xiang,,,lld2019.txt
+1,2019,paper,Data Augmentation for Rumor Detection Using Context-Sensitive Neural Language Model With Large-Scale Credibility Corpus,Sooji Han; Jie Gao; Fabio Ciravegna,,,lld2019.txt
+1,2019,paper,Unifying semi-supervised and robust learning by mixup,Ryuichiro Hataya; Hideki Nakayama,,,lld2019.txt
+1,2019,paper,Data for free: Fewer-shot algorithm learning with parametricity data augmentation,Owen Lewis; Katherine Hermann,,,lld2019.txt
+1,2019,paper,"Search-Guided, Lightly-Supervised Training of Structured Prediction Energy Networks",Amirmohammad Rooshenas; Dongxu Zhang; Gopal Sharma; Andrew McCallum,,,lld2019.txt
+1,2019,paper,Incorporating bilingual dictionaries for low resource semi-supervised neural machine translation,Mihir Kale; Sreyashi Nag; Varun Lakshinarasimhan; Swapnil Singhavi,,,lld2019.txt
+1,2019,paper,Weakly semi-supervised neural topic models,Ian Gemp; Ramesh Nallapati; Ran Ding; Feng Nan; Bing Xiang,,,lld2019.txt
+1,2019,paper,Label-efficient audio classification through multitask learning and self-supervision,Tyler Lee; Ting Gong; Suchismita Padhy; Andrew Rouditchenko; Anthony Ndirango,,,lld2019.txt
+1,2019,paper,Online Semi-Supervised Learning with Bandit Feedback,Mikhail Yurochkin; Sohini Upadhyay; Djallel Bouneffouf; Mayank Agarwal; Yasaman Khazaeni,,,lld2019.txt
+1,2019,paper,Enhancing experimental signals in single-cell RNA-sequencing data using graph signal processing,Daniel B. Burkhardt; Jay S. Stanley III; Ana Luisa Pertigoto; Scott A. Gigante; Kevan C. Herold; Guy Wolf; Antonio J. Giraldez; David van Dijk; Smita Krishnaswamy,,,lld2019.txt
+1,2019,paper,Training Neural Networks for Aspect Extraction Using Descriptive Keywords Only,Giannis Karamanolakis; Daniel Hsu; Luis Gravano,,,lld2019.txt
+1,2019,paper,Disentangling Factors of Variations Using Few Labels,Francesco Locatello; Stefan Bauer; Bernhard Schölkopf; Olivier Bachem,,,lld2019.txt
+1,2019,paper,Learning from Samples of Variable Quality,Mostafa Dehghani; Arash Mehrjou; Stephan Gouws; Jaap Kamps; Bernhard Schölkopf,,,lld2019.txt
+1,2019,paper,Sub-Task Discovery with Limited Supervision: A Constrained Clustering Approach,Phillip Odom; Aaron Keech; Zsolt Kira,,,lld2019.txt
+1,2019,paper,Supervised Contextual Embeddings for Transfer Learning in Natural Language Processing Tasks,Mihir Kale; Aditya Siddhant; Sreyashi Nag; Radhika Parik; Anthony Tomasic; Matthias Grabmair,,,lld2019.txt
+1,2019,paper,Few-Shot Regression via Learned Basis Functions,Yi Loo; Swee Kiat Lim; Gemma Roig; Ngai-Man Cheung,,,lld2019.txt
+1,2019,paper,Learning Graph Neural Networks with Noisy Labels,Hoang NT; Jun Jin Choong; Tsuyoshi Murata,,,lld2019.txt
+1,2019,paper,Unsupervised Scalable Representation Learning for Multivariate Time Series,Jean-Yves Franceschi; Aymeric Dieuleveut; Martin Jaggi,,,lld2019.txt
+1,2019,paper,Seeing is Not Necessarily Believing: Limitations of BigGANs for Data Augmentation,Suman Ravuri; Oriol Vinyals,,,lld2019.txt
+1,2019,paper,Improved Self-Supervised Deep Image Denoising,Samuli Laine; Jaakko Lehtinen; Timo Aila,,,lld2019.txt
+1,2019,paper,Adversarial Feature Learning under Accuracy Constraint for Domain Generalization,Kei Akuzawa; Yusuke Iwasawa; Yutaka Matsuo,,,lld2019.txt
+1,2019,paper,Online Meta-Learning,Chelsea Finn; Aravind Rajeswaran; Sham Kakade; Sergey Levine,,,lld2019.txt
+1,2019,paper,De-biasing Weakly Supervised Learning by Regularizing Prediction Entropy,Dean Wyatte,,,lld2019.txt
+1,2019,paper,Learning Spatial Common Sense with Geometry-Aware Recurrent Networks,Hsiao-Yu Tung; Ricson Cheng; Katerina Fragkiadaki,,,lld2019.txt
+1,2019,paper,Learnability for the Information Bottleneck,Tailin Wu; Ian Fischer; Isaac Chuang; Max Tegmark,,,lld2019.txt
+1,2019,paper,Unsupervised Continual Learning and Self-Taught Associative Memory Hierarchies,James Smith; Seth Baer; Zsolt Kira; Constantine Dovrolis,,,lld2019.txt
+1,2019,paper,Explanation-Based Attention for Semi-Supervised Deep Active Learning,Denis Gudovskiy; Alec Hodgkinson; Takuya Yamaguchi; Sotaro Tsukizawa,,,lld2019.txt
+1,2019,paper,Improving Sample Complexity with Observational Supervision,Khaled Saab; Jared Dunnmon; Alexander Ratner; Daniel Rubin; Christopher Re,,,lld2019.txt
+1,2019,paper,Semantic hierarchy based relational embeddings for weakly-supervised deep hashing,Heikki Arponen; Tom E Bishop,,,lld2019.txt
+1,2019,paper,Cross-Linked Variational Autoencoders for Generalized Zero-Shot Learning,Edgar Schönfeld; Sayna Ebrahimi; Samarth Sinha; Trevor Darrell; Zeynep Akata,,,lld2019.txt
+1,2019,paper,Efficient Receptive Field Learning by Dynamic Gaussian Structure,Evan Shelhamer; Dequan Wang; Trevor Darrell,,,lld2019.txt
+1,2019,paper,Adversarial Learning of General Transformations for Data Augmentation,Saypraseuth Mounsaveng; David Vazquez; Ismail Ben Ayed; Marco Pedersoli,,,lld2019.txt
+1,2019,paper,Reference-based Variational Autoencoders,Adrià Ruiz; Oriol Martinez; Xavier Binefa; Jakob Verbeek,,,lld2019.txt
+1,2019,paper,Domain Adaptation with Asymmetrically-Relaxed Distribution Alignment,Yifan Wu; Ezra Winston; Divyansh Kaushik; Zachary Lipton,,,lld2019.txt
+1,2019,paper,Spatial Broadcast Decoder: A Simple Architecture for Disentangled Representations in VAEs,Nick Watters; Loic Matthey; Chris P. Burgess; Alexander Lerchner,,,lld2019.txt
+1,2019,paper,Adaptive Masked Weight Imprinting for Few-Shot Segmentation,Mennatullah Siam; Boris N. Oreshkin,,,lld2019.txt
+1,2019,paper,Train Neural Network by Embedding Space Probabilistic Constraint,Kaiyuan Chen; Zhanyuan Yin,,,lld2019.txt
+1,2019,paper,Invariant Feature Learning by Attribute Perception Matching,Yusuke Iwasawa; Kei Akuzawa; Yutaka Matsuo,,,lld2019.txt
+1,2019,paper,Enhancing Generalization of First-Order Meta-Learning,Mirantha Jayathilaka,,,lld2019.txt
+1,2019,paper,Adaptive Cross-Modal Few-Shot Learning,Chen Xing; Negar Rostamzadeh; Boris N. Oreshkin; Pedro O. Pinheiro,,,lld2019.txt
+1,2019,paper,Data Interpolating Prediction: Alternative Interpretation of Mixup,Takuya Shimada; Shoichiro Yamaguchi; Kohei Hayashi; Sosuke Kobayashi,,,lld2019.txt
+1,2019,paper,A Pseudo-Label Method for Coarse-to-Fine Multi-Label Learning with Limited Supervision,Cheng-Yu Hsieh; Miao Xu; Gang Niu; Hsuan-Tien Lin; Masashi Sugiyama,,,lld2019.txt
+1,2019,session,Talks and panels,,,,lld2019.txt
+1,2019,invited,Invited talk,Chelsea Finn,Talks and panels,,lld2019.txt
+1,2019,invited,Invited talk,Luna Dong,Talks and panels,,lld2019.txt
+1,2019,invited,Invited talk,Anima Anandkumar,Talks and panels,,lld2019.txt
+1,2019,invited,Invited talk,Stefano Ermon,Talks and panels,,lld2019.txt
+1,2019,session,Organizers,,,,lld2019.txt
+1,2019,talk,Organizing committee,Isabelle Augenstein (organizer); Stephen Bach (organizer); Matthew Blaschko (organizer); Eugene Belilovsky (organizer); Edouard Oyallon (organizer); Anthony Platanios (organizer); Alexander Ratner (organizer); Christopher Re (organizer); Xiang Ren (organizer); Paroma Varma (organizer),Organizers,,lld2019.txt

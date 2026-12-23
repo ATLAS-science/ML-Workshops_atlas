@@ -92,7 +92,7 @@ edition,year,kind,title,people,session,track,programme
 2,2023,paper,Automatic Generation of Mechanistic Pathways of Organic Reactions with Dual Templates,SHU-AN CHEN; Ramil Babazade; Yousung Jung,,,ai4mat2023.txt
 2,2023,paper,Learning Conditional Policies for Crystal Design Using Offline Reinforcement Learning,Prashant Govindarajan; Santiago Miret; Jarrid Rector-Brooks; Mariano Phielipp; Janarthanan Rajendran; Sarath Chandar,,,ai4mat2023.txt
 2,2023,paper,Understanding Experimental Data by Identifying Symmetries with Deep Learning,Yichen Guo; Shuyu Qin; Joshua Agar,,,ai4mat2023.txt
-2,2023,paper,Evaluating AI-guided Design for Scientific Discovery,Michael Pekala; Elizabeth Pogue; Alexander New; Gregory Bassen; Janna Domenico; Tyrel McQueen; Christopher Stiles,,,ai4mat2023.txt
+2,2023,paper,Evaluating AI-guided Design for Scientific Discovery,Michael Pekala; Elizabeth Ann Pogue; Alexander New; Gregory Bassen; Janna Domenico; Tyrel McQueen; Christopher Stiles,,,ai4mat2023.txt
 2,2023,paper,Multi-objective Evolutionary Design of Microstructures using Diffusion Autoencoders,Anirudh Suresh; Devesh Shah; Alemayehu Solomon Admasu; Devesh Upadhyay; Kalyanmoy Deb,,,ai4mat2023.txt
 2,2023,paper,High throughput decomposition of spectra,Dumitru Mirauta; Vladimir Gusev,,,ai4mat2023.txt
 2,2023,paper,Searching for High-Value Molecules Using Reinforcement Learning and Transformers,Raj Ghugare; Santiago Miret; Adriana Hugessen; Mariano Phielipp; Glen Berseth,,,ai4mat2023.txt
@@ -110,7 +110,7 @@ edition,year,kind,title,people,session,track,programme
 2,2023,paper,Latent Conservative Objective Models for Data-Driven Crystal Structure Prediction,Han Qi; Stefano Rando; XINYANG GENG; Iku Ohama; Aviral Kumar; Sergey Levine,,,ai4mat2023.txt
 2,2023,paper,Towards equilibrium molecular conformation generation with GFlowNets,Alexandra Volokhova; Michał Koziarski; Alex Hernandez-Garcia; Chenghao Liu; Santiago Miret; Pablo Lemos; Luca Thiede; Zichao Yan; Alan Aspuru-Guzik; Yoshua Bengio,,,ai4mat2023.txt
 2,2023,paper,Extremely Noisy 4D-TEM Strain Mapping Using Cycle Consistent Spatial Transforming Autoencoders,Shuyu Qin; Joshua Agar; Nhan Tran,,,ai4mat2023.txt
-2,2023,paper,A Generative Model for Accelerated Inverse Modelling Using a Novel Embedding for Continuous Variables,Sébastien Bompas; Stefan Sandfeld,,,ai4mat2023.txt
+2,2023,paper,A Generative Model for Accelerated Inverse Modelling Using a Novel Embedding for Continuous Variables,Sebastien Bompas; Stefan Sandfeld,,,ai4mat2023.txt
 2,2023,paper,Active Causal Machine Learning for Molecular Property Prediction,Zachary Fox; Ayana Ghosh,,,ai4mat2023.txt
 2,2023,paper,rvesimulator: An automated representative volume element simulator for data-driven material discovery,Jiaxiang Yi; Miguel Bessa,,,ai4mat2023.txt
 2,2023,paper,Unveiling the Secrets of $^1$H-NMR Spectroscopy: A Novel Approach Utilizing Attention Mechanisms,Oliver Schilter; Marvin Alberts; Federico Zipoli; Philippe Schwaller; Alain C. Vaucher; Teodoro Laino,,,ai4mat2023.txt
@@ -222,128 +222,271 @@ edition,year,kind,title,people,session,track,programme
 3,2024,panel,Ai4Mat Unique Challenges (Fireside Chat),Shijing Sun; Philippe Schwaller; Angel Yanguas-Gil,Talks and panels,,ai4mat2024.txt
 3,2024,session,Organizers,,,,ai4mat2024.txt
 3,2024,talk,Organizing committee,Santiago Miret (organizer); N M Anoop Krishnan (organizer); Marta Skreta (organizer); Stefano Martiniani (organizer); Geemi Wellawatte (organizer); George Karypis (organizer),Organizers,,ai4mat2024.txt
-4,2025,paper,The Loss Landscape of XRD-Based Structure Optimization Is Too Rough for Gradient Descent,Nofit Segal; Akshay Subramanian; Mingda Li; Benjamin K Miller; Rafael Gomez-Bombarelli,,,ai4mat2025.txt
-4,2025,paper,"MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation",Liane Makatura; Benjamin Jones; Siyuan Bian; Wojciech Matusik,,,ai4mat2025.txt
-4,2025,paper,Preference Learning from Physics-Based Feedback: Tuning Language Models to Design BCC/B2 Superalloys,Satanu Ghosh; Collin Holgate; Neal Brodnik; Doug Downey; Samantha Daly; Tresa Pollock; Samuel Carton,,,ai4mat2025.txt
-4,2025,paper,LeMat-GenBench: Bridging the gap between crystal generation and materials discovery,ALEXANDRE DUVAL; SIDDHARTH BETALA; Samuel Gleason; Andy Xu; Georgia Channing; Daniel Levy; Ali Ramlaoui; Clémentine Fourrier; Chaitanya K. Joshi; Nikita Kazeev; Oumar Kaba; Félix Therrien; Alex Hernandez-Garcia; Rocío Mercado; N M Anoop Krishnan,,,ai4mat2025.txt
-4,2025,paper,SAM-EM: Real-Time Segmentation for Automated Liquid Phase Transmission Electron Microscopy,Alexander Wang; Max Xu; Risha Goel; Zain Shabeeb; Isabel Panicker; Vida Jamali,,,ai4mat2025.txt
-4,2025,paper,AutoChemSchematic AI: Agentic Physics-Aware Automation for Chemical Manufacturing Scale-Up,Sagar Srinivas Sakhinana; Shivam Gupta; Venkataramana Runkana,,,ai4mat2025.txt
-4,2025,paper,Language Models Enable Data-Augmented Inorganic Materials Synthesis Planning,Thorben Prein; Elton Pan; Janik Jehkul; Steffen Weinmann; Elsa Olivetti; Jennifer Rupp,,,ai4mat2025.txt
-4,2025,paper,Automated Structure Elucidation at Human-Level Accuracy via a Multimodal Multitask Language Model,Marvin Alberts; Nina Hartrampf; Teodoro Laino,,,ai4mat2025.txt
-4,2025,paper,Inverse Design of Novel Superconductors via Guided Diffusion,Pawan Prakash; Jason Gibson; Zhongwei Li; Gabriele Di Gianluca; Juan Esquivel; Eric Fuemmeler; Benjamin Geisler; Adrian Roitberg; Ellad Tadmor; Mingjie Liu; Stefano Martiniani; Gregory Stewart; James Hamlin; Peter Hirschfeld; Richard Hennig,,,ai4mat2025.txt
-4,2025,paper,GAP: Guided Diffusion for A Priori Transition State Sampling,Hyukjun Lim; Soojung Yang; Lucas Pinede; Miguel Steiner; Yuanqi Du; Rafael Gomez-Bombarelli,,,ai4mat2025.txt
-4,2025,paper,Migration as a Probe: A Generalizable Benchmark Framework for Specialist vs. Generalist Machine-Learned Force Fields,Yi Cao; Paulette Clancy,,,ai4mat2025.txt
-4,2025,paper,Universal Machine Learning Interatomic Potentials Enable Accurate Metal–Organic Framework Molecular Modeling,Hendrik Kraß; Ju Huang; Mohamad Moosavi,,,ai4mat2025.txt
-4,2025,paper,A Generative Diffusion Model for Amorphous Materials,Kai Yang; Daniel Schwalbe-Koda,,,ai4mat2025.txt
-4,2025,paper,Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes,Robinson Umeike; Neil Getty; Xiangyu Yin; Yi Jiang,,,ai4mat2025.txt
-4,2025,paper,Hierarchical Deep Research with Local–Web RAG: Toward Automated System-Level Materials Discovery,Rui Ding; Yuxin Chen; Junhong Chen,,,ai4mat2025.txt
-4,2025,paper,Catalyst GFlowNet for electrocatalyst design: A hydrogen evolution reaction case study,Lena Podina; Alex Hernandez-Garcia; Christina Humer; ALEXANDRE DUVAL; Victor Schmidt; Ali Ramlaoui; Shahana Chatterjee; Yoshua Bengio; David Rolnick; Félix Therrien,,,ai4mat2025.txt
-4,2025,paper,Q-CatNet: Leveraging Quantum and Graph Features for Catalyst Simulation and Discovery,Ericsson Chenebuah; Michel Nganbe; Linhao Liu; Alain Tchagang,,,ai4mat2025.txt
-4,2025,paper,Interoperable Natural Language Interfaces for Self-Driving Labs via Model Context Protocol,Wenyu Zhang; Maria Politi; Rama El-khawaldeh; Jason Hein,,,ai4mat2025.txt
-4,2025,paper,MLIPAudit: A benchmarking tool for Machine Learned Interatomic Potentials,Leon Wehrhan; Lucien Walewski; Marie Bluntzer; Heloise Chomet; Christoph Brunken; Jules Tilly; Silvia Acosta-Gutierrez,,,ai4mat2025.txt
-4,2025,paper,Multiscale and Multi-Timestep Switching of Multiple Machine Learning Force Fields for Artificial Intelligence-Driven Materials Simulations,Ryuya Kanda; Meguru Yamazaki; Yuta Yoshimoto; Shintaro Izumi; Atsuki Inoue; Hiroshi KAWAGUCHI; Yasufumi Sakai,,,ai4mat2025.txt
-4,2025,paper,A Physics-Informed Neural Network Approach to the Point Defect Model for Electrochemical Oxide Film Growth,Conrard Giresse Tetsassi Feugmo; Mohid Farooqi; Toby McConville,,,ai4mat2025.txt
-4,2025,paper,Additive Cook’s Distance Guided Training Set Reduction for Generalizable Foundation Models of Interatomic Potentials,Ilgar Baghishov; Ravan Khidirov; Jan Janssen; Danny Perez; Graeme Henkelman,,,ai4mat2025.txt
-4,2025,paper,"One Small Step with Fingerprints, One Giant Leap for De Novo Molecule Generation from Mass Spectra",Neng Kai Nigel Neo; Jing Lim; Ngoui Preston; Koh Serene; Bingquan Shen,,,ai4mat2025.txt
-4,2025,paper,Integrating Experimental Expertise with Adaptive Bayesian Optimization for Perovskite Synthesis,Linhao Liu; Michel Nganbe; Ericsson Chenebuah; Alain Tchagang,,,ai4mat2025.txt
-4,2025,paper,WallpaperNet: A $p6mm$-Equivariant Graph Neural Network for Molecule Adsorption on Graphene,Rostislav Fedorov; Ganna Gryn'ova,,,ai4mat2025.txt
-4,2025,paper,Enabling Accurate and Interpretable Property Prediction with TDiMS in Large Molecules,Lisa Hamada; Akihiro Kishimoto; Junta Fuchiwaki; Kohei Miyaguchi; Hirose Masataka; Indra Priyadarsini S; Seiji Takeda; Sina Klampt; Takao Moriyama,,,ai4mat2025.txt
-4,2025,paper,Reciprocal Space Attention for Learning Long-Range Interactions,Hariharan Ramasubramanian; Alvaro Vazquez-Mayagoitia; Ganesh Sivaraman; Atul Thakur,,,ai4mat2025.txt
-4,2025,paper,Benchmarking LLMs for atomic-level geometric manipulation in crystals,Taoyuze Lv; Alexander Chen; Fengyu Xie; Jeffrey Meng; Yingheng Wang; Bram Hoex; Zhicheng Zhong; Tong Xie,,,ai4mat2025.txt
-4,2025,paper,LeMat-Traj: A Scalable and Unified Dataset of Materials Trajectories for Atomistic Modeling,Ali Ramlaoui; Martin Siron; Inel DJAFAR; Joseph Musielewicz; Amandine Rossello; Victor Schmidt; ALEXANDRE DUVAL,,,ai4mat2025.txt
-4,2025,paper,Neural Contrast Expansion for Explainable Structure-Property Prediction and Random Microstructure Design,Guangyu Nie; Yang Jiao; Yi Ren,,,ai4mat2025.txt
-4,2025,paper,Fine-Tuning Vision-Language Models for Multimodal Polymer Property Prediction,An Vuong; Minh-Hao Van; Prateek Verma; Chen Zhao; Xintao Wu,,,ai4mat2025.txt
-4,2025,paper,PolyRecommender: A Multimodal Recommendation System for Polymer Discovery,Xin Wang; Yunhao Xiao; Rui Qiao,,,ai4mat2025.txt
-4,2025,paper,FORK: First-Order Relational Knowledge Distillation for Machine Learning Interatomic Potentials,Hyukjun Lim; Seokhyun Choung; Jeong Han,,,ai4mat2025.txt
-4,2025,paper,Beyond Scaling: Chemical Intuition as Emergent Ability of Universal Machine Learning Interatomic Potentials,Shinnosuke Hattori; Kohei Shimamura; Ken-ichi Nomura; Aiichiro Nakano; Rajiv Kalia; Priya Vashishta,,,ai4mat2025.txt
-4,2025,paper,Causal-Chemprop: Causal Machine Learning for Molecular Property Prediction and Optimization,Christian Natajaya; Lucas Attia; Jackson Burns,,,ai4mat2025.txt
-4,2025,paper,Comparative analysis of model-agnostic explanation methods in materials science,Anna Przybyłowska; Joanna Neubauer; Monika Sztuder; Witold Taisner; Dariusz Brzezinski,,,ai4mat2025.txt
-4,2025,paper,Scaler Transfer: A Simple and Data-efficient Simulation-to-Real Transfer Scheme for Materials,YUTA YAHAGI; Kiichi Obuchi; Fumihiko Kosaka; Kota Matsui,,,ai4mat2025.txt
-4,2025,paper,TopoMole: Topological Message Passing Meets Hyperedge Messages,Pablo Martínez Crespo; Robert Jordan; Marisa Gliege; Santiago Miret; Vijay Narasimhan; Rocío Mercado,,,ai4mat2025.txt
-4,2025,paper,Data Generation for Benchmarking Deep Learning on Materials Images via Noise Injection and CycleGAN,Masato Suzuki; Yasuhiko Igarashi,,,ai4mat2025.txt
-4,2025,paper,Bridging data-rich and data-poor domains on Lithium-Ion Battery via Scanning Electron Microscopic data through Convolutional Neural Network Transfer Learning,Haein Jeon; Bo-Yeong Kang; Donghun Lee; Jimin Oh,,,ai4mat2025.txt
-4,2025,paper,Emergent Pose-Invariance in 3D Molecular Representations via Multimodal Learning,Eduardo Soares; Victor Yukio Shirasuna; Emilio Vital Brazil; Dmitry Zubarev; Enzo de Oliveira; Caio Gama; Daniel de Briquez,,,ai4mat2025.txt
-4,2025,paper,Semi-Supervised Learning for Molecular Graphs via Ensemble Consensus,Rasmus Tirsgaard; Laurits Fredsgaard Larsen; Marisa Wodrich; Mikkel Jordahn; Mikkel Schmidt,,,ai4mat2025.txt
-4,2025,paper,"PolyCG-Base: A Foundation Model for Universal, State-Aware Coarse-Graining of Linear Polymers",Khartik Uppalapati; Bora Yimenicioglu; Shakeel Abdulkareem,,,ai4mat2025.txt
-4,2025,paper,"Machine Learning Interatomic Potentials: library for efficient training, model development and simulation of molecular systems",Christoph Brunken; Olivier Peltre; Heloise Chomet; Lucien Walewski; Manus McAuliffe; Valentin Heyraud; Solal Attias; Martin Maarand; Yessine Khanfir; Edan Toledo; Fabio Falcioni; Marie Bluntzer; Silvia Acosta-Gutierrez; Jules Tilly,,,ai4mat2025.txt
-4,2025,paper,XDIP: A Curated X-ray Absorption Spectrum Dataset for Iron-Containing Proteins,Yufeng Wang; Peiyao Wang; Lu Wei; Emerita Rengifo; Dali Yang; Lu Ma; Yuewei Lin; Qun Liu; Haibin Ling,,,ai4mat2025.txt
-4,2025,paper,Physics-Constrained Diffusion for Lightweight Composite Material Design,Hangwei Qian; Yang He; Bingjin Chen; Mohit Sharma; Ivor Tsang,,,ai4mat2025.txt
-4,2025,paper,CompGen: A Conditional Generation Framework for Inverse Composition Design of Catalytic Surfaces,Shuizhou Chen; Chenghan Sun; ZhiyuanLiu; Andi Han; Ichigaku Takigawa; Quan QIAN,,,ai4mat2025.txt
-4,2025,paper,Towards Fully Automated Molecular Simulations: Multi-Agent Framework for Simulation Setup and Force Field Extraction,Marko Petkovic; Vlado Menkovski; Sofia Calero,,,ai4mat2025.txt
-4,2025,paper,Benchmarking knowledge transfer methods in de novo materials discovery,Witold Taisner; Anna Przybyłowska; Dariusz Brzezinski,,,ai4mat2025.txt
-4,2025,paper,An exploration of dataset bias in single-step retrosynthesis prediction,Sara Tanovic; Ewa Wieczorek; Fernanda Duarte,,,ai4mat2025.txt
-4,2025,paper,Concept-based Steering of Large Language Models for Conditional Molecular Generation,Jeremy Qin; Rushil Gupta; Boris Knyazev; Yan Zhang; Glen Berseth; Bang Liu,,,ai4mat2025.txt
-4,2025,paper,Accelerating Material Discovery for Metal Organic Frameworks using Large Language Models,Sultan Alrowili; MATHAN KUMAR ESWARAN; Shantanu Godbole,,,ai4mat2025.txt
-4,2025,paper,Coupling Language Models with Physics-based Simulation for Synthesis of Inorganic Materials,Edward Staley; Tom Arbaugh; Michael Pekala; Alexander New; Christopher Stiles; Nam Le; Gregory Bassen; Wyatt Bunstine; Tyrel McQueen,,,ai4mat2025.txt
-4,2025,paper,CHROMA: Conversational Human-Readable Optical Multilayer Assembly for Natural Language-Driven Inverse Design of Structural Coloration,Mingxuan Li; Jungtaek Kim; Oliver Hinder; Paul Leu,,,ai4mat2025.txt
-4,2025,paper,AMDEN: Amorphous Materials DEnoising Network,Jonas A. Finkler; Yan Lin; Morten Smedskjaer; Tao Du; Jilin Hu,,,ai4mat2025.txt
-4,2025,paper,When Forces Disagree: A Data-Free Fast Uncertainty Estimate for Direct-Force Pre-trained Neural Network Potentials,Chayaphol Lortaraprasert; Rafael Gomez-Bombarelli,,,ai4mat2025.txt
-4,2025,paper,NaviDiv: A Comprehensive Tool for Monitoring Chemical Diversity in Generative Molecular Design,Mohammed Azzouzi; Thanapat Worakul; Clémence Corminboeuf,,,ai4mat2025.txt
-4,2025,paper,A Chemically Grounded Evaluation Framework for Generative Models in Materials Discovery,Elohan Veillon; Astrid Klipfel; Adlane Sayede; Zied Bouraoui,,,ai4mat2025.txt
-4,2025,paper,Efficient Nudged Elastic Band Method using Neural Network Bayesian Algorithm Execution,Pranav Kakhandiki; Daniel Ratner; Sean Gasiorowski,,,ai4mat2025.txt
-4,2025,paper,Accelerated Discovery of High-Performance Polyamines for Solid-State Direct CO$_2$ Capture via Efficient Simulations and Bayesian Optimization,Junhe Chen; A N M Nafiz Abeer; Alif Bin Abdul Qayyum; Zhihao Feng; Hyun-Myung Woo; Byung-Jun Yoon; Seung Soon Jang,,,ai4mat2025.txt
-4,2025,paper,Accurate Band Gap Prediction in Porous Materials using $\Delta$-Learning,Ashna Jose; Aron Walsh,,,ai4mat2025.txt
-4,2025,paper,Unveiling Latent Knowledge in Chemistry Language Models through Sparse Autoencoders,Jaron Cohen; Alexander Hasson; Sara Tanovic,,,ai4mat2025.txt
-4,2025,paper,PolyBind: Effectively Combining Datasets Indexed in Different Representations of Polymers,Sreekanth Kunchapu; Adrian Mirza; Kevin Maik Jablonka,,,ai4mat2025.txt
-4,2025,paper,A Synthesizability-Guided Pipeline for Materials Discovery,Thorben Prein; Willis O'Leary; Aikaterini Savvidou; Elchaïma Bourneix; Joonatan Laulainen,,,ai4mat2025.txt
-4,2025,paper,Symmetry-Aware Prediction of Electron Localization Functions from Superposed Atomic Densities,Austin Ellis; Maosheng Miao,,,ai4mat2025.txt
-4,2025,paper,Efficient Universal Potential Distillation with Pre-trained Students in LightPFP,Wenwen Li; Nontawat Charoenphakdee; Yong-Bin Zhuang; Yuta Tsuboi; Ryuhei Okuno; So Takamoto,,,ai4mat2025.txt
-4,2025,paper,Evaluating Diffusion-Based Super-Resolution for Trustworthy Quantitative Metallography,Boaz Meivar; Inbal Cohen; Ofer Beeri; Shai Avidan; Gal Oren,,,ai4mat2025.txt
-4,2025,paper,LeMat-Synth: a multi-modal toolbox to curate broad synthesis procedure databases from scientific literature,Magdalena Lederbauer; SIDDHARTH BETALA; Xiyao LI; Ayush Jain; Mohammed Sehaba; Georgia Channing; Grégoire Germain; Anamaria Leonescu; Faris Flaifil; Alfonso Amayuelas; Alexandre Nozadze; Stefan P. Schmid; Mohd Zaki; Sudheesh Kumar Ethirajan; Elton Pan; Mathilde Franckel; ALEXANDRE DUVAL; N M Anoop Krishnan; Samuel Gleason,,,ai4mat2025.txt
-4,2025,paper,3DGrid-LLM: Token-Level Fusion of Language and 3D Grids for Chemical Multimodal Generation,Eduardo Soares; Emilio Vital Brazil; Victor Yukio Shirasuna; Henrique de Morais Porto; Enzo de Oliveira; Caio Gama; Daniel de Briquez; Sandro Fiorini; Marcelo dos Santos; Nathaniel Park; Dmitry Zubarev,,,ai4mat2025.txt
-4,2025,paper,"Enhancing UV Spectral Prediction through Auxiliary Task, Curriculum Learning, and Curvature Limitation",Hajime Shinohara; Akihiro Kishimoto; Hiroshi Kajino,,,ai4mat2025.txt
-4,2025,paper,GO-Diff: Data-free and amortized global structure optimization,Nikolaj Rønne; Tejs Vegge; Arghya Bhowmik,,,ai4mat2025.txt
-4,2025,paper,Direct Computation of Viscosity from Differentiable Atomistic Simulations,Rayan Chatterjee; Srikanth Sastry; N M Anoop Krishnan,,,ai4mat2025.txt
-4,2025,paper,Continuous Uniqueness and Novelty Metrics for Generative Modeling of Inorganic Crystals,Masahiro Negishi; Hyunsoo Park; Kinga Mastej; Aron Walsh,,,ai4mat2025.txt
-4,2025,paper,CHEMSETS: How Capable Are Chemistry LLMs?,Christoph Bartmann; Mykyta Ielanskyi; Johannes Schimunek; Philipp Seidl; Günter Klambauer; Sohvi Luukkonen,,,ai4mat2025.txt
-4,2025,paper,PolUQBench: A Benchmark Study on Uncertainty Quantification of Polymer Property Prediction,Alif Bin Abdul Qayyum; Byung-Jun Yoon,,,ai4mat2025.txt
-4,2025,paper,Boltzina: Efficient and Accurate Virtual Screening via Docking-Guided Binding Prediction with Boltz-2,Kairi Furui; Masahito Ohue,,,ai4mat2025.txt
-4,2025,paper,Benchmarking Multimodal Large Language Models on Electronic Structure Analysis and Interpretation,Izumi Takahara; Teruyasu Mizoguchi,,,ai4mat2025.txt
-4,2025,paper,Constrained Diffusion for Accelerated Structure Relaxation of Inorganic Solids with Point Defects,Jingyi Cui; Jacob K Christopher; Ankita Biswas; Prasanna Balachandran; Ferdinando Fioretto,,,ai4mat2025.txt
-4,2025,paper,"Differentiable, model-agnostic free energy calculation",Thomas Swinburne; Mihai-Cosmin Marinica; Clovis Lapointe,,,ai4mat2025.txt
-4,2025,paper,MGB: The Material Generation Benchmark,Liang Yan; Beom Seok Kang; Maurice Hanisch; Jian Ma; Animashree Anandkumar,,,ai4mat2025.txt
-4,2025,paper,CLIFF: Continual Learning for Incremental Flake Features in 2D Material Identification,Sankalp Pandey; XUAN BAC NGUYEN; Nicholas Borys; Hugh Churchill; Khoa Luu,,,ai4mat2025.txt
-4,2025,paper,Training a Foundation Model for Materials on a Budget,Teddy Koker; Mit Kotak; Tess Smidt,,,ai4mat2025.txt
-4,2025,paper,"Closed-loop, machine learning–driven optimization of reactor yields in reactive carbon electrolyzers",Abhishek Soni; Siwei Ma; Andrew Jewlal; Mehrdad Mokhtari; Ribwar Ahmadi; Daniel Lin; Karry Ocean; Giuseppe Crescenzo; Kevan Dettelbach; Nada Nasr; Curtis Berlinguette,,,ai4mat2025.txt
-4,2025,paper,Towards End-to-End Learning of Protein Structure Prediction and Structure-based Sequence Design,Julius Wenckstern; Bruno Correia,,,ai4mat2025.txt
-4,2025,paper,Scalable Low-Energy Molecular Conformer Generation with Quantum Mechanical Accuracy,Filipp Nikitin; Dylan Anstine; Saee Paliwal; Olexandr Isayev,,,ai4mat2025.txt
-4,2025,paper,Surrogate Modeling for the Design of Optimal Lattice Structures using Tensor Completion,Shaan Pakala; Aldair Gongora; Brian Giera; Vagelis Papalexakis,,,ai4mat2025.txt
-4,2025,paper,Towards Dynamic Benchmarks for Autonomous Materials Discovery,Shreshth Malik; Tiarnan Doherty; Panagiotis Tigas; Muhammed Razzak; Aron Walsh; Yarin Gal,,,ai4mat2025.txt
-4,2025,paper,LLM Agents for Knowledge Discovery in Atomic Layer Processing,Andreas Werbrouck; Marshall Lindsay; Matthew Maschmann; Matthias Young,,,ai4mat2025.txt
-4,2025,paper,Accelerated Inorganic Materials Design with Generative AI Agents,Izumi Takahara; Teruyasu Mizoguchi; Bang Liu,,,ai4mat2025.txt
-4,2025,paper,MatPROV: A Provenance Graph Dataset of Material Synthesis Extracted from Scientific Literature,Hirofumi Tsuruta; Masaya Kumagai,,,ai4mat2025.txt
-4,2025,paper,Task Alignment Outweighs Framework Choice in Scientific LLM Agents,Nawaf Alampara; Martiño Ríos-García; Chandan Gupta; Sajid Mannan; Santiago Miret; N M Anoop Krishnan; Kevin Maik Jablonka,,,ai4mat2025.txt
-4,2025,paper,Foundation Models Enabling Multi-Scale Battery Materials Discovery: From Molecules To Devices,Vidushi Sharma; Maxwell Giammona; Andy Tek; Murtaza Zohair; Nathaniel Park; Tim Erdmann; Eduardo Soares; Linda Sundberg; Khanh Nguyen; Young-Hye Na; Emilio Vital Brazil,,,ai4mat2025.txt
-4,2025,paper,Generalizable Prediction of Mixture Etching Rates Using Graph Neural Networks,Tatiana Boura; Eneri Boniakou; Alex Kondi; Vassilis Constantoudis; George Kokkoris,,,ai4mat2025.txt
-4,2025,paper,GEOM-Drugs Revisited: Toward More Chemically Accurate Benchmarks for 3D Molecule Generation,Filipp Nikitin; Ian Dunn; David Koes; Olexandr Isayev,,,ai4mat2025.txt
-4,2025,paper,ML-Driven Discovery of Metastable States,Yu Zhang; Guanzhi Li; Minkyung Han; Sean Gasiorowski; Daniel Ratner; Chunjing Jia; Yu Lin,,,ai4mat2025.txt
-4,2025,paper,Language Model Enabled Structure Prediction from Infrared Spectra of Mixtures,Marvin Alberts; Filippo Ficarra; Teodoro Laino,,,ai4mat2025.txt
-4,2025,paper,Cross Modal Predictive architecture for Material Property prediction,Abhiroop Bhattacharya; Sylvain G.Cloutier,,,ai4mat2025.txt
-4,2025,paper,Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules,Ekaterina Podplutova; Anastasia Vepreva; Olga Konovalova; Vladimir Vinogradov; Dmitrii Shkil; Andrei Dmitrenko,,,ai4mat2025.txt
-4,2025,paper,Universally Converging Representations of Matter Across Scientific Foundation Models,Sathya Edamadaka; Soojung Yang; Rafael Gomez-Bombarelli,,,ai4mat2025.txt
-4,2025,paper,STR-Bamba: Multimodal Molecular Textual Representation Encoder-Decoder Foundation Model,Victor Yukio Shirasuna; Emilio Vital Brazil; Eduardo Soares; Nathaniel Park; Dmitry Zubarev; Vidushi Sharma; Indra Priyadarsini S; Caio Gama; Enzo de Oliveira,,,ai4mat2025.txt
-4,2025,paper,Data-driven prediction of polymer surface adhesion using high-throughput MD and hybrid network models,Sibasankar Panigrahy; Alen James; Divya Nayar,,,ai4mat2025.txt
-4,2025,paper,Graph Neural Network Guided Selection of Functional Polymers for Charge Transfer Doping of 2D Materials,Fabia Athena; Tara Peña; Kalee Rozylowicz; Anh Tuan Hoang; Andrew Mannix; H.-S. Philip Wong; Eric Pop; Alberto Salleo,,,ai4mat2025.txt
-4,2025,paper,An Effective Machine Learning Frame for Materials Discovery Structured by a Chemical Concept,Yuanhui Sun; Austin Ellis; xin chen; Maosheng Miao,,,ai4mat2025.txt
-4,2025,paper,Benchmarking Agentic Systems in Automated Scientific Information Extraction with ChemX,Anastasia Vepreva; Julia Razlivina; Mariia Eremeyeva; Nina Gubina; Anastasia Orlova; Aleksei Dmitrenko; Kapranova Xenia; Susan Jyakhwo; Nikita Vasilev; Arsen Sarkisyan; Ivan Chernyshov; Vladimir Vinogradov; Andrei Dmitrenko,,,ai4mat2025.txt
-4,2025,paper,Diversity-driven training of machine-learned force fields,Maitreyee Sharma Priyadarshini; Connor Ganley,,,ai4mat2025.txt
-4,2025,paper,Factorial Data-Driven Inverse Design of Granular Hydrogels for Targeted Therapeutic Release,Yasha Saxena; Po-An Lin; Jay Shah; Tracy Asamoah; Arthi Jayaraman; Gaurav Arya; Tatiana Segura,,,ai4mat2025.txt
-4,2025,paper,Solar-GECO: Perovskite Solar Cell Property Prediction with Geometric-Aware Co-Attention,Lucas li; Jean-Baptiste Puel; Florence Carton; Dounya Barrit; Jhony H. Giraldo,,,ai4mat2025.txt
-4,2025,paper,Training speedups via batching for geometric learning: an analysis of static and dynamic algorithms,Daniel T. Speckhard; Tim Bechtel; Sebastian Kehl; Jonathan Godwin; Claudia Draxl,,,ai4mat2025.txt
-4,2025,paper,AI-Guided Design and Discovery of Silicon-Based Anode Materials for Lithium-Ion Batteries,David Garcia Valcarce; Eduardo Abenza Severa; Roberto Gómez-Espinosa Martín,,,ai4mat2025.txt
-4,2025,paper,"A Computational Workflow for Cost-Effective Synthesis of Inorganic Materials: Integrating Thermodynamics, Cellular Automata, Machine Learning, and Commercial Databases",David Garcia Valcarce; Eduardo Abenza Severa; Roberto Gómez-Espinosa Martín,,,ai4mat2025.txt
-4,2025,session,Talks and panels,,,,ai4mat2025.txt
-4,2025,talk,Superintelligence for Scientific Discovery,Markus Buehler,Talks and panels,,ai4mat2025.txt
-4,2025,talk,The changing landscape of AI for materials with (some) data at scale,Aditi Krishnapriyan,Talks and panels,,ai4mat2025.txt
-4,2025,talk,Sim$\rightarrow$Exp-MMNMR: A Benchmark for Simulation-to-Experiment Generalization in Multimodal NMR with Chemistry-Aware Metrics,Susanna Di Vita,Talks and panels,,ai4mat2025.txt
-4,2025,talk,The AI Scientific Revolution will be Driven by Open-Ended Algorithms,Jeff Clune,Talks and panels,,ai4mat2025.txt
-4,2025,talk,Building From First Principles: Translating Science Into Scalable Companies,Molly Gibson,Talks and panels,,ai4mat2025.txt
-4,2025,talk,Skala: Advancing the accuracy of computational chemistry with deep learning,Rianne van den Berg,Talks and panels,,ai4mat2025.txt
-4,2025,talk,On Free Energy & Materials Discovery,Max Welling,Talks and panels,,ai4mat2025.txt
-4,2025,talk,Sim$\rightarrow$Exp-MMNMR: A Benchmark for Simulation-to-Experiment Generalization in Multimodal NMR with Chemistry-Aware Metrics,Susanna Di Vita,Talks and panels,,ai4mat2025.txt
-4,2025,talk,Superior Molecular Representations from Intermediate Encoder Layers,Luis Pinto,Talks and panels,,ai4mat2025.txt
-4,2025,talk,UFSMatAD: A Unified Framework for Few-Shot Material Anomaly Detection Across Nanofiber SEM and Wafer Imaging,SHIH-CHIH LIN,Talks and panels,,ai4mat2025.txt
-4,2025,session,Organizers,,,,ai4mat2025.txt
-4,2025,talk,Organizing committee,Santiago Miret (organizer); ALEXANDRE DUVAL (organizer); Rocío Mercado (organizer); Emily Jin (organizer); N M Anoop Krishnan (organizer); Kevin Maik Jablonka (organizer); Marta Skreta (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2025.txt
-5,2026,session,Organizers,,,,ai4mat2026.txt
-5,2026,talk,Organizing committee,Santiago Miret (organizer); Mara Schilling-Wilhelmi (organizer); N M Anoop Krishnan (organizer); Vijay K Narasimhan (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2026.txt
+4,2025,paper,Evaluating Universal Interatomic Potentials for Molecular Dynamics of Real-World Minerals,Sajid Mannan; Carmelo Gonzales; Vaibhav Bihani; Kin Long Kelvin Lee; Nitya Gosvami; Santiago Miret; N M Anoop Krishnan,,,ai4mat2025iclr.txt
+4,2025,paper,DEQuify your force field: More efficient simulations using deep equilibrium models,Andreas Burger; Luca Thiede; Alan Aspuru-Guzik; Nandita Vijaykumar,,,ai4mat2025iclr.txt
+4,2025,paper,"Towards Fast, Specialized Machine Learning Force Fields: Distilling Foundation Models via Energy Hessians",Ishan Amin; Sanjeev Raja; Aditi Krishnapriyan,,,ai4mat2025iclr.txt
+4,2025,paper,MLIP Arena: Advancing Fairness and Transparency in Machine Learning Interatomic Potentials through an Open and Accessible Benchmark Platform,Yuan Chiang; Tobias Kreiman; Elizabeth Weaver; Ishan Amin; Matthew Kuner; Christine Zhang; Aaron Kaplan; Daryl Chrzan; Samuel Blau; Aditi Krishnapriyan; Mark Asta,,,ai4mat2025iclr.txt
+4,2025,paper,Towards Extrapolation in Deep Material Property Regression,Mianzhi Pan; JianFei Li; Yawen Ouyang; Wei-Ying Ma; Jianbing Zhang; Hao Zhou,,,ai4mat2025iclr.txt
+4,2025,paper,MoMa: A Modular Deep Learning Framework for Material Property Prediction,Botian Wang; Yawen Ouyang; Yaohui Li; Yiqun Wang; Haorui Cui; Jianbing Zhang; Xiaonan Wang; Wei-Ying Ma; Hao Zhou,,,ai4mat2025iclr.txt
+4,2025,paper,Does this smell the same? Learning representations of olfactory mixtures using inductive biases,Gary Tom; Cher-Tian Ser; Ella Miray Rajaonson; Stanley Lo; Hyun Park; Brian Lee; Benjamin M Sanchez,,,ai4mat2025iclr.txt
+4,2025,paper,All-atom Diffusion Transformers: Unified generative modelling of molecules and materials,Chaitanya Joshi; Xiang Fu; Yi-Lun Liao; Vahe Gharakhanyan; Benjamin Kurt Miller; Anuroop Sriram; Zachary Ulissi,,,ai4mat2025iclr.txt
+4,2025,paper,CrystalGym: A New Benchmark for Materials Discovery Using Reinforcement Learning,Prashant Govindarajan; Mathieu Reymond; Antoine Clavaud; Mariano Phielipp; Santiago Miret; Sarath Chandar,,,ai4mat2025iclr.txt
+4,2025,paper,Compositional Flows for 3D Molecule and Synthesis Pathway Co-design,Tony Shen; Seonghwan Seo; Ross Irwin; Kieran Didi; Simon Olsson; Woo Youn Kim; Martin Ester,,,ai4mat2025iclr.txt
+4,2025,paper,MatBind: Probing the multimodality of materials science with contrastive learning,Adrian Mirza; Le Yang; Anoop Chandran; Jona Östreicher; Sebastien Bompas; Bashir Kazimi; Stefan Kesselheim; Pascal Friederich; Stefan Sandfeld; Kevin Maik Jablonka,,,ai4mat2025iclr.txt
+4,2025,paper,PLaID: Preference Aligned Language Model for Targeted Inorganic Materials Design,Andy Xu; Rohan Desai; Larry Wang; Gabriel Hope; Ethan Ritz,,,ai4mat2025iclr.txt
+4,2025,paper,Open Materials Generation with Stochastic Interpolants,Philipp Höllmer; Thomas Egg; Maya M. Martirossyan; Eric Fuemmeler; Amit Gupta; Zeren Shui; Pawan Prakash; Adrian Roitberg; Mingjie Liu; George Karypis; Mark Transtrum; Richard Hennig; Ellad Tadmor; Stefano Martiniani,,,ai4mat2025iclr.txt
+4,2025,paper,OPERATING ROBOTIC LABORATORIES WITH LARGE LANGUAGE MODELS AND TEACHABLE AGENTS,Aikaterini Vriza; Michael Prince; Henry Chan; Tao Zhou; Mathew Cherukara,,,ai4mat2025iclr.txt
+4,2025,paper,Detecting Symmetry-Breaking in Molecular Data Distributions,Hannah Lawrence; Elyssa Hofgard; Yuxuan Chen; Tess Smidt; Robin Walters,,,ai4mat2025iclr.txt
+4,2025,paper,In-Context Fine-Tuning for Neural Operators,Yash Patel; Abhiti Mishra; Ambuj Tewari,,,ai4mat2025iclr.txt
+4,2025,paper,Dynamic Fusion for a Multimodal Foundation Model for Materials,Indra Priyadarsini S; Seiji Takeda; Lisa Hamada,,,ai4mat2025iclr.txt
+4,2025,paper,Capturing Global Features of Crystals from Their Bond Networks,Qianxiang Ai; Sartaaj Khan; Senja Barthel; Mohamad Moosavi,,,ai4mat2025iclr.txt
+4,2025,paper,"LeMat-Bulk: aggregating, and de-duplicating quantum chemistry materials databases",Martin Siron; Inel DJAFAR; Etienne du Fayet; Amandine Rossello; Ali Ramlaoui; ALEXANDRE DUVAL,,,ai4mat2025iclr.txt
+4,2025,paper,Transformer as a Neural Knowledge Graph,Yuki Nishihori; Yusei Ito; Yuta Suzuki; Ryo Igarashi; Yoshitaka Ushiku; Kanta Ono,,,ai4mat2025iclr.txt
+4,2025,paper,NeuralDEM: Real-time Simulation of Industrial Particulate Flows,Benedikt Alkin; Tobias Kronlachner; Samuele Papa; Stefan Pirker; Thomas Lichtenegger; Johannes Brandstetter,,,ai4mat2025iclr.txt
+4,2025,paper,Benchmarking Band Gap Prediction for Semiconductor Materials using Multimodal and Multi-Fidelity Data,Haolin Wang; Xianyuan Liu; Anna Jungbluth; Alex Ramadan; Robert D. J Oliver; Haiping Lu,,,ai4mat2025iclr.txt
+4,2025,paper,Active and transfer learning with partially Bayesian neural networks for materials and chemicals,Sarah Allec; Maxim Ziatdinov,,,ai4mat2025iclr.txt
+4,2025,paper,MATMMFUSE: MULTI-MODAL FUSION MODEL FOR MATERIAL PROPERTY PREDICTION,Abhiroop Bhattacharya; Sylvain G. Cloutier,,,ai4mat2025iclr.txt
+4,2025,paper,LLM-Augmented Chemical Synthesis and Design Decision Programs,Haorui Wang; Jeff Guo; Lingkai Kong; Rampi Ramprasad; Philippe Schwaller; Yuanqi Du; Chao Zhang,,,ai4mat2025iclr.txt
+4,2025,paper,MatFusion: A Multi-Modal Framework Bridging LLMs and Structural Embeddings for Experimental Materials Property Prediction,Yuwei Wan; Yuqi An; Dongzhan Zhou; Jiahao Dong; Chunyu Kit; Wenjie Zhang; Bram Hoex; Tong Xie; Yingheng Wang,,,ai4mat2025iclr.txt
+4,2025,paper,Tango*: Constrained synthesis planning using chemically informed value functions,Daniel Armstrong; Zlatko Jončev; Jeff Guo; Philippe Schwaller,,,ai4mat2025iclr.txt
+4,2025,paper,CrysLDM: Latent Diffusion Model for Crystal Material Generation,Subhojyoti Khastagir; Kishalay DAS; Pawan Goyal; Seung-Cheol Lee; Satadeep Bhattacharjee; Niloy Ganguly,,,ai4mat2025iclr.txt
+4,2025,paper,All-atom Diffusion Transformers,Chaitanya Joshi; Xiang Fu; Yi-Lun Liao; Vahe Gharakhanyan; Benjamin Kurt Miller; Anuroop Sriram; Zachary Ulissi,,,ai4mat2025iclr.txt
+4,2025,paper,PriM: Principle-Inspired Material Discovery through Multi-Agent Collaboration,Zheyuan Lai; Yingming Pu,,,ai4mat2025iclr.txt
+4,2025,paper,ELECTRA: A Symmetry-breaking Cartesian Network for Charge Density Prediction with Floating Orbitals,Jonas Elsborg; Luca Thiede; Alan Aspuru-Guzik; Tejs Vegge; Arghya Bhowmik,,,ai4mat2025iclr.txt
+4,2025,paper,Revealing chemical reasoning in LLMs through search on complex planning tasks,Andres M Bran; Théo Neukomm; Daniel Armstrong; Zlatko Jončev; Philippe Schwaller,,,ai4mat2025iclr.txt
+4,2025,paper,Accelerating High-Efficiency Organic Photovoltaic Discovery via Pretrained Graph Neural Networks and Generative Reinforcement Learning,Jiangjie Qiu; Hou Hei Lam; Xiuyuan Hu; Wentao Li; Siwei Fu; Fankun Zeng; Hao Zhang; Xiaonan Wang,,,ai4mat2025iclr.txt
+4,2025,paper,MatDock: Multi-molecule docking in porous materials with flow matching,Malte Franke; Mingrou Xie; Akshay Subramanian; Juno Nam; Rafael Gomez-Bombarelli,,,ai4mat2025iclr.txt
+4,2025,paper,Automated Data Extraction from Solar Cell Literature Using Large Language Models,Sherjeel Shabih; Christoph Koch; Kevin Maik Jablonka; José Márquez,,,ai4mat2025iclr.txt
+4,2025,paper,3D Microstructure Reconstruction of Aerogels via Conditional GANs,Prakul Pandit; Sugan Kanagasenthinathan; Ameya Rege,,,ai4mat2025iclr.txt
+4,2025,paper,Accelerated Gradient-Based Design Optimization via Differentiable Physics Informed Neural Operator for Composite Materials Processing,Janak Maheshbhai Patel; Milad Ramezankhani; Anirudh Deodhar; Dagnachew Birru,,,ai4mat2025iclr.txt
+4,2025,paper,Flow-Based Fragment Identification via Contrastive Learning of Binding Site-Specific Latent Representations,Rebecca M Neeser; Ilia Igashov; Arne Schneuing; Michael Bronstein; Philippe Schwaller; Bruno Correia,,,ai4mat2025iclr.txt
+4,2025,paper,TDCM25: A Multi-Modal Multi-Task Benchmark for Temperature-Dependent Crystalline Materials,Can Polat; Hasan Kurban; Erchin Serpedin; Kurban,,,ai4mat2025iclr.txt
+4,2025,paper,It Takes Two to Tango: Directly Optimizing for Constrained Synthesizability in Generative Molecular Design,Jeff Guo; Philippe Schwaller,,,ai4mat2025iclr.txt
+4,2025,paper,Evaluating Machine Learning Potentials on Bulk Structures with Neutral Substitutional Defects,Xiaoxiao Wang; Suehyun Park; Kin Long Kelvin Lee; Rachel Kurchin; Santiago Miret,,,ai4mat2025iclr.txt
+4,2025,paper,Dis-CSP: Disordered crystal structure predictions,Martin Petersen; Ruiming Zhu; Haiwen Dai; Savyasanchi Aggarwal; Wei Nong; Andy Chen; Arghya Bhowmik; Juan Garcia-Lastra; Kedar Hippalgaonkar,,,ai4mat2025iclr.txt
+4,2025,paper,Data Curation for Machine Learning Interatomic Potentials by Determinantal Point Processes,Joanna Zou; Youssef Marzouk,,,ai4mat2025iclr.txt
+4,2025,paper,AQForge: Bridging Generative Models and Property Prediction for Materials Discovery,Shivang Agarwal; Rodrigo Wang,,,ai4mat2025iclr.txt
+4,2025,paper,MatInvent: Reinforcement Learning for 3D Crystal Diffusion Generation,Junwu Chen; Jeff Guo; Philippe Schwaller,,,ai4mat2025iclr.txt
+4,2025,paper,Kinetic Langevin Diffusion for Crystalline Materials Generation,François Cornet; Federico Bergamin; Arghya Bhowmik; Juan Garcia-Lastra; Jes Frellsen; Mikkel Schmidt,,,ai4mat2025iclr.txt
+4,2025,paper,LLM-as-Judge Meets LLM-as-Optimizer: Enhancing Organic Data Extraction Evaluations Through Dual LLM Approaches,Martiño Ríos-García; Kevin Maik Jablonka,,,ai4mat2025iclr.txt
+4,2025,paper,Feature Informed Batch Selection may Accelerate Training and Tuning of Chemical Foundation Models,Benjamin du Pont; Omar Allam; Aayush Singh; Ang Xiao,,,ai4mat2025iclr.txt
+4,2025,paper,What Actually Matters for Materials Discovery: Pitfalls and Recommendations in Bayesian Optimization,Tristan Cinquin; Stanley Lo; Felix Strieth-Kalthoff; Alan Aspuru-Guzik; Geoff Pleiss; Robert Bamler; Tim G. J. Rudner; Vincent Fortuin; Agustinus Kristiadi,,,ai4mat2025iclr.txt
+4,2025,paper,Retro-Rank-In: A Ranking-Based Approach for Inorganic Materials Synthesis Planning,Thorben Prein; Elton Pan; Sami Haddouti; Marco Lorenz; Janik Jehkul; Tymoteusz Wilk; Cansu Moran; Menelaos Fotiadis; Artur Toshev; Elsa Olivetti; Jennifer L.M. Rupp,,,ai4mat2025iclr.txt
+4,2025,paper,A physics-based data-driven model for CO$_2$ gas diffusion electrodes to drive automated laboratories,Ivan Grega; Félix Therrien; Abhishek Kumar Soni; Karry Ocean; Kevan Dettelbach; Ribwar Ahmadi; Mehrdad Mokhtari; Curtis Berlinguette; Yoshua Bengio,,,ai4mat2025iclr.txt
+4,2025,paper,Semantic Device Graphs for Perovskite Solar Cell Design,Anagha Aneesh; Nawaf Alampara; José Márquez; Kevin Maik Jablonka,,,ai4mat2025iclr.txt
+4,2025,paper,Large Language Models Are Innate Crystal Structure Generators,Jingru Gan; Peichen Zhong; Yuanqi Du; Yanqiao Zhu; Chenru Duan; Haorui Wang; Daniel Schwalbe-Koda; Carla Gomes; Kristin Persson; Wei Wang,,,ai4mat2025iclr.txt
+4,2025,paper,Towards Faster and More Compact Foundation Models for Molecular Property Prediction,Yasir Ghunaim; Andrés Villa; Gergo Ignacz; Gyorgy Szekely; Motasem Alfarra; Bernard Ghanem,,,ai4mat2025iclr.txt
+4,2025,paper,LLaMP: Large Language Model Made Powerful for High-fidelity Materials Knowledge Retrieval,Yuan Chiang; Elvis Hsieh; Chia-Hong Chou; Janosh Riebesell,,,ai4mat2025iclr.txt
+4,2025,paper,DIRECT PREDICTION OF TENSORIAL PROPERTIES WITH EQUIVARIANT MESSAGE-PASSING: APPLICATIONS TO NONLINEAR OPTICS,Peter Miedaner; Kin Long Kelvin Lee; Shiang Fang; Tess Smidt; Keith Nelson,,,ai4mat2025iclr.txt
+4,2025,paper,Reliability of Deep Learning Models for Scanning Electron Microscopy Analysis,Chuen-Wun Pai; HUNG-WEI HSUEH; Shu-han Hsu,,,ai4mat2025iclr.txt
+4,2025,paper,Crystal Generative Modeling with Explicit Autoregressive Conditional Likelihoods and Nontrivial Space Group Stabilizers,Rees Chang; Alex Guerra; Nick Richardson; Ni Zhan; Sulin Liu; Angela Pak; Ryan Marr; Alex Ganose; Ryan P Adams; Elif Ertekin,,,ai4mat2025iclr.txt
+4,2025,paper,Benchmarking Text Representations for Crystal Structure Generation with Large Language Models,Shuyi Jia; Aamod Varma; Pranav Manivannan; Dhruva Chayapathy; Victor Fung,,,ai4mat2025iclr.txt
+4,2025,paper,Lifting the benchmark iceberg with item-response theory,Mara Schilling-Wilhelmi; Nawaf Alampara; Kevin Maik Jablonka,,,ai4mat2025iclr.txt
+4,2025,paper,MatWheel: Addressing Data Scarcity in Materials Science Through Synthetic Data,Wentao Li; Yizhe Chen; Jiangjie Qiu; Xiaonan Wang,,,ai4mat2025iclr.txt
+4,2025,paper,SMI-TED: A large-scale foundation model for materials and chemistry,Emilio Vital Brazil; Eduardo Soares; Victor Yukio Shirasuna; Renato Cerqueira; Dmitry Zubarev; Kristin Schmidt,,,ai4mat2025iclr.txt
+4,2025,paper,Representing surfactants by foundation models,Eduardo Soares; Zeynep Sumer; Emilio Vital Brazil; Dave Braines; Richard Anderson,,,ai4mat2025iclr.txt
+4,2025,paper,A Foundation Model for Simulation-Grade Molecular Electron Densities,Eduardo Soares; Dmitry Zubarev; Victor Yukio Shirasuna; Emilio Vital Brazil; Breno Carvalho; Brandi Ransom; Holt Bui; Krystelle Lionti; Caio Gama; Daniel de Briquez,,,ai4mat2025iclr.txt
+4,2025,paper,nanoMINER: Multimodal Information Extraction for Nanomaterials,Roman Odobesku; Karina Romanova; Sabina Mirzaeva; Oleg Zagorulko; Roman Sim; Rustem Khakimullin; Julia Razlivina; Andrei Dmitrenko; Vladimir Vinogradov,,,ai4mat2025iclr.txt
+4,2025,paper,MatAgent: A human-in-the-loop multi-agent LLM framework for accelerating the material science discovery cycle,Adib Bazgir; Rama Madugula; Yuwen Zhang,,,ai4mat2025iclr.txt
+4,2025,session,Talks and panels,,,,ai4mat2025iclr.txt
+4,2025,talk,Beyond the Training Set: Foundation Models & Robust OOD Generalization,Natasa Tagasovska,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Synthesizability Predictions Beyond Design,Yousung Jung,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Seeing Without Structure: Multimodal AI for Materials Characterization,Weike Ye,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,What are Next-Generation Representations of Materials Data?,Michael Bronstein,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Exploring Material Generation with Transformers,Xavier Bresson,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Topological Deep Learning: Frontiers in Representation Learning,Mustafa Hajij,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Unifying Materials Representations through Foundation Models: The FM4M Approach,Indra Priyadarsini S,Talks and panels,,ai4mat2025iclr.txt
+4,2025,talk,Accelerated Photocatalytic C–C Coupling via Interpretable Deep Learning: Single-Crystal Perovskite Catalyst Design using First-Principles Calculations,Yuze Hao,Talks and panels,,ai4mat2025iclr.txt
+4,2025,panel,How Do We Build a Foundation Model for Materials Science?,Yousung Jung; Natasa Tagasovska; Weike Ye,Talks and panels,,ai4mat2025iclr.txt
+4,2025,panel,What are Next-Generation Representations of Materials Data?,Xavier Bresson; Mustafa Hajij; Indra Priyadarsini S,Talks and panels,,ai4mat2025iclr.txt
+4,2025,session,Organizers,,,,ai4mat2025iclr.txt
+4,2025,talk,Organizing committee,Santiago Miret (organizer); Marta Skreta (organizer); N M Anoop Krishnan (organizer); Rocío Mercado (organizer); Mohamad Moosavi (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2025iclr.txt
+5,2025,paper,The Loss Landscape of XRD-Based Structure Optimization Is Too Rough for Gradient Descent,Nofit Segal; Akshay Subramanian; Mingda Li; Benjamin K Miller; Rafael Gomez-Bombarelli,,,ai4mat2025neurips.txt
+5,2025,paper,"MetaGen: A DSL, Database, and Benchmark for VLM-Assisted Metamaterial Generation",Liane Makatura; Benjamin Jones; Siyuan Bian; Wojciech Matusik,,,ai4mat2025neurips.txt
+5,2025,paper,Preference Learning from Physics-Based Feedback: Tuning Language Models to Design BCC/B2 Superalloys,Satanu Ghosh; Collin Holgate; Neal Brodnik; Doug Downey; Samantha Daly; Tresa Pollock; Samuel Carton,,,ai4mat2025neurips.txt
+5,2025,paper,LeMat-GenBench: Bridging the gap between crystal generation and materials discovery,ALEXANDRE DUVAL; SIDDHARTH BETALA; Samuel Gleason; Andy Xu; Georgia Channing; Daniel Levy; Ali Ramlaoui; Clémentine Fourrier; Chaitanya Joshi; Nikita Kazeev; Oumar Kaba; Félix Therrien; Alex Hernandez-Garcia; Rocío Mercado; N M Anoop Krishnan,,,ai4mat2025neurips.txt
+5,2025,paper,SAM-EM: Real-Time Segmentation for Automated Liquid Phase Transmission Electron Microscopy,Alexander Wang; Max Xu; Risha Goel; Zain Shabeeb; Isabel Panicker; Vida Jamali,,,ai4mat2025neurips.txt
+5,2025,paper,AutoChemSchematic AI: Agentic Physics-Aware Automation for Chemical Manufacturing Scale-Up,Sagar Srinivas Sakhinana; Shivam Gupta; Venkataramana Runkana,,,ai4mat2025neurips.txt
+5,2025,paper,Language Models Enable Data-Augmented Inorganic Materials Synthesis Planning,Thorben Prein; Elton Pan; Janik Jehkul; Steffen Weinmann; Elsa Olivetti; Jennifer Rupp,,,ai4mat2025neurips.txt
+5,2025,paper,Automated Structure Elucidation at Human-Level Accuracy via a Multimodal Multitask Language Model,Marvin Alberts; Nina Hartrampf; Teodoro Laino,,,ai4mat2025neurips.txt
+5,2025,paper,Inverse Design of Novel Superconductors via Guided Diffusion,Pawan Prakash; Jason Gibson; Zhongwei Li; Gabriele Di Gianluca; Juan Esquivel; Eric Fuemmeler; Benjamin Geisler; Adrian Roitberg; Ellad Tadmor; Mingjie Liu; Stefano Martiniani; Gregory Stewart; James Hamlin; Peter Hirschfeld; Richard Hennig,,,ai4mat2025neurips.txt
+5,2025,paper,GAP: Guided Diffusion for A Priori Transition State Sampling,Hyukjun Lim; Soojung Yang; Lucas Pinede; Miguel Steiner; Yuanqi Du; Rafael Gomez-Bombarelli,,,ai4mat2025neurips.txt
+5,2025,paper,Migration as a Probe: A Generalizable Benchmark Framework for Specialist vs. Generalist Machine-Learned Force Fields,Yi Cao; Paulette Clancy,,,ai4mat2025neurips.txt
+5,2025,paper,Universal Machine Learning Interatomic Potentials Enable Accurate Metal–Organic Framework Molecular Modeling,Hendrik Kraß; Ju Huang; Mohamad Moosavi,,,ai4mat2025neurips.txt
+5,2025,paper,A Generative Diffusion Model for Amorphous Materials,Kai Yang; Daniel Schwalbe-Koda,,,ai4mat2025neurips.txt
+5,2025,paper,Adapting General-Purpose Foundation Models for X-ray Ptychography in Low-Data Regimes,Robinson Umeike; Neil Getty; Xiangyu Yin; Yi Jiang,,,ai4mat2025neurips.txt
+5,2025,paper,Hierarchical Deep Research with Local–Web RAG: Toward Automated System-Level Materials Discovery,Rui Ding; Yuxin Chen; Junhong Chen,,,ai4mat2025neurips.txt
+5,2025,paper,Catalyst GFlowNet for electrocatalyst design: A hydrogen evolution reaction case study,Lena Podina; Alex Hernandez-Garcia; Christina Humer; ALEXANDRE DUVAL; Victor Schmidt; Ali Ramlaoui; Shahana Chatterjee; Yoshua Bengio; David Rolnick; Félix Therrien,,,ai4mat2025neurips.txt
+5,2025,paper,Q-CatNet: Leveraging Quantum and Graph Features for Catalyst Simulation and Discovery,Ericsson Chenebuah; Michel Nganbe; Linhao Liu; Alain Tchagang,,,ai4mat2025neurips.txt
+5,2025,paper,Interoperable Natural Language Interfaces for Self-Driving Labs via Model Context Protocol,Wenyu Zhang; Maria Politi; Rama El-khawaldeh; Jason Hein,,,ai4mat2025neurips.txt
+5,2025,paper,MLIPAudit: A benchmarking tool for Machine Learned Interatomic Potentials,Leon Wehrhan; Lucien Walewski; Marie Bluntzer; Heloise Chomet; Christoph Brunken; Jules Tilly; Silvia Acosta-Gutierrez,,,ai4mat2025neurips.txt
+5,2025,paper,Multiscale and Multi-Timestep Switching of Multiple Machine Learning Force Fields for Artificial Intelligence-Driven Materials Simulations,Ryuya Kanda; Meguru Yamazaki; Yuta Yoshimoto; Shintaro Izumi; Atsuki Inoue; Hiroshi KAWAGUCHI; Yasufumi Sakai,,,ai4mat2025neurips.txt
+5,2025,paper,A Physics-Informed Neural Network Approach to the Point Defect Model for Electrochemical Oxide Film Growth,Conrard Giresse Tetsassi Feugmo; Mohid Farooqi; Toby McConville,,,ai4mat2025neurips.txt
+5,2025,paper,Additive Cook’s Distance Guided Training Set Reduction for Generalizable Foundation Models of Interatomic Potentials,Ilgar Baghishov; Ravan Khidirov; Jan Janssen; Danny Perez; Graeme Henkelman,,,ai4mat2025neurips.txt
+5,2025,paper,"One Small Step with Fingerprints, One Giant Leap for De Novo Molecule Generation from Mass Spectra",Neng Kai Nigel Neo; Jing Lim; Ngoui Preston; Koh Serene; Bingquan Shen,,,ai4mat2025neurips.txt
+5,2025,paper,Integrating Experimental Expertise with Adaptive Bayesian Optimization for Perovskite Synthesis,Linhao Liu; Michel Nganbe; Ericsson Chenebuah; Alain Tchagang,,,ai4mat2025neurips.txt
+5,2025,paper,WallpaperNet: A $p6mm$-Equivariant Graph Neural Network for Molecule Adsorption on Graphene,Rostislav Fedorov; Ganna Gryn'ova,,,ai4mat2025neurips.txt
+5,2025,paper,Enabling Accurate and Interpretable Property Prediction with TDiMS in Large Molecules,Lisa Hamada; Akihiro Kishimoto; Junta Fuchiwaki; Kohei Miyaguchi; Hirose Masataka; Indra Priyadarsini S; Seiji Takeda; Sina Klampt; Takao Moriyama,,,ai4mat2025neurips.txt
+5,2025,paper,Reciprocal Space Attention for Learning Long-Range Interactions,Hariharan Ramasubramanian; Alvaro Vazquez-Mayagoitia; Ganesh Sivaraman; Atul Thakur,,,ai4mat2025neurips.txt
+5,2025,paper,Benchmarking LLMs for atomic-level geometric manipulation in crystals,Taoyuze Lv; Alexander Chen; Fengyu Xie; Jeffrey Meng; Yingheng Wang; Bram Hoex; Zhicheng Zhong; Tong Xie,,,ai4mat2025neurips.txt
+5,2025,paper,LeMat-Traj: A Scalable and Unified Dataset of Materials Trajectories for Atomistic Modeling,Ali Ramlaoui; Martin Siron; Inel DJAFAR; Joseph Musielewicz; Amandine Rossello; Victor Schmidt; ALEXANDRE DUVAL,,,ai4mat2025neurips.txt
+5,2025,paper,Neural Contrast Expansion for Explainable Structure-Property Prediction and Random Microstructure Design,Guangyu Nie; Yang Jiao; Yi Ren,,,ai4mat2025neurips.txt
+5,2025,paper,Fine-Tuning Vision-Language Models for Multimodal Polymer Property Prediction,An Vuong; Minh-Hao Van; Prateek Verma; Chen Zhao; Xintao Wu,,,ai4mat2025neurips.txt
+5,2025,paper,PolyRecommender: A Multimodal Recommendation System for Polymer Discovery,Xin Wang; Yunhao Xiao; Rui Qiao,,,ai4mat2025neurips.txt
+5,2025,paper,FORK: First-Order Relational Knowledge Distillation for Machine Learning Interatomic Potentials,Hyukjun Lim; Seokhyun Choung; Jeong Han,,,ai4mat2025neurips.txt
+5,2025,paper,Beyond Scaling: Chemical Intuition as Emergent Ability of Universal Machine Learning Interatomic Potentials,Shinnosuke Hattori; Kohei Shimamura; Ken-ichi Nomura; Aiichiro Nakano; Rajiv Kalia; Priya Vashishta,,,ai4mat2025neurips.txt
+5,2025,paper,Causal-Chemprop: Causal Machine Learning for Molecular Property Prediction and Optimization,Christian Natajaya; Lucas Attia; Jackson Burns,,,ai4mat2025neurips.txt
+5,2025,paper,Comparative analysis of model-agnostic explanation methods in materials science,Anna Przybyłowska; Joanna Neubauer; Monika Sztuder; Witold Taisner; Dariusz Brzezinski,,,ai4mat2025neurips.txt
+5,2025,paper,Scaler Transfer: A Simple and Data-efficient Simulation-to-Real Transfer Scheme for Materials,YUTA YAHAGI; Kiichi Obuchi; Fumihiko Kosaka; Kota Matsui,,,ai4mat2025neurips.txt
+5,2025,paper,TopoMole: Topological Message Passing Meets Hyperedge Messages,Pablo Martínez Crespo; Robert Jordan; Marisa Gliege; Santiago Miret; Vijay Narasimhan; Rocío Mercado,,,ai4mat2025neurips.txt
+5,2025,paper,Data Generation for Benchmarking Deep Learning on Materials Images via Noise Injection and CycleGAN,Masato Suzuki; Yasuhiko Igarashi,,,ai4mat2025neurips.txt
+5,2025,paper,Bridging data-rich and data-poor domains on Lithium-Ion Battery via Scanning Electron Microscopic data through Convolutional Neural Network Transfer Learning,Haein Jeon; Bo-Yeong Kang; Donghun Lee; Jimin Oh,,,ai4mat2025neurips.txt
+5,2025,paper,Emergent Pose-Invariance in 3D Molecular Representations via Multimodal Learning,Eduardo Soares; Victor Yukio Shirasuna; Emilio Vital Brazil; Dmitry Zubarev; Enzo de Oliveira; Caio Gama; Daniel de Briquez,,,ai4mat2025neurips.txt
+5,2025,paper,Semi-Supervised Learning for Molecular Graphs via Ensemble Consensus,Rasmus Tirsgaard; Laurits Fredsgaard Larsen; Marisa Wodrich; Mikkel Jordahn; Mikkel Schmidt,,,ai4mat2025neurips.txt
+5,2025,paper,"PolyCG-Base: A Foundation Model for Universal, State-Aware Coarse-Graining of Linear Polymers",Khartik Uppalapati; Bora Yimenicioglu; Shakeel Abdulkareem,,,ai4mat2025neurips.txt
+5,2025,paper,"Machine Learning Interatomic Potentials: library for efficient training, model development and simulation of molecular systems",Christoph Brunken; Olivier Peltre; Heloise Chomet; Lucien Walewski; Manus McAuliffe; Valentin Heyraud; Solal Attias; Martin Maarand; Yessine Khanfir; Edan Toledo; Fabio Falcioni; Marie Bluntzer; Silvia Acosta-Gutierrez; Jules Tilly,,,ai4mat2025neurips.txt
+5,2025,paper,XDIP: A Curated X-ray Absorption Spectrum Dataset for Iron-Containing Proteins,Yufeng Wang; Peiyao Wang; Lu Wei; Emerita Rengifo; Dali Yang; Lu Ma; Yuewei Lin; Qun Liu; Haibin Ling,,,ai4mat2025neurips.txt
+5,2025,paper,Physics-Constrained Diffusion for Lightweight Composite Material Design,Hangwei Qian; Yang He; Bingjin Chen; Mohit Sharma; Ivor Tsang,,,ai4mat2025neurips.txt
+5,2025,paper,CompGen: A Conditional Generation Framework for Inverse Composition Design of Catalytic Surfaces,Shuizhou Chen; Chenghan Sun; ZhiyuanLiu; Andi Han; Ichigaku Takigawa; Quan QIAN,,,ai4mat2025neurips.txt
+5,2025,paper,Towards Fully Automated Molecular Simulations: Multi-Agent Framework for Simulation Setup and Force Field Extraction,Marko Petkovic; Vlado Menkovski; Sofia Calero,,,ai4mat2025neurips.txt
+5,2025,paper,Benchmarking knowledge transfer methods in de novo materials discovery,Witold Taisner; Anna Przybyłowska; Dariusz Brzezinski,,,ai4mat2025neurips.txt
+5,2025,paper,An exploration of dataset bias in single-step retrosynthesis prediction,Sara Tanovic; Ewa Wieczorek; Fernanda Duarte,,,ai4mat2025neurips.txt
+5,2025,paper,Concept-based Steering of Large Language Models for Conditional Molecular Generation,Jeremy Qin; Rushil Gupta; Boris Knyazev; Yan Zhang; Glen Berseth; Bang Liu,,,ai4mat2025neurips.txt
+5,2025,paper,Accelerating Material Discovery for Metal Organic Frameworks using Large Language Models,Sultan Alrowili; MATHAN KUMAR ESWARAN; Shantanu Godbole,,,ai4mat2025neurips.txt
+5,2025,paper,Coupling Language Models with Physics-based Simulation for Synthesis of Inorganic Materials,Edward Staley; Tom Arbaugh; Michael Pekala; Alexander New; Christopher Stiles; Nam Le; Gregory Bassen; Wyatt Bunstine; Tyrel McQueen,,,ai4mat2025neurips.txt
+5,2025,paper,CHROMA: Conversational Human-Readable Optical Multilayer Assembly for Natural Language-Driven Inverse Design of Structural Coloration,Mingxuan Li; Jungtaek Kim; Oliver Hinder; Paul Leu,,,ai4mat2025neurips.txt
+5,2025,paper,AMDEN: Amorphous Materials DEnoising Network,Jonas A. Finkler; Yan Lin; Morten Smedskjaer; Tao Du; Jilin Hu,,,ai4mat2025neurips.txt
+5,2025,paper,When Forces Disagree: A Data-Free Fast Uncertainty Estimate for Direct-Force Pre-trained Neural Network Potentials,Chayaphol Lortaraprasert; Rafael Gomez-Bombarelli,,,ai4mat2025neurips.txt
+5,2025,paper,NaviDiv: A Comprehensive Tool for Monitoring Chemical Diversity in Generative Molecular Design,Mohammed Azzouzi; Thanapat Worakul; Clémence Corminboeuf,,,ai4mat2025neurips.txt
+5,2025,paper,A Chemically Grounded Evaluation Framework for Generative Models in Materials Discovery,Elohan Veillon; Astrid Klipfel; Adlane Sayede; Zied Bouraoui,,,ai4mat2025neurips.txt
+5,2025,paper,Efficient Nudged Elastic Band Method using Neural Network Bayesian Algorithm Execution,Pranav Kakhandiki; Daniel Ratner; Sean Gasiorowski,,,ai4mat2025neurips.txt
+5,2025,paper,Accelerated Discovery of High-Performance Polyamines for Solid-State Direct CO$_2$ Capture via Efficient Simulations and Bayesian Optimization,Junhe Chen; A N M Nafiz Abeer; Alif Bin Abdul Qayyum; Zhihao Feng; Hyun-Myung Woo; Byung-Jun Yoon; Seung Soon Jang,,,ai4mat2025neurips.txt
+5,2025,paper,Accurate Band Gap Prediction in Porous Materials using $\Delta$-Learning,Ashna Jose; Aron Walsh,,,ai4mat2025neurips.txt
+5,2025,paper,Unveiling Latent Knowledge in Chemistry Language Models through Sparse Autoencoders,Jaron Cohen; Alexander Hasson; Sara Tanovic,,,ai4mat2025neurips.txt
+5,2025,paper,PolyBind: Effectively Combining Datasets Indexed in Different Representations of Polymers,Sreekanth Kunchapu; Adrian Mirza; Kevin Maik Jablonka,,,ai4mat2025neurips.txt
+5,2025,paper,A Synthesizability-Guided Pipeline for Materials Discovery,Thorben Prein; Willis O'Leary; Aikaterini Savvidou; Elchaïma Bourneix; Joonatan Laulainen,,,ai4mat2025neurips.txt
+5,2025,paper,Symmetry-Aware Prediction of Electron Localization Functions from Superposed Atomic Densities,Austin Ellis; Maosheng Miao,,,ai4mat2025neurips.txt
+5,2025,paper,Efficient Universal Potential Distillation with Pre-trained Students in LightPFP,Wenwen Li; Nontawat Charoenphakdee; Yong-Bin Zhuang; Yuta Tsuboi; Ryuhei Okuno; So Takamoto,,,ai4mat2025neurips.txt
+5,2025,paper,Evaluating Diffusion-Based Super-Resolution for Trustworthy Quantitative Metallography,Boaz Meivar; Inbal Cohen; Ofer Beeri; Shai Avidan; Gal Oren,,,ai4mat2025neurips.txt
+5,2025,paper,LeMat-Synth: a multi-modal toolbox to curate broad synthesis procedure databases from scientific literature,Magdalena Lederbauer; SIDDHARTH BETALA; Xiyao LI; Ayush Jain; Mohammed Sehaba; Georgia Channing; Grégoire Germain; Anamaria Leonescu; Faris Flaifil; Alfonso Amayuelas; Alexandre Nozadze; Stefan P. Schmid; Mohd Zaki; Sudheesh Kumar Ethirajan; Elton Pan; Mathilde Franckel; ALEXANDRE DUVAL; N M Anoop Krishnan; Samuel Gleason,,,ai4mat2025neurips.txt
+5,2025,paper,3DGrid-LLM: Token-Level Fusion of Language and 3D Grids for Chemical Multimodal Generation,Eduardo Soares; Emilio Vital Brazil; Victor Yukio Shirasuna; Henrique de Morais Porto; Enzo de Oliveira; Caio Gama; Daniel de Briquez; Sandro Fiorini; Marcelo dos Santos; Nathaniel Park; Dmitry Zubarev,,,ai4mat2025neurips.txt
+5,2025,paper,"Enhancing UV Spectral Prediction through Auxiliary Task, Curriculum Learning, and Curvature Limitation",Hajime Shinohara; Akihiro Kishimoto; Hiroshi Kajino,,,ai4mat2025neurips.txt
+5,2025,paper,GO-Diff: Data-free and amortized global structure optimization,Nikolaj Rønne; Tejs Vegge; Arghya Bhowmik,,,ai4mat2025neurips.txt
+5,2025,paper,Direct Computation of Viscosity from Differentiable Atomistic Simulations,Rayan Chatterjee; Srikanth Sastry; N M Anoop Krishnan,,,ai4mat2025neurips.txt
+5,2025,paper,Continuous Uniqueness and Novelty Metrics for Generative Modeling of Inorganic Crystals,Masahiro Negishi; Hyunsoo Park; Kinga Mastej; Aron Walsh,,,ai4mat2025neurips.txt
+5,2025,paper,CHEMSETS: How Capable Are Chemistry LLMs?,Christoph Bartmann; Mykyta Ielanskyi; Johannes Schimunek; Philipp Seidl; Günter Klambauer; Sohvi Luukkonen,,,ai4mat2025neurips.txt
+5,2025,paper,PolUQBench: A Benchmark Study on Uncertainty Quantification of Polymer Property Prediction,Alif Bin Abdul Qayyum; Byung-Jun Yoon,,,ai4mat2025neurips.txt
+5,2025,paper,Boltzina: Efficient and Accurate Virtual Screening via Docking-Guided Binding Prediction with Boltz-2,Kairi Furui; Masahito Ohue,,,ai4mat2025neurips.txt
+5,2025,paper,Benchmarking Multimodal Large Language Models on Electronic Structure Analysis and Interpretation,Izumi Takahara; Teruyasu Mizoguchi,,,ai4mat2025neurips.txt
+5,2025,paper,Constrained Diffusion for Accelerated Structure Relaxation of Inorganic Solids with Point Defects,Jingyi Cui; Jacob K Christopher; Ankita Biswas; Prasanna Balachandran; Ferdinando Fioretto,,,ai4mat2025neurips.txt
+5,2025,paper,"Differentiable, model-agnostic free energy calculation",Thomas Swinburne; Mihai-Cosmin Marinica; Clovis Lapointe,,,ai4mat2025neurips.txt
+5,2025,paper,MGB: The Material Generation Benchmark,Liang Yan; Beom Seok Kang; Maurice Hanisch; Jian Ma; Animashree Anandkumar,,,ai4mat2025neurips.txt
+5,2025,paper,CLIFF: Continual Learning for Incremental Flake Features in 2D Material Identification,Sankalp Pandey; XUAN BAC NGUYEN; Nicholas Borys; Hugh Churchill; Khoa Luu,,,ai4mat2025neurips.txt
+5,2025,paper,Training a Foundation Model for Materials on a Budget,Teddy Koker; Mit Kotak; Tess Smidt,,,ai4mat2025neurips.txt
+5,2025,paper,"Closed-loop, machine learning–driven optimization of reactor yields in reactive carbon electrolyzers",Abhishek Kumar Soni; Siwei Ma; Andrew Jewlal; Mehrdad Mokhtari; Ribwar Ahmadi; Daniel Lin; Karry Ocean; Giuseppe Crescenzo; Kevan Dettelbach; Nada Nasr; Curtis Berlinguette,,,ai4mat2025neurips.txt
+5,2025,paper,Towards End-to-End Learning of Protein Structure Prediction and Structure-based Sequence Design,Julius Wenckstern; Bruno Correia,,,ai4mat2025neurips.txt
+5,2025,paper,Scalable Low-Energy Molecular Conformer Generation with Quantum Mechanical Accuracy,Filipp Nikitin; Dylan Anstine; Saee Paliwal; Olexandr Isayev,,,ai4mat2025neurips.txt
+5,2025,paper,Surrogate Modeling for the Design of Optimal Lattice Structures using Tensor Completion,Shaan Pakala; Aldair Gongora; Brian Giera; Vagelis Papalexakis,,,ai4mat2025neurips.txt
+5,2025,paper,Towards Dynamic Benchmarks for Autonomous Materials Discovery,Shreshth Malik; Tiarnan Doherty; Panagiotis Tigas; Muhammed Razzak; Aron Walsh; Yarin Gal,,,ai4mat2025neurips.txt
+5,2025,paper,LLM Agents for Knowledge Discovery in Atomic Layer Processing,Andreas Werbrouck; Marshall Lindsay; Matthew Maschmann; Matthias Young,,,ai4mat2025neurips.txt
+5,2025,paper,Accelerated Inorganic Materials Design with Generative AI Agents,Izumi Takahara; Teruyasu Mizoguchi; Bang Liu,,,ai4mat2025neurips.txt
+5,2025,paper,MatPROV: A Provenance Graph Dataset of Material Synthesis Extracted from Scientific Literature,Hirofumi Tsuruta; Masaya Kumagai,,,ai4mat2025neurips.txt
+5,2025,paper,Task Alignment Outweighs Framework Choice in Scientific LLM Agents,Nawaf Alampara; Martiño Ríos-García; Chandan Gupta; Sajid Mannan; Santiago Miret; N M Anoop Krishnan; Kevin Maik Jablonka,,,ai4mat2025neurips.txt
+5,2025,paper,Foundation Models Enabling Multi-Scale Battery Materials Discovery: From Molecules To Devices,Vidushi Sharma; Maxwell Giammona; Andy Tek; Murtaza Zohair; Nathaniel Park; Tim Erdmann; Eduardo Soares; Linda Sundberg; Khanh Nguyen; Young-Hye Na; Emilio Vital Brazil,,,ai4mat2025neurips.txt
+5,2025,paper,Generalizable Prediction of Mixture Etching Rates Using Graph Neural Networks,Tatiana Boura; Eneri Boniakou; Alex Kondi; Vassilis Constantoudis; George Kokkoris,,,ai4mat2025neurips.txt
+5,2025,paper,GEOM-Drugs Revisited: Toward More Chemically Accurate Benchmarks for 3D Molecule Generation,Filipp Nikitin; Ian Dunn; David Koes; Olexandr Isayev,,,ai4mat2025neurips.txt
+5,2025,paper,ML-Driven Discovery of Metastable States,Yu Zhang; Guanzhi Li; Minkyung Han; Sean Gasiorowski; Daniel Ratner; Chunjing Jia; Yu Lin,,,ai4mat2025neurips.txt
+5,2025,paper,Language Model Enabled Structure Prediction from Infrared Spectra of Mixtures,Marvin Alberts; Filippo Ficarra; Teodoro Laino,,,ai4mat2025neurips.txt
+5,2025,paper,Cross Modal Predictive architecture for Material Property prediction,Abhiroop Bhattacharya; Sylvain G. Cloutier,,,ai4mat2025neurips.txt
+5,2025,paper,Pharmacophore-Guided Generative Design of Novel Drug-Like Molecules,Ekaterina Podplutova; Anastasia Vepreva; Olga Konovalova; Vladimir Vinogradov; Dmitrii Shkil; Andrei Dmitrenko,,,ai4mat2025neurips.txt
+5,2025,paper,Universally Converging Representations of Matter Across Scientific Foundation Models,Sathya Edamadaka; Soojung Yang; Rafael Gomez-Bombarelli,,,ai4mat2025neurips.txt
+5,2025,paper,STR-Bamba: Multimodal Molecular Textual Representation Encoder-Decoder Foundation Model,Victor Yukio Shirasuna; Emilio Vital Brazil; Eduardo Soares; Nathaniel Park; Dmitry Zubarev; Vidushi Sharma; Indra Priyadarsini S; Caio Gama; Enzo de Oliveira,,,ai4mat2025neurips.txt
+5,2025,paper,Data-driven prediction of polymer surface adhesion using high-throughput MD and hybrid network models,Sibasankar Panigrahy; Alen James; Divya Nayar,,,ai4mat2025neurips.txt
+5,2025,paper,Graph Neural Network Guided Selection of Functional Polymers for Charge Transfer Doping of 2D Materials,Fabia Athena; Tara Peña; Kalee Rozylowicz; Anh Tuan Hoang; Andrew Mannix; H.-S. Philip Wong; Eric Pop; Alberto Salleo,,,ai4mat2025neurips.txt
+5,2025,paper,An Effective Machine Learning Frame for Materials Discovery Structured by a Chemical Concept,Yuanhui Sun; Austin Ellis; xin chen; Maosheng Miao,,,ai4mat2025neurips.txt
+5,2025,paper,Benchmarking Agentic Systems in Automated Scientific Information Extraction with ChemX,Anastasia Vepreva; Julia Razlivina; Mariia Eremeyeva; Nina Gubina; Anastasia Orlova; Aleksei Dmitrenko; Kapranova Xenia; Susan Jyakhwo; Nikita Vasilev; Arsen Sarkisyan; Ivan Chernyshov; Vladimir Vinogradov; Andrei Dmitrenko,,,ai4mat2025neurips.txt
+5,2025,paper,Diversity-driven training of machine-learned force fields,Maitreyee Sharma Priyadarshini; Connor Ganley,,,ai4mat2025neurips.txt
+5,2025,paper,Factorial Data-Driven Inverse Design of Granular Hydrogels for Targeted Therapeutic Release,Yasha Saxena; Po-An Lin; Jay Shah; Tracy Asamoah; Arthi Jayaraman; Gaurav Arya; Tatiana Segura,,,ai4mat2025neurips.txt
+5,2025,paper,Solar-GECO: Perovskite Solar Cell Property Prediction with Geometric-Aware Co-Attention,Lucas li; Jean-Baptiste Puel; Florence Carton; Dounya Barrit; Jhony H. Giraldo,,,ai4mat2025neurips.txt
+5,2025,paper,Training speedups via batching for geometric learning: an analysis of static and dynamic algorithms,Daniel T. Speckhard; Tim Bechtel; Sebastian Kehl; Jonathan Godwin; Claudia Draxl,,,ai4mat2025neurips.txt
+5,2025,paper,AI-Guided Design and Discovery of Silicon-Based Anode Materials for Lithium-Ion Batteries,David Garcia Valcarce; Eduardo Abenza Severa; Roberto Gómez-Espinosa Martín,,,ai4mat2025neurips.txt
+5,2025,paper,"A Computational Workflow for Cost-Effective Synthesis of Inorganic Materials: Integrating Thermodynamics, Cellular Automata, Machine Learning, and Commercial Databases",David Garcia Valcarce; Eduardo Abenza Severa; Roberto Gómez-Espinosa Martín,,,ai4mat2025neurips.txt
+5,2025,session,Talks and panels,,,,ai4mat2025neurips.txt
+5,2025,talk,Superintelligence for Scientific Discovery,Markus Buehler,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,The changing landscape of AI for materials with (some) data at scale,Aditi Krishnapriyan,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,Sim$\rightarrow$Exp-MMNMR: A Benchmark for Simulation-to-Experiment Generalization in Multimodal NMR with Chemistry-Aware Metrics,Susanna Di Vita,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,The AI Scientific Revolution will be Driven by Open-Ended Algorithms,Jeff Clune,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,Building From First Principles: Translating Science Into Scalable Companies,Molly Gibson,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,Skala: Advancing the accuracy of computational chemistry with deep learning,Rianne van den Berg,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,On Free Energy & Materials Discovery,Max Welling,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,Sim$\rightarrow$Exp-MMNMR: A Benchmark for Simulation-to-Experiment Generalization in Multimodal NMR with Chemistry-Aware Metrics,Susanna Di Vita,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,Superior Molecular Representations from Intermediate Encoder Layers,Luis Pinto,Talks and panels,,ai4mat2025neurips.txt
+5,2025,talk,UFSMatAD: A Unified Framework for Few-Shot Material Anomaly Detection Across Nanofiber SEM and Wafer Imaging,SHIH-CHIH LIN,Talks and panels,,ai4mat2025neurips.txt
+5,2025,session,Organizers,,,,ai4mat2025neurips.txt
+5,2025,talk,Organizing committee,Santiago Miret (organizer); ALEXANDRE DUVAL (organizer); Rocío Mercado (organizer); Emily Jin (organizer); N M Anoop Krishnan (organizer); Kevin Maik Jablonka (organizer); Marta Skreta (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2025neurips.txt
+6,2026,paper,"Getting the Data Right: A Physics-Consistent, Calibrated Dataset for SEM-Based Defect Localization in PEM Fuel Cells",Rahul D Ray; Utkarsh Srivastava; Rishi Mohapatra; Naveen K. Shrivastava,,,ai4mat2026iclr.txt
+6,2026,paper,Exploring Transfer Learning for Materials Property Prediction,Bashar Albakri; Alexander Kister; Phlipp Benner; Janine george,,,ai4mat2026iclr.txt
+6,2026,paper,SynReason: Enhancing Synthesis Reasoning via Reinforcement Learning Experimental Feedback,Elton Pan; Thorben Prein; Juno Nam; Xiaochen Du; Soojung Yang; Pengfei Cai; Jennifer L.M. Rupp; Rafael Gomez-Bombarelli; Elsa Olivetti,,,ai4mat2026iclr.txt
+6,2026,paper,Synergistic Multi-Task Learning for Electronic Density of States Prediction,Kunmin Jang; Dongik Park; Jaewon Bae; Chanyoung Park,,,ai4mat2026iclr.txt
+6,2026,paper,Open Materials Generation with Inference-Time Reinforcement Learning,Philipp Höllmer; Stefano Martiniani,,,ai4mat2026iclr.txt
+6,2026,paper,Discovering Out-of-Distribution Superconductors via Reinforcement Learning and Model Merging,Po-Yen Tung; David S.D. Gunn; Richard Tomsett; Jonathon Frederick Shiv Markanday; Robert M Forrest; Jonathan Bean,,,ai4mat2026iclr.txt
+6,2026,paper,An Orbital-based Geometric Deep Learning Framework for Periodic Materials,Minhyuk Kang; Beom Seok Kang; Sergei Kliavinek; Maurice D. Hanisch; William A. Goddard III; Animashree Anandkumar,,,ai4mat2026iclr.txt
+6,2026,paper,A Comparative Study of Molecular Dynamics Approaches for Simulating Ionic Conductivity in Solid Lithium Electrolytes,Dounia Shaaban Kabakibo; Félix Therrien; Yoshua Bengio; Michel Côté; Hongyu Guo; Homin Shin; Alex Hernandez-Garcia,,,ai4mat2026iclr.txt
+6,2026,paper,Boltzmann Generators for Condensed Matter via Riemannian Flow Matching,Emil Hoffmann; Leon Klein; Frank Noe; Jutta Rogal; Maximilian Schebek,,,ai4mat2026iclr.txt
+6,2026,paper,Information-Theoretic Requirements for Gradient-Based Task Affinity Estimation in Multi-Task Learning,Bryan Cheng; Jasper Zhang,,,ai4mat2026iclr.txt
+6,2026,paper,Learning Hamiltonian Flow Maps: Mean Flow Consistency for Large-Timestep Molecular Dynamics,Winfried Ripken; Michael Plainer; Gregor Lied; Thorben Frank; Oliver T. Unke; Stefan Chmiela; Frank Noe; Klaus Robert Muller,,,ai4mat2026iclr.txt
+6,2026,paper,AI-Guided Closed-Loop Discovery of Hard Multiple Principal Element Alloys,Maitreyee Sharma Priyadarshini; Edwin Gienger; Jarett Zida Ren; Bianca Piloseno; Elizabeth Ann Pogue; Paul K. Lambert; Jesse S. Ko; Paulette Clancy,,,ai4mat2026iclr.txt
+6,2026,paper,Challenges and Vision For Standardization of Biopolymer Datasets for Machine Learning,Jessica N. Lalonde; Defne Circi; Babetta L. Marrone; Stefan Zauscher; L. Catherine,,,ai4mat2026iclr.txt
+6,2026,paper,Synthesis-constrained molecular design with direct optimization of reaction conditions,Victor Sabanza Gil; Jeff Guo; Jeremy Scott Luterbacher; Philippe Schwaller,,,ai4mat2026iclr.txt
+6,2026,paper,From Synthesis to Kinetics: A Data-Driven Deep Learning Framework for Process-Aware Ferroelectric Dynamics,Changhao Wang; Xinhao Yao; Danyang Chen; Chaobo Li; Xiuyan Li; Sicong Yuan; Hanzhi Xun; Said Hamdioui; Nicolò Bellarmino; Riccardo Cantoro,,,ai4mat2026iclr.txt
+6,2026,paper,ASTRA: Statistically Robust Model Selection from Cross-Validation,Wojtek Treyde; Fernanda Duarte,,,ai4mat2026iclr.txt
+6,2026,paper,MATRIX: Stress-Testing LLM Reasoning in Materials Science,Junkai Zhang; Jingru Gan; Xiaoxuan Wang; Zian Jia; Changquan Gu; Jianpeng Chen; Yanqiao Zhu; Mingyu Derek Ma; Dawei Zhou; Ling Li; Wei Wang,,,ai4mat2026iclr.txt
+6,2026,paper,Reasoning-to-Simulation: An Agentic Framework for Discovery of Electrolyte Materials,Jurģis Ruža; Rafael Gomez-Bombarelli,,,ai4mat2026iclr.txt
+6,2026,paper,Learning 4D Material-Interface Dynamics From Few X-RAY Projections,Nadav Schneider; Gershon Hanoch; Gal Oren,,,ai4mat2026iclr.txt
+6,2026,paper,MSP-LLM: A Unified Large Language Model Framework for Complete Material Synthesis Planning,Heewoong Noh; Gyoung S. Na; Namkyeong Lee; Chanyoung Park,,,ai4mat2026iclr.txt
+6,2026,paper,CatAgent: Multi-Agent Orchestration for Electrocatalyst Discovery,Seokhyun Choung; Hoyun Kim; Jongheun Kim; Jeong Woo Han,,,ai4mat2026iclr.txt
+6,2026,paper,Generative Adversarial Networks for Data Augmentation and Inverse Design of Synthesis Conditions in Perovskite Solar Cells,Daniel Cerro-Ramos; Mónica A. Botero-Londoño; F. Alexander Sepúlveda,,,ai4mat2026iclr.txt
+6,2026,paper,"Train Separately, Compose at Sampling: Multi-Property Crystal Generation with Orthogonal Flow Guidance",Junjie Guo,,,ai4mat2026iclr.txt
+6,2026,paper,Enforcing Constraints in Molecular and Crystalline Generative Models via Physics-Constrained Flow Matching,Pengfei Cai; Utkarsh Utkarsh; Nofit Segal; Akshay Subramanian; Katharina Jager; Elton Pan; Alan Edelman; Christopher Vincent Rackauckas; Rafael Gomez-Bombarelli,,,ai4mat2026iclr.txt
+6,2026,paper,Topology-Aware Neural Graph Operator (TANGO) for Material Constitutive Laws,Arman Moussavi; Sinan Keten,,,ai4mat2026iclr.txt
+6,2026,paper,Comparative Performance of EI-MS Spectrum Prediction Models under Data-scarce and Domain-imbalanced Settings,Satoki Muto; Akiko Kumada; Masahiro Sato,,,ai4mat2026iclr.txt
+6,2026,paper,MatSeek: An Automated Knowledge-Driven Framework for Materials Research,Jianguo Huang; Yuhao Lu; Yanchen Deng; Chendong Zhao; Penghui Yang; Zhonghan Zhang; Yixuan Li; Yushan Xiao; Cuntai Guan; Bijun Tang; Xinrun Wang; Zheng Liu; Bo An,,,ai4mat2026iclr.txt
+6,2026,paper,Robotic Automation Discovery of Biodegradable Electronics via Multimodal Active Learning and AI-Guided Design,Haochen Yang; Po-Yen Chen,,,ai4mat2026iclr.txt
+6,2026,paper,Learning k-Resolved Electronic Structure via Soft Energy Occupancy Prediction,Dongik Park; Kunmin Jang; Jaewon Bae; Dongin Kim; Chanyoung Park,,,ai4mat2026iclr.txt
+6,2026,paper,Framework-Constrained Materials Generation,Maya M. Martirossyan; Hillary Pan; Philipp Höllmer; Stefano Martiniani,,,ai4mat2026iclr.txt
+6,2026,paper,"Characterizing Microelectronic Devices via Scalable, Confinement-Aware Equivariant Networks",Krishna Bhattaram; Pratik Brahma; Sayeef Salahuddin,,,ai4mat2026iclr.txt
+6,2026,paper,Property Prediction of Stacked Bilayer Materials: A Multimodal Learning Approach,An Vuong; Minh-Hao Van; Chen Zhao; Xintao Wu,,,ai4mat2026iclr.txt
+6,2026,paper,Global Plane Waves From Local Gaussians: Periodic Charge Densities in a Blink,Jonas Elsborg; Felix Aertebjerg; Luca Thiede; Alan Aspuru-Guzik; Tejs Vegge; Arghya Bhowmik,,,ai4mat2026iclr.txt
+6,2026,paper,Property-Guided Molecular Generation and Optimization via Latent Flows,Alexander Arjun Lobo; Urvi Awasthi; Leonid Zhukov,,,ai4mat2026iclr.txt
+6,2026,paper,Molecule property prediction with molecular orbitals,Yan Zhang; Khang Ngo; Oumar Kaba; Daniel T. Levy; Siamak Ravanbakhsh; Aristide Baratin; Kisoo Kwon; MiYoung Jang; Eun Hyun Cho; Sangha Park; Sanghyun Yoo; Young-Seok Kim; Hasup Lee,,,ai4mat2026iclr.txt
+6,2026,paper,When Does Context Help? A Systematic Study of Target-Conditional Molecular Property Prediction,Bryan Cheng; Jasper Zhang,,,ai4mat2026iclr.txt
+6,2026,paper,Text-Twin-Translation (T$^{3}$): A Full-Stack Machine Learning Framework for Functional Material-Device Systems Discovery,Rui Ding; Zixin Ding; Rodrigo P. Ferreira; Yuxin Chen; Junhong Chen,,,ai4mat2026iclr.txt
+6,2026,paper,Diversity-Aware Pretraining in Materials Learning via Task Similarity,Bhanu Teja Mamillapalli; Mahyar Rajabi Kochi; Seyed Mohamad Moosavi,,,ai4mat2026iclr.txt
+6,2026,paper,Accelerating Multi-Property Molecular Design via Entropic-Risk-Based Counterfactual Explanations,Pasan Dissanayake; Po-Yen Chen; Sanghamitra Dutta,,,ai4mat2026iclr.txt
+6,2026,paper,Materials Research Agent,Mohd Zaki; Michael Shields,,,ai4mat2026iclr.txt
+6,2026,paper,Test-Time Tuned Language Models Enable End-to-end De Novo Molecular Structure Generation from MS/MS Spectra,Laura Mismetti; Marvin Alberts; Andreas Krause; Mara Graziani,,,ai4mat2026iclr.txt
+6,2026,paper,Open Challenges to Unlock Deep Eutectic Solvent Discovery,Anastasia K. Lavrinenko; George I. Puskov; Rishat Rafikov; Andrei Dmitrenko,,,ai4mat2026iclr.txt
+6,2026,paper,Context Determines Optimal Architecture in Materials Segmentation,Mingjian Lu; Pawan Kumar Tripathi; Mark Shteyn; Debargha Ganguly; Roger H. French; Vipin Chaudhary; Yinghui Wu,,,ai4mat2026iclr.txt
+6,2026,paper,Latent Diffusion Pretraining for Crystal Property Prediction,Shrimon Mukherjee; Kishalay DAS; Partha Basuchowdhuri; Pawan Goyal; Niloy Ganguly,,,ai4mat2026iclr.txt
+6,2026,paper,Geometry-Aware OOD Generalization for Composite Materials,Abhiroop Bhattacharya; Hangwei Qian; Sylvain G. Cloutier; Ivor Tsang,,,ai4mat2026iclr.txt
+6,2026,paper,Towards Intelligent Manufacturing: Spatio-Temporal Learning of Process–Material Dynamics with Attention-Driven Neural Operators,Vispi Nevile Karkaria; Doksoo Lee; Yi-Ping Chen; Ying-Kuan Tsai; Yue Yu; Wei Chen,,,ai4mat2026iclr.txt
+6,2026,paper,Sample Efficient Generative Molecular Optimization with Joint Self-Improvement,Serra Korkmaz; Adam Izdebski; Jonathan Pirnay; Rasmus Møller-Larsen; Michal Kmicikiewicz; Pankhil Gawade; Dominik G. Grimm; Ewa Szczurek,,,ai4mat2026iclr.txt
+6,2026,paper,An Experiment-Aware Bayesian Optimization Workflow for Noisy Mixed-Input Settings,Yuhao Zhang; S. T. John; Matthias Stosiek; Patrick Rinke,,,ai4mat2026iclr.txt
+6,2026,paper,Benchmarking Augmentation Strategies for LLM-Based Solid-State Synthesis Prediction,Thorben Prein; Elton Pan; Anass Al ammiri; Alan Albert Piovesana; Behsad Riemer; Elsa Olivetti; Jennifer L.M. Rupp,,,ai4mat2026iclr.txt
+6,2026,paper,The Benchmarking Void: A Roadmap for Domain-Adapted Computer Vision in Fuel Cell Defect Detection,Rahul D Ray; Utkarsh Srivastava; Rishi Mohapatra; Naveen K. Shrivastava,,,ai4mat2026iclr.txt
+6,2026,paper,Feedback-Based Learning of Ground State Properties using Tensor Cross Interpolation,Florian J. Kiwit; Bernhard Jobst; Andre Luckow; Carlos A. Riofrío,,,ai4mat2026iclr.txt
+6,2026,paper,Hierarchy-Guided Topology Latent Flow for Molecular Graph Generation,Urvi Awasthi; Alexander Arjun Lobo; Leonid Zhukov,,,ai4mat2026iclr.txt
+6,2026,paper,NMIRacle: Multi-modal Generative Molecular Elucidation from IR and NMR Spectra,Federico Ottomano; Yingzhen Li; Alex M Ganose,,,ai4mat2026iclr.txt
+6,2026,paper,Optimizing Materials With CliqueFlowmer,Jakub Grudzien Kuba; Benjamin Kurt Miller; Sergey Levine; Pieter Abbeel,,,ai4mat2026iclr.txt
+6,2026,paper,Solvaformer: Unified Geometric Learning for Solubility-Aware Automated Synthesis,Jonathan Broadbent; Michael Bailey; Mingxuan Li; Abhishek Paul; Louis de Lescure; Paul Chauvin; Lorenzo Kogler Anele; Yasser Jangjou; Sven Jager,,,ai4mat2026iclr.txt
+6,2026,paper,FragmentFlow: Scalable Transition State Generation for Large Molecules,Ron Shprints; Peter Holderrieth; Juno Nam; Rafael Gomez-Bombarelli; Tommi Jaakkola,,,ai4mat2026iclr.txt
+6,2026,paper,Feedback and Representation Learning for Machine Learning in Materials Science?,Swami Sankaranarayanan; Pascal Friederich,,,ai4mat2026iclr.txt
+6,2026,paper,Predicting new research directions in materials science using large language models and concept graphs,Thomas Marwitz; Alexander Colsmann; Ben Breitung; Christoph Brabec; Christoph Kirchlechner; Eva Blasco; Gabriel Cadilha Marques; Horst Hahn; Michael Hirtz; Pavel A. Levkin; Yolita M. Eggeler; Tobias Schlöder; Pascal Friederich,,,ai4mat2026iclr.txt
+6,2026,session,Talks and panels,,,,ai4mat2026iclr.txt
+6,2026,talk,Feedback Learning with Few Data Samples in Scientific Applications,Kyunghyun Cho,Talks and panels,,ai4mat2026iclr.txt
+6,2026,talk,Scientific AI Beyond the Chatbot Era,Swami Sankaranarayanan,Talks and panels,,ai4mat2026iclr.txt
+6,2026,talk,Simulation-based inference for biophysics,Pilar Cossio,Talks and panels,,ai4mat2026iclr.txt
+6,2026,session,Organizers,,,,ai4mat2026iclr.txt
+6,2026,talk,Organizing committee,Santiago Miret (organizer); Defne Circi (organizer); N M Anoop Krishnan (organizer); Emily Jin (organizer); Mohamad Moosavi (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2026iclr.txt
+7,2026,session,Organizers,,,,ai4mat2026neurips.txt
+7,2026,talk,Organizing committee,Santiago Miret (organizer); Mara Schilling-Wilhelmi (organizer); N M Anoop Krishnan (organizer); Vijay K Narasimhan (organizer); Stefano Martiniani (organizer),Organizers,,ai4mat2026neurips.txt

@@ -167,3 +167,44 @@ edition,year,kind,title,people,session,track,programme
 5,2024,panel,Panel Discussion: Rethinking fairness in the era of large language models,Hoda Heidari; Sanmi Koyejo; Jessica Schrouff; Alexander D'Amour; Seth Lazar,Talks and panels,,afc2024.txt
 5,2024,session,Organizers,,,,afc2024.txt
 5,2024,talk,Organizing committee,Awa Dieng (organizer); Miriam Rateike (organizer); Jamelle Watson-Daniels (organizer); Golnoosh Farnadi (organizer); Nando Fioretto (organizer),Organizers,,afc2024.txt
+6,2026,paper,Long-term Fairness with Selective Labels,Giovani Valdrighi; Isabel Valera; Marcos M. Raimundo,,,afc2026.txt
+6,2026,paper,Fairness Failure Modes of Multimodal LLMs,Canyu Chen; Anglin Cai; Joan Nwatu; Jianshu Zhang; Yale Li; Han Liu; Jessica Hullman; Rada Mihalcea; Kathleen McKeown; Manling Li,,,afc2026.txt
+6,2026,paper,Evaluating black-box vulnerabilities with Wasserstein-constrained data perturbations,Adriana Laurindo Monteiro; Jean-Michel Loubes,,,afc2026.txt
+6,2026,paper,Probing Implicit Bias Risk Framing in Language Models,Rishi Kalra; Andrea Dhelpra; Seonglae Cho; Adriano Koshiyama,,,afc2026.txt
+6,2026,paper,"Operationalizing Fairness in Text-to-Image Models: A Survey of Bias, Fairness Audits and Mitigation Strategies",Megan Smith; Venkatesh Thirugnana Sambandham; Florian Richter; Matthias Uhl; Laura Crompton; Torsten Schön,,,afc2026.txt
+6,2026,paper,Distortion of AI Alignment Revisited: RLHF Is a Decent Utilitarian Aligner,Kazusato Oko; Annie S Ulichney; Nika Haghtalab; Han Bao,,,afc2026.txt
+6,2026,paper,Moral Preferences of LLMs Under Directed Contextual Influence,Phil Blandfort; Tushar Karayil; Urja Pawar; Alex McKenzie; Robert Graham; Dmitrii Krasheninnikov,,,afc2026.txt
+6,2026,paper,FairMed-VLM: Toward Equitable Medical Di- agnosis with Vision–Language Models,Zihao Chang; Ruixiang Zhu; Daochu Li; Chaozhi Geng; Siqi Chen,,,afc2026.txt
+6,2026,paper,GT-HarmBench: Benchmarking AI Safety Risks Through the Lens of Game Theory,Pepijn Cobben; X. Angelo Huang; Thao Amelia Pham; Isabel Dahlgren; Terry Jingchen Zhang; Zhijing Jin,,,afc2026.txt
+6,2026,paper,Automatically Finding Reward Model Biases,Atticus Wang; Iván Arcuschin; Arthur Conmy,,,afc2026.txt
+6,2026,paper,Robust AI Evaluation through Maximal Lotteries,Hadi Khalaf; Serena Lutong Wang; Daniel Halpern; Itai Shapira; Flavio du Pin Calmon; Ariel D. Procaccia,,,afc2026.txt
+6,2026,paper,Scalable Intersectional Bias Auditing in Vision-Language Models through Combinatorial Interaction Testing,Heejin Bin; Junyoung Choi; JangHyun Kim; Seungjae Kim; Shin Yoo,,,afc2026.txt
+6,2026,paper,Improving Fairness via Noise Injection in Vision Transformers,Qiaoyue Tang; Sepidehsadat Hosseini; Mengyao Zhai; Thibaut Durand; Greg Mori,,,afc2026.txt
+6,2026,paper,Mind the Gap: Evaluating Model- and Agentic-Level Vulnerabilities in LLMs with Action Graphs,Ilham Wicaksono; Zekun Wu; Rahul Patel; Theo King; Adriano Koshiyama; Philip Colin Treleaven,,,afc2026.txt
+6,2026,paper,Disparities in Negation Understanding Across Languages in Vision-Language Models,Charikleia Moraitaki; Skyler Pulling; Sarah Pan; Gwendolyn Flusche; Kumail Alhamoud; Marzyeh Ghassemi,,,afc2026.txt
+6,2026,paper,Mechanics of Bias and Reasoning: Interpreting the Impact of Chain-of-Thought Prompting on Gender Bias in LLMs,Edie Pearman; Sophia Osborne; Mira Kandlikar-Bloch; Mina Arzaghi; Florian Carichon; Golnoosh Farnadi,,,afc2026.txt
+6,2026,paper,Exposing Hidden Biases in Text-to-Image Models via Automated Prompt Search,Manos Plitsis; Giorgos Bouritsas; Vassilis Katsouros; Yannis Panagakis,,,afc2026.txt
+6,2026,paper,MEMORIES THAT DISCRIMINATE: DETECTING AND CORRECTING BIAS IN PERSONALIZED HIRING AGENTS,Himanshu Gharat; Himanshi Agrawal; Gourab K Patro,,,afc2026.txt
+6,2026,paper,"Persona Alchemy: Designing, Evaluating, and Implementing Psychologically-Grounded LLM Agents for Diverse Stakeholder Representation",Sola Kim; Dongjune Chang; Jieshu Wang,,,afc2026.txt
+6,2026,paper,Red Teaming the Rules: An Adversarial Approach to Legal Alignment,Rui-Jie Yew; Greg Demirchyan,,,afc2026.txt
+6,2026,paper,When AI Describes Race? Unveiling Racial Bias in Vision-Language Models in Brazilian People,Leodécio Braz da Silva Segundo; Marcos M. Raimundo,,,afc2026.txt
+6,2026,paper,Metanetworks as Regulatory Operators: Learning to Edit for Requirement Compliance,Ioannis Kalogeropoulos; Giorgos Bouritsas; Yannis Panagakis,,,afc2026.txt
+6,2026,paper,Differential Adjusted Parity for Learning Fair Representations,Bucher Sahyouni; Matthew James Vowels; Liqun Chen; Simon Hadfield,,,afc2026.txt
+6,2026,paper,Ads in AI Chatbots? An Analysis of How Large Language Models Navigate Conflicts of Interest,Addison J. Wu; Ryan Liu; Shuyue Stella Li; Yulia Tsvetkov; Thomas L. Griffiths,,,afc2026.txt
+6,2026,paper,OC-PRM: Overcredit-Contrastive Training for Precision-First Process Reward Models,Aakriti Agrawal; Souradip Chakraborty; Armin Saghafian; Nihal Sharma; Rizal Fathony; Nam H Nguyen; C. Bayan Bruss; Amrit Singh Bedi; Furong Huang,,,afc2026.txt
+6,2026,paper,Navigating the Rashomon Set: The Impact of Score Distributions and Decision Thresholds on Model Agreement,Giovani Valdrighi; Marcos M. Raimundo,,,afc2026.txt
+6,2026,paper,Lost in Simulation: LLM-Simulated Users are Unreliable Proxies for Human Users in Agentic Evaluations,Preethi Seshadri; Samuel Cahyawijaya; Ayomide Odumakinde; Sameer Singh; Seraphina Goldfarb-Tarrant,,,afc2026.txt
+6,2026,paper,Procedural Fairness Failures in RLHF from Preference Averaging,M P V S Gopinadh; Karthik Kamuju; Kummari Avinash; Muppana John Joshua; Srinivasa Raju Rudraraju,,,afc2026.txt
+6,2026,paper,Verifying Alignment Constraints Under Finite-Sample Uncertainty in Composite-Data Regimes,Blossom Metevier; Max Springer; Bohdan Turbal; Aleksandra Korolova,,,afc2026.txt
+6,2026,paper,Cross-Linguistic Failures and Disparities in LLM Medical Reasoning: Analyzing XMedBench and CrossMMLU Across Western and Non-Western Languages,Rehan Nazeem; Akira Hoque; Vedesh Ray Peddoddi; Tim Liu; Kevin Zhu,,,afc2026.txt
+6,2026,paper,THE PERSONALIZATION TRAP: HOW USER MEMORY ALTERS EMOTIONAL REASONING IN LLMS,Weijie Xu; Xi Fang; Yuchong Zhang; Stephanie Eckman; Scott Nickleach; Chandan K. Reddy,,,afc2026.txt
+6,2026,paper,State Space Models are Effective Sign Language Learners: Exploiting Phonological Compositionality for Vocabulary-Scale Recognition,Bryan Cheng; Austin Jin; Jasper Zhang,,,afc2026.txt
+6,2026,paper,SOMnibus: Recovering Underlying Sensitive Attributes with Self-Organizing Maps,Joseph Charles Bingham; Netanel Arussy; Dvir Aran,,,afc2026.txt
+6,2026,paper,MGDA-Decoupled: Geometry-Aware Multi-Objective Optimisation for DPO-based LLM Alignment,Andor Vári-Kakas; Ji Won Park; Natasa Tagasovska,,,afc2026.txt
+6,2026,paper,Learning to Be Fair: Modeling Fairness Dynamics by Simulating Moral-Based Multi-Agent Resource Allocation,Haiyan Feng; Yuqiao Du; Huacong Tang; Junjie Liao; Yipeng Kang; Mingjie Bi; Fangwei Zhong; Zhou Ziheng,,,afc2026.txt
+6,2026,paper,Towards Statistical Verification of Fairness in Agentic Alignment,Blossom Metevier; Max Springer; Bohdan Turbal; Aleksandra Korolova,,,afc2026.txt
+6,2026,paper,Red Teaming the Law: An Adversarial Approach to Legal Alignment,Rui-Jie Yew; Greg Demirchyan,,,afc2026.txt
+6,2026,paper,Reward-free Alignment for Conflicting Objectives,Peter Chen; Xiaopeng Li; Xi Chen; Tianyi Lin,,,afc2026.txt
+6,2026,paper,Inference-Time Reasoning Selectively Reduces Implicit Social Bias in Large Language Models,Molly Apsel; Michael Jones,,,afc2026.txt
+6,2026,session,Organizers,,,,afc2026.txt
+6,2026,talk,Organizing committee,Zeyu Tang (organizer); Prakhar Ganesh (organizer); Awa Dieng (organizer); Miriam Rateike (organizer); Jamelle Watson-Daniels (organizer); Golnoosh Farnadi (organizer); Jessica Schrouff (organizer); Sanmi Koyejo (organizer),Organizers,,afc2026.txt

@@ -118,3 +118,160 @@ edition,year,kind,title,people,session,track,programme
 4,2022,talk,Representation Learning to Integrate and Interpret Omics Data,Sara Masarone,Talks and panels,,lmrl2022.txt
 4,2022,session,Organizers,,,,lmrl2022.txt
 4,2022,talk,Organizing committee,Elizabeth Wood (organizer); Adji Bousso Dieng (organizer); Aleksandrina Goeva (organizer); Alex X Lu (organizer); Anshul Kundaje (organizer); Chang Liu (organizer); Debora Marks (organizer); Ed Boyden (organizer); Eli N Weinstein (organizer); Lorin Crawford (organizer); Mor Nitzan (organizer); Rebecca Boiarsky (organizer); Romain Lopez (organizer); Tamara Broderick (organizer); Ray Jones (organizer); Wouter Boomsma (organizer); Yixin Wang (organizer); Stephen Ra (organizer),Organizers,,lmrl2022.txt
+5,2025,paper,Phyla: Towards A Foundation Model For Phylogenetic Inference,Andrew Shen; Yasha Ektefaie; Lavik Jain; Maha Farhat; Marinka Zitnik,,,lmrl2025.txt
+5,2025,paper,To Bin or not to Bin: Alternative Representations of Mass Spectra,Niek de Jonge; Justin van der Hooft; Daniel Probst,,,lmrl2025.txt
+5,2025,paper,Towards Interpretable Protein Structure Prediction with Sparse Autoencoders,Nithin Parsan; David Yang; John Jingxuan Yang,,,lmrl2025.txt
+5,2025,paper,END-TO-END INTERPRETABLE GRAPH LEARNING FOR PATIENT CLASSIFICATION,Maria Boulougouri; Mohan Vamsi Nallapareddy; Pierre Vandergheynst,,,lmrl2025.txt
+5,2025,paper,Learning a mechanical growth model of flower morphogenesis,Argyris Zardilis; Alexandra Budnikova; Henrik Jönsson,,,lmrl2025.txt
+5,2025,paper,CardioPRIME: Cardiovascular Physiological Representation Integration With Multimodal Embeddings,Zachary Levine; Hagai Rossman; Eran Segal,,,lmrl2025.txt
+5,2025,paper,Multi-Modal Disentanglement of Spatial Transcriptomics and Histopathology Imaging,Hassaan Maan; Zongliang Ji; Elliot Sicheri; Tiak Tan; Alina Selega; Ricardo Gonzalez; Rahul G. Krishnan; BO Wang; Kieran Campbell,,,lmrl2025.txt
+5,2025,paper,Weakly Supervised Latent Variable Inference of Proximity Bias in CRISPR Gene Knockouts from Single-Cell Images,Aditya Ravuri; Kristina Ulicna; Jana Osea; Konstantin Donhauser; Jason Hartford,,,lmrl2025.txt
+5,2025,paper,From Medical Literature to Predictive Features: An Evidence-based Knowledge Graph Approach,Donghee Choi; Antoine Lain; Joram Posma; Mark Kozdoba; Binyamin Perets; Shie Mannor,,,lmrl2025.txt
+5,2025,paper,Curly Flow Matching for Learning Non-gradient Field Dynamics,Katarina Petrović; Lazar Atanackovic; Kacper Kapusniak; Michael Bronstein; Joey Bose; Alexander Tong,,,lmrl2025.txt
+5,2025,paper,Universally Applicable And Tunable Graph-Based Coarse-Graining For Machine Learning Force Fields,Christoph Brunken; Sebastien Boyer; Mustafa Omar; Martin Maarand; Olivier Peltre; Solal Attias; Bakary Diallo; Anastasia Markina; Olaf Othersen; Oliver Bent,,,lmrl2025.txt
+5,2025,paper,Generalized Representation Learning for Multimodal Histology Imaging Data Through Vision-Language Modeling,Jacob Leiby; Alexandro Trevino; Aaron Mayer; Zhenqin Wu; Dokyoon Kim; Zhi Huang,,,lmrl2025.txt
+5,2025,paper,Extending Prot2Token: Aligning Protein Language Models for Unified and Diverse Protein Prediction Tasks,Pourmirzaei; Ye Han; Farzaneh Esmaili; Mohammadreza Pourmirzaeioliaei; Salhuldin Alqarghuli; Kai Chen; Dong Xu,,,lmrl2025.txt
+5,2025,paper,Interpretable Self-Supervised Prototype Learning for Single-Cell Transcriptomics,Fatemeh S. Hashemi G; Till Richter; Alejandro Tejada Lapuerta; Lennard Halle; Mohammad Lotfollahi; Fabian Theis,,,lmrl2025.txt
+5,2025,paper,Large Language Model is Secretly a Protein Sequence Optimizer,Yinkai Wang; Jiaxing He; Yuanqi Du; Xiaohui Chen; Jianan Li; Liping Liu; Xiaolin Xu; Soha Hassoun,,,lmrl2025.txt
+5,2025,paper,STATE-SPACE-LIKE MODELS TO CALL COPY NUMBERS,Ellen Visscher; Christopher Yau,,,lmrl2025.txt
+5,2025,paper,DiffGraphTrans: A Differential Attention-Based Approach for Extracting Meaningful Features of Drug Combinations,Bingzheng Wu; QI Wang,,,lmrl2025.txt
+5,2025,paper,GRASP: GRAph-Structured Pyramidal Whole Slide Image Representation,Ali Khajegili Mirabadi; Graham Archibald; Amirali Darbandsari; Alberto Contreras-Sanz; Ramin Nakhli; Maryam Asadi; Allen Zhang; Blake Gilks; Peter Black; Gang Wang; Hossein Farahani; Ali Bashashati,,,lmrl2025.txt
+5,2025,paper,Interpreting and Steering Protein Language Models through Sparse Autoencoders,Edith Natalia Villegas Garcia; Alessio ansuini,,,lmrl2025.txt
+5,2025,paper,Tensor-DTI: Enhancing Biomolecular Interaction Prediction with Contrastive Embedding Learning,Manel Gil-Sorribes; Alvaro Ciudad Serrano; Alexis Molina,,,lmrl2025.txt
+5,2025,paper,Simulation-Free Structure Learning For Stochastic Dynamics,Noah El Rimawi-Fine; Adam Stecklov; Lucas Nelson; Alexander Tong; Mathieu Blanchette; Stephen Zhang; Lazar Atanackovic,,,lmrl2025.txt
+5,2025,paper,"From Mechanistic Interpretability to Mechanistic Biology: Training, Evaluating, and Interpreting Sparse Autoencoders on Protein Language Models",Etowah Adams; Liam Bai; Minji Lee; Yiyang Yu; Mohammed AlQuraishi,,,lmrl2025.txt
+5,2025,paper,Self-supervised Learning for Encoding Between-Subject Information in Clinical EEG,Sam Gijsen; Kerstin Ritter,,,lmrl2025.txt
+5,2025,paper,2DE: a probabilistic method for differential expression across niches in spatial transcriptomics data,Nathan Levy; Florian Ingelfinger; Artemii Bakulin; Giacomo Cinnirella; Pierre Boyeau; Can Ergen; Nir Yosef,,,lmrl2025.txt
+5,2025,paper,Sampling Protein Language Models for Functional Protein Design,Jeremie Theddy Darmawan; Yarin Gal; Pascal Notin,,,lmrl2025.txt
+5,2025,paper,Character-level Tokenizations as Powerful Inductive Biases for RNA Foundational Models,Adrian Morales-Pastor; Raquel Vázquez-Reza; Miłosz Wieczór; Clàudia Valverde; Manel Gil-Sorribes; Bertran Miquel-Oliver; Alvaro Ciudad Serrano; Alexis Molina,,,lmrl2025.txt
+5,2025,paper,SOAPI: Siamese-guided generation of Off-Target-Avoiding Protein Interactions,Sophia Vincoff; Oscar Davis; Alexander Tong; Joey Bose; Pranam Chatterjee,,,lmrl2025.txt
+5,2025,paper,PETIMOT: A Novel Framework for Inferring Protein Motions from Sparse Data Using SE(3)-Equivariant Graph Neural Networks,Valentin Lombard; Sergei Grudinin; Elodie Laine,,,lmrl2025.txt
+5,2025,paper,MeMDLM: De Novo Membrane Protein Design with Property-Guided Discrete Diffusion,Shrey Goel; Vishrut Thoutam; Edgar M. Marroquin; Aaron Gokaslan; Arash Firouzbakht; Sophia Vincoff; Volodymyr Kuleshov; Huong Kratochvil; Pranam Chatterjee,,,lmrl2025.txt
+5,2025,paper,Benchmarking and optimizing organism wide single-cell RNA alignment methods,Javier Díaz-Mejía; Elias Williams; Octavian Focsa; Dylan Mendonca; Swechha Singh; Brendan Innes; Samuel Cooper,,,lmrl2025.txt
+5,2025,paper,Implicit Neural Representations of Molecular Vector-Valued Functions,Jirka Lhotka; Daniel Probst,,,lmrl2025.txt
+5,2025,paper,On multi-scale Graph Representation Learning,Christian Koke; Dominik Schnaus; Yuesong Shen; Abhishek Saroha; Marvin Eisenberger; Bastian Rieck; Michael Bronstein; Daniel Cremers,,,lmrl2025.txt
+5,2025,paper,Multi-Modal Representation learning for molecules,Muhammad Arslan Masood; Markus Heinonen; Samuel Kaski,,,lmrl2025.txt
+5,2025,paper,Integrating Protein Language Model and Active Learning for Few-Shot Viral Variant Detection,Marian Huot; Dianzhuo Wang; Jiacheng Liu; Eugene Shakhnovich,,,lmrl2025.txt
+5,2025,paper,muPPIt: De Novo Generation of Mutant-Specific Peptide Binders via Conditional Uniform Discrete Diffusion,Tong Chen; Pranam Chatterjee,,,lmrl2025.txt
+5,2025,paper,Identifying Critical Phases for Disease Onset with Sparse Haematological Biomarkers,Andrea Zerio; Maya Bechler-Speicher; Tine Jess; Aleksejs Sazonovs,,,lmrl2025.txt
+5,2025,paper,Towards Protein Sequence & Structure Co-Design with Multi-Modal Language Models,Stephen Lu; Jiarui Lu; Hongyu Guo; Jian Tang,,,lmrl2025.txt
+5,2025,paper,Leveraging Transfer Learning and Multimodal Foundation Models for Antibiotic Discovery Against Data-Scarce Escherichia coli Strains,Sugitha Janarthanan; Gen Zhou; Yan Li; Zihao Jing; Pingzhao Hu,,,lmrl2025.txt
+5,2025,paper,AI-Powered Virtual Tissues from Spatial Proteomics for Clinical Diagnostics and Biomedical Discovery,Johann Wenckstern; Eeshaan Jain; Kiril Vasilev; Matteo Pariset; Andreas Wicki; Gabriele Gut; Charlotte Bunne,,,lmrl2025.txt
+5,2025,paper,Fractional Brownian Bridges for Aligned Data,Gabriel Nobis; Arina Belova; Maximilian Springenberg; Rembert Daems; Christoph Knochenhauer; Manfred Opper; Tolga Birdal; Wojciech Samek,,,lmrl2025.txt
+5,2025,paper,MODIS: Multi-Omics Data Integration for small and unpaired datasets,Daniel Lepe-Soltero; Thierry Artières; Anaïs Baudot; Paul Villoutreix,,,lmrl2025.txt
+5,2025,paper,Boosting Protein Graph Representations through Static-Dynamic Fusion,Pengkang Guo; Bruno Correia; Pierre Vandergheynst; Daniel Probst,,,lmrl2025.txt
+5,2025,paper,LANTERN: Leveraging Large Language Models And Transformer For Enhanced Molecular Interaction,Cong Nga ha; PhucPhamHuyThien; Truong-Son Hy,,,lmrl2025.txt
+5,2025,paper,Exploring Query-to-reference Mapping Challenges for Automated Single-Cell Atlas-based Diagnostics,Francesco Craighero; Davide Maspero; Laura Jiménez-Gracia; Sergio Aguilar-Fernández; Maria Boulougouri; Juan Nieto; Holger Heyn,,,lmrl2025.txt
+5,2025,paper,moPPIt: De Novo Generation of Motif-Specific Peptide Binders via Conditional Uniform Discrete Diffusion,Tong Chen; Yinuo Zhang; Zachary Quinn; Pranam Chatterjee,,,lmrl2025.txt
+5,2025,paper,Interpretable Enzyme Function Prediction via Residue-Level Detection,Zhao Yang; Bing Su; Jiahao Chen; Ji-Rong Wen,,,lmrl2025.txt
+5,2025,paper,Benchmarking Sample Representations from Single-Cell Data: Metrics for Biologically Meaningful Embeddings,Vladimir Shitov; Mohammad Moghareh Dehkordi; Malte Luecken,,,lmrl2025.txt
+5,2025,paper,Learning to Predict Ensembles of Protein Conformations from Molecular Dynamics Simulation Trajectories,Bongjin Koo; Patrick Jiang; Soumya Dutta; I. Can Kazan; Banu Ozkan; Paul Kim; Abhishek Singharoy; Tristan Bepler,,,lmrl2025.txt
+5,2025,paper,Decision Tree Induction with Dynamic Feature Generation: A Framework for Interpretable DNA Sequence Analysis,Nicolas Huynh; Krzysztof Kacprzyk; Ryan Sheridan; David Bentley; Mihaela van der Schaar,,,lmrl2025.txt
+5,2025,paper,Using Autoregressive-Transformer Model for Protein-Ligand Binding Site Prediction,Pourmirzaei; Salhuldin Alqarghuli; Farzaneh Esmaili; Mohammadreza Pourmirzaeioliaei; Mohsen Rezaei; Dong Xu,,,lmrl2025.txt
+5,2025,paper,Out-of-distribution evaluations of channel agnostic masked autoencoders in fluorescence microscopy,Christian John Hurry; Jinjie Zhang; Olubukola Ishola; Emma Slade; Cuong Nguyen,,,lmrl2025.txt
+5,2025,paper,Bridging scales between chemical space and behavioral phenotype,Adrien Jouary; J. Miguel Mata; Dean Rance; Gonzalo de Polavieja; Christian Machens; Michael B. Orger,,,lmrl2025.txt
+5,2025,paper,Leveraging State Space Models in Long Range Genomics,Matvei Popov; Aymen Kallala; Anirudha Ramesh; Narimane Hennouni; Shivesh Khaitan; Rick Gentry; Alain-Sam Cohen,,,lmrl2025.txt
+5,2025,paper,Task-Driven Graph Neural Network Pre-Training: A Path to Robust EEG Representations in Motor Planning,Federico Nardi; Jinpei Han; Aldo Faisal; Shlomi Haar,,,lmrl2025.txt
+5,2025,paper,Metalorian: De Novo Generation of Heavy Metal-Binding Peptides with Classifier-Guided Diffusion Sampling,Yinuo Zhang; Divya Srijay; Pranam Chatterjee,,,lmrl2025.txt
+5,2025,paper,Transformers trained on proteins can learn to attend to Euclidean distance,Isaac Ellmen; Constantin Schneider; Matthew I. J. Raybould; Charlotte Deane,,,lmrl2025.txt
+5,2025,paper,Cellular-Guided Graph Generative Model,Yiming Huang; Tolga Birdal,,,lmrl2025.txt
+5,2025,paper,Unsupervised Deep Disentangled Representation of Single-Cell Omics with DRVI,Amir Ali Moinfar; Fabian Theis,,,lmrl2025.txt
+5,2025,paper,Ligand-Conditioned Binding Site Prediction Using Contrastive Geometric Learning,Lisa Schneckenreiter; Sohvi Luukkonen; Lukas Friedrich; Daniel Kuhn; Günter Klambauer,,,lmrl2025.txt
+5,2025,paper,Unsupervised Whole-Genome Representation Learning Captures Bacterial Phenotypes,Cameron Dufault; Alan Moses,,,lmrl2025.txt
+5,2025,paper,Spatially-Informed Sampling Enables Accurate Prediction of Large-Scale Mutational Effects,Maxime Basse; Dianzhuo Wang; Eugene Shakhnovich,,,lmrl2025.txt
+5,2025,paper,Beyond Schrödinger Bridges: A Least-Squares Approach for Learning Stochastic Dynamics with Unknown Volatility,Renato Berlinghieri; Yunyi Shen; Tamara Broderick,,,lmrl2025.txt
+5,2025,paper,Roll-AE: A Spatiotemporal Invariant Autoencoder for Uncovering Neuronal Electrophysiological Patterns,Tommaso Dreossi; Rounak Dey; Emily Fox; Daphne Koller,,,lmrl2025.txt
+5,2025,paper,Latent Representation Encoding and Multimodal Biomarkers for Post-Stroke Speech Assessment,Giulia Sanguedolce; Dragos-Cristian Gruia; Patrick Naylor; Fatemeh Geranmayeh,,,lmrl2025.txt
+5,2025,paper,Delta ECG: A Genetic Perspective,Zachary Levine; Hagai Rossman; Eran Segal,,,lmrl2025.txt
+5,2025,paper,Target localization in cell-based image analysis and disease diagnosis,Noman Saffat Sajid; Md. Shahriar Karim,,,lmrl2025.txt
+5,2025,paper,Guided Generation of B-cell Receptors with Conditional Walk-Jump Sampling,Taylor Joren; Sarah Robinson; Homa MohammadiPeyhani; Sai Pooja Mahajan; Edith Lee; Stephen Lillington; Qixin Bei; Saeed Saremi; Jae Hyeon Lee; Richard Bonneau; Isidro Hotzel; Vladimir Gligorijevic; Simon Kelow; Nathan Frey,,,lmrl2025.txt
+5,2025,paper,RxRx3-core: Benchmarking drug-target interactions in high-content microscopy,Oren Kraus; Federico Comitani; Kian Kenyon-Dean; John Urbanik; Lakshmanan Arumugam; Saber Saberian; Cas Wognum; Safiye Celik; Imran Haque,,,lmrl2025.txt
+5,2025,paper,Mutagenic: An Embedding-Based Approach to Protein Masking for Functional Redesign,Robin Pan; Richard Zhu; Vihan Lakshman; Fiona Qu,,,lmrl2025.txt
+5,2025,paper,Transformer-Based Integrative Patient Representations from Single-Cell RNA Data,Benedikt von Querfurth; Johannes Lohmöller; Jan Pennekamp; Tore Bleckwehl; Rafael Kramann; Klaus Wehrle; Sikander Hayat,,,lmrl2025.txt
+5,2025,paper,CellCLIP - Learning Perturbation Effects in Cell Painting via Text-Guided Contrastive Learning,MingYu Lu; Ethan Weinberger; Su-In Lee,,,lmrl2025.txt
+5,2025,paper,NOLAN: CONSTRUCTING GRAPH REPRESENTATION OF TISSUE STRUCTURE WITH SELF-SUPERVISED LEARNING,Artemii Bakulin; Nathan Levy; Can Ergen; Jonas Maaskola; Nir Yosef,,,lmrl2025.txt
+5,2025,paper,Omni-Mol: Exploring Universal Convergent Space for Omni-Molecular Tasks,Hu Chengxin; Hao Li; Yihe Yuan; Zezheng Song; Haixin Wang,,,lmrl2025.txt
+5,2025,paper,GluFormer: Learning Generalizable Representations from Continuous Glucose Monitoring Data,Guy Lutsker; Gal Sapir; Smadar Shilo; Jordi Merino; Anastasia Godneva; Jerry Greenfield; Dorit Samocha-Bonet; Raja Dhir; Francisco Gude; Shie Mannor; Eli Meirom; Gal Chechik; Hagai Rossman; Eran Segal,,,lmrl2025.txt
+5,2025,paper,Representation Learning for Distributional Perturbation Extrapolation,Julius von Kügelgen; Xinwei Shen; Jakob Ketterer; Nicolai Meinshausen; Jonas Peters,,,lmrl2025.txt
+5,2025,paper,Adaptive Discrete Tokenization of Electrocardiograms for Clinical Applications,Rohan Banerjee; Jacques Delfrate; Robert Avram,,,lmrl2025.txt
+5,2025,paper,Towards Representation Learning for Phenotyping beyond Animal Pose Estimation,Takatomi Kubo; Nina Nakajima; Nanako Miyai; Midori Osaki; Suzuka Higashitsutsumi,,,lmrl2025.txt
+5,2025,paper,Bridging Sequence and Kinetics: Utilizing Multi-scale Representations for Genome-Scale Metabolic Models,Rana Ahmed Barghout; Lya Chinas Serrano; Zhiqing Xu; Benjamin M Sanchez; Radhakrishnan Mahadevan,,,lmrl2025.txt
+5,2025,paper,"Non-invasive, label-free biochemical imaging of intact cerebral organoids via deep learning-enhanced Raman microspectroscopy",Dimitar Georgiev; Ruoxiao Xie; Mauricio Barahona; Molly Stevens,,,lmrl2025.txt
+5,2025,paper,Flexible Models of Functional Annotations to Variant Effects using Accelerated Linear Algebra,Alan Amin; Andres Potapczynski; Andrew Gordon Wilson,,,lmrl2025.txt
+5,2025,paper,Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction,Ruben Weitzman; Peter Mørch Groth; Aoi Otani; Debora Marks; Yarin Gal; Pascal Notin,,,lmrl2025.txt
+5,2025,paper,Hierarchical Mixture of Topological Experts for Molecular Property Prediction,Kiwoong Yoo; Jaewoo Kang,,,lmrl2025.txt
+5,2025,session,Talks and panels,,,,lmrl2025.txt
+5,2025,talk,"A pretrained SCVI model for 60,000 drug perturbation experiments in 100 million cells",Valentine Svensson,Talks and panels,,lmrl2025.txt
+5,2025,talk,Metabolically Constrained Neural Networks for Bioprocess Optimization,Remy Kusters,Talks and panels,,lmrl2025.txt
+5,2025,session,Organizers,,,,lmrl2025.txt
+5,2025,talk,Organizing committee,Kristina Ulicna (organizer); Rebecca Boiarsky (organizer); Eeshaan Jain (organizer); Till Richter (organizer); Giovanni Palla (organizer); Jason Hartford (organizer); Oren Kraus (organizer); Aleksandrina Goeva (organizer); Charlotte Bunne (organizer); Fabian Theis (organizer),Organizers,,lmrl2025.txt
+6,2026,paper,Hierarchical Multi-Scale Modeling of Absolute Binding Affinity in Protein Complexes,Dongyun Kim; Soorin Yim; Sungjoon Park; Kiwoong Yoo; Kyungwook Lee; Doyeong Hwang; Soonyoung Lee; Jongseong Jang; Kiyoung Kim,,,lmrl2026.txt
+6,2026,paper,Towards Cross-Sample Alignment for Multi-Modal Representation Learning in Spatial Transcriptomics,Justina Dai; Kalin Nonchev; Viktor Koelzer; Gunnar Ratsch,,,lmrl2026.txt
+6,2026,paper,pCoMole: Pareto-Constrained Molecule Editing with Discrete Flows,Tong Chen; Maximilian Holsman; Lin Zhao; Yinuo Zhang; Pranam Chatterjee,,,lmrl2026.txt
+6,2026,paper,Geometric Fragility in Alzheimer's Disease: Probing the Loss of Hippocampal Hierarchical Abstraction via Contrastive Point Cloud Modeling,Yiquan Wang; Yuhan Chang; Jialin Zhang; Minnuo Cai; Jiayao Yan; Hongtian Zhao; Alzheimer's Disease Neuroimaging Initiative,,,lmrl2026.txt
+6,2026,paper,A Geometric Perspective on Zero-Shot Variant Effect Prediction Across the Central Dogma,César Miguel Valdez Córdova; Aaron Wenteler,,,lmrl2026.txt
+6,2026,paper,How Far Can LLMs Go On Cognitive Health Prediction? A Study On EMA Data,Sambit Mukherjee; Anthony Fu; Kai Zhao; Yang Ren; Dezhi Wu; Chih-Hsiang Yang,,,lmrl2026.txt
+6,2026,paper,Spatial Autocorrelation Predicts Cross-Modal Learnability: A Systematic Benchmark of Metabolite Prediction from Gene Expression,Maiia Shulman; Anastasia Litinetskaya; Eirini Giannakoulia; Fabian Theis,,,lmrl2026.txt
+6,2026,paper,Graph Set Transformer: Learning Graph Representations with Set Context,Daniel Probst; Jose Eduardo Escrig Molina,,,lmrl2026.txt
+6,2026,paper,Protein generation with embedding learning for motif diversification,Kevin Michalewicz; Chen Jin; Philip Alexander Teare; Tom Diethe; Mauricio Barahona; Barbara Bravi; Asher Mullokandov,,,lmrl2026.txt
+6,2026,paper,Higher-order grammar representations for molecular generation and learning,Yiming Huang; Yujie Zeng; Vijay Prakash Dwivedi; Simone Foti; Jianmin Wang; Jure Leskovec; Tolga Birdal,,,lmrl2026.txt
+6,2026,paper,Incorporating contextual information into KGWAS for interpretable GWAS discovery,Cheng Jiang; Brady Ryan; Megan Crow; Kipper Fletez-Brant; Kashish Doshi; Sandra Melo; Kexin Huang; Burkhard Hoeckendorf; Heming Yao; David Richmond,,,lmrl2026.txt
+6,2026,paper,On The Robustness of scRNA-seq Foundation Models for Plants Under Cross-Domain Experimental Shift,Manuel Fernández Burda; Rodrigo Bonazzola; Georgina Stegmayer; Enzo Ferrante; Diego H Milone,,,lmrl2026.txt
+6,2026,paper,Reading TEA leaves for de novo protein design,Lorenzo Pantolini; Janani Durairaj,,,lmrl2026.txt
+6,2026,paper,Are Vision Foundation Models foundational for electron microscopy image segmentation?,Caterina Fuster-Barceló; Virginie Uhlmann,,,lmrl2026.txt
+6,2026,paper,Methylation-Aware Embedding Geometry Emerges from Bisulfite Pretraining in DNA Language Models,Jiajie Xiao; Salwan Butrus; Nathan Hunkapiller,,,lmrl2026.txt
+6,2026,paper,GeneGrad: Gene-Specific Geometric Gradients for Cell Fate Prediction in Single-Cell Transcriptomics,Shupeng Luxu; Rong Ma,,,lmrl2026.txt
+6,2026,paper,Hiding in Plain Sight: Visible Gene Correlations Undermine Single-Cell Representations,Alon Hacohen; Joseph Charles Bingham; Binyamin Perets; Dvir Aran,,,lmrl2026.txt
+6,2026,paper,From Static to Dynamic: Inferring Protein Dynamics from Structure and Language Embeddings,Arthur Monnier; Pengkang Guo; Bruno Correia; Pierre Vandergheynst,,,lmrl2026.txt
+6,2026,paper,TripleThreat: Benchmarking Functional Sensitivity in Protein Representations with Paralog-Ortholog Triplets,Mohini K. Misra; Gowri Nayar; Emma Lundberg; Russ B Altman,,,lmrl2026.txt
+6,2026,paper,Deep Learning for BioImaging: What Are We Learning?,Ivan Svatko; Maxime Sanchez; Ihab Bendidi; Gilles Cottrell; Auguste Genovesio,,,lmrl2026.txt
+6,2026,paper,Efficient Cell Painting Image Representation Learning via Cross-Well Aligned Masked Siamese Network,PinJui Huang; Yu-Hsuan Liao; Soo Heon Kim; Noseong Park; Park Jong Bae; Dongmyung Shin,,,lmrl2026.txt
+6,2026,paper,Learning Dynamic Protein Representations at Scale with Distograms,Nicolas Portal; Wissam Karroucha; Vincent Mallet; Massimiliano Bonomi,,,lmrl2026.txt
+6,2026,paper,Mechanistic Interpretability of Antibody Language Models Using SAEs,Rebonto Haque; Oliver M. Turnbull; Anisha Parsan; Nithin Parsan; John Jingxuan Yang; Charlotte Deane,,,lmrl2026.txt
+6,2026,paper,Trajectory-conditioned reconstruction of single-cell expression suggests regulatory programs,Wenjie Fan; Antonio Orvieto; Manfred Claassen,,,lmrl2026.txt
+6,2026,paper,From Words to Amino Acids: Does the Curse of Depth Persist?,Aleena Siji; Amir Mohammad Karimi Mamaghan; Ferdinand Kapl; Tobias Höppe; Emmanouil Angelis; Andrea Dittadi; Maurice Brenner; Michael Heinzinger; Karl Henrik Johansson; Kaitlin Maile; Johannes von Oswald; Stefan Bauer,,,lmrl2026.txt
+6,2026,paper,Learning Continuous Morphological Trajectories via Latent Principal Curves,Sebastian Magana; Wenjun Zhao; Khanh Dao Duc,,,lmrl2026.txt
+6,2026,paper,Beyond Motif Localization: Probing Rule-Level Signals in Synthetic Genomic Grammars,Ramu Lakshmanan; Rafael Peres Da Silva; Niranjan Nagarajan,,,lmrl2026.txt
+6,2026,paper,Hierarchical Multi-Omic CLIP for Missing-Modality Imputation & Transfer Learning in Blood Cancers,Leonardo P.A. Biral; Dennis Owusu; Sandeep Dave,,,lmrl2026.txt
+6,2026,paper,Enigma: An Efficient Model for Deciphering Regulatory Genomics,Andrew J Jung; Alice J. GAO; Vivian Chu; Leo J Lee; Brendan Frey,,,lmrl2026.txt
+6,2026,paper,JUST ADD STRUCTURE: PROTEIN LANGUAGE MODELS COMBINED WITH STRUCTURAL EQUIVARIANCE EXCEL AT PROTEIN TASKS,Qurat ul ain; Charlotte Deane; Yee Whye Teh; Carlos Outeiral; Matteo Cagiada,,,lmrl2026.txt
+6,2026,paper,Multimodal Manifold Learning for Clonally Constrained Trajectory Inference,Irene Bonafonte Pardàs; Myriam Lizotte; Guy Wolf; Benjamin Schubert,,,lmrl2026.txt
+6,2026,paper,EVA-RNA: A Scaling Cross-Species Transcriptomic Foundation Models for Immunology & Inflammation,Aziz Fouché; Yannis Cattan; Charlotte Claye; Matthew Corney; Pierre Marschall; Karim El Kanbi; Julien Duquesne,,,lmrl2026.txt
+6,2026,paper,Generating a Novel Dataset for Mechanisms of Drug-Induced Toxicity using LLM-supported tools,Sara Masarone; Alex Beeson; Katie Victoria Beckwith; Matthew Mason; Thomas Clelford; Arran Willmott; Giovanni Montana; Layla Hosseini-Gerami,,,lmrl2026.txt
+6,2026,paper,A Comprehensive Benchmark of Batch Integration Methods for Spatial Transcriptomics Using a Large-Scale Cancer Atlas,Liam Ludington; Xavier Sécheresse; Khalil Ouardini; Regis Loeb; Vincent Cabeli; Omar Darwiche Domingues; Arthur Pignet,,,lmrl2026.txt
+6,2026,paper,A Forecasting Benchmark of Large-Scale Neural Populations during Task-Driven Behavior,Giuliano Costa; Petru Manescu,,,lmrl2026.txt
+6,2026,paper,Rewriting protein alphabets with language models,Lorenzo Pantolini; Gabriel Studer; Laura Engist; Ieva Pudžiuvelytė; Florian Pommerening; Andrew Mark Waterhouse; Stefan Bienert; Gerardo Tauriello; Martin Steinegger; Torsten Schwede; Janani Durairaj,,,lmrl2026.txt
+6,2026,paper,What information is preserved in latent cell embeddings? A Benchmark for Single-Cell Reconstruction,Xiaotong Fu; Dominik Klein; Alessandro Palma; Egor Antipov; Alejandro Tejada Lapuerta; Fabian Theis,,,lmrl2026.txt
+6,2026,paper,Intermediate Layers Encode Optimal Biological Representations in Single-Cell Foundation Models,Vincenzo Yuto Civale; Roberto Semeraro; Andrew D. Bagdanov; Alberto Magi,,,lmrl2026.txt
+6,2026,paper,PepRePs: Peptide-Retargeted Phosphatases via Generative Language Models,Lauren Hong; Tai-Chen Ho; Yi-Shiuan Tseng; Sophia Vincoff; Tong Chen; Pohan chen; Pranam Chatterjee,,,lmrl2026.txt
+6,2026,paper,Learning Joint Morpho-Molecular Tissue Representations with a Multimodal Transformer,Adriano Martinelli; Bernd Illing; Isinsu Katircioglu; Alice Driessen; Fei Tang; Robert Berke; Raphael Gottardo; Marianna Rapsomaniki,,,lmrl2026.txt
+6,2026,paper,On the role of drug representations for single-cell perturbation modeling,Marco Pegoraro; Sanketh Vedula; Lion Halika; Michael M Danziger; Alexander Bronstein; Michal Rosen-Zvi,,,lmrl2026.txt
+6,2026,paper,AReUReDi: Annealed Rectified Updates for Refining Discrete Flows with Multi-Objective Guidance,Tong Chen; Yinuo Zhang; Sophia Vincoff; Pranam Chatterjee,,,lmrl2026.txt
+6,2026,paper,A Hierarchical Surface Graph Framework for Protein–Protein Binding Affinity Prediction,Sharmi Banerjee; Mostafa Karimi; Sukanya Sasmal; Jonah Noh; Pete Bowry; Tommi Jaakkola; Bella Dubrov; Shang Shang,,,lmrl2026.txt
+6,2026,paper,AtomSurf-PPI: Protein-Protein Docking with Geometric Deep Learning Representations,Yangyang Miao; Bruno Correia; Vincent Mallet,,,lmrl2026.txt
+6,2026,paper,TCR-EML: Explainable Model Layers for TCR-pMHC Prediction,Jiarui Li; Zixiang Yin; Zhengming Ding; Samuel J Landry; Ramgopal R. Mettu,,,lmrl2026.txt
+6,2026,paper,Generative Modeling of Protein Conformational Ensembles With Cryo-EM Density Map Diffusion,Jay Shenoy; Axel Levy; Miro A. Astore; Frederic P Poitevin; Sonya M Hanson; Gordon Wetzstein,,,lmrl2026.txt
+6,2026,paper,Interpretable AI Reasoning for the Identification of Vibrational Spectroscopic Markers of Acetaminophen Impurities,Kaio Anderson dos Santos Soares; Ludmilla da Silva Augusto; Roner Ferreira da Costa; Eveline Matias Bezerra,,,lmrl2026.txt
+6,2026,paper,"Entropy, Disagreement, and the Limits of Foundation Models in Genomics",Maxime Rochkoulets; Lovro Vrček; Mile Sikic,,,lmrl2026.txt
+6,2026,paper,TRUST-REGION SALIENCY-GUIDED LOCAL SEARCH FOR INTERPRETABLE SEQUENCE DESIGN AT FIXED EDIT BUDGETS,Sara E. Pour,,,lmrl2026.txt
+6,2026,paper,Agentic orchestration of drug discovery ML tools under partial observability,Sara Masarone; Katie Victoria Beckwith; Matthew Mason; Thomas Clelford; Layla Hosseini-Gerami,,,lmrl2026.txt
+6,2026,paper,mRNABench: A curated benchmark for mature mRNA property and function prediction,Ruian Shi; Taykhoom Dalal; Philip Fradkin; Divya Koyyalagunta; Simran Chhabria; Andrew J Jung; Cyrus L. Tam; Defne Ceyhan; Jessica Lin; Kaitlin U Laverty; Ilyes Baali; BO Wang; Quaid Morris,,,lmrl2026.txt
+6,2026,paper,Tracing Pharmacological Knowledge in Large Language Models,Basil Hasan Khwaja; Dylan Chen; Guntas Toor; Anastasiya Kuznetsova,,,lmrl2026.txt
+6,2026,paper,Learning image representation for limited cryo-EM data,Radosław Kuczbański; Wojciech Maciej Kozłowski; Lukas Frey; Konrad Karanowski; Mateusz Grzesiuk; Andrzej Rzepiela; Maciej Zieba,,,lmrl2026.txt
+6,2026,paper,ALPHASURF: ON-THE-FLY SURFACE COMPUTATIONS FOR PROTEIN REPRESENTATION LEARNING,Victor Gertner; Frederic Cazals; Vincent Mallet,,,lmrl2026.txt
+6,2026,paper,Sequence-context-aware decoding enables robust reconstruction of protein dynamics from crystallographic B-factors,Yiquan Wang; Minnuo Cai; Yahui Ma; Kai Wei,,,lmrl2026.txt
+6,2026,paper,Converting diffusions to flows accelerates sampling and suggests over-conditioning of co-folding models on sequence,Nele P Quast; Niklas Abraham; Aaron Schöne; Fergus Imrie; Matthew I. J. Raybould; Yee Whye Teh; Charlotte Deane,,,lmrl2026.txt
+6,2026,paper,Orthogonal Evaluations Enable More Robust Predictions of Protein-Ligand Interactions,Joseph G. Wakim; Irene Kim; Adam T. Zemla,,,lmrl2026.txt
+6,2026,paper,Antibody design with steerable discrete diffusion,Hugh Yeh; Niksa Praljak; Zhijie Chen; Thomas M. Walsh; Juan L. Mendoza; Jun Huang; Andrew Ferguson,,,lmrl2026.txt
+6,2026,paper,TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation,Hanqun Cao; Aastha Pal; Sophia Tang; Yinuo Zhang; Jingjie Zhang; Pheng-Ann Heng; Pranam Chatterjee,,,lmrl2026.txt
+6,2026,paper,A Transcriptomic Benchmark for Foundation Models in Immunology and Inflammation Drug Development,Karim El Kanbi; Yannis Cattan; Pierre Marschall; Matthew Corney; Aziz Fouché; Vincent Bouget; Julien Duquesne,,,lmrl2026.txt
+6,2026,paper,Physics-Constrained Correlation-Aware Attention for Collective Cell Dynamics,Dmitriy Stanislavchuk-Abovsky; Andrei Zakharov; Ilya Makarov,,,lmrl2026.txt
+6,2026,paper,SNOOPPI: Sequence-Normalized Database of On- and Off-Target Protein-Protein Interactions,Sophia Vincoff; Pranam Chatterjee,,,lmrl2026.txt
+6,2026,paper,CELLTARNET: SINGLE-CELL PERTURBATION PREDICTION USING TRANSFORMER BASED NORMALIZING FLOW,Shiv Shankar,,,lmrl2026.txt
+6,2026,paper,Exploring Perturbation Effects on Transcriptional Dynamics with ContrastiveBiVI,Ashenafee Anteneh Mandefro; Ethan Weinberger; Addie Woicik; Tal Ashuach,,,lmrl2026.txt
+6,2026,paper,Wasserstein Motifs: Non-deterministic Alignment of Ecological Networks,Yifan Xu; Carlos A Taveras; Lydia Beaudrot; Cesar A Uribe,,,lmrl2026.txt
+6,2026,paper,scJEPA: Dual-Space Self-Supervised Learning for Single-Cell Representations,Yuyao Zhai; Weixu Wang; Till Richter; Fabian Theis,,,lmrl2026.txt
+6,2026,session,Talks and panels,,,,lmrl2026.txt
+6,2026,panel,Panel Discussion,Daniel Burkhardt; Kristina Ulicna,Talks and panels,,lmrl2026.txt
+6,2026,session,Organizers,,,,lmrl2026.txt
+6,2026,talk,Organizing committee,Kristina Ulicna (organizer); Rebecca Boiarsky (organizer); Till Richter (organizer); Soo-Jeong Kim (organizer); Lazar Atanackovic (organizer); Jason Hartford (organizer); Romain Lopez (organizer); Thouis Jones (organizer),Organizers,,lmrl2026.txt

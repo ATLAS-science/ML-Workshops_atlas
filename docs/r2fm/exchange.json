@@ -1,0 +1,452 @@
+{
+ "format": "conference-atlas-exchange",
+ "version": 1,
+ "conference": {
+  "id": "r2fm",
+  "short": "R2-FM",
+  "name": "Reliable and Responsible Foundation Models",
+  "edition_word": "workshop",
+  "repo": "https://github.com/ATLAS-science/ML-Workshops_atlas",
+  "site": "https://atlas-science.github.io/ML-Workshops_atlas/r2fm/"
+ },
+ "editions": [
+  {
+   "n": 1,
+   "year": 2024,
+   "dates": "May 7-11, 2024",
+   "place": "Vienna, Austria",
+   "web": "https://iclr.cc/virtual/2024/workshop/20588",
+   "programme": true,
+   "host": "iclr"
+  }
+ ],
+ "people": [
+  {
+   "id": "name:celestine-mendler-dunner-dblpbhgxffbb",
+   "name": "Celestine Mendler-Dünner",
+   "aliases": [],
+   "dblp": [
+    "176/5511"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:martin-t-vechev-dblpjdxcbij",
+   "name": "Martin T. Vechev",
+   "aliases": [],
+   "dblp": [
+    "93/2189"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:moritz-hardt-dblpcgxegid",
+   "name": "Moritz Hardt",
+   "aliases": [],
+   "dblp": [
+    "26/4683"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:nikola-jovanovic-dblpcdaxeeceyb",
+   "name": "Nikola Jovanovic",
+   "aliases": [],
+   "dblp": [
+    "230/4424-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:ricardo-dominguez-olmedo-dblpdajxghcf",
+   "name": "Ricardo Dominguez-Olmedo",
+   "aliases": [],
+   "dblp": [
+    "309/6725"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:robin-staab-dblpdaexdfbc",
+   "name": "Robin Staab",
+   "aliases": [],
+   "dblp": [
+    "304/3512"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "high",
+   "why": "one spelling of the name"
+  },
+  {
+   "id": "name:andrew-g-wilson-dblpgfxbaefd",
+   "name": "Andrew G Wilson",
+   "aliases": [],
+   "dblp": [
+    "65/10453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:been-kim-dblphhxidgf",
+   "name": "Been Kim",
+   "aliases": [],
+   "dblp": [
+    "77/8365"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:chelsea-finn-dblpbdbxbhid",
+   "name": "Chelsea Finn",
+   "aliases": [],
+   "dblp": [
+    "131/1783"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:cihang-xie-dblpbhfxddgg",
+   "name": "Cihang Xie",
+   "aliases": [],
+   "dblp": [
+    "175/3366"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:denny-zhou-dblpbhixdchh",
+   "name": "Denny Zhou",
+   "aliases": [],
+   "dblp": [
+    "178/3277"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:eric-mitchell-dblpcdixaebj",
+   "name": "Eric Mitchell",
+   "aliases": [],
+   "dblp": [
+    "238/0419"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:he-he-dblpaixigbiyb",
+   "name": "He He",
+   "aliases": [],
+   "dblp": [
+    "08/8618-1"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:huaxiu-yao-dblpbjhxbgdf",
+   "name": "Huaxiu Yao",
+   "aliases": [],
+   "dblp": [
+    "197/1635"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:lilian-weng-dblphaxbajei",
+   "name": "Lilian Weng",
+   "aliases": [],
+   "dblp": [
+    "70/10948"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:mohit-bansal-dblpdcxfced",
+   "name": "Mohit Bansal",
+   "aliases": [],
+   "dblp": [
+    "32/5243"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pang-wei-koh-dblpbaxbaefd",
+   "name": "Pang Wei Koh",
+   "aliases": [],
+   "dblp": [
+    "10/10453"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:pavel-izmailov-dblpbjaxhcbi",
+   "name": "Pavel Izmailov",
+   "aliases": [],
+   "dblp": [
+    "190/7218"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:weijie-su",
+   "name": "Weijie Su",
+   "aliases": [],
+   "dblp": [],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  },
+  {
+   "id": "name:zhun-deng-dblpcaexedfd",
+   "name": "Zhun Deng",
+   "aliases": [],
+   "dblp": [
+    "204/4353"
+   ],
+   "orcid": "",
+   "affiliations": [],
+   "confidence": "medium",
+   "why": "speaker or session chair only, known by name"
+  }
+ ],
+ "items": [
+  {
+   "id": "r2fm2024:000",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Watermark Stealing in Large Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:nikola-jovanovic-dblpcdaxeeceyb",
+     "as_printed": "Nikola Jovanovic"
+    },
+    {
+     "id": "name:robin-staab-dblpdaexdfbc",
+     "as_printed": "Robin Staab"
+    },
+    {
+     "id": "name:martin-t-vechev-dblpjdxcbij",
+     "as_printed": "Martin T. Vechev"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:001",
+   "edition": 1,
+   "year": 2024,
+   "kind": "paper",
+   "title": "Questioning the Survey Responses of Large Language Models",
+   "session": "",
+   "people": [
+    {
+     "id": "name:ricardo-dominguez-olmedo-dblpdajxghcf",
+     "as_printed": "Ricardo Dominguez-Olmedo"
+    },
+    {
+     "id": "name:moritz-hardt-dblpcgxegid",
+     "as_printed": "Moritz Hardt"
+    },
+    {
+     "id": "name:celestine-mendler-dunner-dblpbhgxffbb",
+     "as_printed": "Celestine Mendler-Dünner"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:002",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Talks and panels",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "r2fm2024:003",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:lilian-weng-dblphaxbajei",
+     "as_printed": "Lilian Weng"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:004",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:been-kim-dblphhxidgf",
+     "as_printed": "Been Kim"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:005",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:denny-zhou-dblpbhixdchh",
+     "as_printed": "Denny Zhou"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:006",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Talk",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:weijie-su",
+     "as_printed": "Weijie Su"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:007",
+   "edition": 1,
+   "year": 2024,
+   "kind": "invited",
+   "title": "Andrew Wilson",
+   "session": "Talks and panels",
+   "people": [
+    {
+     "id": "name:andrew-g-wilson-dblpgfxbaefd",
+     "as_printed": "Andrew G Wilson"
+    }
+   ]
+  },
+  {
+   "id": "r2fm2024:008",
+   "edition": 1,
+   "year": 2024,
+   "kind": "session",
+   "title": "Organizers",
+   "session": "",
+   "people": []
+  },
+  {
+   "id": "r2fm2024:009",
+   "edition": 1,
+   "year": 2024,
+   "kind": "talk",
+   "title": "Organizing committee",
+   "session": "Organizers",
+   "people": [
+    {
+     "id": "name:mohit-bansal-dblpdcxfced",
+     "as_printed": "Mohit Bansal",
+     "role": "organizer"
+    },
+    {
+     "id": "name:zhun-deng-dblpcaexedfd",
+     "as_printed": "Zhun Deng",
+     "role": "organizer"
+    },
+    {
+     "id": "name:chelsea-finn-dblpbdbxbhid",
+     "as_printed": "Chelsea Finn",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pavel-izmailov-dblpbjaxhcbi",
+     "as_printed": "Pavel Izmailov",
+     "role": "organizer"
+    },
+    {
+     "id": "name:he-he-dblpaixigbiyb",
+     "as_printed": "He He",
+     "role": "organizer"
+    },
+    {
+     "id": "name:pang-wei-koh-dblpbaxbaefd",
+     "as_printed": "Pang Wei Koh",
+     "role": "organizer"
+    },
+    {
+     "id": "name:eric-mitchell-dblpcdixaebj",
+     "as_printed": "Eric Mitchell",
+     "role": "organizer"
+    },
+    {
+     "id": "name:cihang-xie-dblpbhfxddgg",
+     "as_printed": "Cihang Xie",
+     "role": "organizer"
+    },
+    {
+     "id": "name:huaxiu-yao-dblpbjhxbgdf",
+     "as_printed": "Huaxiu Yao",
+     "role": "organizer"
+    }
+   ]
+  }
+ ]
+}

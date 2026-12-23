@@ -85,4 +85,102 @@ edition,year,kind,title,people,session,track,programme
 1,2024,talk,Standard adversarial attacks only fool the final layer,Stanislav Fort,Talks and panels,,sciforDL2024.txt
 1,2024,talk,Effectiveness of Sparse Autoencoder for understanding and removing gender bias in LLMs,Praveen Hegde,Talks and panels,,sciforDL2024.txt
 1,2024,session,Organizers,,,,sciforDL2024.txt
-1,2024,talk,Organizing committee,Zahra Kadkhodaie (organizer); Florentin Guth (organizer); Sanae Lotfi (organizer); Davis Brown (organizer); Micah Goldblum (organizer); Valentin De Bortoli (organizer); Andrew Saxe (organizer),Organizers,,sciforDL2024.txt
+1,2024,talk,Organizing committee,Zahra Kadkhodaie (organizer); Florentin Guth (organizer); Sanae Lotfi (organizer); Davis Brown (organizer); Micah Goldblum (organizer); Valentin De Bortoli (organizer); Andrew M Saxe (organizer),Organizers,,sciforDL2024.txt
+2,2026,paper,When to restart? Exploring escalating restarts on convergence,Ayush K. Varshney; Sarunas Girdzijauskas; Konstantinos Vandikas; Aneta Vulgarakis Feljan,,,sciforDL2026.txt
+2,2026,paper,On the Complexity of Neural Computation in Superposition,Micah Adler; Nir N Shavit,,,sciforDL2026.txt
+2,2026,paper,Sharpness-Aware Pretraining Mitigates Catastrophic Forgetting,Ishaan Watts; Catherine Li; Sachin Goyal; Jacob Mitchell Springer; Aditi Raghunathan,,,sciforDL2026.txt
+2,2026,paper,Does Aurora Encode Atmospheric Structure? Latent Regime Analysis and Attribution,Emma Kasteleyn; Ana Lucic,,,sciforDL2026.txt
+2,2026,paper,What Flow-Matching Brings to TD Learning?,Bhavya Kumar Agrawalla; Michal Nauman; Aviral Kumar,,,sciforDL2026.txt
+2,2026,paper,Divergent Tasks Harm Integration Of New Entities Via Fine-Tuning,Core Francisco Park,,,sciforDL2026.txt
+2,2026,paper,Geometric Stability of Representation Manifolds as a Training-Free Diagnostic for Studying Data Augmentations,Ahmad Taha; Rustam A. Lukmanov,,,sciforDL2026.txt
+2,2026,paper,Divine Benevolence is an $x^2$: GLUs have asymptotically faster scaling laws than MLPs,Alejandro Francisco Queiruga,,,sciforDL2026.txt
+2,2026,paper,Deriving Hyperparameter Scaling Laws via Modern Optimization Theory,Egor Shulgin; Dimitri von Rütte; Tianyue H. Zhang; Niccolò Ajroldi; Bernhard Schölkopf; Antonio Orvieto,,,sciforDL2026.txt
+2,2026,paper,The Offline-Frontier Shift: Diagnosing Distributional Limits in Generative Multi-Objective Optimization,Stephanie Holly; Alexandru-Ciprian Zavoianu; Siegfried Silber; Sepp Hochreiter; Werner Zellinger,,,sciforDL2026.txt
+2,2026,paper,Information spreading in diffusion models from effective field theory,Navonil Neogi; Nabil Iqbal,,,sciforDL2026.txt
+2,2026,paper,Generalized Dual-Scale Optimization: Topology-Aware Margin Dynamics in Fine-Grained Vision,Lingfeng Xia,,,sciforDL2026.txt
+2,2026,paper,STRIDE: Training Data Attribution Can Be Estimated In Activation Space,Abir Harrasse; Rishit Dagli; Amir Abdullah; Zhijing Jin,,,sciforDL2026.txt
+2,2026,paper,Vision Language Models Inherit Human Color Perception,Core Francisco Park,,,sciforDL2026.txt
+2,2026,paper,Geometric Properties of Neural Multivariate Regression: An Empirical Study,George Andriopoulos; Zixuan Dong; Bimarsha Adhikari; Keith W. Ross,,,sciforDL2026.txt
+2,2026,paper,When does Observational Data Teach Latent Dynamics? Understanding Control Misalignment with Synthetic Tasks,Kento Nishi; Raphael Tang; Karun Kumar; Core Francisco Park; Hidenori Tanaka,,,sciforDL2026.txt
+2,2026,paper,Endogenous Resistance to Activation Steering in Language Models,Alex McKenzie; Keenan Pepper; Stijn Servaes; Martin Leitgab; Murat Cubuktepe; Michael Vaiana; Diogo S de Lucena; Judd Rosenblatt; Michael S. A. Graziano,,,sciforDL2026.txt
+2,2026,paper,Understanding Scaling Laws With Token-Level Analysis,Arkil Patel; Marius Mosbach; Siva Reddy; Dzmitry Bahdanau,,,sciforDL2026.txt
+2,2026,paper,LAYER-DEPENDENT STRUCTURE IN GRADIENT NOISE OF SMALL CONVOLUTIONAL NETWORKS,Mahule Roy; Subhas Roy,,,sciforDL2026.txt
+2,2026,paper,All in the Head?: A Controlled Study of Component Contributions in Few-Shot NLP,Rishaan Desai,,,sciforDL2026.txt
+2,2026,paper,RouterInterp: Understanding Superposed Specialisation in MoE Routing,Ilya Lasy; Nora Yinuo Cai; Kola Ayonrinde,,,sciforDL2026.txt
+2,2026,paper,Steered LLM Activations are Non-Surjective,Aayush Mishra; Daniel Khashabi; Anqi Liu,,,sciforDL2026.txt
+2,2026,paper,Analysing the Linearity of Linguistic Relations in Language Model Embedding Spaces,Vasudevan Nedumpozhimana; Fathima Thekkekara; John Kelleher,,,sciforDL2026.txt
+2,2026,paper,Genomic Next-Token Predictors are In-Context Learners,Nathan Breslow; Aayush Mishra; Michael Schatz; Anqi Liu; Mahler Revsine; Daniel Khashabi,,,sciforDL2026.txt
+2,2026,paper,The Role of Data in Model Merging,Gaurav Iyer; Ekaterina Lobacheva,,,sciforDL2026.txt
+2,2026,paper,Representation Geometry Mediates Neural Circuit Formation: Evidence from Systematic Regularization Analysis,Hyunjun Kim,,,sciforDL2026.txt
+2,2026,paper,"Optimization, Not Architecture, Governs Vision Transformer Generalization in Small-Data Regimes",Divyanshu Gupta,,,sciforDL2026.txt
+2,2026,paper,Understanding Learning Dynamics of Zeroth-Order Optimization,Zhe Li; Bicheng Ying; Zidong Liu; Haibo Yang,,,sciforDL2026.txt
+2,2026,paper,Instruction Following by Principled Attention Boosting of Large Language Models,Vitoria Guardieiro; Avishree Khare; Adam Stein; Eric Wong,,,sciforDL2026.txt
+2,2026,paper,Training for Compositional Sensitivity Reduces Dense Retrieval Generalization,Radoslav Ralev; Aditeya Baral; Iliya Sotirov Zhechev; Jen Agarwal; Srijith Rajamohan,,,sciforDL2026.txt
+2,2026,paper,To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters,Sara Dragutinović; Rajesh Ranganath,,,sciforDL2026.txt
+2,2026,paper,Simple LLM Baselines are Competitive for Model Diffing,Elias Kempf; Simon Schrodi; Bartosz Cywiński; Thomas Brox; Neel Nanda; Arthur Conmy,,,sciforDL2026.txt
+2,2026,paper,Dropout and the Outliers: Could Transformers Overcome Their Single Points of Failure?,Nour Hezbri; Gilles Bareilles; El-Mahdi El-Mhamdi,,,sciforDL2026.txt
+2,2026,paper,Zeroth-Order Optimization at the Edge of Stability,Minhak Song; Liang Zhang; Bingcong Li; Niao He; Michael Muehlebach; Sewoong Oh,,,sciforDL2026.txt
+2,2026,paper,Which Sparse Code? Identifiability Failures in SAE Inference,Alessa Carbo; Eric Nalisnick,,,sciforDL2026.txt
+2,2026,paper,Unified Perspectives on Balancedness and Parameter-norm Evolution in Neural Nets,Jasraj Singh; Enea Monzio Compagnoni; Antonio Orvieto,,,sciforDL2026.txt
+2,2026,paper,Scaling-Law Analysis of SignSGD: From Feature-Space Linear Regression to LLM Pre-training,Binghui Li; Jianan Wang; Jinbo Wang; Lean Wang; Zilin Wang; Lei Wu,,,sciforDL2026.txt
+2,2026,paper,Optimal scaling laws in learning hierarchical multi-index models,Leonardo Defilippis; Florent Krzakala; Bruno Loureiro; Antoine Maillard,,,sciforDL2026.txt
+2,2026,paper,"Less Data, Faster Training: sampling bias from small dataset can speed up training",Jingwen Liu; Ezra Edelman; Surbhi Goel; Bingbin Liu,,,sciforDL2026.txt
+2,2026,paper,Understanding Contextual Recall in Transformers: How Finetuning Enables In-Context Reasoning over Pretraining Knowledge,Bhavya Vasudeva; Puneesh Deora; Alberto Bietti; Vatsal Sharan; Christos Thrampoulidis,,,sciforDL2026.txt
+2,2026,paper,Process-then-Retrieve: A Mechanistic Study of Cross-Modal Alignment in Vision-Language Models,Arpita A Shanbhag; Julia Tran; Dhruv Reddy Mandala; Ayda Sultan,,,sciforDL2026.txt
+2,2026,paper,Spherical Cautious Optimizers,Jh Yuan; Feiping Nie,,,sciforDL2026.txt
+2,2026,paper,Model Evolution Under Zeroth-Order Optimization: A Neural Tangent Kernel Perspective,Chen Zhang; Yuxin Cheng; Chenchen Ding; Shuqi Wang; Jingreng Lei; Runsheng Yu; Yik-Chung WU; Ngai Wong,,,sciforDL2026.txt
+2,2026,paper,From Growing to Looping: A Unified View of Iterative Computation in LLMs,Ferdinand Kapl; Emmanouil Angelis; Kaitlin Maile; Johannes von Oswald; Stefan Bauer,,,sciforDL2026.txt
+2,2026,paper,PROBING INFORMATION FLOW IN VISION TRANSFORMERS THROUGH CONTROLLED ATTENTION PERTURBATION,Thanh Do; Abe Leite,,,sciforDL2026.txt
+2,2026,paper,Attention Projection Mixing with Exogenous Anchors,Jonathan Su,,,sciforDL2026.txt
+2,2026,paper,Does LLM Pre-Training Typically Occur at the Edge of Stability?,Yuhang Cai; Haofeng Huang; Haodong Wen; Deyi Liu; Yiyuan Ma; Kaifeng Lyu,,,sciforDL2026.txt
+2,2026,paper,Pretraining with Masked Backstories in a Toy World,Sultan Daniels; Dylan Davis; Gireeja Ranade; Anant Sahai,,,sciforDL2026.txt
+2,2026,paper,Do Depth-Grown Models Overcome the Curse of Depth? An In-Depth Analysis,Ferdinand Kapl; Emmanouil Angelis; Tobias Höppe; Kaitlin Maile; Johannes von Oswald; Nino Scherrer; Stefan Bauer,,,sciforDL2026.txt
+2,2026,paper,Sustained Gradient Alignment Mediates Subliminal Learning in a Multi-Step Setting: Evidence from MNIST Auxiliary Logit Distillation Experiment,Chayanon Kitkana; Shivam Arora,,,sciforDL2026.txt
+2,2026,paper,Learning When to Be Sparse: Adaptive Activations via Two-Parameter Entropy,Roman Rudamenko; Dmitry Abulkhanov; Konstantin Semenov; Michael Diskin; Alexander Savchenko,,,sciforDL2026.txt
+2,2026,paper,Ablate and Rescue: A Causal Analysis of Residual Stream Hyper-Connections,William Gao Peng; Josheev Rai; Kevin Tseng; Siwei Wang; Sean Wu,,,sciforDL2026.txt
+2,2026,paper,TrasMuon: Trust-Region Adaptive Scaling for Orthogonalized Momentum Optimizers,Peng Cheng; Jiucheng Zang; Qingnan Li; Liheng Ma; Yufei Cui; Yingxue Zhang; Boxing Chen; Ming Jian; Wen Tong,,,sciforDL2026.txt
+2,2026,paper,Special solutions with small volume exist,Tausifa Jan Saleem; Ramanjit Ahuja; Surendra Prasad; Brejesh Lall,,,sciforDL2026.txt
+2,2026,paper,Shared Gradient Discovery and Superposition: Learning Dynamics of Generalization in LLMs,Andrei Mircea; Ildus Sadrtdinov; Irina Rish; Ekaterina Lobacheva,,,sciforDL2026.txt
+2,2026,paper,"Single-Head Attention in High Dimensions: A Theory of Generalization, Weights Spectra, and Scaling Laws",Fabrizio Boncoraglio; Vittorio Erba; Emanuele Troiani; Yizhou Xu; Florent Krzakala; Lenka Zdeborová,,,sciforDL2026.txt
+2,2026,paper,Thermodynamics of Reinforcement Learning Curricula,Jacob Adamczyk; Juan Sebastian Rojas; Rahul V Kulkarni,,,sciforDL2026.txt
+2,2026,paper,Revealing Task-Dependent Layer Relevance via Attentive Multi-Layer Fusion,Marco Morik; Laure Ciernik; Lukas Thede; Luca Eyring; Shinichi Nakajima; Zeynep Akata; Lukas Muttenthaler,,,sciforDL2026.txt
+2,2026,paper,On the Simplicity-Similarity Tradeoff of LoRA and Full Fine-Tuning,Jerome Emery; Darshan Patil; François Leduc-Primeau; Sarath Chandar; Ekaterina Lobacheva,,,sciforDL2026.txt
+2,2026,paper,Decoupled Orthogonal Dynamics: Regularization for Deep Network Optimizers,Hao Chen; Jh Yuan; Hanmin Zhang,,,sciforDL2026.txt
+2,2026,paper,Network of Theseus (Like the ship),Vighnesh Subramaniam; Colin Conwell; Boris Katz; Andrei Barbu; Brian Cheung,,,sciforDL2026.txt
+2,2026,paper,Leveraging Low-Rank Structure for Effective Weight-Sharing in Language Models,Mark Muchane; George Sokolik; Micah Goldblum; Sanae Lotfi,,,sciforDL2026.txt
+2,2026,paper,Soft Gates for Sharp Experts in Tabular Representation Learning,Iago Breno Araujo,,,sciforDL2026.txt
+2,2026,paper,Gradual Stochastic Gradient Descent: from signSGD to SGD via $\ell_p$ Norm,Jh Yuan; Liu Jiachen; Feiping Nie,,,sciforDL2026.txt
+2,2026,paper,Entropy-Lens: Uncovering Decision Strategies in LLMs,Christopher Irwin; Francesco Caso; Riccardo Ali; Pietro Lio,,,sciforDL2026.txt
+2,2026,paper,Optimal learning rate scaling depends on data in deep scalar linear networks,Yedi Zhang; Peter E. Latham; Leena Chennuru Vankadara; Andrew M Saxe,,,sciforDL2026.txt
+2,2026,paper,When Does Diffusion Help? PDE-Inspired Optimization on Fragmented and Noisy Data,Rahul D Ray,,,sciforDL2026.txt
+2,2026,paper,Weight Decay Improves Language Model Plasticity,Tessa Han; Sebastian Bordt; Hanlin Zhang; Sham M. Kakade,,,sciforDL2026.txt
+2,2026,paper,Birkhoff-Exact Hyper-Connections: Exact Spectral Stability for Deep Residual Networks,Hyunjun Kim,,,sciforDL2026.txt
+2,2026,paper,Toy Models of Combinatorial Interpretability,Nir N Shavit; Dan Alistarh; Micah Adler,,,sciforDL2026.txt
+2,2026,paper,"On the ""Induction Bias"" in Sequence Models",Reza Ebrahimi; Michaël Defferrard; Sunny Panchal; Roland Memisevic,,,sciforDL2026.txt
+2,2026,paper,Neural Multivariate Regression with Multi-Task Learning and Target Preprocessing,George Andriopoulos; Soyuj Jung Basnet; Juan Guevara; Bimarsha Adhikari; Li Guo; Keith W. Ross,,,sciforDL2026.txt
+2,2026,paper,In-Context Benign Overfitting: A Feature-Selection Model in In-Context Linear Regression,Puneesh Deora; Bhavya Vasudeva; Christos Thrampoulidis,,,sciforDL2026.txt
+2,2026,paper,Configuration-to-Performance Scaling Law with Neural Ansatz,Huaqing Zhang; Kaiyue Wen; Tengyu Ma,,,sciforDL2026.txt
+2,2026,paper,Is GPU Numerical Noise Really Random? An Empirical Investigation of Floating-Point Error Structure,Tadisetty Sai Yashwanth,,,sciforDL2026.txt
+2,2026,paper,Skip To The Good Part: Representation Structure & Inference-Time Layer Skipping in Diffusion vs Autoregressive LLM,Raghavv Goel; Risheek Garrepalli; Sudhanshu Agrawal; Christopher Lott; Fatih Porikli; Mingu Lee,,,sciforDL2026.txt
+2,2026,paper,Attention Sinks as Internal Signals for Hallucination Detection in Large Language Models,Jakub Binkowski; Kamil Adamczewski; Tomasz Jan Kajdanowicz,,,sciforDL2026.txt
+2,2026,paper,Evidence Slopes and Effective Dimension in Singular Linear Models,Kalyaan Rao,,,sciforDL2026.txt
+2,2026,paper,The Feature-Space Alignment Hypothesis for Neural Network Sparsity,Linghao Kong; Micah Adler; Nir N Shavit,,,sciforDL2026.txt
+2,2026,paper,"""Faithful to What?"" On the Limits of Fidelity-Based Explanations",Jackson Eshbaugh,,,sciforDL2026.txt
+2,2026,paper,Generating output diversity from prompt re-tokenization,Kanishk Jain; Matthew Day; Tankut Can,,,sciforDL2026.txt
+2,2026,paper,Multi-Task Pretraining Drives Representational Convergence,Core Francisco Park,,,sciforDL2026.txt
+2,2026,paper,Homophily as a Lossy Channel: Decomposing Information in Graphs and Graph Neural Networks,Vivek Kothari; Nicholas D. Lane,,,sciforDL2026.txt
+2,2026,paper,DIAGNOSING FP4 INFERENCE: A LAYER-WISE AND BLOCK-WISE SENSITIVITY ANALYSIS OF NVFP4 AND MXFP4,Musa Cim; Burak Topcu; Mahmut Kandemir,,,sciforDL2026.txt
+2,2026,paper,Masks Can Be Distracting: On Context Comprehension in Diffusion Language Models,Julianna Piskorz; Cristina Pinneri; Alvaro Correia; Motasem Alfarra; Risheek Garrepalli; Christos Louizos,,,sciforDL2026.txt
+2,2026,paper,Normalized Conditional Mutual Information Surrogate Loss for Deep Learning Classifiers,Linfeng Ye; Zhixiang Chi,,,sciforDL2026.txt
+2,2026,paper,Expert-Data Alignment Governs Generation Quality in Decentralized Diffusion Models,Marcos Villagra; Bidhan Roy; Raihan Seraj; Zhiying Jiang,,,sciforDL2026.txt
+2,2026,paper,WHEN DOES META LEARNING ACTUALLY HELP? A SCIENTIFIC STUDY OF PHYSICAL INVERSE PROBLEMS,Rahul D Ray,,,sciforDL2026.txt
+2,2026,paper,Normalized Conditional Mutual Information Surrogate Loss for Deep Neural Classifiers,Linfeng Ye; Zhixiang Chi,,,sciforDL2026.txt
+2,2026,session,Talks and panels,,,,sciforDL2026.txt
+2,2026,invited,How does gradient descent work?,Jeremy Cohen,Talks and panels,,sciforDL2026.txt
+2,2026,invited,Some Insights into LLM Reasoning,Julia Kempe,Talks and panels,,sciforDL2026.txt
+2,2026,invited,Reading Science Back Out of AI,David Bau,Talks and panels,,sciforDL2026.txt
+2,2026,invited,The science of self-consuming loops in AI,Richard Baraniuk,Talks and panels,,sciforDL2026.txt
+2,2026,invited,Deriving Neural Scaling Laws from the statistics of natural language,Matthieu Wyart,Talks and panels,,sciforDL2026.txt
+2,2026,panel,"Panel Discussion - Jeremy Cohen, Julia Kempe, David Bau, Richard Baraniuk, Matthieu Wyart",Jeremy Cohen; Julia Kempe; David Bau; Richard Baraniuk; Matthieu Wyart,Talks and panels,,sciforDL2026.txt
+2,2026,session,Organizers,,,,sciforDL2026.txt
+2,2026,talk,Organizing committee,Zahra Kadkhodaie (organizer); Florentin Guth (organizer); Sanae Lotfi (organizer); Davis Brown (organizer); Antonio Sclocchi (organizer); Sharvaree Vadgama (organizer); James Simon (organizer); Eero Simoncelli (organizer),Organizers,,sciforDL2026.txt

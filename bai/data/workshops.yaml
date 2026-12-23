@@ -13,4 +13,5 @@
 - {n: 1, year: 2020, dates: "December 6-12, 2020", place: "online", web: "https://neurips.cc/virtual/2020/workshop/19449", program: "bai2020.txt", checked: true, host: neurips}
 - {n: 2, year: 2021, dates: "December 6-14, 2021", place: "online", web: "https://neurips.cc/virtual/2021/workshop/22885", program: "bai2021.txt", checked: true, host: neurips}
 - {n: 3, year: 2022, dates: "November 28 - December 9, 2022", place: "New Orleans, LA, USA, and online", web: "https://neurips.cc/virtual/2022/workshop/50034", program: "bai2022.txt", checked: true, host: neurips}
-- {n: 4, year: 2024, dates: "December 10-15, 2024", place: "Vancouver, Canada", web: "https://neurips.cc/virtual/2024/workshop/105014", program: "bai2024.txt", checked: true, host: neurips}
+- {n: 4, year: 2023, dates: "May 1-5, 2023", place: "Kigali, Rwanda", web: "https://iclr.cc/virtual/2023/workshop/14017", program: "bai2023.txt", checked: true, host: iclr}
+- {n: 5, year: 2024, dates: "December 10-15, 2024", place: "Vancouver, Canada", web: "https://neurips.cc/virtual/2024/workshop/105014", program: "bai2024.txt", checked: true, host: neurips}
