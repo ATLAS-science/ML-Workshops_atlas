@@ -1,0 +1,35 @@
+# MAPF 2012, held with AAAI 2012
+# source: http://www.aaai.org/Library/Workshops/ws12-10.php (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5202 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5206 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5218 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5220 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5230 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5233 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5235 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5239 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5240 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5247 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5248 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5268 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5328 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5426 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5427 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Organizers
+# front matter or no authors, left out: Preface
+Towards Decentralized Waypoint Negotiation | Shawn Adams {Shawn Adams Dblpbhbxbfbd}; Matthew J. Rutherford {Matthew J. Rutherford Dblpghxddcb}
+Reciprocal Collision Avoidance for Quadrotor Helicopters Using LQR-Obstacles | Daman Bareiss {Daman Bareiss Dblpbdfxieid}; Jur van den Berg {Jur van den Berg Dblpjgxdifa}
+Towards Optimization-Based Multi-Agent Collision-Avoidance Under Continuous Stochastic Dynamics | Jan-Peter Calliess {Jan-Peter Calliess Dblpgaxbaed}; Michael Alan Osborne {Michael Alan Osborne Dblpfjxgead}; Stephen J. Roberts {Stephen J. Roberts Dblpgexbeif}
+DEC-A*: A Decentralized A* Algorithm | Mohamad El Falou {Mohamad El Falou Dblpfjxfja}; Maroua Bouzid {Maroua Bouzid Dblphaxgbie}; Abdel-Illah Mouaddib {Abdel-Illah Mouaddib Dblpjaxfjgh}
+A* Variants for Optimal Multi-Agent Pathfinding | Meir Goldenberg {Meir Goldenberg Dblpjexjhjh}; Ariel Felner {Ariel Felner Dblpedxfagd}; Roni Stern {Roni Stern Dblpjfxbdei}; Guni Sharon {Guni Sharon Dblphdxjifd}; Jonathan Schaeffer {Jonathan Schaeffer Dblpsxjonathanschaeffer}
+Learning Conflicts from Experience | Yann-Michaël De Hauwere {Yann-Michaël De Hauwere Dblpjhxejge}; Ann Nowé {Ann Nowé Dblpjfxcdc}
+Towards Using Discrete Multiagent Pathfinding to Address Continuous Problems | Athanasios Krontiris {Athanasios Krontiris Dblpjixighb}; Qandeel Sajid {Qandeel Sajid Dblpbbhxeijh}; Kostas E. Bekris {Kostas E. Bekris Dblpecxbha}
+Positioning to Win: A Dynamic Role Assignment and Formation Positioning System | Patrick MacAlpine {Patrick MacAlpine Dblpaaxbaeic}; Francisco Barrera {Francisco Barrera Dblpbbixeaed}; Peter Stone {Peter Stone Dblpsxpeterstone}
+Non-Optimal Multi-Agent Pathfinding Is Solved (Since 1984) | Gabriele Röger {Gabriele Röger Dblpjcxcffj}; Malte Helmert {Malte Helmert Dblpcbxefib}
+Conflict-Based Search for Optimal Multi-Agent Path Finding | Guni Sharon {Guni Sharon Dblphdxjifd}; Roni Stern {Roni Stern Dblpjfxbdei}; Ariel Felner {Ariel Felner Dblpedxfagd}; Nathan R. Sturtevant {Nathan R. Sturtevant Dblpbixjjb}
+Reciprocal Collision Avoidance and Multi-Agent Navigation for Video Games | Jamie Snape {Jamie Snape Dblpjbxhhfb}; Stephen J. Guy {Stephen J. Guy Dblphfxfiag}; Jur van den Berg {Jur van den Berg Dblpjgxdifa}; Ming C. Lin {Ming C. Lin Dblplxmingclin}; Dinesh Manocha {Dinesh Manocha Dblpmxdineshmanocha}
+Independence Detection for Multi-Agent Pathfinding Problems | Trevor Scott Standley {Trevor Scott Standley Dblpfixidjj}
+Time Optimal Multi-Agent Path Planning on Graphs | Jingjin Yu {Jingjin Yu Dblpefxejh}; Steven M. LaValle {Steven M. LaValle Dblplxstevenmlavalle}
+@session Organizers |
+@talk Organizing committee | Ariel Felner {Ariel Felner Dblpedxfagd} [organizer]; Nathan R. Sturtevant {Nathan R. Sturtevant Dblpbixjjb} [organizer]; Kostas E. Bekris {Kostas E. Bekris Dblpecxbha} [organizer]; Roni Stern {Roni Stern Dblpjfxbdei} [organizer]

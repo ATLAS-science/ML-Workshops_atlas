@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2015, dates: "July 6-11, 2015", place: "Lille, France", web: "", program: "mlis2015.txt", checked: true, host: icml}
+- {n: 1, year: 2014, dates: "July 27-31, 2014", place: "Québec City, Canada", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575", program: "mlis2014.txt", checked: true, host: aaai}
+- {n: 2, year: 2015, dates: "July 6-11, 2015", place: "Lille, France", web: "", program: "mlis2015.txt", checked: true, host: icml}

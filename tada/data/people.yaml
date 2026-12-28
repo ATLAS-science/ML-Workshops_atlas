@@ -1,0 +1,33 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:amy-greenwald-dblpgxamyrgreenwald, dblp: "g/AmyRGreenwald"}
+  - {id: name:anuj-toshniwal-dblpbdixfgba, dblp: "138/5610"}
+  - {id: name:brandon-a-mayer-dblpchxbbcgb, dblp: "27/11261"}
+  - {id: name:christopher-kiekintveld-dblpjfxbgje, dblp: "95/1694"}
+  - {id: name:david-storch-dblpbdixfgah, dblp: "138/5607"}
+  - {id: name:eric-sodomka-dblpidxbhgc, dblp: "83/1762"}
+  - {id: name:eric-stix-dblpbdixffjc, dblp: "138/5592"}
+  - {id: name:jaime-parra-jr-dblpbdixfgag, dblp: "138/5606"}
+  - {id: name:jeffrey-stix-dblpbdixffja, dblp: "138/5590"}
+  - {id: name:john-collins-dblpacxfjgi, dblp: "02/5968"}
+  - {id: name:jurica-babic-dblpbcaxbifj, dblp: "120/1859"}
+  - {id: name:kamal-karlapalem-dblpkxkkarlapalem, dblp: "k/KKarlapalem"}
+  - {id: name:konstantina-valogianni-dblpbdixfgbc, dblp: "138/5612"}
+  - {id: name:kuldeep-porwal-dblpbdixfgbb, dblp: "138/5611"}
+  - {id: name:manuel-blum-dblpbxmanuelblumyc, dblp: "b/ManuelBlum-2"}
+  - {id: name:martin-a-riedmiller-dblprxmartinariedmiller, dblp: "r/MartinARiedmiller"}
+  - {id: name:michael-p-wellman-dblpwxmichaelpwellman, dblp: "w/MichaelPWellman"}
+  - {id: name:norman-m-sadeh-dblpbixffac, dblp: "18/5502"}
+  - {id: name:vedran-podobnik-dblpgixbieb, dblp: "68/1841"}
+  - {id: name:william-e-walsh-dblpwxwilliamewalsh, dblp: "w/WilliamEWalsh"}
+  - {id: name:wolfgang-ketter-dblpfhxgjec, dblp: "57/6942"}

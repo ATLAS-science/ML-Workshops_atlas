@@ -1,0 +1,60 @@
+edition,year,kind,title,people,session,track,programme
+1,2011,paper,Towards Task Recommendation in Micro-Task Markets,Vamshi Ambati; Stephan Vogel; Jaime G. Carbonell,,,hcompws2011.txt
+1,2011,paper,Beat the Machine: Challenging Workers to Find the Unknown Unknowns,Josh Attenberg; Panagiotis G. Ipeirotis; Foster J. Provost,,,hcompws2011.txt
+1,2011,paper,An Extendable Toolkit for Managing Quality of Human-Based Electronic Services,David Bermbach; Robert Kern; Pascal Wichmann; Sandra Rath; Christian Zirpins,,,hcompws2011.txt
+1,2011,paper,Developing Scripts to Teach Social Skills: Can the Crowd Assist the Author?,Fatima A. Boujarwah; Jennifer G. Kim; Gregory D. Abowd; Rosa I. Arriaga,,,hcompws2011.txt
+1,2011,paper,Making Searchable Melodies: Human versus Machine,Mark Brozier Cartwright; Zafar Rafii; Jinyu Han; Bryan Pardo,,,hcompws2011.txt
+1,2011,paper,"Labor Allocation in Paid Crowdsourcing: Experimental Evidence on Positioning, Nudges and Prices",Dana Chandler; John Joseph Horton,,,hcompws2011.txt
+1,2011,paper,MuSweeper: An Extensive Game for Collecting Mutual Exclusions,Tao-Hsuan Chang; Cheng-wei Chan; Jane Yung-jen Hsu,,,hcompws2011.txt
+1,2011,paper,Digitalkoot: Making Old Archives Accessible Using Crowdsourcing,Otto Chrons; Sami Sundell,,,hcompws2011.txt
+1,2011,paper,What's the Right Price? Pricing Tasks for Finishing on Time,Siamak Faradani; Bjoern Hartmann; Panagiotis G. Ipeirotis,,,hcompws2011.txt
+1,2011,paper,Error Identification and Correction in Human Computation: Lessons from the WPA,David Alan Grier,,,hcompws2011.txt
+1,2011,paper,Improving Consensus Accuracy via Z-Score and Weighted Voting,Hyun Joon Jung; Matthew Lease,,,hcompws2011.txt
+1,2011,paper,"Turkomatic: Automatic, Recursive Task and Workflow Design for Mechanical Turk",Anand Pramod Kulkarni; Matthew Can; Bjoern Hartmann,,,hcompws2011.txt
+1,2011,paper,On Quality Control and Machine Learning in Crowdsourcing,Matthew Lease,,,hcompws2011.txt
+1,2011,paper,An Iterative Dual Pathway Structure for Speech-to-Text Transcription,Beatrice Liem; Haoqi Zhang; Yiling Chen,,,hcompws2011.txt
+1,2011,paper,CrowdLang - First Steps Towards Programmable Human Computers for General Computation,Patrick Minder; Abraham Bernstein,,,hcompws2011.txt
+1,2011,paper,MobileWorks: A Mobile Crowdsourcing Platform for Workers at the Bottom of the Pyramid,Prayag Narula; Philipp Gutheim; David Rolnitzky; Anand Kulkarni; Bjoern Hartmann,,,hcompws2011.txt
+1,2011,paper,Programmatic Gold: Targeted and Scalable Quality Assurance in Crowdsourcing,David Oleson; Alexander Sorokin; Greg P. Laughlin; Vaughn Hester; John Le; Lukas Biewald,,,hcompws2011.txt
+1,2011,paper,CrowdSight: Rapidly Prototyping Intelligent Visual Processing Apps,Mario Rodríguez; James Davis,,,hcompws2011.txt
+1,2011,paper,PulaCloud: Using Human Computation to Enable Development at the Bottom of the Economic Ladder,Andrew W. Schriner; Daniel B. Oerther; James G. Uber,,,hcompws2011.txt
+1,2011,paper,Pricing Tasks in Online Labor Markets,Yaron Singer; Manas Mittal,,,hcompws2011.txt
+1,2011,paper,CollabMap: Augmenting Maps Using the Wisdom of Crowds,Ruben Stranders; Sarvapali D. Ramchurn; Bing Shi; Nicholas R. Jennings,,,hcompws2011.txt
+1,2011,paper,Beyond Independent Agreement: A Tournament Selection Approach for Quality Assurance of Human Computation Tasks,Yu-An Sun; Shourya Roy; Greg Little,,,hcompws2011.txt
+1,2011,paper,Honesty in an Online Labor Market,Siddharth Suri; Daniel G. Goldstein; Winter A. Mason,,,hcompws2011.txt
+1,2011,paper,Human Intelligence Needs Artificial Intelligence,Daniel S. Weld; Mausam; Peng Dai,,,hcompws2011.txt
+1,2011,paper,Robust Active Learning Using Crowdsourced Annotations for Activity Recognition,Liyue Zhao; Gita Sukthankar; Rahul Sukthankar,,,hcompws2011.txt
+1,2011,session,Organizers,,,,hcompws2011.txt
+1,2011,talk,Organizing committee,Luis von Ahn (organizer); Panagiotis G. Ipeirotis (organizer); Edith Law (organizer); Haoqi Zhang (organizer); Jing Wang (organizer),Organizers,,hcompws2011.txt
+2,2012,paper,Detecting Deceptive Opinion Spam Using Human Computation,Christopher G. Harris,,,hcompws2012.txt
+2,2012,paper,Captchas With a Purpose,Suhas Aggarwal,,,hcompws2012.txt
+2,2012,paper,Squaring and Scripting the ESP Game,François Bry; Christoph Wieser,,,hcompws2012.txt
+2,2012,paper,Crowd-Sourcing Design: Sketch Minimization using Crowds for Feedback,David Engel; Verena Kottler; Christoph Malisi; Marc Röttig; Eva-Maria Willing; Sebastian Schultheiß,,,hcompws2012.txt
+2,2012,paper,"Diamonds From the Rough: Improving Drawing, Painting, and Singing via Crowdsourcing",Yotam I. Gingold; Etienne Vouga; Eitan Grinspun; Haym Hirsh,,,hcompws2012.txt
+2,2012,paper,Machine-Learning for Spammer Detection in Crowd-Sourcing,Harry Halpin; Roi Blanco,,,hcompws2012.txt
+2,2012,paper,Towards Social Norm Design for Crowdsourcing Markets,Chien-Ju Ho; Yu Zhang; Jennifer Wortman Vaughan; Mihaela van der Schaar,,,hcompws2012.txt
+2,2012,paper,"Systematic Analysis of Output Agreement Games: Effects of Gaming Environment, Social Interaction, and Feedback",Shih-Wen Huang; Wai-Tat Fu,,,hcompws2012.txt
+2,2012,paper,Improving Quality of Crowdsourced Labels via Probabilistic Matrix Factorization,Hyun Joon Jung; Matthew Lease,,,hcompws2012.txt
+2,2012,paper,Learning from Crowds and Experts,Hiroshi Kajino; Yuta Tsuboi; Issei Sato; Hisashi Kashima,,,hcompws2012.txt
+2,2012,paper,Automatically Providing Action Plans Helps People Complete Tasks,Nicolas Kokkalis; Johannes Huebner; Steven Diamond; Dominic Becker; Michael Chang; Moontae Lee; Florian Schulze; Thomas Köhn; Scott R. Klemmer,,,hcompws2012.txt
+2,2012,paper,Playful Surveys: Easing Challenges of Human Subject Research with Online Crowds,Markus Krause; Jan D. Smeddinck; Aneta Takhtamysheva; Velislav Markov; Nina Runge,,,hcompws2012.txt
+2,2012,paper,MobileWorks: Designing for Quality in a Managed Crowdsourcing Architecture (Extended Abstract),Anand Kulkarni; David Rolnitzky; Philipp Gutheim; Prayag Narula; Tapan S. Parikh; Bjoern Hartmann,,,hcompws2012.txt
+2,2012,paper,Doodling: A Gaming Paradigm for Generating Language Data,A. Kumaran; Sujay Kumar Jauhar; Sumit Basu,,,hcompws2012.txt
+2,2012,paper,Contextual Commonsense Knowledge Acquisition from Social Content by Crowd-Sourcing Explanations,Yen-Ling Kuo; Jane Yung-jen Hsu; Fuming Shih,,,hcompws2012.txt
+2,2012,paper,Learning Sociocultural Knowledge via Crowdsourced Examples,Boyang Li; Darren Scott Appling; Stephen Lee-Urban; Mark O. Riedl,,,hcompws2012.txt
+2,2012,paper,Crowdsourcing Control: Moving Beyond Multiple Choice,Christopher H. Lin; Mausam; Daniel S. Weld,,,hcompws2012.txt
+2,2012,paper,Dynamically Switching between Synergistic Workflows for Crowdsourcing,Christopher H. Lin; Mausam; Daniel S. Weld,,,hcompws2012.txt
+2,2012,paper,Part Annotations via Pairwise Correspondence,Subhransu Maji; Gregory Shakhnarovich,,,hcompws2012.txt
+2,2012,paper,Using the Crowd to Do Natural Language Programming,Mehdi Manshadi; Carolyn Keenan; James F. Allen,,,hcompws2012.txt
+2,2012,paper,TurkServer: Enabling Synchronous and Longitudinal Online Experiments,Andrew Mao; Yiling Chen; Krzysztof Z. Gajos; David C. Parkes; Ariel D. Procaccia; Haoqi Zhang,,,hcompws2012.txt
+2,2012,paper,Social Choice for Human Computation,Andrew Mao; Ariel D. Procaccia; Yiling Chen,,,hcompws2012.txt
+2,2012,paper,The Role of Super Agents in Mobile Crowdsourcing,Mohamed Musthag; Deepak Ganesan,,,hcompws2012.txt
+2,2012,paper,To Crowdsource or Not To Crowdsource?,Gireeja Ranade; Lav Raj Varshney,,,hcompws2012.txt
+2,2012,paper,Predicting Crowd-Based Translation Quality with Language-Independent Feature Vectors,Nina Runge; Niklas Kilian; Jan D. Smeddinck; Markus Krause,,,hcompws2012.txt
+2,2012,paper,Crowdsourcing Annotations for Visual Object Detection,Hao Su; Jia Deng; Li Fei-Fei,,,hcompws2012.txt
+2,2012,paper,Collecting Representative Pictures for Words: A Human Computation Approach Based on Draw Something Game,Jun Wang; Bei Yu,,,hcompws2012.txt
+2,2012,paper,Personalized Online Education - A Crowdsourcing Challenge,Daniel S. Weld; Eytan Adar; Lydia B. Chilton; Raphael Hoffmann; Eric Horvitz; Mitchell Koch; James A. Landay; Christopher H. Lin; Mausam,,,hcompws2012.txt
+2,2012,paper,Crowdclustering with Sparse Pairwise Labels: A Matrix Completion Approach,Jinfeng Yi; Rong Jin; Anil K. Jain; Shaili Jain,,,hcompws2012.txt
+2,2012,paper,Hallucination: A Mixed-Initiative Approach for Efficient Document Reconstruction,Haoqi Zhang; John K. Lai; Moritz Bächer,,,hcompws2012.txt
+2,2012,session,Organizers,,,,hcompws2012.txt
+2,2012,talk,Organizing committee,Yiling Chen (organizer); Panagiotis G. Ipeirotis (organizer); Edith Law (organizer); Luis von Ahn (organizer); Haoqi Zhang (organizer),Organizers,,hcompws2012.txt

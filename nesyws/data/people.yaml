@@ -1,0 +1,34 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-perotti-dblpehxjidc, dblp: "47/9832"}
+  - {id: name:artur-d-avila-garcez-dblpcgxeica, dblp: "26/4820"}
+  - {id: name:christian-lebiere-dblpfhxceb, dblp: "57/241"}
+  - {id: name:christian-robert-huyck-dblpafxggih, dblp: "05/6687"}
+  - {id: name:daniele-rispoli-dblpjixjfbc, dblp: "98/9512"}
+  - {id: name:dean-wyatte-dblpcfxjiig, dblp: "25/9886"}
+  - {id: name:dragos-d-margineantu-dblpdexfdfg, dblp: "34/5356"}
+  - {id: name:gertjan-j-burghouts-dblpiexcagb, dblp: "84/2061"}
+  - {id: name:guido-boella-dblpfdxggae, dblp: "53/6604"}
+  - {id: name:h-l-h-de-penning-dblpcdxcaac, dblp: "23/2002"}
+  - {id: name:henri-bouma-dblpijxfjgh, dblp: "89/5967"}
+  - {id: name:ioannis-hatzilygeroudis-dblpbcxbahf, dblp: "12/1075"}
+  - {id: name:jim-prentzas-dblpfhxdffd, dblp: "57/3553"}
+  - {id: name:jude-w-shavlik-dblpsxjudewshavlik, dblp: "s/JudeWShavlik"}
+  - {id: name:luis-c-lamb-dblplxlclamb, dblp: "l/LCLamb"}
+  - {id: name:pascal-hitzler-dblphxpascalhitzler, dblp: "h/PascalHitzler"}
+  - {id: name:r-j-m-den-hollander-dblpaixghei, dblp: "08/6748"}
+  - {id: name:randall-c-o-reilly-dblpegxgdfa, dblp: "46/6350"}
+  - {id: name:seth-a-herd-dblpecxicgh, dblp: "42/8267"}
+  - {id: name:tomas-singliar-dblpebxgehf, dblp: "41/6475"}
+  - {id: name:tsvi-achler-dblpafxeejh, dblp: "05/4497"}
+  - {id: name:yury-vinokurov-dblpcexbajca, dblp: "24/10920"}

@@ -1,0 +1,69 @@
+edition,year,kind,title,people,session,track,programme
+1,2010,paper,Automatic Inference in BLOG,Nimar S. Arora; Stuart Russell; Erik B. Sudderth,,,starai2010.txt
+1,2010,paper,Relational Learning for Collective Classification of Entities in Images,Anton Chechetka; Denver Dash; Matthai Philipose,,,starai2010.txt
+1,2010,paper,Lifted Inference for Relational Continuous Models,Jaesik Choi; David J. Hill; Eyal Amir,,,starai2010.txt
+1,2010,paper,Exploiting Logical Structure in Lifted Probabilistic Inference,Vibhav Gogate; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Lifted Message Passing for Satisfiability,Fabian Hadiji; Kristian Kersting; Babak Ahmadi,,,starai2010.txt
+1,2010,paper,Online Max-Margin Weight Learning with Markov Logic Networks,Tuyen N. Huynh; Raymond J. Mooney,,,starai2010.txt
+1,2010,paper,Stochastic Planning and Lifted Inference,Roni Khardon,,,starai2010.txt
+1,2010,paper,Leveraging Ontologies for Lifted Probabilistic Inference and Learning,Chloé Kiddon; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Using Structural Motifs for Learning Markov Logic Networks,Stanley Kok; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Deep Transfer as Structure Learning in Markov Logic Networks,David Andrew Moore; Andrea Pohoreckyj Danyluk,,,starai2010.txt
+1,2010,paper,Exploiting Causal Independence in Markov Logic Networks: Combining Undirected and Directed Models,Sriraam Natarajan; Tushar Khot; Daniel Lowd; Prasad Tadepalli; Kristian Kersting; Jude W. Shavlik,,,starai2010.txt
+1,2010,paper,Efficient Lifting for Online Probabilistic Inference,Aniruddh Nath; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Integrating Structured Metadata with Relational Affinity Propagation,Anon Plangprasopchok; Kristina Lerman; Lise Getoor,,,starai2010.txt
+1,2010,paper,"Machine Reading: A ""Killer App"" for Statistical Relational AI",Hoifung Poon; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Bayesian Abductive Logic Programs,Sindhu Raghavan; Raymond J. Mooney,,,starai2010.txt
+1,2010,paper,Declarative Probabilistic Programming for Undirected Graphical Models: Open Up to Scale Up,Sebastian Riedel,,,starai2010.txt
+1,2010,paper,An Architectural Approach to Statistical Relational AI,Paul S. Rosenbloom,,,starai2010.txt
+1,2010,paper,Approximate Lifted Belief Propagation,Parag Singla; Aniruddh Nath; Pedro M. Domingos,,,starai2010.txt
+1,2010,paper,Probabilistic Programming for Planning Problems,Ingo Thon; Bernd Gutmann; Guy Van den Broeck,,,starai2010.txt
+1,2010,session,Organizers,,,,starai2010.txt
+1,2010,talk,Organizing committee,Kristian Kersting (organizer); Stuart Russell (organizer); Leslie Pack Kaelbling (organizer); Alon Halevy (organizer); Sriraam Natarajan (organizer); Lilyana Mihalkova (organizer),Organizers,,starai2010.txt
+2,2013,paper,MapReduce Lifting for Belief Propagation,Babak Ahmadi; Kristian Kersting; Sriraam Natarajan,,,starai2013.txt
+2,2013,paper,On the Complexity and Approximation of Binary Evidence in Lifted Inference,Guy Van den Broeck,,,starai2013.txt
+2,2013,paper,Lifted Generative Parameter Learning,Guy Van den Broeck; Wannes Meert; Jesse Davis,,,starai2013.txt
+2,2013,paper,Organizers,Vibhav Gogate,,,starai2013.txt
+2,2013,paper,Reduce and Re-Lift: Bootstrapped Lifted Likelihood Maximization for MAP,Fabian Hadiji; Kristian Kersting,,,starai2013.txt
+2,2013,paper,Relational Markov Decision Processes: Promise and Prospects,Saket Joshi; Roni Khardon; Prasad Tadepalli; Alan Fern; Aswin Raghavan,,,starai2013.txt
+2,2013,paper,On Integrating Ontologies with Relational Probabilistic Models,Chia-Li Kuo; David Poole,,,starai2013.txt
+2,2013,paper,Lifted Inference via k-Locality,Martin Mladenov; Kristian Kersting,,,starai2013.txt
+2,2013,paper,Using Commonsense Knowledge to Automatically Create (Noisy) Training Examples from Text,Sriraam Natarajan; Jose Picado; Tushar Khot; Kristian Kersting; Christopher Ré; Jude W. Shavlik,,,starai2013.txt
+2,2013,paper,RockIt: Exploiting Parallelism and Symmetry for MAP Inference in Statistical Relational Models,Jan Noessner; Mathias Niepert; Heiner Stuckenschmidt,,,starai2013.txt
+2,2013,paper,Modal Markov Logic for Multiple Agents,Tivadar Papai; Henry A. Kautz,,,starai2013.txt
+2,2013,paper,Lifted Inference on Transitive Relations,Wen Pu; Jaesik Choi; Eyal Amir,,,starai2013.txt
+2,2013,paper,Online Inference-Rule Learning from Natural-Language Extractions,Sindhu Raghavan; Raymond J. Mooney,,,starai2013.txt
+2,2013,paper,Lifting WALKSAT-Based Local Search Algorithms for MAP Inference,Somdeb Sarkhel; Vibhav Gogate,,,starai2013.txt
+2,2013,paper,A General Framework for Recognizing Complex Events in Markov Logic,Young Chol Song; Henry A. Kautz; Yuncheng Li; Jiebo Luo,,,starai2013.txt
+2,2013,paper,On the Completeness of Lifted Variable Elimination,Nima Taghipour; Daan Fierens; Guy Van den Broeck; Jesse Davis; Hendrik Blockeel,,,starai2013.txt
+2,2013,paper,Tractable Probabilistic Knowledge Bases with Existence Uncertainty,William Austin Webb; Pedro M. Domingos,,,starai2013.txt
+2,2013,session,Organizers,,,,starai2013.txt
+2,2013,talk,Organizing committee,Kristian Kersting (organizer); Vibhav Gogate (organizer); Sriraam Natarajan (organizer); David Poole (organizer),Organizers,,starai2013.txt
+3,2014,paper,Lifting Relational MAP-LPs using Cluster Signatures,Udi Apsel; Kristian Kersting; Martin Mladenov,,,starai2014.txt
+3,2014,paper,Efficient Markov Logic Inference for Natural Language Semantics,Islam Beltagy; Raymond J. Mooney,,,starai2014.txt
+3,2014,paper,Reasoning in the Description Logic BEL Using Bayesian Networks,Ismail Ilkan Ceylan; Rafael Peñaloza,,,starai2014.txt
+3,2014,paper,Parameter Estimation for Relational Kalman Filtering,Jaesik Choi; Eyal Amir; Tianfang Xu; Albert J. Valocchi,,,starai2014.txt
+3,2014,paper,"Representation, Reasoning, and Learning for a Relational Influence Diagram Applied to a Real-Time Geological Domain",Matthew C. Dirks; Andrew Csinger; Andrew Bamber; David Poole,,,starai2014.txt
+3,2014,paper,Extending PSL with Fuzzy Quantifiers,Golnoosh Farnadi; Stephen H. Bach; Marie-Francine Moens; Lise Getoor; Martine De Cock,,,starai2014.txt
+3,2014,paper,Understanding the Complexity of Lifted Inference and Asymmetric Weighted Model Counting,Eric Gribkoff; Guy Van den Broeck; Dan Suciu,,,starai2014.txt
+3,2014,paper,Relational Logistic Regression: The Directed Analog of Markov Logic Networks,Seyed Mehran Kazemi; David Buchman; Kristian Kersting; Sriraam Natarajan; David Poole,,,starai2014.txt
+3,2014,paper,Classification from One Class of Examples for Relational Domains,Tushar Khot; Sriraam Natarajan; Jude W. Shavlik,,,starai2014.txt
+3,2014,paper,Applying Marginal MAP Search to Probabilistic Conformant Planning: Initial Results,Junkyu Lee; Radu Marinescu; Rina Dechter,,,starai2014.txt
+3,2014,paper,Towards Adversarial Reasoning in Statistical Relational Domains,Daniel Lowd; Brenton Lessley; Mino De Raj,,,starai2014.txt
+3,2014,paper,Organizers,Sriraam Natarajan,,,starai2014.txt
+3,2014,paper,Automated Debugging with Tractable Probabilistic Programming,Aniruddh Nath; Pedro M. Domingos,,,starai2014.txt
+3,2014,paper,Learning Tractable Statistical Relational Models,Aniruddh Nath; Pedro M. Domingos,,,starai2014.txt
+3,2014,paper,Tractable Probabilistic Knowledge Bases: Wikipedia and Beyond,Mathias Niepert; Pedro M. Domingos,,,starai2014.txt
+3,2014,paper,A Sparse Parameter Learning Method for Probabilistic Logic Programs,Masaaki Nishino; Akihiro Yamamoto; Masaaki Nagata,,,starai2014.txt
+3,2014,paper,A Deeper Empirical Analysis of CBP Algorithm: Grounding Is the Bottleneck,Shrutika Poyrekar; Sriraam Natarajan; Kristian Kersting,,,starai2014.txt
+3,2014,paper,Explanation-Based Approximate Weighted Model Counting for Probabilistic Logics,Joris Renkens; Angelika Kimmig; Guy Van den Broeck; Luc De Raedt,,,starai2014.txt
+3,2014,paper,A Proposal for Statistical Outlier Detection in Relational Structures,Fatemeh Riahi; Oliver Schulte; Qing Li,,,starai2014.txt
+3,2014,paper,WOLFE: Strength Reduction and Approximate Programming for Probabilistic Programming,Sebastian Riedel; Sameer Singh; Vivek Srikumar; Tim Rocktäschel; Larysa Visengeriyeva; Jan Noessner,,,starai2014.txt
+3,2014,paper,Hierarchical Reasoning with Probabilistic Programming,Brian E. Ruttenberg; Matthew P. Wilkins; Avi Pfeffer,,,starai2014.txt
+3,2014,paper,Scalable Learning for Structure in Markov Logic Networks,Zhengya Sun; Zhuoyu Wei; Jue Wang; Hongwei Hao,,,starai2014.txt
+3,2014,paper,Evidence-Based Clustering for Scalable Inference in Markov Logic,Deepak Venugopal; Vibhav Gogate,,,starai2014.txt
+3,2014,paper,Solving Distributed Constraint Optimization Problems Using Ranks,Mihaela Verman; Philip Stutz; Abraham Bernstein,,,starai2014.txt
+3,2014,paper,Efficient Probabilistic Inference for Dynamic Relational Models,Jonas Vlasselaer; Wannes Meert; Guy Van den Broeck; Luc De Raedt,,,starai2014.txt
+3,2014,paper,"ProPPR: Efficient First-Order Probabilistic Logic Programming for Structure Discovery, Parameter Learning, and Scalable Inference",William Yang Wang; Kathryn Mazaitis; William W. Cohen,,,starai2014.txt
+3,2014,session,Organizers,,,,starai2014.txt
+3,2014,talk,Organizing committee,Guy Van den Broeck (organizer); Kristian Kersting (organizer); Sriraam Natarajan (organizer); David Poole (organizer),Organizers,,starai2014.txt

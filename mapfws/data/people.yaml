@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdel-illah-mouaddib-dblpjaxfjgh, dblp: "90/5967"}
+  - {id: name:ann-nowe-dblpjfxcdc, dblp: "95/232"}
+  - {id: name:ariel-felner-dblpedxfagd, dblp: "43/5063"}
+  - {id: name:athanasios-krontiris-dblpjixighb, dblp: "98/8671"}
+  - {id: name:daman-bareiss-dblpbdfxieid, dblp: "135/8483"}
+  - {id: name:dinesh-manocha-dblpmxdineshmanocha, dblp: "m/DineshManocha"}
+  - {id: name:francisco-barrera-dblpbbixeaed, dblp: "118/4043"}
+  - {id: name:gabriele-roger-dblpjcxcffj, dblp: "92/2559"}
+  - {id: name:guni-sharon-dblphdxjifd, dblp: "73/9853"}
+  - {id: name:jamie-snape-dblpjbxhhfb, dblp: "91/7751"}
+  - {id: name:jan-peter-calliess-dblpgaxbaed, dblp: "60/1043"}
+  - {id: name:jingjin-yu-dblpefxejh, dblp: "45/497"}
+  - {id: name:jonathan-schaeffer-dblpsxjonathanschaeffer, dblp: "s/JonathanSchaeffer"}
+  - {id: name:jur-van-den-berg-dblpjgxdifa, dblp: "96/3850"}
+  - {id: name:kostas-e-bekris-dblpecxbha, dblp: "42/170"}
+  - {id: name:malte-helmert-dblpcbxefib, dblp: "21/4581"}
+  - {id: name:maroua-bouzid-dblphaxgbie, dblp: "70/6184"}
+  - {id: name:matthew-j-rutherford-dblpghxddcb, dblp: "67/3321"}
+  - {id: name:meir-goldenberg-dblpjexjhjh, dblp: "94/9797"}
+  - {id: name:michael-alan-osborne-dblpfjxgead, dblp: "59/6403"}
+  - {id: name:ming-c-lin-dblplxmingclin, dblp: "l/MingCLin"}
+  - {id: name:mohamad-el-falou-dblpfjxfja, dblp: "59/590"}
+  - {id: name:nathan-r-sturtevant-dblpbixjjb, dblp: "18/991"}
+  - {id: name:patrick-macalpine-dblpaaxbaeic, dblp: "00/10482"}
+  - {id: name:peter-stone-dblpsxpeterstone, dblp: "s/PeterStone"}
+  - {id: name:qandeel-sajid-dblpbbhxeijh, dblp: "117/4897"}
+  - {id: name:roni-stern-dblpjfxbdei, dblp: "95/1348"}
+  - {id: name:shawn-adams-dblpbhbxbfbd, dblp: "171/1513"}
+  - {id: name:stephen-j-guy-dblphfxfiag, dblp: "75/5806"}
+  - {id: name:stephen-j-roberts-dblpgexbeif, dblp: "64/1485"}
+  - {id: name:steven-m-lavalle-dblplxstevenmlavalle, dblp: "l/StevenMLaValle"}
+  - {id: name:trevor-scott-standley-dblpfixidjj, dblp: "58/8399"}
+  - {id: name:yann-michael-de-hauwere-dblpjhxejge, dblp: "97/4964"}

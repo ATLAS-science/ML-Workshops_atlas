@@ -1,0 +1,43 @@
+# StarAI 2010, held with AAAI 2010
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1969 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1974 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1975 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1976 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1979 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1980 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1983 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/1993 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2008 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2015 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2020 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2023 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2037 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2038 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2039 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2040 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2042 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2047 (read 2026-12-28)
+# source: http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2049 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2318 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+Automatic Inference in BLOG | Nimar S. Arora {Nimar S. Arora Dblphfxdgcd}; Stuart Russell {Stuart Russell Dblprxsjrussell}; Erik B. Sudderth {Erik B. Sudderth Dblpccxdjcd}
+Relational Learning for Collective Classification of Entities in Images | Anton Chechetka {Anton Chechetka Dblpddxfahd}; Denver Dash {Denver Dash Dblpbjxbbgh}; Matthai Philipose {Matthai Philipose Dblppxmphilipose}
+Lifted Inference for Relational Continuous Models | Jaesik Choi {Jaesik Choi Dblpbdxbeac}; David J. Hill {David J. Hill Dblpbexfbfayc}; Eyal Amir {Eyal Amir Dblpbhxbbed}
+Exploiting Logical Structure in Lifted Probabilistic Inference | Vibhav Gogate {Vibhav Gogate Dblpbexeccj}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Lifted Message Passing for Satisfiability | Fabian Hadiji {Fabian Hadiji Dblpbdxidjj}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}; Babak Ahmadi {Babak Ahmadi Dblphhxcehg}
+Online Max-Margin Weight Learning with Markov Logic Networks | Tuyen N. Huynh {Tuyen N. Huynh Dblpgexccgd}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Stochastic Planning and Lifted Inference | Roni Khardon {Roni Khardon Dblpgcxbhij}
+Leveraging Ontologies for Lifted Probabilistic Inference and Learning | Chloé Kiddon {Chloé Kiddon Dblpaixbajah}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Using Structural Motifs for Learning Markov Logic Networks | Stanley Kok {Stanley Kok Dblphexccge}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Deep Transfer as Structure Learning in Markov Logic Networks | David Andrew Moore {David Andrew Moore Dblpbddxgidi}; Andrea Pohoreckyj Danyluk {Andrea Pohoreckyj Danyluk Dblpihxebgc}
+Exploiting Causal Independence in Markov Logic Networks: Combining Undirected and Directed Models | Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}; Tushar Khot {Tushar Khot Dblpidxibbh}; Daniel Lowd {Daniel Lowd Dblpiaxdjab}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+Efficient Lifting for Online Probabilistic Inference | Aniruddh Nath {Aniruddh Nath Dblpajxidjj}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Integrating Structured Metadata with Relational Affinity Propagation | Anon Plangprasopchok {Anon Plangprasopchok Dblphaxdbdb}; Kristina Lerman {Kristina Lerman Dblpjjxedd}; Lise Getoor {Lise Getoor Dblpgxlisegetoor}
+Machine Reading: A "Killer App" for Statistical Relational AI | Hoifung Poon {Hoifung Poon Dblphixegaj}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Bayesian Abductive Logic Programs | Sindhu Raghavan {Sindhu Raghavan Dblpgixdbgj}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Declarative Probabilistic Programming for Undirected Graphical Models: Open Up to Scale Up | Sebastian Riedel {Sebastian Riedel Dblpbixddeiyb}
+An Architectural Approach to Statistical Relational AI | Paul S. Rosenbloom {Paul S. Rosenbloom Dblphfxbjf}
+Approximate Lifted Belief Propagation | Parag Singla {Parag Singla Dblpbexbgh}; Aniruddh Nath {Aniruddh Nath Dblpajxidjj}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+Probabilistic Programming for Planning Problems | Ingo Thon {Ingo Thon Dblpcgxfgga}; Bernd Gutmann {Bernd Gutmann Dblphexdbhi}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}
+@session Organizers |
+@talk Organizing committee | Kristian Kersting {Kristian Kersting Dblpeaxdhjd} [organizer]; Stuart Russell {Stuart Russell Dblprxsjrussell} [organizer]; Leslie Pack Kaelbling {Leslie Pack Kaelbling Dblpkxlesliepackkaelbling} [organizer]; Alon Halevy {Alon Halevy Dblphxalonyhalevy} [organizer]; Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi} [organizer]; Lilyana Mihalkova {Lilyana Mihalkova Dblpgdxcfja} [organizer]

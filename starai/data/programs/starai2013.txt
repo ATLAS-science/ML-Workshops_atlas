@@ -1,0 +1,41 @@
+# StarAI 2013, held with AAAI 2013
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7022 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7027 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7040 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7049 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7052 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7053 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7076 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7089 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7101 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7103 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7134 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7162 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7165 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7168 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7172 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7176 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7341 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7342 (read 2026-12-28)
+# source: https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2511 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Preface
+MapReduce Lifting for Belief Propagation | Babak Ahmadi {Babak Ahmadi Dblphhxcehg}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}; Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}
+On the Complexity and Approximation of Binary Evidence in Lifted Inference | Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}
+Lifted Generative Parameter Learning | Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Wannes Meert {Wannes Meert Dblpicxdde}; Jesse Davis {Jesse Davis Dblpdxjessedavis}
+Organizers | Vibhav Gogate {Vibhav Gogate Dblpbexeccj}
+Reduce and Re-Lift: Bootstrapped Lifted Likelihood Maximization for MAP | Fabian Hadiji {Fabian Hadiji Dblpbdxidjj}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+Relational Markov Decision Processes: Promise and Prospects | Saket Joshi {Saket Joshi Dblpdcxegga}; Roni Khardon {Roni Khardon Dblpgcxbhij}; Prasad Tadepalli {Prasad Tadepalli Dblpecxedhf}; Alan Fern {Alan Fern Dblpejxghge}; Aswin Raghavan {Aswin Raghavan Dblpbbhxeija}
+On Integrating Ontologies with Relational Probabilistic Models | Chia-Li Kuo {Chia-Li Kuo Dblpbddxbjjg}; David Poole {David Poole Dblppxdavidpoole}
+Lifted Inference via k-Locality | Martin Mladenov {Martin Mladenov Dblpjfxgei}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}
+Using Commonsense Knowledge to Automatically Create (Noisy) Training Examples from Text | Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi}; Jose Picado {Jose Picado Dblpbdixffic}; Tushar Khot {Tushar Khot Dblpidxibbh}; Kristian Kersting {Kristian Kersting Dblpeaxdhjd}; Christopher Ré {Christopher Ré Dblprxchristopherre}; Jude W. Shavlik {Jude W. Shavlik Dblpsxjudewshavlik}
+RockIt: Exploiting Parallelism and Symmetry for MAP Inference in Statistical Relational Models | Jan Noessner {Jan Noessner Dblphgxibhg}; Mathias Niepert {Mathias Niepert Dblpnxmathiasniepert}; Heiner Stuckenschmidt {Heiner Stuckenschmidt Dblpfaxfijf}
+Modal Markov Logic for Multiple Agents | Tivadar Papai {Tivadar Papai Dblpjgxbaafg}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}
+Lifted Inference on Transitive Relations | Wen Pu {Wen Pu Dblphgxgidi}; Jaesik Choi {Jaesik Choi Dblpbdxbeac}; Eyal Amir {Eyal Amir Dblpbhxbbed}
+Online Inference-Rule Learning from Natural-Language Extractions | Sindhu Raghavan {Sindhu Raghavan Dblpgixdbgj}; Raymond J. Mooney {Raymond J. Mooney Dblpmxraymondjmooney}
+Lifting WALKSAT-Based Local Search Algorithms for MAP Inference | Somdeb Sarkhel {Somdeb Sarkhel Dblpbdixffid}; Vibhav Gogate {Vibhav Gogate Dblpbexeccj}
+A General Framework for Recognizing Complex Events in Markov Logic | Young Chol Song {Young Chol Song Dblpjfxihdc}; Henry A. Kautz {Henry A. Kautz Dblpkxhenryakautz}; Yuncheng Li {Yuncheng Li Dblpfhxhidb}; Jiebo Luo {Jiebo Luo Dblpcfxffef}
+On the Completeness of Lifted Variable Elimination | Nima Taghipour {Nima Taghipour Dblpffxdgbf}; Daan Fierens {Daan Fierens Dblpidxfcdf}; Guy Van den Broeck {Guy Van den Broeck Dblpjgxhfcb}; Jesse Davis {Jesse Davis Dblpdxjessedavis}; Hendrik Blockeel {Hendrik Blockeel Dblpgjxgbdg}
+Tractable Probabilistic Knowledge Bases with Existence Uncertainty | William Austin Webb {William Austin Webb Dblpgixbaefd}; Pedro M. Domingos {Pedro M. Domingos Dblpdxpedrodomingos}
+@session Organizers |
+@talk Organizing committee | Kristian Kersting {Kristian Kersting Dblpeaxdhjd} [organizer]; Vibhav Gogate {Vibhav Gogate Dblpbexeccj} [organizer]; Sriraam Natarajan {Sriraam Natarajan Dblpbjxbadi} [organizer]; David Poole {David Poole Dblppxdavidpoole} [organizer]
