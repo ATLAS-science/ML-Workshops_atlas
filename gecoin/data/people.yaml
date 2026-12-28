@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexandru-gherghescu-dblpeefxaadh, dblp: "445/0037"}
+  - {id: name:andrey-ustyuzhanin-dblpbgdxbieb, dblp: "163/1841"}
+  - {id: name:arjun-khurana-dblpbfjxaaie, dblp: "159/0084"}
+  - {id: name:artem-zaitsev-dblpebixbgji, dblp: "418/1698"}
+  - {id: name:daichi-mukunoki-dblpdixbajci, dblp: "38/10928"}
+  - {id: name:daria-ozerova-dblpebixbedh, dblp: "418/1437"}
+  - {id: name:denis-zuenko-dblpebixbfcf, dblp: "418/1525"}
+  - {id: name:ekaterina-trofimova-dblpgcxdeig, dblp: "62/3486"}
+  - {id: name:eleonora-iotti-dblpbgexeghf, dblp: "164/4675"}
+  - {id: name:emil-sataev-dblpdhcxeedf, dblp: "372/4435"}
+  - {id: name:florian-lemmerich-dblpfbxdhcd, dblp: "51/3723"}
+  - {id: name:ghfran-jabour-dblpeacxagai, dblp: "402/0608"}
+  - {id: name:greta-dolcetti-dblpdejxbbcf, dblp: "349/1125"}
+  - {id: name:joachim-posegga-dblppxjposegga, dblp: "p/JPosegga"}
+  - {id: name:maria-selifanova-dblpebixbiad, dblp: "418/1803"}
+  - {id: name:maxim-minets-dblpebixbcgg, dblp: "418/1266"}
+  - {id: name:mayank-kejriwal-dblpbcexcbch, dblp: "124/2127"}
+  - {id: name:mohammad-nour-al-awad-dblpecdxhdeb, dblp: "423/7341"}
+  - {id: name:remi-savchuk-dblpebixcgdg, dblp: "418/2636"}
+  - {id: name:rio-yokota-dblpgbxhebd, dblp: "61/7413"}
+  - {id: name:ryo-mikasa-dblpedaxgfhj, dblp: "430/6579"}
+  - {id: name:satoshi-ohshima-dblpbixfigg, dblp: "18/5866"}
+  - {id: name:sergey-ivanov-dblpbddxchgg, dblp: "133/2766"}
+  - {id: name:sergio-maffeis-dblpmxsergiomaffeis, dblp: "m/SergioMaffeis"}
+  - {id: name:shun-ichiro-hayashi-dblpebcxgaic, dblp: "412/6082"}
+  - {id: name:takahiro-katagiri-dblpaexgcae, dblp: "04/6204"}
+  - {id: name:takanori-kotama-dblpedixcgfe, dblp: "438/2654"}
+  - {id: name:talaya-farasat-dblpcjhxjajg, dblp: "297/9096"}
+  - {id: name:tetsuya-hoshino-dblpehxcgii, dblp: "47/2688"}
+  - {id: name:vincenzo-arceri-dblpbjfxfihi, dblp: "195/5878"}
+  - {id: name:william-martin-dblpeefxaagb, dblp: "445/0061"}
+  - {id: name:zhisheng-tang-dblpddbxcehd, dblp: "331/2473"}
+  - {id: name:zosya-shamina-dblpebixbfce, dblp: "418/1524"}

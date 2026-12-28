@@ -1,0 +1,80 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,FCA and pattern structures for mining care trajectories,Aleksey Buzmakov; Elias Egho; Nicolas Jay; Sergei O. Kuznetsov; Amedeo Napoli; Chedy Raïssi,,,fca4ai2013.txt
+1,2013,paper,Using pattern structures to support information retrieval with Formal Concept Analysis,Víctor Codocedo; Ioanna Lykourentzou; Hernán Astudillo; Amedeo Napoli,,,fca4ai2013.txt
+1,2013,paper,FCA-Based Concept Detection in a RosettaNet PIP Ontology,Jamel Eddine Jridi; Guy Lapalme,,,fca4ai2013.txt
+1,2013,paper,Bases via Minimal Generators,Pablo Cordero; Manuel Enciso; Ángel Mora; Manuel Ojeda-Aciego,,,fca4ai2013.txt
+1,2013,paper,Debugging Program Code Using Implicative Dependencies,Artem Revenko,,,fca4ai2013.txt
+1,2013,paper,Practical Computing with Pattern Structures in FCART Environment,Aleksey Buzmakov; Alexey Neznanov,,,fca4ai2013.txt
+1,2013,paper,Towards Knowledge Structuring of Sensor Data Based on FCA and Ontology,Peng Wang; Wenhuan Lu; Zhaopeng Meng; Jianguo Wei; Françoise Fogelman-Soulié,,,fca4ai2013.txt
+1,2013,session,Organizers,,,,fca4ai2013.txt
+1,2013,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2013.txt
+2,2015,paper,Using Trust Networks to Improve Data Quality and Recommendations,Hernán Astudillo,,,fca4ai2015.txt
+2,2015,paper,Bridging DBpedia Categories and DL-Concept Definitions Using Formal Concept Analysis,Mehwish Alam; Aleksey Buzmakov; Víctor Codocedo; Amedeo Napoli,,,fca4ai2015.txt
+2,2015,paper,A Conceptual-KDD Tool for Ontology Construction from a Database Schema,Renzo Stanley; Hernán Astudillo,,,fca4ai2015.txt
+2,2015,paper,SOFIA: How to Make FCA Polynomial?,Aleksey Buzmakov; Sergei O. Kuznetsov; Amedeo Napoli,,,fca4ai2015.txt
+2,2015,paper,Pattern Structures for News Clustering,Tatiana Makhalova; Dmitry Ilvovsky; Boris Galitsky,,,fca4ai2015.txt
+2,2015,paper,Lazy Classication with Interval Pattern Structures: Application to Credit Scoring,Alexey Masyutin; Yury Kashnitsky; Sergei O. Kuznetsov,,,fca4ai2015.txt
+2,2015,paper,Reduction in Triadic Data Sets,Sebastian Rudolph; Christian Sacarea; Diana Troanca,,,fca4ai2015.txt
+2,2015,paper,Lazy Associative Graph Classification,Yury Kashnitsky; Sergei O. Kuznetsov,,,fca4ai2015.txt
+2,2015,paper,Machine-assisted Cyber Threat Analysis Using Conceptual Knowledge Discovery,Martín Barrère; Gustavo Betarte; Víctor Codocedo; Marcelo Rodríguez; Hernán Astudillo; Marcelo Aliquintuy; Javier Baliosian; Remi Badonnel; Olivier Festor; Carlos Raniery Paula dos Santos; Jéferson Campos Nobre; Lisandro Zambenedetti Granville; Amedeo Napoli,,,fca4ai2015.txt
+2,2015,paper,RAPS: A Recommender Algorithm Based on Pattern Structures,Dmitry I. Ignatov; Denis Kornilov,,,fca4ai2015.txt
+2,2015,paper,Finding a Lattice of Needles in a Haystack: Forming a Query from a Set of Items of Interest,Boris Galitsky,,,fca4ai2015.txt
+2,2015,session,Organizers,,,,fca4ai2015.txt
+2,2015,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2015.txt
+3,2018,paper,An Answer Set Programming Environment for High-Level Specification and Visualization of FCA,Lucas Bourneuf,,,fca4ai2018.txt
+3,2018,paper,Three Approaches for Mining Definitions from Relational Data in the Web of Data,Justine Reynaud; Yannick Toussaint; Amedeo Napoli,,,fca4ai2018.txt
+3,2018,paper,Relational Proportions Between Objects and Attributes,Nelly Barbot; Laurent Miclet; Henri Prade,,,fca4ai2018.txt
+3,2018,paper,MDL for FCA: Is There a Place for Background Knowledge?,Tatiana Makhalova; Sergei O. Kuznetsov; Amedeo Napoli,,,fca4ai2018.txt
+3,2018,paper,Rectangle and Square Coverings of Tolerance Spaces and Their Direct Product,Christian Jäkel; Stefan E. Schmidt,,,fca4ai2018.txt
+3,2018,paper,The Theory and Practice of Coupling Formal Concept Analysis to Relational Databases,Jens Kötters; Peter W. Eklund,,,fca4ai2018.txt
+3,2018,paper,Generalized Metrics with Applications to Ratings and Formal Concept Analysis,Tobias Gäbel-Hökenschnieder; Thorsten Pfeiffer; Stefan E. Schmidt,,,fca4ai2018.txt
+3,2018,paper,Binary Lattices,Célia Châtel; François Brucker; Pascal Préa,,,fca4ai2018.txt
+3,2018,paper,Biclustering Based on FCA and Partition Pattern Structures for Recommendation Systems,Nyoman Juniarta; Víctor Codocedo; Miguel Couceiro; Amedeo Napoli,,,fca4ai2018.txt
+3,2018,paper,Combining Concept Annotation and Pattern Structures for Guiding Ontology Mapping,Pierre Monnin; Amedeo Napoli; Adrien Coulet,,,fca4ai2018.txt
+3,2018,paper,Understanding Collaborative Filtering with Galois Connections,Vladimir Kursitys; Dmitry I. Ignatov,,,fca4ai2018.txt
+3,2018,session,Organizers,,,,fca4ai2018.txt
+3,2018,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2018.txt
+4,2019,paper,Enabling Natural Language Analytics over Relational Data Using Formal Concept Analysis,C. Anantaram; Mouli Rastogi; Mrinal Rawat; Pratik Saini,,,fca4ai2019.txt
+4,2019,paper,Using Formal Concept Analysis to Explain Black Box Deep Learning Classification Models,Amit Sangroya; C. Anantaram; Mrinal Rawat; Mouli Rastogi,,,fca4ai2019.txt
+4,2019,paper,Validating Correctness of Textual Explanation with Complete Discourse Trees,Boris Galitsky; Dmitry Ilvovsky,,,fca4ai2019.txt
+4,2019,paper,Least General Generalization of the Linguistic Structures,Boris Galitsky; Dmitry Ilvovsky,,,fca4ai2019.txt
+4,2019,paper,Truth and Justification in Knowledge Representation,Andrei Rodin; Serge Kovalyov,,,fca4ai2019.txt
+4,2019,paper,FCA-based Approach to Machine Learning,Dmitry V. Vinogradov,,,fca4ai2019.txt
+4,2019,paper,Clustering of Biomedical Data Using the Greedy Clustering Algorithm Based on Interval Pattern Concepts,Alexey V. Galatenko; Stepan A. Nersisyan; Vera V. Pankratieva,,,fca4ai2019.txt
+4,2019,paper,Increasing the Efficiency of Packet Classifiers with Closed Descriptions,Elizaveta F. Goncharova; Sergei O. Kuznetsov,,,fca4ai2019.txt
+4,2019,session,Organizers,,,,fca4ai2019.txt
+4,2019,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2019.txt
+5,2021,paper,Modelling Conceptual Schemata with Formal Concept Analysis,Uta Priss,,,fca4ai2021.txt
+5,2021,paper,Data Overview by Means of Delta-Classes of Equivalence. The Case of the Titanic Dataset,Aleksey Buzmakov; Sergei O. Kuznetsov; Tatiana Makhalova; Amedeo Napoli,,,fca4ai2021.txt
+5,2021,paper,"FCA Went (Multi-)Relational, But Does It Make Any Difference?",Mickaël Wajnberg; Petko Valtchev; Mario Lezoche; Alexandre Blondin Massé; Hervé Panetto,,,fca4ai2021.txt
+5,2021,paper,Likely-Occurring Itemsets for Pattern Mining,Tatiana Makhalova; Sergei O. Kuznetsov; Amedeo Napoli,,,fca4ai2021.txt
+5,2021,paper,Concept-based Chatbot for Interactive Query Refinement in Product Search,Elizaveta Goncharova; Dmitry Ilvovsky; Boris Galitsky,,,fca4ai2021.txt
+5,2021,paper,Variability Extraction from Simulator I/O Data Schemata in Agriculture Decision-Support Software,Thomas Georges; Marianne Huchard; Mélanie König; Clémentine Nebut; Chouki Tibermacine,,,fca4ai2021.txt
+5,2021,paper,Multimodal Clustering with Evolutionary Algorithms,Mikhail Bogatyrev; Dmitry Orlov; Tatiana Shestaka,,,fca4ai2021.txt
+5,2021,paper,On Suboptimality of GreConD for Boolean Matrix Factorisation of Contranominal Scales,Dmitry I. Ignatov; Alexandra Yakovleva,,,fca4ai2021.txt
+5,2021,paper,Summation of Decision Trees,Egor Dudyrev; Sergei O. Kuznetsov,,,fca4ai2021.txt
+5,2021,paper,Ensemble Techniques for Lazy Classication Based on Pattern Structures,Illya Semenkov; Sergei O. Kuznetsov,,,fca4ai2021.txt
+5,2021,paper,A Concept of Self-Supervised Logical Rule Inference in Symbolic Classifications,Xenia A. Naidenova; Vladimir Parkhomenko,,,fca4ai2021.txt
+5,2021,paper,Non-Redundant Link Keys in RDF Data: Preliminary Steps,Nacira Abbas; Alexandre Bazin; Jérôme David; Amedeo Napoli,,,fca4ai2021.txt
+5,2021,paper,Formal Concept Analysis for Semantic Compression of Knowledge Graph Versions,Damien Graux; Diego Collarana; Fabrizio Orlandi,,,fca4ai2021.txt
+5,2021,session,Organizers,,,,fca4ai2021.txt
+5,2021,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2021.txt
+6,2022,paper,FCA: a Step From Lattice Theory to Efficient Pattern Mining Approaches(Invited Talk),Karell Bertet,,,fca4ai2022.txt
+6,2022,paper,Intrinsically Interpretable Document Classification via Concept Lattices,Eric George Parakal; Sergei O. Kuznetsov,,,fca4ai2022.txt
+6,2022,paper,Towards Fast Finding Optimal Short Classifiers,Egor Dudyrev; Sergei O. Kuznetsov,,,fca4ai2022.txt
+6,2022,paper,Can FCA Provide a Framework for Artificial General Intelligence?,Francisco J. Valverde-Albacete; Carmen Peláez-Moreno; Inma P. Cabrera; Pablo Cordero; Manuel Ojeda-Aciego,,,fca4ai2022.txt
+6,2022,paper,Small Overfitting Probability in Minimization of Empirical Risk for FCA-based Machine Learning,Dmitry V. Vinogradov,,,fca4ai2022.txt
+6,2022,paper,Framework for Pareto-Optimal Multimodal Clustering,Mikhail Bogatyrev; Dmitry Orlov,,,fca4ai2022.txt
+6,2022,paper,Lazy Classification of Underground Forums Messages Using Pattern Structures,Abdulrahim Ghazal; Sergei O. Kuznetsov,,,fca4ai2022.txt
+6,2022,paper,Organizing Contexts as a Lattice of Decision Trees for Machine Reading Comprehension,Boris Galitsky; Dmitry Ilvovsky; Elizaveta Goncharova,,,fca4ai2022.txt
+6,2022,session,Organizers,,,,fca4ai2022.txt
+6,2022,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2022.txt
+7,2023,paper,Knowledge Base Pattern Structures-Based Classification of Underground Forums: A Case Study,Abdulrahim Ghazal,,,fca4ai2023.txt
+7,2023,paper,Interval Pattern Structures for Interpreting K-Nearest Neighbor Approach in Lazy Classification,Alan Tomat,,,fca4ai2023.txt
+7,2023,paper,Using Multimodal Clustering on Formal Contexts in Event Extraction with Neural Nets,Mikhail Bogatyrev; Dmitry Orlov; Ilya Zapyantsev,,,fca4ai2023.txt
+7,2023,paper,Full Polynomial Probabilistic FCA-Based Knowledge Extraction,Dmitry V. Vinogradov,,,fca4ai2023.txt
+7,2023,paper,A Note on Counting Basic Choice Functions with Formal Concept Analysis,Dmitry I. Ignatov,,,fca4ai2023.txt
+7,2023,paper,Dependency Covers from an FCA Perspective,Jaume Baixeries; Víctor Codocedo; Mehdi Kaytoue; Amedeo Napoli,,,fca4ai2023.txt
+7,2023,paper,Constructing Decision Quivers,Egor Dudyrev; Sergei O. Kuznetsov; Amedeo Napoli,,,fca4ai2023.txt
+7,2023,session,Organizers,,,,fca4ai2023.txt
+7,2023,talk,Organizing committee,Sergei O. Kuznetsov (organizer); Amedeo Napoli (organizer); Sebastian Rudolph (organizer),Organizers,,fca4ai2023.txt

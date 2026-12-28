@@ -1,0 +1,34 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmed-moustafa-dblpbbhxbghc, dblp: "117/1672"}
+  - {id: name:ahmet-burak-yildirim-dblpdecxjbjb, dblp: "342/9191"}
+  - {id: name:bram-m-renting-dblpcgcxdfeh, dblp: "262/3547"}
+  - {id: name:catholijn-m-jonker-dblpebxgdb, dblp: "41/631"}
+  - {id: name:holger-h-hoos-dblphxholgerhhoos, dblp: "h/HolgerHHoos"}
+  - {id: name:ivan-marsa-maestre-dblpfixhda, dblp: "58/730"}
+  - {id: name:jose-manuel-gimenez-guzman-dblpgjxdbhc, dblp: "69/3172"}
+  - {id: name:katsuhide-fujita-dblphfxgdjb, dblp: "75/6391"}
+  - {id: name:marino-tejedor-romero-dblpchdxdgji, dblp: "273/3698"}
+  - {id: name:naoki-fukuta-dblpjhxbhje, dblp: "97/1794"}
+  - {id: name:nezih-sunman-dblpdcixihhe, dblp: "328/8774"}
+  - {id: name:pradeep-k-murukannaiah-dblpefxbbcfa, dblp: "45/11250"}
+  - {id: name:rafik-hadfi-dblpbbgxjdei, dblp: "116/9348"}
+  - {id: name:reyhan-aydogan-dblpbgxfbdb, dblp: "16/5131"}
+  - {id: name:ryuta-arisaka-dblpbbhxffaf, dblp: "117/5505"}
+  - {id: name:takanobu-otsuka-dblpbdxbbahi, dblp: "13/11078"}
+  - {id: name:takayuki-ito-dblpcexbfdfyb, dblp: "24/1535-1"}
+  - {id: name:tim-baarslag-dblpfdxbaega, dblp: "53/10460"}
+  - {id: name:tomoki-kawazoe-dblpdecxijbh, dblp: "342/8917"}
+  - {id: name:yasser-mohammad-dblpecxeigg, dblp: "42/4866"}
+  - {id: name:yuchen-liu-dblpgjxbaeea, dblp: "69/10440"}
+  - {id: name:zongcan-li-dblpdecxjddg, dblp: "342/9336"}

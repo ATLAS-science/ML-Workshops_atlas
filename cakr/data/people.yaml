@@ -1,0 +1,40 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-formisano-dblpfaxdfbhyb, dblp: "50/3517-1"}
+  - {id: name:animesh-nighojkar-dblpcecxgffd, dblp: "242/6553"}
+  - {id: name:anna-khlyzova-dblpdbdxjieg, dblp: "313/9846"}
+  - {id: name:claudia-schon-dblpddxeihg, dblp: "33/4876"}
+  - {id: name:dominique-longin-dblpebxddhj, dblp: "41/3379"}
+  - {id: name:emiliano-lorini-dblpedxgcfa, dblp: "43/6250"}
+  - {id: name:frederic-maris-dblpahxiic, dblp: "07/882"}
+  - {id: name:gabriele-kern-isberner-dblpkxgabrielekernisberner, dblp: "k/GabrieleKernIsberner"}
+  - {id: name:greta-warren-dblpdbixjdij, dblp: "318/9389"}
+  - {id: name:jesse-heyninck-dblpbhjxcbaj, dblp: "179/2109"}
+  - {id: name:john-licato-dblpbdaxfcdi, dblp: "130/5238"}
+  - {id: name:jorge-luis-fernandez-davila-dblpcjdxjgfi, dblp: "293/9658"}
+  - {id: name:marco-ragni-dblpjixibd, dblp: "98/813"}
+  - {id: name:mark-t-keane-dblpkxmarktkeane, dblp: "k/MarkTKeane"}
+  - {id: name:matthias-thimm-dblpahxbdbh, dblp: "07/1317"}
+  - {id: name:meghna-bhadra-dblpcgexfihg, dblp: "264/5876"}
+  - {id: name:michael-giancola-dblpccbxgbaf, dblp: "221/6105"}
+  - {id: name:mohan-sridharan-dblpdcxgbjh, dblp: "32/6197"}
+  - {id: name:naveen-sundar-govindarajulu-dblpajxdeac, dblp: "09/3402"}
+  - {id: name:rachid-alami-dblpjaxbhah, dblp: "90/1707"}
+  - {id: name:ruth-m-j-byrne-dblpcaxbeii, dblp: "20/1488"}
+  - {id: name:selmer-bringsjord-dblpjjxdjde, dblp: "99/3934"}
+  - {id: name:stefania-costantini-dblpcxstefaniacostantini, dblp: "c/StefaniaCostantini"}
+  - {id: name:steffen-holldobler-dblpeixebf, dblp: "48/415"}
+  - {id: name:thomas-meyer-dblpmxthomasandreasmeyer, dblp: "m/ThomasAndreasMeyer"}
+  - {id: name:timothy-parker-dblpdccxaegh, dblp: "322/0467"}
+  - {id: name:umberto-grandi-dblpdgxheah, dblp: "36/7407"}
+  - {id: name:valentina-pitoni-dblpcaixccff, dblp: "208/2255"}

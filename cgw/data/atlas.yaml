@@ -1,0 +1,24 @@
+# Settings of the CGW atlas. It has no repository of its own: it lives in
+# the folder cgw/ of the atlas of machine learning workshops, and its page is docs/cgw/
+# (build: ATLAS_SUB=cgw). Made by tools/import_workshops.py.
+id: cgw
+short: "CGW (GIGA)"
+name: "Workshop on Computer Games (with General Intelligence in Game-Playing Agents)"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/cgw/
+intro: >-
+  Every circle is a person who took part in CGW (Workshop on Computer Games).
+  It is about computers that play board games such as chess, Go and Hex.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2013, 2015-2018), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than IJCAI.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

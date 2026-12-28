@@ -12,4 +12,7 @@
 
 - {n: 1, year: 2008, dates: "July 13-17, 2008", place: "Chicago, IL, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2196", program: "mpref2008.txt", checked: true, host: aaai}
 - {n: 2, year: 2014, dates: "July 27-31, 2014", place: "Québec City, Canada", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW14/paper/view/8840", program: "mpref2014.txt", checked: true, host: aaai}
-- {n: 3, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823", program: "mpref2018.txt", checked: true, host: aaai}
+- {n: 3, year: 2016, dates: "July 9-15, 2016", place: "New York, NY, USA", web: "http://ijcai-16.org", program: "mpref2016.txt", checked: true, host: ijcai}
+- {n: 4, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823", program: "mpref2018.txt", checked: true, host: aaai}
+- {n: 5, year: 2022, dates: "July 23-29, 2022", place: "Vienna, Austria", web: "https://ijcai-22.org", program: "mpref2022.txt", checked: true, host: ijcai}
+- {n: 6, year: 2023, dates: "August 19-25, 2023", place: "Macao, China", web: "https://ijcai-23.org/workshops-symposia/", program: "mpref2023.txt", checked: true, host: ijcai}

@@ -1,0 +1,14 @@
+# All IIWeb workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2003, dates: "August 9-15, 2003", place: "Acapulco, Mexico", web: "http://www.isi.edu/info-agents/workshops/ijcai03/papers/Hsu1-bioontology_final.PDF", program: "iiweb2003.txt", checked: true, host: ijcai}
+- {n: 2, year: 2009, dates: "July 11-17, 2009", place: "Pasadena, CA, USA", web: "http://www.ijcai.org/past/ijcai-09/", program: "iiweb2009.txt", checked: true, host: ijcai}

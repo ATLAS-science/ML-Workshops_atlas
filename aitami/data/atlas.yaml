@@ -1,0 +1,24 @@
+# Settings of the AITAmI atlas. It has no repository of its own: it lives in
+# the folder aitami/ of the atlas of machine learning workshops, and its page is docs/aitami/
+# (build: ATLAS_SUB=aitami). Made by tools/import_workshops.py.
+id: aitami
+short: "AITAmI"
+name: "International Workshop on Artificial Intelligence Techniques for Ambient Intelligence"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/aitami/
+intro: >-
+  Every circle is a person who took part in AITAmI (International Workshop on Artificial Intelligence Techniques for Ambient Intelligence).
+  It is about rooms and streets that help people without being asked.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2007, 2015), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2015 (the page of the workshop does not name them or their authors), and the workshops held with other conferences than IJCAI.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

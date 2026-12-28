@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:andrea-orlandini-dblpijxgccg, dblp: "89/6226"}
+  - {id: name:antonio-sgorbissa-dblpbcxfifj, dblp: "12/5859"}
+  - {id: name:anupam-joshi-dblpjxanupamjoshi, dblp: "j/AnupamJoshi"}
+  - {id: name:asier-aztiria-dblpbbxbfbi, dblp: "11/1518"}
+  - {id: name:daniel-g-shapiro-dblpffxdjhi, dblp: "55/3978"}
+  - {id: name:diane-j-cook-dblpcxdianejcook, dblp: "c/DianeJCook"}
+  - {id: name:florian-fuchs-dblpbhexfbddyb, dblp: "174/5133-1"}
+  - {id: name:fulvio-mastrogiovanni-dblpghxdjff, dblp: "67/3955"}
+  - {id: name:gul-a-agha-dblpaxgulaagha, dblp: "a/GulAAgha"}
+  - {id: name:hideyuki-nakashima-dblpgbxffhf, dblp: "61/5575"}
+  - {id: name:jean-francois-perrot-dblphjxeafb, dblp: "79/4051"}
+  - {id: name:juan-carlos-augusto-dblpaxjuancarlosaugusto, dblp: "a/JuanCarlosAugusto"}
+  - {id: name:kirill-mechitov-dblpdjxedjb, dblp: "39/4391"}
+  - {id: name:marc-bohlen-dblpgixcdi, dblp: "68/238"}
+  - {id: name:michael-berger-dblphjxgegiyb, dblp: "79/6468-1"}
+  - {id: name:michael-pirker-dblpabxbjih, dblp: "01/1987"}
+  - {id: name:nadine-richard-dblpaixbjdc, dblp: "08/1932"}
+  - {id: name:patrick-barlatier-dblpfdxchb, dblp: "53/271"}
+  - {id: name:pertti-huuskonen-dblpcjxchjf, dblp: "29/2795"}
+  - {id: name:renato-zaccaria-dblpafxgccd, dblp: "05/6223"}
+  - {id: name:reza-razavi-dblprxrezarazavi, dblp: "r/RezaRazavi"}
+  - {id: name:richard-dapoigny-dblpcexbdei, dblp: "24/1348"}
+  - {id: name:sandor-dornbush-dblpddxbfja, dblp: "33/1590"}
+  - {id: name:seiji-yamada-dblpihxbhfg, dblp: "87/1756"}
+  - {id: name:tim-oates-dblpdexdice, dblp: "34/3824"}
+  - {id: name:zary-segall-dblpjdxbcf, dblp: "93/125"}

@@ -1,18 +1,42 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:chris-reed-dblpbcxeeeeyb,Chris Reed,,1,0,0,0,0,1,0,2011,2011,2011,1,2,high,one spelling of the name
-name:nancy-green-dblpfbxfdec,Nancy L. Green,Nancy Green,1,0,0,0,0,1,0,2011,2011,2011,2,1,high,one spelling of the name
-name:brian-stadler-dblpgcxbajbj,Brian Stadler,,1,0,0,0,0,0,0,2011,2011,2011,2,1,high,one spelling of the name
-name:chrysanne-dimarco-dblpbgxbidg,Chrysanne DiMarco,,1,0,0,0,0,0,0,2011,2011,2011,1,3,high,one spelling of the name
-name:craig-h-martell-dblpidxcfbc,Craig H. Martell,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:douglas-w-oard-dblpoxdouglaswoard,Douglas W. Oard,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:earl-wagner-dblphhxdggj,Earl Wagner,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:jennifer-kimbrough-dblpgjxbajbj,Jennifer Kimbrough,,1,0,0,0,0,0,0,2011,2011,2011,2,1,high,one spelling of the name
-name:jordan-l-boyd-graber-dblpfhxfjfa,Jordan L. Boyd-Graber,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:joseph-king-dblpefxbajbj,Joseph King,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:katarzyna-budzynska-dblpijxgjjj,Katarzyna Budzynska,,1,0,0,0,0,0,0,2011,2011,2011,1,2,high,one spelling of the name
-name:philip-resnik-dblppxphilipresnik,Philip Resnik,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:pranav-anand-dblpidxgeic,Pranav Anand,,1,0,0,0,0,0,0,2011,2011,2011,6,0,high,one spelling of the name
-name:randy-allen-harris-dblpghxigje,Randy Allen Harris,,1,0,0,0,0,0,0,2011,2011,2011,1,3,high,one spelling of the name
-name:ricky-j-sethi-dblpgjxigbg,Ricky J. Sethi,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
-name:yolanda-gil-dblpiixcgig,Yolanda Gil,,1,0,0,0,0,0,0,2011,2011,2011,1,4,high,one spelling of the name
-name:floriana-grasso-dblpcdxeecc,Floriana Grasso,,0,0,0,0,0,1,0,2011,2011,2011,0,-1,medium,"speaker or session chair only, known by name"
+name:nancy-l-green-dblpfbxfdec,Nancy L. Green,Nancy Green,2,0,0,0,0,3,0,2009,2016,2009 2011 2016,2,4,high,one spelling of the name
+name:ayslan-trevizan-possebom-dblpbeixhcfj,Ayslan Trevizan Possebom,,2,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:bryan-ware-dblpbgdxfgfc,Bryan Ware,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:chrysanne-di-marco-dblpbgxbidg,Chrysanne Di Marco,Chrysanne DiMarco,2,0,0,0,0,0,0,2011,2016,2011 2016,2,3,high,one spelling of the name
+name:edward-wright-dblpejxbagja,Edward Wright,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:joan-mcintyre-dblpcgaxjhid,Joan McIntyre,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:kathryn-b-laskey-dblpfcxdjdj,Kathryn B. Laskey,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:melonie-richey-dblpcgbxabeb,Melonie Richey,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:randy-allen-harris-dblpghxigje,Randy Allen Harris,,2,0,0,0,0,0,0,2011,2016,2011 2016,2,3,high,one spelling of the name
+name:robert-hoffman-dblpfhxcfeb,Robert Hoffman,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:robert-johnson-dblpidxegg,Robert Johnson,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:robert-kerr-dblpaixfiad,Robert Kerr,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:robert-schrag-dblpijxcjf,Robert Schrag,,2,0,0,0,0,0,0,2016,2016,2016,8,0,high,one spelling of the name
+name:chris-reed-dblpbcxeeeeyb,Chris Reed,,1,0,0,0,0,1,0,2011,2011,2011,1,8,high,one spelling of the name
+name:aernout-h-j-schmidt-dblpcgaxjici,Aernout H. J. Schmidt,,1,0,0,0,0,0,0,2016,2016,2016,1,7,high,one spelling of the name
+name:brian-stadler-dblpgcxbajbj,Brian Stadler,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:cesar-a-tacla-dblphfxeaai,Cesar A. Tacla,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:craig-h-martell-dblpidxcfbc,Craig H. Martell,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:douglas-w-oard-dblpoxdouglaswoard,Douglas W. Oard,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:earl-wagner-dblphhxdggj,Earl Wagner,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:jennifer-kimbrough-dblpgjxbajbj,Jennifer Kimbrough,,1,0,0,0,0,0,0,2011,2011,2011,2,4,high,one spelling of the name
+name:jodi-schneider-dblpifxjfbe,Jodi Schneider,,1,0,0,0,0,0,0,2016,2016,2016,1,9,high,one spelling of the name
+name:jordan-l-boyd-graber-dblpfhxfjfa,Jordan L. Boyd-Graber,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:joseph-king-dblpefxbajbj,Joseph King,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:katarzyna-budzynska-dblpijxgjjj,Katarzyna Budzynska,,1,0,0,0,0,0,0,2011,2011,2011,1,8,high,one spelling of the name
+name:kunbei-zhang-dblpcgbxaabd,Kunbei Zhang,,1,0,0,0,0,0,0,2016,2016,2016,1,7,high,one spelling of the name
+name:mariela-morveli-espinoza-dblpcgdxhhha,Mariela Morveli Espinoza,,1,0,0,0,0,0,0,2016,2016,2016,2,2,high,one spelling of the name
+name:mark-aakhus-dblpiexeefc,Mark Aakhus,,1,0,0,0,0,0,0,2016,2016,2016,2,5,high,one spelling of the name
+name:matthew-purver-dblpagxdbia,Matthew Purver,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:nina-wacholder-dblpjhxbbeb,Nina Wacholder,,1,0,0,0,0,0,0,2016,2016,2016,2,5,high,one spelling of the name
+name:patrick-g-t-healey-dblpdfxfcch,Patrick G. T. Healey,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:philip-resnik-dblppxphilipresnik,Philip Resnik,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:pranav-anand-dblpidxgeic,Pranav Anand,,1,0,0,0,0,0,0,2011,2011,2011,6,1,high,one spelling of the name
+name:ricky-j-sethi-dblpgjxigbg,Ricky J. Sethi,,1,0,0,0,0,0,0,2011,2011,2011,1,10,high,one spelling of the name
+name:sally-jackson-dblpcbixbjbj,Sally Jackson,,1,0,0,0,0,0,0,2016,2016,2016,1,9,high,one spelling of the name
+name:sebastian-ruan-dblpccdxhgah,Sebastian Ruan,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:shauna-concannon-dblpcbcxeegi,Shauna Concannon,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:smaranda-muresan-dblpeexha,Smaranda Muresan,,1,0,0,0,0,0,0,2016,2016,2016,2,5,high,one spelling of the name
+name:yolanda-gil-dblpiixcgig,Yolanda Gil,,1,0,0,0,0,0,0,2011,2011,2011,1,10,high,one spelling of the name
+name:floriana-grasso-dblpcdxeecc,Floriana Grasso,,0,0,0,0,0,2,0,2011,2016,2011 2016,0,-1,medium,"speaker or session chair only, known by name"
+name:floris-bex-dblpehxeihf,Floris Bex,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"

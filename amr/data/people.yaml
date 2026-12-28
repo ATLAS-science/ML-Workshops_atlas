@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ana-garcia-serrano-dblpihxdbj, dblp: "87/319"}
+  - {id: name:andreas-nurnberger-dblpaexbcdh, dblp: "04/1237"}
+  - {id: name:chitralekha-gupta-dblpbbgxffef, dblp: "116/5545"}
+  - {id: name:christian-hentschel-dblpaexgaif, dblp: "04/6085"}
+  - {id: name:daniel-wolff-dblpedxbafha, dblp: "43/10570"}
+  - {id: name:david-ahlstrom-dblpcaxchd, dblp: "20/273"}
+  - {id: name:david-mcg-squire-dblpsxdavidmcgsquire, dblp: "s/DavidMcGSquire"}
+  - {id: name:eric-bruno-dblpbxebruno, dblp: "b/EBruno"}
+  - {id: name:eugene-mbanya-dblphaxiecg, dblp: "70/8426"}
+  - {id: name:hisham-mohamed-dblpadxgafg, dblp: "03/6056"}
+  - {id: name:jose-luis-martinez-fernandez-dblpbdxfib, dblp: "13/581"}
+  - {id: name:julian-moreno-schneider-dblpgexieca, dblp: "64/8420"}
+  - {id: name:klaus-schoeffmann-dblpdixfffh, dblp: "38/5557"}
+  - {id: name:laszlo-boszormenyi-dblpejxbbdi, dblp: "49/1138"}
+  - {id: name:marc-von-wyl-dblpcixjjjj, dblp: "28/9999"}
+  - {id: name:marcin-detyniecki-dblpaaxfefb, dblp: "00/5451"}
+  - {id: name:maria-gonzalez-dblpaixjicc, dblp: "08/9822"}
+  - {id: name:markus-schedl-dblphhxchb, dblp: "77/271"}
+  - {id: name:nabeel-mohammed-dblpbchxchji, dblp: "127/2798"}
+  - {id: name:paloma-martinez-dblpmxpalomamartinez, dblp: "m/PalomaMartinez"}
+  - {id: name:peter-knees-dblpaexgbgi, dblp: "04/6168"}
+  - {id: name:preeti-rao-dblpfexhja, dblp: "54/790"}
+  - {id: name:sebastian-gerke-dblpcbbxeiji, dblp: "211/4898"}
+  - {id: name:sebastian-stober-dblphdxgfa, dblp: "73/650"}
+  - {id: name:stephane-marchand-maillet-dblpdcxdicf, dblp: "32/3825"}
+  - {id: name:tillman-weyde-dblpcfxggae, dblp: "25/6604"}
+  - {id: name:vishweshwara-rao-dblpicxjcdj, dblp: "82/9239"}

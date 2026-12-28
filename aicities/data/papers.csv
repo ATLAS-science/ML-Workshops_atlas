@@ -10,17 +10,26 @@ edition,year,kind,title,people,session,track,programme
 1,2012,paper,Organizers,Biplav Srivastava,,,aicities2012.txt
 1,2012,session,Organizers,,,,aicities2012.txt
 1,2012,talk,Organizing committee,Biplav Srivastava (organizer); Freddy Lécué (organizer); Anupam Joshi (organizer),Organizers,,aicities2012.txt
-2,2014,session,Organizers,,,,aicities2014.txt
-2,2014,talk,Organizing committee,Mark S. Fox (organizer); Freddy Lécué (organizer); Sheila A. McIlraith (organizer); Biplav Srivastava (organizer); Rosario Uceda-Sosa (organizer),Organizers,,aicities2014.txt
-3,2015,paper,"Mining 911 Calls in New York City: Temporal Patterns, Detection, and Forecasting",Alex Chohlas-Wood; Aliya Merali; Warren Reed; Theodoros Damoulas,,,aicities2015.txt
-3,2015,paper,Dynamic Redeployment to Counter Congestion or Starvation in Vehicle Sharing Systems,Supriyo Ghosh; Pradeep Varakantham; Yossiri Adulyasak; Patrick Jaillet,,,aicities2015.txt
-3,2015,paper,Exploring Power Storage Profiles for Vehicle to Grid Systems,Aaron Hunter; Ray Young,,,aicities2015.txt
-3,2015,paper,HVAC-Aware Occupancy Scheduling,BoonPing Lim; Menkes van den Briel; Sylvie Thiébaux; Scott Backhaus; Russell Bent,,,aicities2015.txt
-3,2015,paper,Living Campus: Towards a Context-Aware Energy Efficient Campus Using Weighted Case Based Reasoning,Mohcine Madkour; Driss Benhaddou; Nacer Khalil; Michael Burriello; Raymond E. Cline Jr.,,,aicities2015.txt
-3,2015,paper,Computational Urban Modeling: From Mainframes to Data Streams,Vahid Moosavi,,,aicities2015.txt
-3,2015,paper,Lower Dimensional Representations of City Neighbourhoods,Marzieh Saeidi; Sebastian Riedel; Licia Capra,,,aicities2015.txt
-3,2015,paper,SustaInno: Toward a Searchable Repository of Sustainability Innovations,Walid Ahmed Fouad Shalaby; Wlodek Zadrozny,,,aicities2015.txt
-3,2015,paper,Indoor Trajectory Identification: Snapping with Uncertainty,Ravi Shroff; Yilong Zha; Richard Wang; Manuela M. Veloso; Srinivasan Seshan,,,aicities2015.txt
-3,2015,paper,Towards Detecting Rumours in Social Media,Arkaitz Zubiaga; Maria Liakata; Rob Procter; Kalina Bontcheva; Peter Tolmie,,,aicities2015.txt
-3,2015,session,Organizers,,,,aicities2015.txt
-3,2015,talk,Organizing committee,Theodoros Damoulas (organizer),Organizers,,aicities2015.txt
+2,2013,paper,"A semantic approach to retrieving, linking, and integrating heterogeneous geospatial data",Ying Zhang; Yao-Yi Chiang; Pedro A. Szekely; Craig A. Knoblock,,,aicities2013.txt
+2,2013,paper,Democratizing mobile app development for disaster management,Fuming Shih; Oshani Seneviratne; Ilaria Liccardi; Evan W. Patton; Patrick Meier; Carlos Castillo,,,aicities2013.txt
+2,2013,paper,On the challenges of balancing privacy and utility of open health data,Christian Guttmann; Xingzhi Sun; Chaitanya Rao; Carlos Queiroz; Benjamin I. P. Rubinstein,,,aicities2013.txt
+2,2013,paper,A computational model for corruption assessment,Nidhi Rajshree; Nirmit Desai; Biplav Srivastava,,,aicities2013.txt
+2,2013,paper,Intention-aware routing to minimise delays at electric vehicle charging stations: the research related to this demonstration has been published at IJCAI 2013 [1],Mathijs Michiel de Weerdt; Enrico H. Gerding; Sebastian Stein; Valentin Robu; Nicholas R. Jennings,,,aicities2013.txt
+2,2013,session,Talks and panels,,,,aicities2013.txt
+2,2013,invited,Open data for inclusive governance,Neeta Verma,Talks and panels,,aicities2013.txt
+2,2013,session,Organizers,,,,aicities2013.txt
+2,2013,talk,Organizing committee,Freddy Lécué (organizer); Biplav Srivastava (organizer); Zaiqing Nie (organizer); Christian Guttmann (organizer),Organizers,,aicities2013.txt
+3,2014,session,Organizers,,,,aicities2014.txt
+3,2014,talk,Organizing committee,Mark S. Fox (organizer); Freddy Lécué (organizer); Sheila A. McIlraith (organizer); Biplav Srivastava (organizer); Rosario Uceda-Sosa (organizer),Organizers,,aicities2014.txt
+4,2015,paper,"Mining 911 Calls in New York City: Temporal Patterns, Detection, and Forecasting",Alex Chohlas-Wood; Aliya Merali; Warren Reed; Theodoros Damoulas,,,aicities2015.txt
+4,2015,paper,Dynamic Redeployment to Counter Congestion or Starvation in Vehicle Sharing Systems,Supriyo Ghosh; Pradeep Varakantham; Yossiri Adulyasak; Patrick Jaillet,,,aicities2015.txt
+4,2015,paper,Exploring Power Storage Profiles for Vehicle to Grid Systems,Aaron Hunter; Ray Young,,,aicities2015.txt
+4,2015,paper,HVAC-Aware Occupancy Scheduling,BoonPing Lim; Menkes van den Briel; Sylvie Thiébaux; Scott Backhaus; Russell Bent,,,aicities2015.txt
+4,2015,paper,Living Campus: Towards a Context-Aware Energy Efficient Campus Using Weighted Case Based Reasoning,Mohcine Madkour; Driss Benhaddou; Nacer Khalil; Michael Burriello; Raymond E. Cline Jr.,,,aicities2015.txt
+4,2015,paper,Computational Urban Modeling: From Mainframes to Data Streams,Vahid Moosavi,,,aicities2015.txt
+4,2015,paper,Lower Dimensional Representations of City Neighbourhoods,Marzieh Saeidi; Sebastian Riedel; Licia Capra,,,aicities2015.txt
+4,2015,paper,SustaInno: Toward a Searchable Repository of Sustainability Innovations,Walid Ahmed Fouad Shalaby; Wlodek Zadrozny,,,aicities2015.txt
+4,2015,paper,Indoor Trajectory Identification: Snapping with Uncertainty,Ravi Shroff; Yilong Zha; Richard Wang; Manuela M. Veloso; Srinivasan Seshan,,,aicities2015.txt
+4,2015,paper,Towards Detecting Rumours in Social Media,Arkaitz Zubiaga; Maria Liakata; Rob Procter; Kalina Bontcheva; Peter Tolmie,,,aicities2015.txt
+4,2015,session,Organizers,,,,aicities2015.txt
+4,2015,talk,Organizing committee,Theodoros Damoulas (organizer),Organizers,,aicities2015.txt

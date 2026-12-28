@@ -1,0 +1,46 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:bruno-silva-dblpbibxchfhyd, dblp: "181/2757-3"}
+  - {id: name:carlos-abreu-ferreira-dblpbaxebdj, dblp: "10/4139"}
+  - {id: name:daniel-villatoro-dblpihxghe, dblp: "87/674"}
+  - {id: name:danilo-montesi-dblpgjxffhi, dblp: "69/5578"}
+  - {id: name:ernesto-nunes-dblpggxjbgi, dblp: "66/9168"}
+  - {id: name:ezilda-almeida-dblpbcjxcddf, dblp: "129/2335"}
+  - {id: name:harold-vasquez-chavarria-dblpcahxebab, dblp: "207/4101"}
+  - {id: name:hugo-jair-escalante-dblpigxcgjd, dblp: "86/2693"}
+  - {id: name:joao-gama-dblpgxjgama, dblp: "g/JGama"}
+  - {id: name:joao-mendes-moreira-dblpaexgbiayb, dblp: "04/6180-1"}
+  - {id: name:jordi-aranda-dblpbdixafab, dblp: "138/0501"}
+  - {id: name:lars-wissler-dblpbdixaegb, dblp: "138/0461"}
+  - {id: name:luis-cavique-dblpbfxcfbf, dblp: "15/2515"}
+  - {id: name:luis-damas-dblpifxffbf, dblp: "85/5515"}
+  - {id: name:luis-enrique-sucar-dblpsxluisenriquesucar, dblp: "s/LuisEnriqueSucar"}
+  - {id: name:luis-moreira-matias-dblpbbgxfbhg, dblp: "116/5176"}
+  - {id: name:marc-planaguma-dblpfbxihhj, dblp: "51/8779"}
+  - {id: name:marc-torrent-moreno-dblpgaxchhd, dblp: "60/2773"}
+  - {id: name:maria-l-gini-dblpgxmarialgini, dblp: "g/MariaLGini"}
+  - {id: name:marius-hoffmann-dblpbcfxedad, dblp: "125/4303"}
+  - {id: name:michael-may-dblpcdxgdaeyb, dblp: "23/6304-1"}
+  - {id: name:michael-mock-dblpgexffcd, dblp: "64/5523"}
+  - {id: name:michel-ferreira-dblpifxeab, dblp: "85/401"}
+  - {id: name:nizar-bouguila-dblpedxccae, dblp: "43/2204"}
+  - {id: name:nuno-cavalheiro-marques-dblphixfifi, dblp: "78/5858"}
+  - {id: name:olga-streibel-dblpchxfihh, dblp: "27/5877"}
+  - {id: name:paulo-cortez-dblphbxcjhiyb, dblp: "71/2978-1"}
+  - {id: name:rafael-gimenez-dblpjaxjice, dblp: "90/9824"}
+  - {id: name:ricardo-fernandes-dblpgjxgech, dblp: "69/6427"}
+  - {id: name:robert-tolksdorf-dblptxroberttolksdorf, dblp: "t/RobertTolksdorf"}
+  - {id: name:wei-fan-dblpfexdeiiyb, dblp: "54/3488-1"}
+  - {id: name:wentao-fan-dblpbixhfeeyb, dblp: "18/7544-1"}
+  - {id: name:william-groves-dblpfixhbbi, dblp: "58/7118"}
+  - {id: name:zhi-hua-zhou-dblpzxzhihuazhou, dblp: "z/ZhiHuaZhou"}

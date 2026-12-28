@@ -1,0 +1,42 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaron-sloman-dblpcdxfdch, dblp: "23/5327"}
+  - {id: name:abeer-dyoub-dblpcafxabad, dblp: "205/0103"}
+  - {id: name:alexei-lisitsa-dblphdxgbea, dblp: "73/6140"}
+  - {id: name:alexei-vernitski-dblpjdxbiec, dblp: "93/1842"}
+  - {id: name:alison-pease-dblphdxceeh, dblp: "73/2447"}
+  - {id: name:ana-oliveira-da-costa-dblpcbcxdide, dblp: "212/3834"}
+  - {id: name:andrew-fish-dblpdexgheb, dblp: "34/6741"}
+  - {id: name:antonis-c-kakas-dblpkxantonisckakas, dblp: "k/AntonisCKakas"}
+  - {id: name:charlotte-raty-dblpcddxedcf, dblp: "233/4325"}
+  - {id: name:christian-freksa-dblpfxchristianfreksa, dblp: "f/ChristianFreksa"}
+  - {id: name:claudia-schon-dblpddxeihg, dblp: "33/4876"}
+  - {id: name:emmanuelle-anna-dietz-dblpbdaxidhe, dblp: "130/8374"}
+  - {id: name:florian-furbach-dblpbfhxghag, dblp: "157/6706"}
+  - {id: name:francesca-toni-dblptxfrancescatoni, dblp: "t/FrancescaToni"}
+  - {id: name:ilir-kola-dblpbidxifad, dblp: "183/8503"}
+  - {id: name:lawrence-s-moss-dblpibxhcb, dblp: "81/721"}
+  - {id: name:loizos-michael-dblpcbxghda, dblp: "21/6730"}
+  - {id: name:marco-ragni-dblpjixibd, dblp: "98/813"}
+  - {id: name:marcos-cramer-dblpfaxiddg, dblp: "50/8336"}
+  - {id: name:mathieu-guillaume-dblpccgxdebf, dblp: "226/3415"}
+  - {id: name:naveen-sundar-govindarajulu-dblpajxdeac, dblp: "09/3402"}
+  - {id: name:sangeet-khemlani-dblpggxhjca, dblp: "66/7920"}
+  - {id: name:selmer-bringsjord-dblpjjxdjde, dblp: "99/3934"}
+  - {id: name:sjur-k-dyrkolbotn-dblpghxbbcfb, dblp: "67/11251"}
+  - {id: name:stefania-costantini-dblpcxstefaniacostantini, dblp: "c/StefaniaCostantini"}
+  - {id: name:steffen-holldobler-dblpeixebf, dblp: "48/415"}
+  - {id: name:truls-pedersen-dblpgbxbbcgi, dblp: "61/11268"}
+  - {id: name:ulrich-furbach-dblpfxulrichfurbach, dblp: "f/UlrichFurbach"}
+  - {id: name:ursula-martin-dblpjexfeee, dblp: "94/5444"}
+  - {id: name:valentina-pitoni-dblpcaixccff, dblp: "208/2255"}

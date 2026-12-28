@@ -1,0 +1,19 @@
+# All FCA4AI workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2013, dates: "August 3-9, 2013", place: "Beijing, China", web: "https://ceur-ws.org/Vol-1058", program: "fca4ai2013.txt", checked: true, host: ijcai}
+- {n: 2, year: 2015, dates: "July 25-31, 2015", place: "Buenos Aires, Argentina", web: "https://ceur-ws.org/Vol-1430", program: "fca4ai2015.txt", checked: true, host: ijcai}
+- {n: 3, year: 2018, dates: "July 13-19, 2018", place: "Stockholm, Sweden", web: "https://ceur-ws.org/Vol-2149", program: "fca4ai2018.txt", checked: true, host: ijcai}
+- {n: 4, year: 2019, dates: "August 10-16, 2019", place: "Macao, China", web: "https://ceur-ws.org/Vol-2529", program: "fca4ai2019.txt", checked: true, host: ijcai}
+- {n: 5, year: 2021, dates: "August 19-27, 2021", place: "online (Montreal, Canada)", web: "https://ceur-ws.org/Vol-2972", program: "fca4ai2021.txt", checked: true, host: ijcai}
+- {n: 6, year: 2022, dates: "July 23-29, 2022", place: "Vienna, Austria", web: "https://ceur-ws.org/Vol-3233", program: "fca4ai2022.txt", checked: true, host: ijcai}
+- {n: 7, year: 2023, dates: "August 19-25, 2023", place: "Macao, China", web: "https://ceur-ws.org/Vol-3489", program: "fca4ai2023.txt", checked: true, host: ijcai}

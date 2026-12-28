@@ -10,9 +10,10 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2013", program: "pair2010.txt", checked: true, host: aaai}
-- {n: 2, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3961", program: "pair2011.txt", checked: true, host: aaai}
-- {n: 3, year: 2013, dates: "July 14-18, 2013", place: "Bellevue, WA, USA", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7348", program: "pair2013.txt", checked: true, host: aaai}
-- {n: 4, year: 2017, dates: "February 4-9, 2017", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755", program: "pair2017.txt", checked: true, host: aaai}
-- {n: 5, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823", program: "pair2018.txt", checked: true, host: aaai}
-- {n: 6, year: 2019, dates: "January 27 - February 1, 2019", place: "Honolulu, HI, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/4981", program: "pair2019.txt", checked: true, host: aaai}
+- {n: 1, year: 2009, dates: "July 11-17, 2009", place: "Pasadena, CA, USA", web: "http://www.ijcai.org/past/ijcai-09/", program: "pair2009.txt", checked: true, host: ijcai}
+- {n: 2, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "http://aaai.org/ocs/index.php/WS/AAAIW10/paper/view/2013", program: "pair2010.txt", checked: true, host: aaai}
+- {n: 3, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW11/paper/view/3961", program: "pair2011.txt", checked: true, host: aaai}
+- {n: 4, year: 2013, dates: "July 14-18, 2013", place: "Bellevue, WA, USA", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW13/paper/view/7348", program: "pair2013.txt", checked: true, host: aaai}
+- {n: 5, year: 2017, dates: "February 4-9, 2017", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2755", program: "pair2017.txt", checked: true, host: aaai}
+- {n: 6, year: 2018, dates: "February 2-7, 2018", place: "New Orleans, LA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2823", program: "pair2018.txt", checked: true, host: aaai}
+- {n: 7, year: 2019, dates: "January 27 - February 1, 2019", place: "Honolulu, HI, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/4981", program: "pair2019.txt", checked: true, host: aaai}

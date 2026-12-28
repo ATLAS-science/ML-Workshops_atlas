@@ -1,0 +1,54 @@
+edition,year,kind,title,people,session,track,programme
+1,2003,paper,Intelligent Techniques for Web Personalization,Sarabjot S. Anand; Bamshad Mobasher,,,itwp2003.txt
+1,2003,paper,Modeling Web Navigation: Methods and Challenges,Craig S. Miller,,,itwp2003.txt
+1,2003,paper,The Traits of the Personable,Naren Ramakrishnan,,,itwp2003.txt
+1,2003,paper,Addressing Users' Privacy Concerns for Improving Personalization Quality: Towards an Integration of User Studies and Algorithm Evaluation,Bettina Berendt; Maximilian Teltzrow,,,itwp2003.txt
+1,2003,paper,Case-Based Recommender Systems: A Unifying View,Fabiana Lorenzi; Francesco Ricci,,,itwp2003.txt
+1,2003,paper,Improving the Performance of Recommender Systems That Use Critiquing,Lorraine McGinty; Barry Smyth,,,itwp2003.txt
+1,2003,paper,Hybrid Systems for Personalized Recommendations,Robin D. Burke,,,itwp2003.txt
+1,2003,paper,Collaborative Filtering Using Associative Neural Memory,Chuck P. Lam,,,itwp2003.txt
+1,2003,paper,Scaling Down Candidate Sets Based on the Temporal Feature of Items for Improved Hybrid Recommendations,Tiffany Ya Tang; Pinata Winoto; Keith C. C. Chan,,,itwp2003.txt
+1,2003,paper,Discovering Interesting Navigations on a Web Site Using SAMI,Birgit Hay; Geert Wets; Koen Vanhoof,,,itwp2003.txt
+1,2003,paper,Personalisation of Web Search,Kevin Keenoy; Mark Levene,,,itwp2003.txt
+1,2003,paper,The Compass Filter: Search Engine Result Personalization Using Web Communities,Apostolos Kritikopoulos; Martha Sideri,,,itwp2003.txt
+1,2003,paper,Predicting Web Information Content,Tingshao Zhu; Russell Greiner; Gerald Häubl; Robert Price,,,itwp2003.txt
+1,2003,paper,Mobile Portal Personalization: Tools and Techniques,Barry Smyth; Kevin McCarthy; James Reilly,,,itwp2003.txt
+1,2003,paper,IKUM: An Integrated Web Personalization Platform Based on Content Structures and User Behavior,Magdalini Eirinaki; Joannis Vlachakis; Sarabjot S. Anand,,,itwp2003.txt
+1,2003,paper,A Semantic-Based User Privacy Protection Framework for Web Services,Arif Tumer; Asuman Dogac; Ismail Hakki Toroslu,,,itwp2003.txt
+1,2003,paper,Web Personalisation for Users Protection: A Multi-agent Method,Samir Aknine; Aurélien Slodzian; José Ghislain Quenum,,,itwp2003.txt
+1,2003,session,Organizers,,,,itwp2003.txt
+1,2003,talk,Organizing committee,Bamshad Mobasher (organizer); Sarabjot S. Anand (organizer),Organizers,,itwp2003.txt
+2,2009,paper,Using Gaussian Spatial Processes to Model and Predict Interests in Museum Exhibits,Fabian Bohnert; Ingrid Zukerman; Daniel Francis Schmidt,,,itwp2009.txt
+2,2009,paper,Analysis of Web Usage Patterns in Consideration of Various Contextual Factors,Jinhyuk Choi; Jeongseok Seo; Geehyuk Lee,,,itwp2009.txt
+2,2009,paper,Intelligent Web Navigation Using Virtual Assistants (short paper),Eduardo M. Eisman,,,itwp2009.txt
+2,2009,paper,Adapting K-Nearest Neighbor for Tag Recommendation in Folksonomies,Jonathan Gemmell; Thomas Schimoler; Maryam Ramezani; Bamshad Mobasher,,,itwp2009.txt
+2,2009,paper,Functional Dependencies in MDD-Compiled Product Catalogues,Tarik Hadzic; Barry O'Sullivan,,,itwp2009.txt
+2,2009,paper,Effectiveness of Different Recommender Algorithms in the Mobile Internet: A Case Study,Kolja Hegelich; Dietmar Jannach,,,itwp2009.txt
+2,2009,paper,Collaborative Filtering With Adaptive Information Sources (Short Paper),Neal Lathia; Xavier Amatriain; Josep M. Pujol,,,itwp2009.txt
+2,2009,paper,Exploiting Semantic Web Technologies for Recommender Systems: A Multi View Recommendation Engine (Short Paper),Houda Oufaida,,,itwp2009.txt
+2,2009,paper,Online Selection of Mediated and Domain-Specific Predictions for Improved Recommender Systems,Stephanie Rosenthal; Manuela M. Veloso; Anind K. Dey,,,itwp2009.txt
+2,2009,paper,Optimal Set Recommendations Based on Regret,Paolo Viappiani; Craig Boutilier,,,itwp2009.txt
+2,2009,session,Organizers,,,,itwp2009.txt
+2,2009,talk,Organizing committee,Sarabjot S. Anand (organizer); Bamshad Mobasher (organizer); Alfred Kobsa (organizer); Dietmar Jannach (organizer),Organizers,,itwp2009.txt
+3,2011,paper,IntWEB: An AI-Based Approach for Adaptive Web,Oznur Kirmemis Alkan; Pinar Senkul,,,itwp2011.txt
+3,2011,paper,A Topology-Based Approach for Followees Recommendation in Twitter,Marcelo Gabriel Armentano; Daniela Godoy; Analía A. Amandi,,,itwp2011.txt
+3,2011,paper,Modelling and Predicting Movements of Museum Visitors: A Simulation Framework for Assessing the Impact of Sensor Noise on Model Performance,Fabian Bohnert; Ingrid Zukerman; David W. Albrecht; Timothy Baldwin,,,itwp2011.txt
+3,2011,paper,Placing High-Diversity Items in Top-N Recommendation Lists,Mouzhi Ge; Fatih Gedikli; Dietmar Jannach,,,itwp2011.txt
+3,2011,paper,Measuring Semantic Similarity using a Multi-Tree Model,Behnam Hajian; Tony White,,,itwp2011.txt
+3,2011,paper,Context-Aware Recommendation Based On Review Mining,Negar Hariri; Bamshad Mobasher; Robin D. Burke; Yong Zheng,,,itwp2011.txt
+3,2011,paper,Using Social and Pseudo Social Networks for Improved Recommendation Quality,Alan Said; Ernesto William De Luca; Sahin Albayrak,,,itwp2011.txt
+3,2011,paper,A Bayesian Concept Learning Approach to Crowdsourcing,Paolo Viappiani; Sandra Zilles; Howard J. Hamilton; Craig Boutilier,,,itwp2011.txt
+3,2011,paper,Keyword-Based TV Program Recommendation,Christian Wartena; Wout Slakhorst; Martin Wibbels; Zeno Gantner; Christoph Freudenthaler; Chris Newell; Lars Schmidt-Thieme,,,itwp2011.txt
+3,2011,session,Organizers,,,,itwp2011.txt
+3,2011,talk,Organizing committee,Sarabjot S. Anand (organizer); Dietmar Jannach (organizer),Organizers,,itwp2011.txt
+4,2015,paper,Multiple Constraint Acquisition,Robin Arcangioli; Nadjib Lazaar,,,itwp2015.txt
+4,2015,paper,Towards an MDD-based Representation of Preferences,Noureddine Aribi; Souhila Kaci; Nadjib Lazaar,,,itwp2015.txt
+4,2015,paper,Interactive Search with Contextual Navigation Recommendations,Tolga Könik; Yoni Medoff; Rajyashree Mukherjee,,,itwp2015.txt
+4,2015,paper,Brute Force Works Best Against Bullying,Michal Ptaszynski; Fumito Masui; Yasutomo Kimura; Rafal Rzepka; Kenji Araki,,,itwp2015.txt
+4,2015,paper,An Adaptive Technique for Weighting Multiple Factors in Followee Recommendation Algorithms,Antonela Tommasel; Daniela Godoy,,,itwp2015.txt
+4,2015,paper,Interactive Preference Elicitation for Scientific and Cultural Recommendations,Eduardo E. Veas; Cecilia di Sciascio,,,itwp2015.txt
+4,2015,paper,iCone: Intelligent Environment for the Development and Maintenance of Configuration Knowledge Bases,Franz Wotawa; Florian Reinfrank; Gerald Ninaus; Alexander Felfernig,,,itwp2015.txt
+4,2015,paper,Conflict Management for Constraint-based Recommendation,Franz Wotawa; Martin Stettinger; Florian Reinfrank; Gerald Ninaus; Alexander Felfernig,,,itwp2015.txt
+4,2015,paper,Incorporating Context Correlation into Context-aware Matrix Factorization,Yong Zheng; Bamshad Mobasher; Robin D. Burke,,,itwp2015.txt
+4,2015,session,Organizers,,,,itwp2015.txt
+4,2015,talk,Organizing committee,Dietmar Jannach (organizer); Jérôme Mengin (organizer); Bamshad Mobasher (organizer); Andrea Passerini (organizer); Paolo Viappiani (organizer),Organizers,,itwp2015.txt

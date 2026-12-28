@@ -1,39 +1,41 @@
 edition,year,kind,title,people,session,track,programme
-1,2010,paper,Search Performance of Multi-Agent Plan Recognition in a General Model,Bikramjit Banerjee; Landon Kraemer,,,pair2010.txt
-1,2010,paper,Towards the Integration of Programming by Demonstration and Programming by Instruction using Golog,Christian Fritz; Yolanda Gil,,,pair2010.txt
-1,2010,paper,Handling Looping and Optional Actions in YAPPR,Christopher Geib; Robert P. Goldman,,,pair2010.txt
-1,2010,paper,Plan Libraries for Plan Recognition: Do We Really Know What They Model?,Robert P. Goldman; Froduald Kabanza; Philipe Bellefeuille,,,pair2010.txt
-1,2010,paper,Opponent Behaviour Recognition for Real-Time Strategy Games,Froduald Kabanza; Philipe Bellefeuille; Francis Bisson; Abder Rezak Benaskeur; Hengameh Irandoust,,,pair2010.txt
-1,2010,paper,Appliance Recognition and Unattended Appliance Detection for Energy Conservation,Shih-Chiang Lee; Gu-yuan Lin; Wan-rong Jih; Jane Yung-jen Hsu,,,pair2010.txt
-1,2010,paper,Activity Recognition Based on Home to Home Transfer Learning,Parisa Rashidi; Diane J. Cook,,,pair2010.txt
-1,2010,paper,Possibilistic Behavior Recognition in Smart Homes for Cognitive Assistance,Patrice Roy; Sylvain Giroux; Bruno Bouchard; Abdenour Bouzouane; Clifton Phua; Andrei Tolstikov; Jit Biswas,,,pair2010.txt
-1,2010,session,Organizers,,,,pair2010.txt
-1,2010,talk,Organizing committee,Christopher Geib (organizer); Gita Sukthankar (organizer); David V. Pynadath (organizer); Hung Bui (organizer),Organizers,,pair2010.txt
-2,2011,paper,Discovering Patterns of Autistic Planning,Boris A. Galitsky; William Jarrold,,,pair2011.txt
-2,2011,paper,Fixing a Hole in Lexicalized Plan Recognition,Christopher Geib,,,pair2011.txt
-2,2011,paper,Role-Based Ad Hoc Teamwork,Katie Long Genter; Noa Agmon; Peter Stone,,,pair2011.txt
-2,2011,paper,ILP-Based Reasoning for Weighted Abduction,Naoya Inoue; Kentaro Inui,,,pair2011.txt
-2,2011,paper,Towards Detection of Suspicious Behavior from Multiple Observations,Bostjan Kaluza; Gal A. Kaminka; Milind Tambe,,,pair2011.txt
-2,2011,paper,Detecting and Identifying Coalitions,Reid Kerr; Robin Cohen,,,pair2011.txt
-2,2011,paper,Human Activity Detection from RGBD Images,Jaeyong Sung; Colin Ponce; Bart Selman; Ashutosh Saxena,,,pair2011.txt
-2,2011,session,Organizers,,,,pair2011.txt
-2,2011,talk,Organizing committee,Gita Sukthankar (organizer); Christopher Geib (organizer); David V. Pynadath (organizer); Hung Bui (organizer),Organizers,,pair2011.txt
-3,2013,paper,Organizers,Hung Hai Bui,,,pair2013.txt
-3,2013,paper,Hierarchical Modeling to Facilitate Personalized Word Prediction for Dialogue,Richard Gabriel Freedman; Jingyi Guo; William H. Turkett Jr.; Victor Paúl Pauca,,,pair2013.txt
-3,2013,paper,Parallelizing Plan Recognition,Christopher Geib; Christopher E. Swetenham,,,pair2013.txt
-3,2013,paper,Emulating the Consistency of Human Behavior with an Autonomous Robot in a Market Scenario,Saad Ahmad Khan; Ladislau Bölöni; Saad Arif,,,pair2013.txt
-3,2013,paper,Seeing Beyond Shadows: Incremental Abductive Reasoning for Plan Understanding,Ben Leon Meadows; Pat Langley; Miranda Jane Emery,,,pair2013.txt
-3,2013,paper,Using Bayesian Networks for Daily Activity Prediction,Ehsan Nazerfard; Diane J. Cook,,,pair2013.txt
-3,2013,paper,Accuracy and Timeliness in ML Based Activity Recognition,Robert J. Ross; John D. Kelleher,,,pair2013.txt
-3,2013,paper,Using Plan Recognition for Interpreting Referring Expressions,Dustin Arthur Smith; Henry Lieberman,,,pair2013.txt
-3,2013,paper,A General Framework for Recognizing Complex Events in Markov Logic,Young Chol Song; Henry A. Kautz; Yuncheng Li; Jiebo Luo,,,pair2013.txt
-3,2013,paper,Plan Recognition for Exploratory Domains Using Interleaved Temporal Search,Oriel Uzan; Reuth Peled; Ya'akov Gal,,,pair2013.txt
-3,2013,paper,A Computational Cognitive Model of Mirroring Processes: A Position Statement,Mor Vered; Gal Kamink,,,pair2013.txt
-3,2013,session,Organizers,,,,pair2013.txt
-3,2013,talk,Organizing committee,Hung Hai Bui (organizer); Gita Sukthankar (organizer); Christopher Geib (organizer); David V. Pynadath (organizer),Organizers,,pair2013.txt
-4,2017,session,Organizers,,,,pair2017.txt
-4,2017,talk,Organizing committee,Reuth Mirsky (organizer); Sarah Keren (organizer); Christopher Geib (organizer),Organizers,,pair2017.txt
-5,2018,session,Organizers,,,,pair2018.txt
-5,2018,talk,Organizing committee,Reuth Mirsky (organizer); Sarah Keren (organizer); Christopher Geib (organizer),Organizers,,pair2018.txt
-6,2019,session,Organizers,,,,pair2019.txt
-6,2019,talk,Organizing committee,Sarah Keren (organizer); Reuth Mirsky (organizer); Christopher Geib (organizer),Organizers,,pair2019.txt
+1,2009,session,Organizers,,,,pair2009.txt
+1,2009,talk,Organizing committee,Hung Bui (organizer); Christopher Geib (organizer); David V. Pynadath (organizer); Gita Sukthankar (organizer),Organizers,,pair2009.txt
+2,2010,paper,Search Performance of Multi-Agent Plan Recognition in a General Model,Bikramjit Banerjee; Landon Kraemer,,,pair2010.txt
+2,2010,paper,Towards the Integration of Programming by Demonstration and Programming by Instruction using Golog,Christian Fritz; Yolanda Gil,,,pair2010.txt
+2,2010,paper,Handling Looping and Optional Actions in YAPPR,Christopher Geib; Robert P. Goldman,,,pair2010.txt
+2,2010,paper,Plan Libraries for Plan Recognition: Do We Really Know What They Model?,Robert P. Goldman; Froduald Kabanza; Philipe Bellefeuille,,,pair2010.txt
+2,2010,paper,Opponent Behaviour Recognition for Real-Time Strategy Games,Froduald Kabanza; Philipe Bellefeuille; Francis Bisson; Abder Rezak Benaskeur; Hengameh Irandoust,,,pair2010.txt
+2,2010,paper,Appliance Recognition and Unattended Appliance Detection for Energy Conservation,Shih-Chiang Lee; Gu-yuan Lin; Wan-rong Jih; Jane Yung-jen Hsu,,,pair2010.txt
+2,2010,paper,Activity Recognition Based on Home to Home Transfer Learning,Parisa Rashidi; Diane J. Cook,,,pair2010.txt
+2,2010,paper,Possibilistic Behavior Recognition in Smart Homes for Cognitive Assistance,Patrice Roy; Sylvain Giroux; Bruno Bouchard; Abdenour Bouzouane; Clifton Phua; Andrei Tolstikov; Jit Biswas,,,pair2010.txt
+2,2010,session,Organizers,,,,pair2010.txt
+2,2010,talk,Organizing committee,Christopher Geib (organizer); Gita Sukthankar (organizer); David V. Pynadath (organizer); Hung Bui (organizer),Organizers,,pair2010.txt
+3,2011,paper,Discovering Patterns of Autistic Planning,Boris A. Galitsky; William Jarrold,,,pair2011.txt
+3,2011,paper,Fixing a Hole in Lexicalized Plan Recognition,Christopher Geib,,,pair2011.txt
+3,2011,paper,Role-Based Ad Hoc Teamwork,Katie Long Genter; Noa Agmon; Peter Stone,,,pair2011.txt
+3,2011,paper,ILP-Based Reasoning for Weighted Abduction,Naoya Inoue; Kentaro Inui,,,pair2011.txt
+3,2011,paper,Towards Detection of Suspicious Behavior from Multiple Observations,Bostjan Kaluza; Gal A. Kaminka; Milind Tambe,,,pair2011.txt
+3,2011,paper,Detecting and Identifying Coalitions,Reid Kerr; Robin Cohen,,,pair2011.txt
+3,2011,paper,Human Activity Detection from RGBD Images,Jaeyong Sung; Colin Ponce; Bart Selman; Ashutosh Saxena,,,pair2011.txt
+3,2011,session,Organizers,,,,pair2011.txt
+3,2011,talk,Organizing committee,Gita Sukthankar (organizer); Christopher Geib (organizer); David V. Pynadath (organizer); Hung Bui (organizer),Organizers,,pair2011.txt
+4,2013,paper,Organizers,Hung Bui,,,pair2013.txt
+4,2013,paper,Hierarchical Modeling to Facilitate Personalized Word Prediction for Dialogue,Richard Gabriel Freedman; Jingyi Guo; William H. Turkett Jr.; Victor Paúl Pauca,,,pair2013.txt
+4,2013,paper,Parallelizing Plan Recognition,Christopher Geib; Christopher E. Swetenham,,,pair2013.txt
+4,2013,paper,Emulating the Consistency of Human Behavior with an Autonomous Robot in a Market Scenario,Saad Ahmad Khan; Ladislau Bölöni; Saad Arif,,,pair2013.txt
+4,2013,paper,Seeing Beyond Shadows: Incremental Abductive Reasoning for Plan Understanding,Ben Leon Meadows; Pat Langley; Miranda Jane Emery,,,pair2013.txt
+4,2013,paper,Using Bayesian Networks for Daily Activity Prediction,Ehsan Nazerfard; Diane J. Cook,,,pair2013.txt
+4,2013,paper,Accuracy and Timeliness in ML Based Activity Recognition,Robert J. Ross; John D. Kelleher,,,pair2013.txt
+4,2013,paper,Using Plan Recognition for Interpreting Referring Expressions,Dustin Arthur Smith; Henry Lieberman,,,pair2013.txt
+4,2013,paper,A General Framework for Recognizing Complex Events in Markov Logic,Young Chol Song; Henry A. Kautz; Yuncheng Li; Jiebo Luo,,,pair2013.txt
+4,2013,paper,Plan Recognition for Exploratory Domains Using Interleaved Temporal Search,Oriel Uzan; Reuth Peled; Ya'akov Gal,,,pair2013.txt
+4,2013,paper,A Computational Cognitive Model of Mirroring Processes: A Position Statement,Mor Vered; Gal Kamink,,,pair2013.txt
+4,2013,session,Organizers,,,,pair2013.txt
+4,2013,talk,Organizing committee,Hung Bui (organizer); Gita Sukthankar (organizer); Christopher Geib (organizer); David V. Pynadath (organizer),Organizers,,pair2013.txt
+5,2017,session,Organizers,,,,pair2017.txt
+5,2017,talk,Organizing committee,Reuth Mirsky (organizer); Sarah Keren (organizer); Christopher Geib (organizer),Organizers,,pair2017.txt
+6,2018,session,Organizers,,,,pair2018.txt
+6,2018,talk,Organizing committee,Reuth Mirsky (organizer); Sarah Keren (organizer); Christopher Geib (organizer),Organizers,,pair2018.txt
+7,2019,session,Organizers,,,,pair2019.txt
+7,2019,talk,Organizing committee,Sarah Keren (organizer); Reuth Mirsky (organizer); Christopher Geib (organizer),Organizers,,pair2019.txt

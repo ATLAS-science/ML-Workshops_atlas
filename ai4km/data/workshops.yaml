@@ -1,0 +1,19 @@
+# All AI4KM workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2015, dates: "July 25-31, 2015", place: "Buenos Aires, Argentina", web: "https://doi.org/10.1007/978-3-319-55970-4", program: "ai4km2015.txt", checked: true, host: ijcai}
+- {n: 2, year: 2016, dates: "July 9-15, 2016", place: "New York, NY, USA", web: "https://doi.org/10.1007/978-3-319-92928-6", program: "ai4km2016.txt", checked: true, host: ijcai}
+- {n: 3, year: 2017, dates: "August 19-25, 2017", place: "Melbourne, Australia", web: "https://doi.org/10.1007/978-3-030-29904-0", program: "ai4km2017.txt", checked: true, host: ijcai}
+- {n: 4, year: 2018, dates: "July 13-19, 2018", place: "Stockholm, Sweden", web: "https://doi.org/10.1007/978-3-030-52903-1", program: "ai4km2018.txt", checked: true, host: ijcai}
+- {n: 5, year: 2019, dates: "August 10-16, 2019", place: "Macao, China", web: "https://doi.org/10.1007/978-3-030-85001-2", program: "ai4km2019.txt", checked: true, host: ijcai}
+- {n: 6, year: 2020, dates: "January 7-15, 2021", place: "online (Yokohama, Japan)", web: "https://doi.org/10.1007/978-3-030-80847-1", program: "ai4km2020.txt", checked: true, host: ijcai}
+- {n: 7, year: 2021, dates: "August 19-27, 2021", place: "online (Montreal, Canada)", web: "https://doi.org/10.1007/978-3-030-96592-1", program: "ai4km2021.txt", checked: true, host: ijcai}

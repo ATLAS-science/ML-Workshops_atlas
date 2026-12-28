@@ -11,10 +11,12 @@ different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
   - {id: name:andrea-loreggia-dblpbchxhddc, dblp: "127/7332"}
+  - {id: name:andrea-passerini-dblpaaxgbig, dblp: "00/6186"}
   - {id: name:andreas-pfandler-dblpcdxbbegb, dblp: "23/11461"}
   - {id: name:boian-kolev-dblpbicxjjbh, dblp: "182/9917"}
   - {id: name:byoung-hee-kim-dblpbcxdfie, dblp: "12/3584"}
   - {id: name:byoung-tak-zhang-dblpajxfgic, dblp: "09/5682"}
+  - {id: name:christophe-labreuche-dblphhxdife, dblp: "77/3854"}
   - {id: name:craig-a-tovey-dblphaxgaha, dblp: "70/6070"}
   - {id: name:darius-braziunas-dblpecxggja, dblp: "42/6690"}
   - {id: name:david-jason-gerber-dblpbfbxabce, dblp: "151/0124"}
@@ -34,10 +36,12 @@ info:
   - {id: name:marie-louise-bruner-dblpdgxbacgd, dblp: "36/10263"}
   - {id: name:markus-endres-dblpdjxfbhj, dblp: "39/5179"}
   - {id: name:martin-lackner-dblphdxfjbd, dblp: "73/5913"}
+  - {id: name:meltem-ozturk-dblphhxdcgh, dblp: "77/3267"}
   - {id: name:milind-tambe-dblpghxcggh, dblp: "67/2667"}
   - {id: name:miroslaw-truszczynski-dblptxmiroslawtruszczynski, dblp: "t/MiroslawTruszczynski"}
   - {id: name:nicholas-mattei-dblpfexhbbf, dblp: "54/7115"}
   - {id: name:nina-narodytska-dblpihxddgg, dblp: "87/3366"}
+  - {id: name:paolo-viappiani-dblphgxgehh, dblp: "76/6477"}
   - {id: name:patrice-perny-dblpabxddjd, dblp: "01/3393"}
   - {id: name:patrick-roocks-dblpccxbbbeg, dblp: "22/11146"}
   - {id: name:paul-stursberg-dblpbdgxhcci, dblp: "136/7228"}
@@ -47,6 +51,7 @@ info:
   - {id: name:robert-h-sloan-dblpsxroberthsloan, dblp: "s/RobertHSloan"}
   - {id: name:sam-saarinen-dblpbgcxfaef, dblp: "162/5045"}
   - {id: name:samori-price-dblpbicxjjej, dblp: "182/9949"}
+  - {id: name:sebastien-destercke-dblpiaxfibh, dblp: "80/5817"}
   - {id: name:serge-gaspers-dblpddxfigc, dblp: "33/5862"}
   - {id: name:simon-mackenzie-dblpbdjxaicd, dblp: "139/0823"}
   - {id: name:simon-parsons-dblpgfxbebg, dblp: "65/1416"}
@@ -59,5 +64,6 @@ info:
   - {id: name:ulrich-junker-dblpahxbiih, dblp: "07/1887"}
   - {id: name:vincent-conitzer-dblpcxvincentconitzer, dblp: "c/VincentConitzer"}
   - {id: name:werner-kiessling-dblpkxwkiessling, dblp: "k/WKiessling"}
+  - {id: name:xinhang-lu-dblpcebxgage, dblp: "241/6064"}
   - {id: name:xudong-liu-dblpjaxcbeeyd, dblp: "90/2144-3"}
   - {id: name:ying-zhu-dblpabxcaic, dblp: "01/2082"}

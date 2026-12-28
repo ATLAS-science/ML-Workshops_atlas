@@ -1,0 +1,68 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aaron-sloman-dblpcdxfdch, dblp: "23/5327"}
+  - {id: name:anand-s-rao-dblpjfxegce, dblp: "95/4624"}
+  - {id: name:benedita-malheiro-dblpmxbmalheiro, dblp: "m/BMalheiro"}
+  - {id: name:bernd-van-linder-dblphjxebaa, dblp: "79/4100"}
+  - {id: name:carlos-angel-iglesias-dblpgbxgggc, dblp: "61/6662"}
+  - {id: name:christen-krogh-dblpcbxdjcc, dblp: "21/3922"}
+  - {id: name:claire-beyssade-dblpjcxdbdc, dblp: "92/3132"}
+  - {id: name:claire-lefevre-dblpijxdgfc, dblp: "89/3652"}
+  - {id: name:cristina-bicchieri-dblpbixgiah, dblp: "18/6807"}
+  - {id: name:daniel-marcu-dblpafxfdcg, dblp: "05/5326"}
+  - {id: name:david-kortenkamp-dblpfgxfejd, dblp: "56/5493"}
+  - {id: name:david-p-miller-dblpfbxfhda, dblp: "51/5730"}
+  - {id: name:derek-long-dblpfexdhgi, dblp: "54/3768"}
+  - {id: name:edmund-h-durfee-dblpdxehdurfee, dblp: "d/EHDurfee"}
+  - {id: name:eithan-ephrati-dblpfexehhj, dblp: "54/4779"}
+  - {id: name:eugenio-oliveira-dblpoxeugeniocoliveira, dblp: "o/EugenioCOliveira"}
+  - {id: name:fangzhen-lin-dblphdxgjia, dblp: "73/6980"}
+  - {id: name:fausto-giunchiglia-dblpgxfaustogiunchiglia, dblp: "g/FaustoGiunchiglia"}
+  - {id: name:gian-aldo-antonelli-dblphdxbhef, dblp: "73/1745"}
+  - {id: name:hector-j-levesque-dblplxhjlevesque, dblp: "l/HJLevesque"}
+  - {id: name:henry-hexmoor-dblpaexfia, dblp: "04/580"}
+  - {id: name:james-mayfield-dblpfjxcgib, dblp: "59/2681"}
+  - {id: name:jean-francois-arcand-dblpjjxbgjh, dblp: "99/1697"}
+  - {id: name:jennifer-chu-carroll-dblpgjxeejc, dblp: "69/4492"}
+  - {id: name:john-jules-ch-meyer-dblpmxjjcmeyer, dblp: "m/JJCMeyer"}
+  - {id: name:jorg-p-muller-dblpmxjpmuller, dblp: "m/JPMuller"}
+  - {id: name:jose-centeno-gonzalez-dblpaixgac, dblp: "08/602"}
+  - {id: name:jose-m-vidal-dblpvxjosemvidal, dblp: "v/JoseMVidal"}
+  - {id: name:juan-r-velasco-dblphdxdhh, dblp: "73/377"}
+  - {id: name:klaus-fischer-dblpecxbbgayb, dblp: "42/1160-1"}
+  - {id: name:luca-spalazzi-dblpidxfcc, dblp: "83/522"}
+  - {id: name:marc-g-slack-dblpeixehee, dblp: "48/4744"}
+  - {id: name:mark-s-fox-dblpfhxcjcg, dblp: "57/2926"}
+  - {id: name:markus-pischel-dblpejxbac, dblp: "49/102"}
+  - {id: name:michael-j-wooldridge-dblpwxmichaelwooldridge, dblp: "w/MichaelWooldridge"}
+  - {id: name:michael-p-wellman-dblpwxmichaelpwellman, dblp: "w/MichaelPWellman"}
+  - {id: name:mihai-barbuceanu-dblpbfxefgg, dblp: "15/4566"}
+  - {id: name:milind-tambe-dblpghxcggh, dblp: "67/2667"}
+  - {id: name:munindar-p-singh-dblpsxmunindarpsingh, dblp: "s/MunindarPSingh"}
+  - {id: name:paolo-traverso-dblpahxejjj, dblp: "07/4999"}
+  - {id: name:patrice-enjalbert-dblphfxdihi, dblp: "75/3878"}
+  - {id: name:paul-s-rosenbloom-dblphfxbjf, dblp: "75/195"}
+  - {id: name:piotr-j-gmytrasiewicz-dblpfaxiih, dblp: "50/887"}
+  - {id: name:r-peter-bonasso-dblphbxfcig, dblp: "71/5286"}
+  - {id: name:raymond-reiter-dblprxraymondreiter, dblp: "r/RaymondReiter"}
+  - {id: name:riccardo-poli-dblpcbxigc, dblp: "21/862"}
+  - {id: name:richard-b-scherl-dblpjgxfhfa, dblp: "96/5750"}
+  - {id: name:sandra-carberry-dblpiexbbga, dblp: "84/1160"}
+  - {id: name:sophie-julie-pelletier-dblphfxcafh, dblp: "75/2057"}
+  - {id: name:sylvain-giroux-dblpdixedei, dblp: "38/4348"}
+  - {id: name:timothy-j-norman-dblpcdxbabi, dblp: "23/1018"}
+  - {id: name:timothy-w-finin-dblpfxtwfinin, dblp: "f/TWFinin"}
+  - {id: name:tracy-mullen-dblpfexgce, dblp: "54/624"}
+  - {id: name:wiebe-van-der-hoek-dblphxwiebevanderhoek, dblp: "h/WiebevanderHoek"}
+  - {id: name:yannis-labrou-dblpcdxfbdd, dblp: "23/5133"}
+  - {id: name:yves-lesperance-dblphexfaad, dblp: "74/5003"}

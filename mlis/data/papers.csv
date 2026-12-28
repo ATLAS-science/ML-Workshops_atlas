@@ -1,13 +1,27 @@
 edition,year,kind,title,people,session,track,programme
-1,2014,session,Organizers,,,,mlis2014.txt
-1,2014,talk,Organizing committee,Heriberto Cuayáhuitl (organizer); Lutz Frommberger (organizer); Nina Dethlefs (organizer); Martijn van Otterlo (organizer),Organizers,,mlis2014.txt
-2,2015,paper,Efficient Real-Time Pixelwise Object Class Labeling for Safe Human-Robot Collaboration in Industrial Domain,Vivek Sharma; Frank Dittrich; Sule Yildirim Yayilgan; Luc Van Gool,,,mlis2015.txt
-2,2015,paper,Iterative Embedding with Robust Correction using Feedback of Error Observed,Praneeth Vepakomma; Ahmed M. Elgammal,,,mlis2015.txt
-2,2015,paper,Proceedings of the 4th Workshop on Machine Learning for Interactive Systems (MLIS-2015),Heriberto Cuayáhuitl; Nina Dethlefs; Lutz Frommberger; Martijn van Otterlo; Olivier Pietquin,,,mlis2015.txt
-2,2015,paper,Teaching iCub to recognize objects using deep Convolutional Neural Networks,Giulia Pasquale; Carlo Ciliberto; Francesca Odone; Lorenzo Rosasco; Lorenzo Natale,,,mlis2015.txt
-2,2015,paper,Latent Goal Analysis for Dimension Reduction in Reinforcement Learning,Matthias Rolf; Minoru Asada,,,mlis2015.txt
-2,2015,paper,Human-Guided Learning of Social Action Selection for Robot-Assisted Therapy,Emmanuel Senft; Paul Baxter; Tony Belpaeme,,,mlis2015.txt
-2,2015,paper,Visualizing User Model in Exploratory Search Tasks,Kalle Ilves; Alan Medlar; Dorota Glowacka,,,mlis2015.txt
-2,2015,paper,Imitation Learning Applied to Embodied Conversational Agents,Bilal Piot; Olivier Pietquin; Matthieu Geist,,,mlis2015.txt
-2,2015,paper,Online Mean Field Approximation for Automated Experimentation,Shaona Ghosh; Adam Prügel-Bennett,,,mlis2015.txt
-2,2015,paper,Coactive Learning for Interactive Machine Translation,Artem Sokolov; Stefan Riezler; Shay B. Cohen,,,mlis2015.txt
+1,2013,paper,"Learning machines that perceive, act and communicate",Martin A. Riedmiller,,,mlis2013.txt
+1,2013,paper,"Transfer learning with applications on text, sensors and images",Sinno Jialin Pan,,,mlis2013.txt
+1,2013,paper,"Robots, skills, and symbols",George Dimitri Konidaris,,,mlis2013.txt
+1,2013,paper,Developmental robotics at Aldebaran A-Lab,Jean-Christophe Baillie,,,mlis2013.txt
+1,2013,paper,Open knowledge for human-robot interaction,Xiaoping Chen,,,mlis2013.txt
+1,2013,paper,Machine learning for interactive systems and robots: a brief introduction,Heriberto Cuayáhuitl; Martijn van Otterlo; Nina Dethlefs; Lutz Frommberger,,,mlis2013.txt
+1,2013,paper,Expectation propagation learning of finite Beta-Liouville mixtures for spatio-temporal object recognition,Wentao Fan; Nizar Bouguila,,,mlis2013.txt
+1,2013,paper,Homogeneity analysis for object-action relation reasoning in kitchen scenarios,Hanchen Xiong; Sándor Szedmák; Justus H. Piater,,,mlis2013.txt
+1,2013,paper,Shared control of a robot using EEG-based feedback signals,Iñaki Iturrate; Jason Omedes; Luis Montesano,,,mlis2013.txt
+1,2013,paper,Automatic interface optimization through random exploration of available elements,Leonardo Anjoletto Ferreira; Andrey Araujo Masiero; Plinio Thomaz Aquino Jr.; Reinaldo Augusto da Costa Bianchi,,,mlis2013.txt
+1,2013,paper,Social signal and user adaptation in reinforcement learning-based dialogue management,Emmanuel Ferreira; Fabrice Lefèvre,,,mlis2013.txt
+1,2013,paper,Inverse reinforcement learning for interactive systems,Olivier Pietquin,,,mlis2013.txt
+1,2013,session,Organizers,,,,mlis2013.txt
+1,2013,talk,Organizing committee,Heriberto Cuayáhuitl (organizer); Lutz Frommberger (organizer); Nina Dethlefs (organizer); Martijn van Otterlo (organizer),Organizers,,mlis2013.txt
+2,2014,session,Organizers,,,,mlis2014.txt
+2,2014,talk,Organizing committee,Heriberto Cuayáhuitl (organizer); Lutz Frommberger (organizer); Nina Dethlefs (organizer); Martijn van Otterlo (organizer),Organizers,,mlis2014.txt
+3,2015,paper,Efficient Real-Time Pixelwise Object Class Labeling for Safe Human-Robot Collaboration in Industrial Domain,Vivek Sharma; Frank Dittrich; Sule Yildirim Yayilgan; Luc Van Gool,,,mlis2015.txt
+3,2015,paper,Iterative Embedding with Robust Correction using Feedback of Error Observed,Praneeth Vepakomma; Ahmed M. Elgammal,,,mlis2015.txt
+3,2015,paper,Proceedings of the 4th Workshop on Machine Learning for Interactive Systems (MLIS-2015),Heriberto Cuayáhuitl; Nina Dethlefs; Lutz Frommberger; Martijn van Otterlo; Olivier Pietquin,,,mlis2015.txt
+3,2015,paper,Teaching iCub to recognize objects using deep Convolutional Neural Networks,Giulia Pasquale; Carlo Ciliberto; Francesca Odone; Lorenzo Rosasco; Lorenzo Natale,,,mlis2015.txt
+3,2015,paper,Latent Goal Analysis for Dimension Reduction in Reinforcement Learning,Matthias Rolf; Minoru Asada,,,mlis2015.txt
+3,2015,paper,Human-Guided Learning of Social Action Selection for Robot-Assisted Therapy,Emmanuel Senft; Paul Baxter; Tony Belpaeme,,,mlis2015.txt
+3,2015,paper,Visualizing User Model in Exploratory Search Tasks,Kalle Ilves; Alan Medlar; Dorota Glowacka,,,mlis2015.txt
+3,2015,paper,Imitation Learning Applied to Embodied Conversational Agents,Bilal Piot; Olivier Pietquin; Matthieu Geist,,,mlis2015.txt
+3,2015,paper,Online Mean Field Approximation for Automated Experimentation,Shaona Ghosh; Adam Prügel-Bennett,,,mlis2015.txt
+3,2015,paper,Coactive Learning for Interactive Machine Translation,Artem Sokolov; Stefan Riezler; Shay B. Cohen,,,mlis2015.txt

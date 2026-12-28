@@ -1,0 +1,45 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alan-bundy-dblpbxalanbundy, dblp: "b/AlanBundy"}
+  - {id: name:alessandro-bozzon-dblpbcxcjca, dblp: "12/2920"}
+  - {id: name:alexander-ivanyukovich-dblpifxfdhi, dblp: "85/5378"}
+  - {id: name:alexiei-dingli-dblphgxbgdg, dblp: "76/1636"}
+  - {id: name:aliaksandr-autayeu-dblpifxhhdh, dblp: "85/7737"}
+  - {id: name:annette-ten-teije-dblpjgxdbde, dblp: "96/3134"}
+  - {id: name:arjon-buikstra-dblpahxbaiie, dblp: "07/10884"}
+  - {id: name:biswanath-dutta-dblpjhxhcgb, dblp: "97/7261"}
+  - {id: name:cosmin-stroe-dblpfjxhcfi, dblp: "59/7258"}
+  - {id: name:dylan-seychell-dblpaixbaiie, dblp: "08/10884"}
+  - {id: name:emanuele-della-valle-dblpjbxefcg, dblp: "91/4526"}
+  - {id: name:federico-caimi-dblpcjxbaedc, dblp: "29/10432"}
+  - {id: name:feroz-farazi-dblpihxibhg, dblp: "87/8176"}
+  - {id: name:fiona-mcneill-dblpjcxefda, dblp: "92/4530"}
+  - {id: name:frank-van-harmelen-dblphxfrankvanharmelen, dblp: "h/FrankvanHarmelen"}
+  - {id: name:hansjorg-neth-dblpfgxbbgf, dblp: "56/1165"}
+  - {id: name:harry-halpin-dblpcdxbheb, dblp: "23/1741"}
+  - {id: name:henry-s-thompson-dblphjxcci, dblp: "79/228"}
+  - {id: name:ilya-zaihrayeu-dblpicxbbfj, dblp: "82/1159"}
+  - {id: name:isabel-f-cruz-dblpcxifcruz, dblp: "c/IFCruz"}
+  - {id: name:juan-pane-dblpfaxgcg, dblp: "50/626"}
+  - {id: name:krisztian-balog-dblpifxebcf, dblp: "85/4125"}
+  - {id: name:lael-schooler-dblpfixicgf, dblp: "58/8265"}
+  - {id: name:marco-brambilla-dblpbxmarcobrambilla, dblp: "b/MarcoBrambilla"}
+  - {id: name:matteo-palmonari-dblphexebec, dblp: "74/4142"}
+  - {id: name:patrick-j-hayes-dblpbbxhbj, dblp: "11/719"}
+  - {id: name:pierre-andrews-dblpegxdjda, dblp: "46/3930"}
+  - {id: name:si-chi-chin-dblpjfxiacd, dblp: "95/8023"}
+  - {id: name:silvia-quarteroni-dblpjaxchge, dblp: "90/2764"}
+  - {id: name:stefano-ceri-dblpcxstefanoceri, dblp: "c/StefanoCeri"}
+  - {id: name:theodosia-togia-dblpbjxbaedc, dblp: "19/10432"}
+  - {id: name:vincenzo-maltese-dblphfxhcgc, dblp: "75/7262"}
+  - {id: name:w-nick-street-dblpibxdjaj, dblp: "81/3909"}

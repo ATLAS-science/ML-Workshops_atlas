@@ -1,26 +1,26 @@
 {
- "workshops_total": 6,
- "workshops_with_programme": 6,
- "papers": 78,
+ "workshops_total": 10,
+ "workshops_with_programme": 10,
+ "papers": 89,
  "posters": 0,
- "talks": 28,
+ "talks": 32,
  "talks_by_kind": {
   "keynote": 0,
   "invited": 11,
-  "talk": 15,
+  "talk": 19,
   "panel": 2
  },
- "sessions": 10,
+ "sessions": 14,
  "sessions_with_chairs": 0,
- "authors": 344,
- "people_without_paper": 29,
- "coauthor_links": 958,
- "groups": 46,
+ "authors": 391,
+ "people_without_paper": 39,
+ "coauthor_links": 1071,
+ "groups": 53,
  "largest_group": 56,
  "single_people": 0,
  "confidence": {
-  "high": 344,
-  "medium": 29,
+  "high": 391,
+  "medium": 39,
   "low": 0
  },
  "ambiguous_initials": 0

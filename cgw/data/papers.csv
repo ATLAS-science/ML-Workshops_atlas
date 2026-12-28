@@ -1,0 +1,64 @@
+edition,year,kind,title,people,session,track,programme
+1,2013,paper,Monte-Carlo Fork Search for Cooperative Path-Finding,Bruno Bouzy,,,cgw2013.txt
+1,2013,paper,Building Large Compressed PDBs for the Sliding Tile Puzzle,Robert Döbbelin; Thorsten Schütt; Alexander Reinefeld,,,cgw2013.txt
+1,2013,paper,Monte Carlo Tree Search in Simultaneous Move Games with Applications to Goofspiel,Marc Lanctot; Viliam Lisý; Mark H. M. Winands,,,cgw2013.txt
+1,2013,paper,Decision Trees for Computer Go Features,Francois van Niekerk; Steve Kroon,,,cgw2013.txt
+1,2013,paper,UCT Enhancements in Chinese Checkers Using an Endgame Database,Max Roschke; Nathan R. Sturtevant,,,cgw2013.txt
+1,2013,paper,Automated Generation of New Concepts from General Game Playing,Yuichiro Sato; Tristan Cazenave,,,cgw2013.txt
+1,2013,paper,WALTZ: A Strong Tzaar-Playing Program,Tomás Valla; Pavel Veselý,,,cgw2013.txt
+1,2013,paper,Perfectly Solving Domineering Boards,Jos W. H. M. Uiterwijk,,,cgw2013.txt
+1,2013,paper,How Relevant Are Chess Composition Conventions?,Azlan Iqbal,,,cgw2013.txt
+1,2013,session,Organizers,,,,cgw2013.txt
+1,2013,talk,Organizing committee,Tristan Cazenave (organizer); Mark H. M. Winands (organizer); Hiroyuki Iida (organizer),Organizers,,cgw2013.txt
+2,2015,paper,Challenges and Progress on Using Large Lossy Endgame Databases in Chinese Checkers,Nathan R. Sturtevant,,,cgw2015.txt
+2,2015,paper,Sequential Halving for Partially Observable Games,Tom Pepels; Tristan Cazenave; Mark H. M. Winands,,,cgw2015.txt
+2,2015,paper,An Experimental Investigation on the Pancake Problem,Bruno Bouzy,,,cgw2015.txt
+2,2015,paper,485 - A New Upper Bound for Morpion Solitaire,Henryk Michalewski; Andrzej Nagórko; Jakub Pawlewicz,,,cgw2015.txt
+2,2015,paper,Multi-agent Retrograde Analysis,Tristan Cazenave,,,cgw2015.txt
+2,2015,paper,The Surakarta Bot Revealed,Mark H. M. Winands,,,cgw2015.txt
+2,2015,paper,Learning to Trade in Strategic Board Games,Heriberto Cuayáhuitl; Simon Keizer; Oliver Lemon,,,cgw2015.txt
+2,2015,paper,Argumentative AI Director Using Defeasible Logic Programming,Ramiro A. Agis; Andrea Cohen; Diego C. Martínez,,,cgw2015.txt
+2,2015,paper,On the Cross-Domain Reusability of Neural Modules for General Video Game Playing,Alexander Braylan; Mark Hollenbeck; Elliot Meyerson; Risto Miikkulainen,,,cgw2015.txt
+2,2015,paper,The GRL System: Learning Board Game Rules with Piece-Move Interactions,Peter Gregory; Henrique Coli Schumann; Yngvi Björnsson; Stephan Schiffel,,,cgw2015.txt
+2,2015,paper,Creating Action Heuristics for General Game Playing Agents,Michal Trutman; Stephan Schiffel,,,cgw2015.txt
+2,2015,paper,Space-Consistent Game Equivalence Detection in General Game Playing,Haifeng Zhang; Dangyi Liu; Wenxin Li,,,cgw2015.txt
+2,2015,session,Organizers,,,,cgw2015.txt
+2,2015,talk,Organizing committee,Tristan Cazenave (organizer); Mark H. M. Winands (organizer); Stefan Edelkamp (organizer); Stephan Schiffel (organizer); Michael Thielscher (organizer); Julian Togelius (organizer),Organizers,,cgw2015.txt
+3,2016,paper,NeuroHex: A Deep Q-learning Hex Agent,Kenny Young; Gautham Vasan; Ryan Hayward,,,cgw2016.txt
+3,2016,paper,Deep or Wide? Learning Policy and Value Neural Networks for Combinatorial Games,Stefan Edelkamp,,,cgw2016.txt
+3,2016,paper,Integrating Factorization Ranked Features in MCTS: An Experimental Study,Chenjun Xiao; Martin Müller,,,cgw2016.txt
+3,2016,paper,Nested Rollout Policy Adaptation with Selective Policies,Tristan Cazenave,,,cgw2016.txt
+3,2016,paper,A Rollout-Based Search Algorithm Unifying MCTS and Alpha-Beta,Hendrik Baier,,,cgw2016.txt
+3,2016,paper,Learning from the Memory of Atari 2600,Jakub Sygnowski; Henryk Michalewski,,,cgw2016.txt
+3,2016,paper,Clustering-Based Online Player Modeling,Jason M. Bindewald; Gilbert L. Peterson; Michael E. Miller,,,cgw2016.txt
+3,2016,paper,AI Wolf Contest - Development of Game AI Using Collective Intelligence -,Fujio Toriumi; Hirotaka Osawa; Michimasa Inaba; Daisuke Katagami; Kosuke Shinoda; Hitoshi Matsubara,,,cgw2016.txt
+3,2016,paper,Semantic Classification of Utterances in a Language-Driven Game,Kellen Gillespie; Michael W. Floyd; Matthew Molineaux; Swaroop Vattam; David W. Aha,,,cgw2016.txt
+3,2016,paper,Optimizing Propositional Networks,Chiara F. Sironi; Mark H. M. Winands,,,cgw2016.txt
+3,2016,paper,Grounding GDL Game Descriptions,Stephan Schiffel,,,cgw2016.txt
+3,2016,paper,A General Approach of Game Description Decomposition for General Game Playing,Aline Hufschmitt; Jean-Noël Vittaut; Jean Méhat,,,cgw2016.txt
+3,2016,session,Organizers,,,,cgw2016.txt
+3,2016,talk,Organizing committee,Tristan Cazenave (organizer); Mark H. M. Winands (organizer); Stefan Edelkamp (organizer); Stephan Schiffel (organizer); Michael Thielscher (organizer); Julian Togelius (organizer),Organizers,,cgw2016.txt
+4,2017,paper,Atari Games and Intel Processors,Robert Adamski; Tomasz Grel; Maciej Klimek; Henryk Michalewski,,,cgw2017.txt
+4,2017,paper,Computer Hex Algorithm Using a Move Evaluation Method Based on a Convolutional Neural Network,Kei Takada; Hiroyuki Iizuka; Masahito Yamamoto,,,cgw2017.txt
+4,2017,paper,Deep Preference Neural Network for Move Prediction in Board Games,Thomas Philip Runarsson,,,cgw2017.txt
+4,2017,paper,Deep Reinforcement Learning with Hidden Layers on Future States,Hirotaka Kameko; Jun Suzuki; Naoki Mizukami; Yoshimasa Tsuruoka,,,cgw2017.txt
+4,2017,paper,Neural Fictitious Self-Play in Imperfect Information Games with Many Players,Keigo Kawamura; Naoki Mizukami; Yoshimasa Tsuruoka,,,cgw2017.txt
+4,2017,paper,On-Line Parameter Tuning for Monte-Carlo Tree Search in General Game Playing,Chiara F. Sironi; Mark H. M. Winands,,,cgw2017.txt
+4,2017,paper,Memorizing the Playout Policy,Tristan Cazenave; Eustache Diemert,,,cgw2017.txt
+4,2017,paper,Distributed Nested Rollout Policy for SameGame,Benjamin Négrevergne; Tristan Cazenave,,,cgw2017.txt
+4,2017,paper,A Study of Forward Versus Backwards Endgame Solvers with Results in Chinese Checkers,Nathan R. Sturtevant; Abdallah Saffidine,,,cgw2017.txt
+4,2017,paper,Validating and Fine-Tuning of Game Evaluation Functions Using Endgame Databases,Hung-Jui Chang; Gang-Yu Fan; Jr-Chang Chen; Chih-Wen Hsueh; Tsan-sheng Hsu,,,cgw2017.txt
+4,2017,paper,Applying Anytime Heuristic Search to Cost-Optimal HTN Planning,Alexandre Menif; Christophe Guettier; Eric Jacopin; Tristan Cazenave,,,cgw2017.txt
+4,2017,paper,A Game for Eliciting Trust Between People and Devices Under Diverse Performance Conditions,Ingrid Zukerman; Andisheh Partovi; Kai Zhan; Nora Hamacher; Julie C. Stout; Masud Moshtaghi,,,cgw2017.txt
+4,2017,session,Organizers,,,,cgw2017.txt
+4,2017,talk,Organizing committee,Tristan Cazenave (organizer); Mark H. M. Winands (organizer); Abdallah Saffidine (organizer),Organizers,,cgw2017.txt
+5,2018,paper,Towards Embodied StarCraft II Winner Prediction,Vanessa Volz; Mike Preuss; Mathias Kirk Bonde,,,cgw2018.txt
+5,2018,paper,MOBA-Slice: A Time Slice Based Evaluation Framework of Relative Advantage Between Teams in MOBA Games,Lijun Yu; Dawei Zhang; Xiangqun Chen; Xing Xie,,,cgw2018.txt
+5,2018,paper,TextWorld: A Learning Environment for Text-Based Games,Marc-Alexandre Côté; Ákos Kádár; Xingdi Yuan; Ben Kybartas; Tavian Barnes; Emery Fine; James Moore; Matthew J. Hausknecht; Layla El Asri; Mahmoud Adada; Wendy Tay; Adam Trischler,,,cgw2018.txt
+5,2018,paper,Statistical GGP Game Decomposition,Aline Hufschmitt; Jean-Noël Vittaut; Nicolas Jouandeau,,,cgw2018.txt
+5,2018,paper,Iterative Tree Search in General Game Playing with Incomplete Information,Armin Chitizadeh; Michael Thielscher,,,cgw2018.txt
+5,2018,paper,Spatial Average Pooling for Computer Go,Tristan Cazenave,,,cgw2018.txt
+5,2018,paper,Analyzing the Impact of Knowledge and Search in Monte Carlo Tree Search in Go,Farhad Haqiqat; Martin Müller,,,cgw2018.txt
+5,2018,paper,What's in a Game? The Effect of Game Complexity on Deep Reinforcement Learning,Erdem Emekligil; Ethem Alpaydin,,,cgw2018.txt
+5,2018,session,Organizers,,,,cgw2018.txt
+5,2018,talk,Organizing committee,Tristan Cazenave (organizer); Abdallah Saffidine (organizer); Nathan R. Sturtevant (organizer),Organizers,,cgw2018.txt

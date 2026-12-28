@@ -1,0 +1,38 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandro-sapienza-dblpbgcxhibd, dblp: "162/7813"}
+  - {id: name:alison-r-panisson-dblpbfbxdfje, dblp: "151/3594"}
+  - {id: name:amine-laarej-dblpbgjxgaji, dblp: "169/6098"}
+  - {id: name:edmund-h-durfee-dblpdxehdurfee, dblp: "d/EHDurfee"}
+  - {id: name:helena-lindgren-dblpjhxbhjc, dblp: "97/1792"}
+  - {id: name:jamal-bentahar-dblpbxjamalbentahar, dblp: "b/JamalBentahar"}
+  - {id: name:josef-kung-dblpeexfdib, dblp: "44/5381"}
+  - {id: name:juan-carlos-nieves-dblpiixfefb, dblp: "88/5451"}
+  - {id: name:long-tran-thanh-dblpegxiddd, dblp: "46/8333"}
+  - {id: name:markus-jager-dblpgdxgechyd, dblp: "63/6427-3"}
+  - {id: name:mohamed-el-menshawy-dblpdfxhfad, dblp: "35/7503"}
+  - {id: name:murat-sensoy-dblpeaxehfc, dblp: "40/4752"}
+  - {id: name:nagat-drawel-dblpcagxbeei, dblp: "206/1448"}
+  - {id: name:peng-fei-wang-dblpjaxegjd, dblp: "90/4693"}
+  - {id: name:peter-mcburney-dblpmxpetermcburney, dblp: "m/PeterMcBurney"}
+  - {id: name:qi-zhang-dblpfcxdcdydi, dblp: "52/323-38"}
+  - {id: name:rafael-h-bordini-dblpbxrafaelhbordini, dblp: "b/RafaelHBordini"}
+  - {id: name:rino-falcone-dblpjixbjbj, dblp: "98/1919"}
+  - {id: name:robin-cohen-dblpcexeeb, dblp: "24/441"}
+  - {id: name:satinder-singh-dblpajxdafi, dblp: "09/3058"}
+  - {id: name:simon-parsons-dblpgfxbebg, dblp: "65/1416"}
+  - {id: name:stefan-sarkadi-dblpcccxhidd, dblp: "222/7833"}
+  - {id: name:taha-d-gunes-dblpbiaxbdhi, dblp: "180/1378"}
+  - {id: name:timotheus-kampik-dblpbggxichg, dblp: "166/8276"}
+  - {id: name:timothy-j-norman-dblpcdxbabi, dblp: "23/1018"}
+  - {id: name:zehong-hu-dblpbhixigaj, dblp: "178/8609"}
