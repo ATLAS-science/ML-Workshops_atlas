@@ -1,0 +1,39 @@
+# CogRob 2012, held with AAAI 2012
+# source: http://www.aaai.org/Library/Workshops/ws12-06.php (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5204 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5209 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5210 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5211 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5221 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5231 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5260 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5267 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5270 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5279 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5281 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5313 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5337 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5338 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5339 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5418 (read 2026-12-28)
+# source: http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5419 (read 2026-12-28)
+# source: https://dblp.org/ (the book of the workshop; dblp XML dump https://dblp.org/xml/, read 2026-12-28)
+# front matter or no authors, left out: Organizers
+# front matter or no authors, left out: Preface
+Augmenting the Reachable Space in the NAO Humanoid Robot | Marco Antonelli {Marco Antonelli Dblpdjxigg}; Beata Joanna Grzyb {Beata Joanna Grzyb Dblpdgxfjci}; Vicente Castelló {Vicente Castelló Dblpgbxbadc}; Angel Pascual del Pobil {Angel Pascual del Pobil Dblppxapdpobil}
+Towards Action Representation within the Framework of Conceptual Spaces: Preliminary Results | Oliver Beyer {Oliver Beyer Dblpifxfbcb}; Sascha S. Griffiths {Sascha S. Griffiths Dblpbhbxejej}; Philipp Cimiano {Philipp Cimiano Dblpbcxbjid}
+Action-Based Imperative Programming with YAGI | Alexander Ferrein {Alexander Ferrein Dblpcdxehbc}; Gerald Steinbauer {Gerald Steinbauer Dblpfbxebif}; Stavros Vassos {Stavros Vassos Dblpahxccbf}
+Considering State in Plan Recognition with Lexicalized Grammars | Christopher W. Geib {Christopher W. Geib Dblpiixeacb}
+Bounded Situation Calculus Action Theories and Decidable Verification | Giuseppe De Giacomo {Giuseppe De Giacomo Dblpgxgdgiacomo}; Yves Lespérance {Yves Lespérance Dblphexfaad}; Fabio Patrizi {Fabio Patrizi Dblphjxhic}
+Personalized Guided Tour by Multiple Robots through Semantic Profile Definition and Dynamic Redistribution of Participants | Anna Hristoskova {Anna Hristoskova Dblpgaxhahe}; Carlos E. Agüero {Carlos E. Agüero Dblpbchxeige}; Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}; Filip De Turck {Filip De Turck Dblpdaxiii}
+A Taxonomic Framework for Task Modeling and Knowledge Transfer in Manufacturing Robotics | Jacob O'Donnal Huckaby {Jacob O'Donnal Huckaby Dblpbdjxdfjf}; Henrik I. Christensen {Henrik I. Christensen Dblpcxhichristensen}
+A Robust Planning Framework for Cognitive Robots | Sertac Karapinar {Sertac Karapinar Dblpbbhxeihb}; Dogan Altan {Dogan Altan Dblpbejxbdid}; Sanem Sariel Talay {Sanem Sariel Talay Dblpbhxidjj}
+Cognitive Robotics Using the Soar Cognitive Architecture | John Edwin Laird {John Edwin Laird Dblplxjohnelaird}; Keegan R. Kinkade {Keegan R. Kinkade Dblpcbfxjhaj}; Shiwali Mohan {Shiwali Mohan Dblpfaxbbhe}; Joseph Z. Xu {Joseph Z. Xu Dblphdxidjj}
+Experience Guided Mobile Manipulation Planning | Tekin Alp Meriçli {Tekin Alp Meriçli Dblpjjxbgji}; Manuela M. Veloso {Manuela M. Veloso Dblpvxmanuelamveloso}; H. Levent Akin {H. Levent Akin Dblpfdxeihj}
+Visuo-Spatial Ability, Effort and Affordance Analyses: Towards Building Blocks for Robot's Complex Socio-Cognitive Behaviors | Amit Kumar Pandey {Amit Kumar Pandey Dblpjbxfefe}; Rachid Alami {Rachid Alami Dblpjaxbhah}
+What Would You Like to Drink? Recognising and Planning with Social States in a Robot Bartender Domain | Ronald P. A. Petrick {Ronald P. A. Petrick Dblpfdxghgi}; Mary Ellen Foster {Mary Ellen Foster Dblpdjxebei}
+An Approach to Building Emotional Intelligence in Artifacts | Alexei V. Samsonovich {Alexei V. Samsonovich Dblphgxdehj}
+Plan Recognition by Program Execution in Continuous Temporal Domains | Christoph Schwering {Christoph Schwering Dblpbbixgefi}; Daniel Beck {Daniel Beck Dblpffxeeba}; Stefan Schiffer {Stefan Schiffer Dblpddxfgbbyc}; Gerhard Lakemeyer {Gerhard Lakemeyer Dblplxgerhardlakemeyer}
+Towards an Expressive Decidable Logical Action Theory | Wael Yehia {Wael Yehia Dblphjxbbeeb}; Mikhail Soutchanski {Mikhail Soutchanski Dblphjxjag}
+@session Organizers |
+@talk Organizing committee | Wolfram Burgard {Wolfram Burgard Dblpbxwolframburgard} [organizer]; Kurt Konolige {Kurt Konolige Dblpkxkurtkonolige} [organizer]; Maurice Pagnucco {Maurice Pagnucco Dblppxmauricepagnucco} [organizer]; Stavros Vassos {Stavros Vassos Dblpahxccbf} [organizer]

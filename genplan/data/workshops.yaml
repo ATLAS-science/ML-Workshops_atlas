@@ -10,4 +10,6 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66542", program: "genplan2023.txt", checked: true, host: neurips}
+- {n: 1, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390", program: "genplan2011.txt", checked: true, host: aaai}
+- {n: 2, year: 2020, dates: "February 7-12, 2020", place: "New York, NY, USA", web: "https://sites.google.com/view/genplan20/home/accepted-papers", program: "genplan2020.txt", checked: true, host: aaai}
+- {n: 3, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66542", program: "genplan2023.txt", checked: true, host: neurips}

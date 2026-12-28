@@ -1,6 +1,6 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
 name:maxim-rakhuba-dblpbfgxaahf,Maxim Rakhuba,,3,0,0,0,0,0,0,2026,2026,2026,9,1,high,one spelling of the name
-name:antonio-vergari-dblpbghxdcbe,Antonio Vergari,,2,0,0,0,0,1,0,2026,2026,2026,10,0,high,one spelling of the name
+name:antonio-vergari-dblpbghxdcbe,Antonio Vergari,,2,0,0,0,0,2,0,2025,2026,2025 2026,10,0,high,one spelling of the name
 name:aaron-schein-dblpdhexibdb,Aaron Schein,,2,0,0,0,0,0,0,2026,2026,2026,1,48,high,one spelling of the name
 name:angira-sharma-dblpchhxfefb,Angira Sharma,,2,0,0,0,0,0,0,2026,2026,2026,5,7,high,one spelling of the name
 name:anisoara-calinescu-dblphhxccah,Anisoara Calinescu,,2,0,0,0,0,0,0,2026,2026,2026,5,7,high,one spelling of the name
@@ -20,6 +20,8 @@ name:phil-torr-dblptxphiliphstorr,Phil Torr,,2,0,0,0,0,0,0,2026,2026,2026,5,7,hi
 name:tanguy-dieudonne-dblpedhxijeb,Tanguy Dieudonné,,2,0,0,0,0,0,0,2026,2026,2026,4,17,high,one spelling of the name
 name:thomas-hofmann-dblphxthhofmann,Thomas Hofmann,,2,0,0,0,0,0,0,2026,2026,2026,4,17,high,one spelling of the name
 name:toshiaki-koike-akino-dblpjixdjge,Toshiaki Koike-Akino,,2,0,0,0,0,0,0,2026,2026,2026,6,4,high,one spelling of the name
+name:chao-li,Chao Li,,1,0,0,0,0,1,0,2025,2026,2025 2026,5,8,high,one spelling of the name
+name:guillaume-rabusseau-dblpbedxhdch,Guillaume Rabusseau,,1,0,0,0,0,1,0,2025,2026,2025 2026,7,2,high,one spelling of the name
 name:abbas-rahimi-dblpeixjdfa,Abbas Rahimi,,1,0,0,0,0,0,0,2026,2026,2026,3,22,high,one spelling of the name
 name:abdurrahman-javat-dblpedgxjgci,Abdurrahman Javat,,1,0,0,0,0,0,0,2026,2026,2026,1,49,high,one spelling of the name
 name:abhinav-chinta-dblpdafxiahi,Abhinav Chinta,,1,0,0,0,0,0,0,2026,2026,2026,5,6,high,one spelling of the name
@@ -53,7 +55,6 @@ name:azalia-mirhoseini-dblpbixidbe,Azalia Mirhoseini,,1,0,0,0,0,0,0,2026,2026,20
 name:beshr-islam-bouli,Beshr Islam Bouli,,1,0,0,0,0,0,0,2026,2026,2026,4,15,high,one spelling of the name
 name:boris-marinov-dblpedfxggib,Boris Marinov,,1,0,0,0,0,0,0,2026,2026,2026,5,7,high,one spelling of the name
 name:caglar-gulcehre-dblpbcfxcbdc,Caglar Gulcehre,,1,0,0,0,0,0,0,2026,2026,2026,2,37,high,one spelling of the name
-name:chao-li,Chao Li,,1,0,0,0,0,0,0,2026,2026,2026,5,8,high,one spelling of the name
 name:chengpiao-huang-dblpdfjxfjba,Chengpiao Huang,,1,0,0,0,0,0,0,2026,2026,2026,4,16,high,one spelling of the name
 name:chia-ming-lee-dblpicxdcid,Chia-Ming Lee,,1,0,0,0,0,0,0,2026,2026,2026,5,9,high,one spelling of the name
 name:chih-chung-hsu-dblpdfxfeh,Chih-Chung Hsu,,1,0,0,0,0,0,0,2026,2026,2026,5,9,high,one spelling of the name
@@ -93,7 +94,6 @@ name:fujia-wu,Fujia Wu,,1,0,0,0,0,0,0,2026,2026,2026,5,8,high,one spelling of th
 name:ganesh-talluri-dblpecjxefdf,Ganesh Talluri,,1,0,0,0,0,0,0,2026,2026,2026,7,2,high,one spelling of the name
 name:giorgos-iacovides-dblpdhcxefde,Giorgos Iacovides,,1,0,0,0,0,0,0,2026,2026,2026,5,10,high,one spelling of the name
 name:grace-j-fan-dblpebhxijgj,Grace J Fan,,1,0,0,0,0,0,0,2026,2026,2026,4,16,high,one spelling of the name
-name:guillaume-rabusseau-dblpbedxhdch,Guillaume Rabusseau,,1,0,0,0,0,0,0,2026,2026,2026,7,2,high,one spelling of the name
 name:guojun-liang-dblpdedxddjd,Guojun Liang,,1,0,0,0,0,0,0,2026,2026,2026,3,32,high,one spelling of the name
 name:gwen-legate-dblpdeexfecc,Gwen Legate,,1,0,0,0,0,0,0,2026,2026,2026,6,3,high,one spelling of the name
 name:haike-xu-dblpcifxeiji,Haike Xu,,1,0,0,0,0,0,0,2026,2026,2026,2,40,high,one spelling of the name
@@ -248,15 +248,19 @@ name:zhan-su-dblpefxhfgfyc,Zhan Su,,1,0,0,0,0,0,0,2026,2026,2026,3,32,high,one s
 name:zhenghan-tai-dblpeafxfbeb,Zhenghan Tai,,1,0,0,0,0,0,0,2026,2026,2026,6,3,high,one spelling of the name
 name:zhi-yong-wang-dblpdcbxgedg,Zhi-Yong WANG,,1,0,0,0,0,0,0,2026,2026,2026,5,13,high,one spelling of the name
 name:zongyue-qin-dblpcfdxaead,Zongyue Qin,,1,0,0,0,0,0,0,2026,2026,2026,3,33,high,one spelling of the name
+name:grigorios-chrysos-dblphfxgbbhyc,Grigorios Chrysos,,0,0,0,0,0,2,0,2025,2026,2025 2026,0,-1,medium,"speaker or session chair only, known by name"
+name:alexandros-georgiou-dblphjxgbai,Alexandros Georgiou,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
+name:andrew-gordon-wilson-dblpgfxbaefd,Andrew Gordon Wilson,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
 name:arnesh-batra-dblpdidxihcb,Arnesh Batra,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:chao-li-dblpggxbjaybd,Chao Li,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:deanna-needell-dblpadxcgjb,Deanna Needell,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
 name:evangelos-papalexakis-dblpedbxihea,Evangelos Papalexakis,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:evrim-acar-dblpidxcfje,Evrim Acar,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
-name:grigorios-chrysos-dblphfxgbbhyc,Grigorios Chrysos,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:henry-ndubuaku-dblpeahxhagh,Henry Ndubuaku,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:ishan-gonehal-dblpebdxdedj,Ishan Gonehal,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:jaya-krishna-mandivarapu-dblpcaexfdad,Jaya Krishna Mandivarapu,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:kijung-shin-dblpbfdxcafc,Kijung Shin,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
+name:nadav-cohen-dblpbbjxhbff,Nadav Cohen,,0,0,0,0,0,1,0,2025,2025,2025,0,-1,medium,"speaker or session chair only, known by name"
 name:rishabh-agrawal-dblpbfdxdhbd,Rishabh Agrawal,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:su-hyeong-lee-dblpdgixgceh,Su Hyeong Lee,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"
 name:yoojung-choi-dblpcaexcjdh,YooJung Choi,,0,0,0,0,0,1,0,2026,2026,2026,0,-1,medium,"speaker or session chair only, known by name"

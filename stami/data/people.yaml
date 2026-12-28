@@ -1,0 +1,26 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:abdenour-bouzouane-dblpbaxchfd, dblp: "10/2753"}
+  - {id: name:an-c-tran-dblpebxicbh, dblp: "41/8217"}
+  - {id: name:bruno-bouchard-dblpgdxcbiayb, dblp: "63/2180-1"}
+  - {id: name:christian-freksa-dblpfxchristianfreksa, dblp: "f/ChristianFreksa"}
+  - {id: name:diane-j-cook-dblpcxdianejcook, dblp: "c/DianeJCook"}
+  - {id: name:farzad-amirjavid-dblpdixiiba, dblp: "38/8810"}
+  - {id: name:frank-dylla-dblphgxejeh, dblp: "76/4947"}
+  - {id: name:hans-w-guesgen-dblpjbxfbga, dblp: "91/5160"}
+  - {id: name:jakob-suchan-dblpbcaxcijj, dblp: "120/2899"}
+  - {id: name:jasper-van-de-ven-dblpbcixaddb, dblp: "128/0331"}
+  - {id: name:jens-dietrich-dblpicxcjha, dblp: "82/2970"}
+  - {id: name:matthew-evans-klenk-dblpfixbhff, dblp: "58/1755"}
+  - {id: name:mehul-bhatt-dblpdixgicj, dblp: "38/6829"}
+  - {id: name:stephen-marsland-dblpgfxicie, dblp: "65/8284"}

@@ -10,4 +10,5 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2026, dates: "July 6-11, 2026", place: "Seoul, South Korea", web: "https://icml.cc/virtual/2026/workshop/54095", program: "lm4plan2026.txt", checked: true, host: icml}
+- {n: 1, year: 2025, dates: "February 25 - March 4, 2025", place: "Philadelphia, PA, USA", web: "https://llmforplanning.github.io/AAAI25", program: "lm4plan2025.txt", checked: true, host: aaai}
+- {n: 2, year: 2026, dates: "July 6-11, 2026", place: "Seoul, South Korea", web: "https://icml.cc/virtual/2026/workshop/54095", program: "lm4plan2026.txt", checked: true, host: icml}

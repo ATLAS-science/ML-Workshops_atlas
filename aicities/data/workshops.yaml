@@ -1,0 +1,15 @@
+# All AI for Cities workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2012, dates: "July 22-26, 2012", place: "Toronto, Canada", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5250", program: "aicities2012.txt", checked: true, host: aaai}
+- {n: 2, year: 2014, dates: "July 27-31, 2014", place: "Québec City, Canada", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2575", program: "aicities2014.txt", checked: true, host: aaai}
+- {n: 3, year: 2015, dates: "January 25-30, 2015", place: "Austin, TX, USA", web: "http://aaai.org/ocs/index.php/WS/AAAIW15/paper/view/10206", program: "aicities2015.txt", checked: true, host: aaai}
