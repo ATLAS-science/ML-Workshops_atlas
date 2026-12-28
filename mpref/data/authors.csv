@@ -1,13 +1,13 @@
 person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
-name:nicholas-mattei-dblpfexhbbf,Nicholas Mattei,,4,0,0,0,0,1,0,2014,2018,2014 2018,9,0,high,one spelling of the name
+name:nicholas-mattei-dblpfexhbbf,Nicholas Mattei,,4,0,0,0,0,3,0,2014,2023,2014 2016 2018 2023,9,0,high,one spelling of the name
 name:toby-walsh-dblpigxcfhg,Toby Walsh,,4,0,0,0,0,0,0,2014,2014,2014,10,0,high,one spelling of the name
-name:haris-aziz-dblpghxcjgh,Haris Aziz,,3,0,0,0,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:haris-aziz-dblpghxcjgh,Haris Aziz,,3,0,0,0,0,1,0,2014,2023,2014 2023,6,0,high,one spelling of the name
 name:judy-goldsmith-dblpgxjudygoldsmith,Judy Goldsmith,,3,0,0,0,0,0,0,2014,2014,2014,5,0,high,one spelling of the name
 name:miroslaw-truszczynski-dblptxmiroslawtruszczynski,Miroslaw Truszczynski,,2,0,0,0,0,0,0,2014,2014,2014,2,5,high,one spelling of the name
 name:serge-gaspers-dblpddxfigc,Serge Gaspers,,2,0,0,0,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
 name:simon-mackenzie-dblpbdjxaicd,Simon Mackenzie,,2,0,0,0,0,0,0,2014,2014,2014,6,0,high,one spelling of the name
+name:markus-endres-dblpdjxfbhj,Markus Endres,,1,0,0,0,0,3,0,2014,2018,2014 2016 2018,3,3,high,one spelling of the name
 name:k-brent-venable-dblpvxkristenbrentvenable,K. Brent Venable,,1,0,0,0,0,2,0,2014,2018,2014 2018,4,0,high,one spelling of the name
-name:markus-endres-dblpdjxfbhj,Markus Endres,,1,0,0,0,0,2,0,2014,2018,2014 2018,3,3,high,one spelling of the name
 name:darius-braziunas-dblpecxggja,Darius Braziunas,,1,0,0,0,0,1,0,2014,2014,2014,0,9,high,one spelling of the name
 name:andrea-loreggia-dblpbchxhddc,Andrea Loreggia,,1,0,0,0,0,0,0,2014,2014,2014,4,0,high,one spelling of the name
 name:boian-kolev-dblpbicxjjbh,Boian Kolev,,1,0,0,0,0,0,0,2014,2014,2014,6,1,high,one spelling of the name
@@ -43,10 +43,16 @@ name:thomas-e-allen-dblpbdhxeijg,Thomas E. Allen,,1,0,0,0,0,0,0,2014,2014,2014,2
 name:werner-kiessling-dblpkxwkiessling,Werner Kießling,,1,0,0,0,0,0,0,2014,2014,2014,3,3,high,one spelling of the name
 name:xudong-liu-dblpjaxcbeeyd,Xudong Liu,,1,0,0,0,0,0,0,2014,2014,2014,1,5,high,one spelling of the name
 name:ying-zhu-dblpabxcaic,Ying Zhu,,1,0,0,0,0,0,0,2014,2014,2014,1,5,high,one spelling of the name
-name:andreas-pfandler-dblpcdxbbegb,Andreas Pfandler,,0,0,0,0,0,1,0,2018,2018,2018,0,-1,medium,"speaker or session chair only, known by name"
+name:andreas-pfandler-dblpcdxbbegb,Andreas Pfandler,,0,0,0,0,0,2,0,2016,2018,2016 2018,0,-1,medium,"speaker or session chair only, known by name"
+name:ulrich-junker-dblpahxbiih,Ulrich Junker,,0,0,0,0,0,2,0,2008,2023,2008 2023,0,-1,medium,"speaker or session chair only, known by name"
+name:andrea-passerini-dblpaaxgbig,Andrea Passerini,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"
+name:christophe-labreuche-dblphhxdife,Christophe Labreuche,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
 name:jan-chomicki-dblpcxjchomicki,Jan Chomicki,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
 name:lirong-xia-dblphdxeadg,Lirong Xia,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
+name:meltem-ozturk-dblphhxdcgh,Meltem Öztürk,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
+name:paolo-viappiani-dblphgxgehh,Paolo Viappiani,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
 name:patrice-perny-dblpabxddjd,Patrice Perny,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
 name:paul-weng-dblpagxffbj,Paul Weng,,0,0,0,0,0,1,0,2014,2014,2014,0,-1,medium,"speaker or session chair only, known by name"
-name:ulrich-junker-dblpahxbiih,Ulrich Junker,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:sebastien-destercke-dblpiaxfibh,Sébastien Destercke,,0,0,0,0,0,1,0,2022,2022,2022,0,-1,medium,"speaker or session chair only, known by name"
 name:vincent-conitzer-dblpcxvincentconitzer,Vincent Conitzer,,0,0,0,0,0,1,0,2008,2008,2008,0,-1,medium,"speaker or session chair only, known by name"
+name:xinhang-lu-dblpcebxgage,Xinhang Lu,,0,0,0,0,0,1,0,2023,2023,2023,0,-1,medium,"speaker or session chair only, known by name"

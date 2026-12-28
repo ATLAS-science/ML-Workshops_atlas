@@ -1,0 +1,17 @@
+# All KDH workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2016, dates: "July 9-15, 2016", place: "New York, NY, USA", web: "http://ijcai-16.org", program: "kdh2016.txt", checked: true, host: ijcai}
+- {n: 2, year: 2017, dates: "August 19-25, 2017", place: "Melbourne, Australia", web: "https://ceur-ws.org/Vol-1891", program: "kdh2017.txt", checked: true, host: ijcai}
+- {n: 3, year: 2018, dates: "July 13-19, 2018", place: "Stockholm, Sweden", web: "https://ceur-ws.org/Vol-2148", program: "kdh2018.txt", checked: true, host: ijcai}
+- {n: 4, year: 2019, dates: "August 10-16, 2019", place: "Macao, China", web: "https://ceur-ws.org/Vol-2429", program: "kdh2019.txt", checked: true, host: ijcai}
+- {n: 5, year: 2023, dates: "August 19-25, 2023", place: "Macao, China", web: "https://ceur-ws.org/Vol-3479", program: "kdh2023.txt", checked: true, host: ijcai}

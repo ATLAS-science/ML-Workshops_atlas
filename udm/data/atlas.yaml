@@ -1,0 +1,24 @@
+# Settings of the UDM atlas. It has no repository of its own: it lives in
+# the folder udm/ of the atlas of machine learning workshops, and its page is docs/udm/
+# (build: ATLAS_SUB=udm). Made by tools/import_workshops.py.
+id: udm
+short: "UDM"
+name: "International Workshop on Ubiquitous Data Mining"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/udm/
+intro: >-
+  Every circle is a person who took part in UDM (International Workshop on Ubiquitous Data Mining).
+  It is about learning on small devices such as phones and sensors.
+  It was held together with IJCAI, the International Joint Conference on Artificial Intelligence (2013), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than IJCAI.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

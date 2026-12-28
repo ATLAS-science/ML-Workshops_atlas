@@ -1,0 +1,51 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,session,Organizers,,,,kdh2016.txt
+1,2016,talk,Organizing committee,Marzieh Nabi (organizer); Jonathan Rubin (organizer); Ali Shojaie (organizer); Ary L. Goldberger (organizer); Madalena D. Costa (organizer); Daniel G. Bobrow (organizer),Organizers,,kdh2016.txt
+2,2017,paper,Designing a Personalised Case-Based Recommender System for Mobile Self-Management of Diabetes During Exercise,Yoke Yie Chen; Nirmalie Wiratunga; Stewart Massie; Jenny Hall; Kate Stephen; Amanda Croall; Jacky MacMillan; Lesley Murray; Geoff Wilcock; Sandra MacRury,,,kdh2017.txt
+2,2017,paper,Recognizing Abnormal Heart Sounds Using Deep Learning,Jonathan Rubin; Rui Abreu; Anurag Ganguli; Saigopal Nelaturi; Ion Matei; Kumar Sricharan,,,kdh2017.txt
+2,2017,paper,Use of Tethered Virtual Reality Headsets in Exposure Therapy for Agoraphobia and Social Phobia,Beatris Mariell Choo; Ana Margarita Talicol; Elaine Jhon Panganiban; Ethel Chua Joy Ong,,,kdh2017.txt
+2,2017,paper,Deep Learning to Attend to Risk in ICU,Phuoc Nguyen; Truyen Tran; Svetha Venkatesh,,,kdh2017.txt
+2,2017,paper,Learning Patient Similarity Using Joint Distributed Embeddings of Treatment and Diagnoses,Christopher Ormandy; Zina M. Ibrahim; Richard J. B. Dobson,,,kdh2017.txt
+2,2017,paper,The psycho-env corpus: research articles annotated for knowledge discovery on correlating mental diseases and environmental factors,Hui Wang; Quan Sun; Anika Oellrich; Honghan Wu; Richard J. B. Dobson,,,kdh2017.txt
+2,2017,paper,A Novel Approach for Adverse Events Detection,Jia Zhu; Yuzhi Liang; Changqin Huang; Min Yang; Jing Xiao; Yong Tang,,,kdh2017.txt
+2,2017,session,Organizers,,,,kdh2017.txt
+2,2017,talk,Organizing committee,Zina M. Ibrahim (organizer); Honghan Wu (organizer); Kerstin Bach (organizer); Richard J. B. Dobson (organizer); Spiros C. Denaxas (organizer); Nirmalie Wiratunga (organizer); Stewart Massie (organizer); Sadiq Sani (organizer),Organizers,,kdh2017.txt
+3,2018,paper,Compositional Data Analysis of Type 1 Diabetes Data,Lyvia Biagi; Josep Antoni Martin-Fernandex; Josep Vehí,,,kdh2018.txt
+3,2018,paper,Analysis of Patient Domestic Activity in Recovery From Hip or Knee RePlacement Surgery: Modelling Wrist-worn Wearable RSSI and Accelerometer Data in The Wild,Mike Holmes; Hao Song; Emma Tonkin; Miquel Perelló-Nieto; Sabrina Grant; Peter A. Flach,,,kdh2018.txt
+3,2018,paper,Detecting Behaviour Changes in Accelerometer Data,Claudio Díaz; Kalina Yacef,,,kdh2018.txt
+3,2018,paper,Cassification of Movement Quality in A Weight-shifting Exercise,Elise Klaebo Vonstad; Xiaomeng Su; Beatrix Vereijken; Jan Harald Nilsen; Kerstin Bach,,,kdh2018.txt
+3,2018,paper,Monitoring Health In Smart Homes Using Simple Sensors,Stewart Massie; Glenn Forbes; Susan Craw; Lucy Fraser; Graeme Hamilton,,,kdh2018.txt
+3,2018,paper,Using Features From Pre-trained TimeNET For Clinical Predictions,Priyanka Gupta; Pankaj Malhotra; Lovekesh Vig; Gautam Shroff,,,kdh2018.txt
+3,2018,paper,Towards Dataset Creation And Establishing Baselines for Sentence-level Neural Clinical Paraphrase Generation and Simplification,Viraj Adduru; Sadid A. Hasan; Joey Liu; Yuan Ling; Vivek V. Datla; Ashequl Qadir; Oladimeji Farri,,,kdh2018.txt
+3,2018,paper,Automatic Nursing Care Trainer Based on Machine Learning,Ankita Agrawal; Wolfgang Ertel,,,kdh2018.txt
+3,2018,paper,The OhioT1DM Dataset For Blood Glucose Level Prediction,Cindy Marling; Razvan C. Bunescu,,,kdh2018.txt
+3,2018,paper,Automatic Blood Glucose Prediction with Confidence Using Recurrent Neural Networks,John Martinsson; Alexander Schliep; Björn Eliasson; Christian Meijner; Simon Persson; Olof Mogren,,,kdh2018.txt
+3,2018,paper,A Deep Learning Algorithm for Personalized Blood Glucose Prediction,Taiyu Zhu; Kezhi Li; Pau Herrero; Jianwei Chen; Pantelis Georgiou,,,kdh2018.txt
+3,2018,paper,Dilated Recurrent Neural Network for Short-time Prediction of Glucose Concentration,Jianwei Chen; Kezhi Li; Pau Herrero; Taiyu Zhu; Pantelis Georgiou,,,kdh2018.txt
+3,2018,paper,Predicting Glycemia in Type 1 Diabetes Patients: Experiments with XG-Boost,Cooper Midroni; Peter J. Leimbigler; Gaurav Baruah; Maheedhar Kolla; Alfred J. Whitehead; Yan Fossat,,,kdh2018.txt
+3,2018,paper,Prediction of Blood Glucose Levels And Nocturnal Hypoglycemia Using Physiological Models and Artificial Neural Networks,Arthur Bertachi; Lyvia Biagi; Iván Contreras; Ningsu Luo; Josep Vehí,,,kdh2018.txt
+3,2018,paper,Using Grammatical Evolution to Generate Short-term Blood Glucose Prediction Models,Iván Contreras; Arthur Bertachi; Lyvia Biagi; Josep Vehí; Silvia Oviedo,,,kdh2018.txt
+3,2018,paper,Benchmark Machine Learning Approaches with Classical Time Series Approaches on the Blood Glucose Level Prediction Challenge,Jinyu Xie; Qian Wang,,,kdh2018.txt
+3,2018,session,Organizers,,,,kdh2018.txt
+3,2018,talk,Organizing committee,Kerstin Bach (organizer); Razvan C. Bunescu (organizer); Oladimeji Farri (organizer); Aili Guo (organizer); Sadid A. Hasan (organizer); Zina M. Ibrahim (organizer); Cindy Marling (organizer); Jesse Raffa (organizer); Jonathan Rubin (organizer); Honghan Wu (organizer),Organizers,,kdh2018.txt
+4,2019,paper,Correcting Crowdsourced Annotations to Improve Detection of Outcome Types in Evidence Based Medicine,Micheal Abaho; Danushka Bollegala; Paula R. Williamson; Susanna Dodd,,,kdh2019.txt
+4,2019,paper,Analysing the Heterogeneity of Rule-Based EHR Phenotyping Algorithms in CALIBER and the UK Biobank,Spiros C. Denaxas; Helen Parkinson; Natalie K. Fitzpatrick; Cathie Sudlow; Harry Hemingway,,,kdh2019.txt
+4,2019,paper,Explaining Deep Classification of Time-Series Data with Learned Prototypes,Alan H. Gee; Diego Garcia-Olano; Joydeep Ghosh; David Paydarfar,,,kdh2019.txt
+4,2019,paper,Feature Visualisation of Classification of Diabetic Retinopathy Using a Convolutional Neural Network,Harry Pratt; Frans Coenen; Yalin Zheng,,,kdh2019.txt
+4,2019,paper,Tick Parasitism Classification from Noisy Medical Records,James O'Neill; Danushka Bollegala; Peter-J. Noble; Alan David Radford,,,kdh2019.txt
+4,2019,paper,Learning to Detect Heavy Drinking Episodes Using Smartphone Accelerometer Data,Jackson A. Killian; Kevin M. Passino; Arnab Nandi; Danielle R. Madden; John D. Clapp,,,kdh2019.txt
+4,2019,paper,Learning Reliable Policies in the Bandit Setting with Application to Adaptive Clinical Trials,Hossein Aboutalebi; Doina Precup; Tibor Schuster,,,kdh2019.txt
+4,2019,paper,Extracting Supporting Evidence from Medical Negligence Claim Texts,Robert Bevan; Alessandro Torrisi; Danushka Bollegala; Frans Coenen; Katie Atkinson,,,kdh2019.txt
+4,2019,paper,Predicting ICU Mortality from Heterogeneous Clinical Events with Prior Medical Knowledge,Lujing Xiao; Chuanpan Zheng; Xiaoliang Fan; FYi Xie; Rongshan Yu,,,kdh2019.txt
+4,2019,paper,"Learning to Self-Manage by Intelligent Monitoring, Prediction and Intervention",Nirmalie Wiratunga; David Corsar; Kyle Martin; Anjana Wijekoon; Eyad Elyan; Zina M. Ibrahim; Oya Celikutan; Richard J. B. Dobson; Stephen J. McKenna; Jacqui Morris; Annalu Waller; Raed A. Abd-Alhammed; Rami Qahwaji; Ray Chaudhuri,,,kdh2019.txt
+4,2019,session,Organizers,,,,kdh2019.txt
+4,2019,talk,Organizing committee,Nirmalie Wiratunga (organizer); Frans Coenen (organizer); Sadiq Sani (organizer),Organizers,,kdh2019.txt
+5,2023,paper,Anderson Acceleration for Bioinformatics-Based Machine Learning,Sarwan Ali; Prakash Chourasia; Murray Patterson,,,kdh2023.txt
+5,2023,paper,Comparator Model for Detecting Changes in the Ease of Breathing of COPD Patients,Thomas T. Kok; Willemijn Groenendaal; Dolores Blanco-Almazán; Lien Lijnen; Christophe Smeets; David Ruttens; John F. Morales; Tom Dhaene; Femke Ongenae; Sofie Van Hoecke; Dirk Deschrijver,,,kdh2023.txt
+5,2023,paper,Learning How To Augment Data: An Application To Biomedical NER,Vincenzo Moscato; Marco Postiglione; Guido Secondulfo; Giancarlo Sperlí; Andrea Vignali,,,kdh2023.txt
+5,2023,paper,Addressing Class Imbalance in Electronic Health Records Data Imputation,Linglong Qian; Zina M. Ibrahim; Ao Zhang; Richard J. B. Dobson,,,kdh2023.txt
+5,2023,paper,PhyloTransformer: A Self-supervised Discriminative Model for SARS-CoV-2 Viral Mutation Prediction Based on a Multi-head Self-attention Mechanism,Yingying Wu; Shusheng Xu; Shing-Tung Yau; Yi Wu,,,kdh2023.txt
+5,2023,paper,Developing a Fair AI-based Healthcare Framework with Feedback Loop,Vithya Yogarajan; Gillian Dobbie; Sharon Leitch; David Reith,,,kdh2023.txt
+5,2023,paper,Joint Entity and Relation Extraction in Medical Text,Leo Xinyue Zhang; Angus Roberts; Sebastian S. Zeki,,,kdh2023.txt
+5,2023,session,Organizers,,,,kdh2023.txt
+5,2023,talk,Organizing committee,Zina M. Ibrahim (organizer); Honghan Wu (organizer); Nirmalie Wiratunga (organizer),Organizers,,kdh2023.txt

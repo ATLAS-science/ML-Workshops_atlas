@@ -1,0 +1,45 @@
+edition,year,kind,title,people,session,track,programme
+1,2016,paper,Conflicting Tendencies in Pedestrian Wayfinding Decisions: a Multi-Agent Model Encompassing Proxemics and Imitation,Luca Crociani; Giuseppe Vizzari; Stefania Bandini,,,att2016.txt
+1,2016,paper,Iterative Committee Elections for Collective Decision-Making in a Ride-Sharing Application,Sophie L. Dennisen; Jörg P. Müller,,,att2016.txt
+1,2016,paper,Model-Driven Engineering of Simulations for Smart Roads,Alberto Fernández-Isabel; Rubén Fuentes-Fernández,,,att2016.txt
+1,2016,paper,Combining Car-to-Infrastructure Communication and Multi-Agent Reinforcement Learning in Route Choice,Ricardo Grunitzki; Ana L. C. Bazzan,,,att2016.txt
+1,2016,paper,An Architecture for Safe Evacuation Route Recommendation in Smart Spaces,Marin Lujak; Stefano Giordani; Sascha Ossowski,,,att2016.txt
+1,2016,paper,When are Marginal Congestion Tolls Optimal?,Reshef Meir; David C. Parkes,,,att2016.txt
+1,2016,paper,Urban Traffic Control Assisted by AI Planning and Relational Learning,Alberto Pozanco; Susana Fernández; Daniel Borrajo,,,att2016.txt
+1,2016,paper,On Estimating Action Regret and Learning From It in Route Choice,Gabriel de Oliveira Ramos; Ana L. C. Bazzan,,,att2016.txt
+1,2016,paper,An Empirical Investigation of Adaptive Traffic Control Parameters,Jeffery Raphael; Elizabeth I. Sklar; Simon Maskell,,,att2016.txt
+1,2016,paper,Delta-Tolling: Adaptive Tolling for Optimizing Traffic Throughput,Guni Sharon; Josiah Hanna; Tarun Rambha; Michael Albert; Peter Stone; Stephen D. Boyles,,,att2016.txt
+1,2016,paper,Using Topological Statistics to Bias and Accelerate Route Choice: Preliminary Findings in Synthetic and Real-World Road Networks,Fernando Stefanello; Bruno Castro da Silva; Ana L. C. Bazzan,,,att2016.txt
+1,2016,paper,Pedestrians' Route Choice Model for Shopping Behavior,Bruno Rocha Werberich; Carlos Oliva Pretto; Helena Beatriz Bettella Cybis,,,att2016.txt
+1,2016,paper,A Novel Approach of Cognitive Base Station with Dynamic Spectrum Management for High-Speed Rail,Qingting Wu; Yiming Wang; Zhijie Yin; Hongyu Deng; Cheng Wu,,,att2016.txt
+1,2016,session,Organizers,,,,att2016.txt
+1,2016,talk,Organizing committee,Ana L. C. Bazzan (organizer); Franziska Klügl (organizer); Sascha Ossowski (organizer); Giuseppe Vizzari (organizer),Organizers,,att2016.txt
+2,2018,paper,Inference of Human Spatiotemporal Mobility in Greater Maputo by Mobile Phone Big Data Mining,Mohamed Batran; Mariano Gregorio Mejia; Yoshihide Sekimoto; Ryosuke Shibasaki,,,att2018.txt
+2,2018,paper,Predict Cellular Network Traffic with Markov Logic,Marco Lippi; Marco Mamei; Franco Zambonelli,,,att2018.txt
+2,2018,paper,Evaluating a custom-made agent-based driving simulator,Andreas Gregoriades; Maria Pampaka,,,att2018.txt
+2,2018,paper,Multiple Destinations Pedestrian Model using an Improved Social Force Model,Ryo Nishida; Masaki Onishi; Koichi Hashimoto,,,att2018.txt
+2,2018,paper,Agent-based Modeling for Transportation Planning: A Method for Estimating Parking Search Time Based on Demand and Supply,Nir Fulman; Itzhak Benenson,,,att2018.txt
+2,2018,paper,Learning Obervables of a Multi-scale Simulation System of Urban Traffic,Luca Crociani; Gregor Lämmel; Giuseppe Vizzari; Stefania Bandini,,,att2018.txt
+2,2018,paper,Privacy-Preserving Intersection Management for Autonomous Vehicles,Nadin Kökciyan; Mustafa Erdogan; Tuna Han Salih Meral; Pinar Yolum,,,att2018.txt
+2,2018,paper,Transfer Learning versus Multiagent Learning regarding Distributed Decision-Making in Highway Traffic,Mark Schutera; Niklas Goby; Dirk Neumann; Markus Reischl,,,att2018.txt
+2,2018,paper,Learning Cooperative Policy among Self-Driving Vehicles to Relieve Traffic Jams,Shota Ishikawa; Sachiyo Arai,,,att2018.txt
+2,2018,paper,Adaptive Artificial Co-pilot as Enabler for Autonomous Vehicles and Intelligent Transportation Systems,Elvio Gilberto Amparore; Marco Beccuti; Marco Botta; Susanna Donatelli; Fabio Tango,,,att2018.txt
+2,2018,paper,Impact of Detour-Aware Policies on Maximizing Profit in Ridesharing,Arpita Biswas; Ragavendran Gopalakrishnan; Theja Tulabandhula; Asmita Metrewar; Koyel Mukherjee; Raja Subramaniam Thangaraj,,,att2018.txt
+2,2018,paper,Incentivizing Rider Time-Shift in a Multi-Leg Public Transportation System,Megan Shearer; Michael P. Wellman,,,att2018.txt
+2,2018,session,Organizers,,,,att2018.txt
+2,2018,talk,Organizing committee,Ana L. C. Bazzan (organizer); Luca Crociani (organizer); Ivana Dusparic (organizer); Sascha Ossowski (organizer),Organizers,,att2018.txt
+3,2022,paper,Reward Function Design in Multi-Agent Reinforcement Learning for Traffic Signal Control,Behrad Koohy; Sebastian Stein; Enrico H. Gerding; Ghaithaa Manla,,,att2022.txt
+3,2022,paper,The Real Deal: A Review of Challenges and Opportunities in Moving Reinforcement Learning-Based Traffic Signal Control Systems Towards Reality,Rex Chen; Fei Fang; Norman M. Sadeh,,,att2022.txt
+3,2022,paper,Multiagent Reinforcement Learning for Traffic Signal Control: a k-Nearest Neighbors Based Approach,Vicente Nejar de Almeida; Ana L. C. Bazzan; Monireh Abdoos,,,att2022.txt
+3,2022,paper,Multiobjective Routing in Sustainable Mobility-On-Demand,Mengya Liu; Vahid Yazdanpanah; Sebastian Stein; Enrico H. Gerding,,,att2022.txt
+3,2022,paper,On Balancing Fairness and Efficiency in Routing of Cooperative Vehicle Fleets,Aitor López Sánchez; Marin Lujak; Frédéric Semet; Holger Billhardt,,,att2022.txt
+3,2022,paper,Improving Zonal Fairness While Maintaining Efficiency in Rideshare Matching,Ashwin Kumar; Yevgeniy Vorobeychik; William Yeoh,,,att2022.txt
+3,2022,paper,Design of AI-Based Lane Changing Models in Connected and Autonomous Vehicles: a Survey,Bharathkumar Hegde; Mélanie Bouroche,,,att2022.txt
+3,2022,paper,Autonomous Drone Interception with Reinforcement Learning,Adrien Gauffriau; Damien Grasset; David Bertoin; Jayant Sen Gupta,,,att2022.txt
+3,2022,paper,Furthering an Agent-Based Modeling Approach Introducing Affective States Based on Real Data,Marta Giltri; Stefania Bandini; Francesca Gasparini; Daniela Briola,,,att2022.txt
+3,2022,paper,Machine Learning Analysis of Pedestrians' Hazard Anticipation from Eye Tracking Data,Andreas Gregoriades; Loukas Dimitriou; Harris E. Michail; Maria Pampaka; Michael Georgiades,,,att2022.txt
+3,2022,paper,A Multiobjective Reinforcement Learning Approach to Trip Building,Guilherme Dytz dos Santos; Ana L. C. Bazzan,,,att2022.txt
+3,2022,paper,Incorporating Social Norms into a Configurable Agent-Based Model of the Decision to Perform Commuting Behaviour,Robert Greener; Daniel Lewis; Jon Reades; Simon Miles; Steven Cummins,,,att2022.txt
+3,2022,paper,A Machine Learning Pipeline for Extracting Decision-Support Features from Traffic Scenes,Vitor A. Fraga; Lincoln Schreiber; Rafael Kunst; Jorge L. V. Barbosa; Gabriel de Oliveira Ramos,,,att2022.txt
+3,2022,session,Organizers,,,,att2022.txt
+3,2022,talk,Organizing committee,Ana L. C. Bazzan (organizer); Ivana Dusparic (organizer); Marin Lujak (organizer); Giuseppe Vizzari (organizer),Organizers,,att2022.txt

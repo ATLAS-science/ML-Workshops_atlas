@@ -10,20 +10,44 @@ same: []
 different: []
 info:
 # dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:aernout-h-j-schmidt-dblpcgaxjici, dblp: "260/9828"}
+  - {id: name:ayslan-trevizan-possebom-dblpbeixhcfj, dblp: "148/7259"}
   - {id: name:brian-stadler-dblpgcxbajbj, dblp: "62/10919"}
+  - {id: name:bryan-ware-dblpbgdxfgfc, dblp: "163/5652"}
+  - {id: name:cesar-a-tacla-dblphfxeaai, dblp: "75/4008"}
   - {id: name:chris-reed-dblpbcxeeeeyb, dblp: "12/4444-1"}
-  - {id: name:chrysanne-dimarco-dblpbgxbidg, dblp: "16/1836"}
+  - {id: name:chrysanne-di-marco-dblpbgxbidg, dblp: "16/1836"}
   - {id: name:craig-h-martell-dblpidxcfbc, dblp: "83/2512"}
   - {id: name:douglas-w-oard-dblpoxdouglaswoard, dblp: "o/DouglasWOard"}
   - {id: name:earl-wagner-dblphhxdggj, dblp: "77/3669"}
+  - {id: name:edward-wright-dblpejxbagja, dblp: "49/10690"}
   - {id: name:floriana-grasso-dblpcdxeecc, dblp: "23/4422"}
+  - {id: name:floris-bex-dblpehxeihf, dblp: "47/4875"}
   - {id: name:jennifer-kimbrough-dblpgjxbajbj, dblp: "69/10919"}
+  - {id: name:joan-mcintyre-dblpcgaxjhid, dblp: "260/9783"}
+  - {id: name:jodi-schneider-dblpifxjfbe, dblp: "85/9514"}
   - {id: name:jordan-l-boyd-graber-dblpfhxfjfa, dblp: "57/5950"}
   - {id: name:joseph-king-dblpefxbajbj, dblp: "45/10919"}
   - {id: name:katarzyna-budzynska-dblpijxgjjj, dblp: "89/6999"}
-  - {id: name:nancy-green-dblpfbxfdec, dblp: "51/5342"}
+  - {id: name:kathryn-b-laskey-dblpfcxdjdj, dblp: "52/3939"}
+  - {id: name:kunbei-zhang-dblpcgbxaabd, dblp: "261/0013"}
+  - {id: name:mariela-morveli-espinoza-dblpcgdxhhha, dblp: "263/7770"}
+  - {id: name:mark-aakhus-dblpiexeefc, dblp: "84/4452"}
+  - {id: name:matthew-purver-dblpagxdbia, dblp: "06/3180"}
+  - {id: name:melonie-richey-dblpcgbxabeb, dblp: "261/0141"}
+  - {id: name:nancy-l-green-dblpfbxfdec, dblp: "51/5342"}
+  - {id: name:nina-wacholder-dblpjhxbbeb, dblp: "97/1141"}
+  - {id: name:patrick-g-t-healey-dblpdfxfcch, dblp: "35/5227"}
   - {id: name:philip-resnik-dblppxphilipresnik, dblp: "p/PhilipResnik"}
   - {id: name:pranav-anand-dblpidxgeic, dblp: "83/6482"}
   - {id: name:randy-allen-harris-dblpghxigje, dblp: "67/8694"}
   - {id: name:ricky-j-sethi-dblpgjxigbg, dblp: "69/8616"}
+  - {id: name:robert-hoffman-dblpfhxcfeb, dblp: "57/2541"}
+  - {id: name:robert-johnson-dblpidxegg, dblp: "83/466"}
+  - {id: name:robert-kerr-dblpaixfiad, dblp: "08/5803"}
+  - {id: name:robert-schrag-dblpijxcjf, dblp: "89/295"}
+  - {id: name:sally-jackson-dblpcbixbjbj, dblp: "218/1919"}
+  - {id: name:sebastian-ruan-dblpccdxhgah, dblp: "223/7607"}
+  - {id: name:shauna-concannon-dblpcbcxeegi, dblp: "212/4468"}
+  - {id: name:smaranda-muresan-dblpeexha, dblp: "44/70"}
   - {id: name:yolanda-gil-dblpiixcgig, dblp: "88/2686"}

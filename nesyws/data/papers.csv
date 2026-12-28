@@ -1,14 +1,67 @@
 edition,year,kind,title,people,session,track,programme
-1,2010,session,Organizers,,,,nesyws2010.txt
-1,2010,talk,Organizing committee,Artur d'Avila Garcez (organizer); Pascal Hitzler (organizer); Luís C. Lamb (organizer),Organizers,,nesyws2010.txt
-2,2012,paper,Towards Bridging the Gap Between Pattern Recognition and Symbolic Representation Within Neural Networks,Tsvi Achler,,,nesyws2012.txt
-2,2012,paper,Organizers,Artur d'Avila Garcez,,,nesyws2012.txt
-2,2012,paper,Vowel Recognition in Simulated Neurons,Christian Robert Huyck,,,nesyws2012.txt
-2,2012,paper,A Neural-Symbolic Cognitive Agent with a Mind's Eye,H. L. H. de Penning; R. J. M. den Hollander; Henri Bouma; Gertjan J. Burghouts; Artur d'Avila Garcez,,,nesyws2012.txt
-2,2012,paper,Neural-Symbolic Rule-Based Monitoring,Alan Perotti; Artur d'Avila Garcez; Guido Boella; Daniele Rispoli,,,nesyws2012.txt
-2,2012,paper,Efficiently Merging Symbolic Rules into Integrated Rules,Jim Prentzas; Ioannis Hatzilygeroudis,,,nesyws2012.txt
-2,2012,paper,Twenty-Five Years of Combining Symbolic and Numeric Learning,Jude W. Shavlik,,,nesyws2012.txt
-2,2012,paper,Scalable Inverse Reinforcement Learning via Instructed Feature Construction,Tomás Singliar; Dragos D. Margineantu,,,nesyws2012.txt
-2,2012,paper,Unsurpervised Learning in Hybrid Cognitive Architectures,Yury Vinokurov; Christian Lebiere; Dean Wyatte; Seth A. Herd; Randall C. O'Reilly,,,nesyws2012.txt
-2,2012,session,Organizers,,,,nesyws2012.txt
-2,2012,talk,Organizing committee,Artur d'Avila Garcez (organizer); Pascal Hitzler (organizer); Luís C. Lamb (organizer),Organizers,,nesyws2012.txt
+1,2007,paper,Extracting Propositional Rules from Feed-forward Neural Networks - A New Decompositional Approach,Sebastian Bader; Steffen Hölldobler; Valentin Mayer-Eichberger,,,nesyws2007.txt
+1,2007,paper,Towards Reasoning about the Past in Neural-symbolic Systems,Rafael V. Borges; Luís C. Lamb; Artur S. d'Avila Garcez,,,nesyws2007.txt
+1,2007,paper,HCP with PSMA: A Robust Spoken Language Parser,Monirul Hasan; Venkatesh Manian; Christel Kemke,,,nesyws2007.txt
+1,2007,paper,Integration of Hybrid Bio-Ontologies using Bayesian Networks for Knowledge Discovery,Kenneth McGarry; Sheila Garfield; Nick Morris; Stefan Wermter,,,nesyws2007.txt
+1,2007,paper,Using Neural Network Models to Model Cerebral Hemispheric Differences in Processing Ambiguous Words,Orna Peleg; Zohar Eviatar; Larry M. Manevitz; Hananel Hazan,,,nesyws2007.txt
+1,2007,paper,Statistical Relational Learning - A Logical Approach (Abstract of Invited Talk),Luc De Raedt,,,nesyws2007.txt
+1,2007,paper,A Cortex-Inspired Neural-Symbolic Network for Knowledge Representation,Florian Röhrbein; Julian Eggert; Edgar Körner,,,nesyws2007.txt
+1,2007,paper,Encoding Closure Operators into Neural Networks,Sebastian Rudolph,,,nesyws2007.txt
+1,2007,paper,"A Neural Architecture for Reasoning, Decision-making, and Episiodic Memory: Taking a Cue from the Brain (Abstract of Invited Talk)",Lokendra Shastri,,,nesyws2007.txt
+1,2007,paper,A Bayesian Computational Cognitive Model,Zhiwei Shi; Hong Hu; Zhongzhi Shi,,,nesyws2007.txt
+1,2007,session,Organizers,,,,nesyws2007.txt
+1,2007,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Pascal Hitzler (organizer); Guglielmo Tamburrini (organizer),Organizers,,nesyws2007.txt
+2,2009,paper,Extracting Propositional Rules from Feedforward Neural Networks by Means of Binary Decision Diagrams,Sebastian Bader,,,nesyws2009.txt
+2,2009,paper,Cognitive Synergy: A Principle to Guide the Tight Integration of Heterogeneous Components in Integrative AI Systems,Ben Goertzel,,,nesyws2009.txt
+2,2009,paper,Using Attentive Focus to Discover Action Ontologies from Perception,Amitabha Mukerjee,,,nesyws2009.txt
+2,2009,paper,Symbol Emergence in Design,Amitabha Mukerjee; Madan Mohan Dabbeeru,,,nesyws2009.txt
+2,2009,paper,A Neural-Symbolic System for Automated Assessment in Training Simulators,Leo de Penning; Bart Kappé; Karel van den Bosch,,,nesyws2009.txt
+2,2009,paper,A Neural Network Approach for First-Order Abductive Inference,Oliver Ray; Bruno Golénia,,,nesyws2009.txt
+2,2009,paper,Text-based Reasoning with Symbolic Memory Model,Kun Tu; Hava T. Siegelmann,,,nesyws2009.txt
+2,2009,session,Organizers,,,,nesyws2009.txt
+2,2009,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Pascal Hitzler (organizer),Organizers,,nesyws2009.txt
+3,2010,session,Organizers,,,,nesyws2010.txt
+3,2010,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Pascal Hitzler (organizer); Luís C. Lamb (organizer),Organizers,,nesyws2010.txt
+4,2011,paper,The Connection Graph Proof Procedure as a Logical-Connectionist Model of the Mind,Robert Kowalski,,,nesyws2011.txt
+4,2011,paper,Neural Sub-Symbolic Reasoning,Andreas Wichert,,,nesyws2011.txt
+4,2011,paper,CABot3: A Simulated Neural Games Agent,Christian Robert Huyck; Roman V. Belavkin; Fawad Jamshed; Kailash Nadh; Peter J. Passmore; Emma Byrne; Dan Diaper,,,nesyws2011.txt
+4,2011,paper,Compact Crossbar Variable Binding for Neuro-Symbolic Computation,Gadi Pinkas; Priscila M. V. Lima; Shimon Cohen,,,nesyws2011.txt
+4,2011,paper,Embedding Normative Reasoning into Neural Symbolic Systems,Guido Boella; Silvano Colombo Tosatto; Artur S. d'Avila Garcez; Valerio Genovese; Leon van der Torre,,,nesyws2011.txt
+4,2011,paper,Towards Developmental AI: The paradox of Ravenous Intelligent Agents,Michelangelo Diligenti; Marco Gori; Marco Maggini,,,nesyws2011.txt
+4,2011,paper,Extracting Argumentative Dialogues from the Neural Network that Computes the Dungean Argumentation Semantics,Yoshiaki Goto; Wataru Makiguchi; Hajime Sawamura,,,nesyws2011.txt
+4,2011,paper,Visual Intelligence using Neural-Symbolic Learning and Reasoning,Leo de Penning,,,nesyws2011.txt
+4,2011,paper,Neural-Symbolic Learning: How to Play Soccer,Silvano Colombo Tosatto,,,nesyws2011.txt
+4,2011,paper,Extracting Both MofN Rules and if-then Rules from the Training Neural Networks,Norbert Tsopzé; Engelbert Mephu Nguifo; Gilbert Tindo,,,nesyws2011.txt
+4,2011,paper,SHERLOCK - An Interface for Neuro-Symbolic Networks,Ekaterina Komendantskaya; Qiming Zhang,,,nesyws2011.txt
+4,2011,session,Organizers,,,,nesyws2011.txt
+4,2011,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Pascal Hitzler (organizer); Luís C. Lamb (organizer),Organizers,,nesyws2011.txt
+5,2012,paper,Towards Bridging the Gap Between Pattern Recognition and Symbolic Representation Within Neural Networks,Tsvi Achler,,,nesyws2012.txt
+5,2012,paper,Organizers,Artur S. d'Avila Garcez,,,nesyws2012.txt
+5,2012,paper,Vowel Recognition in Simulated Neurons,Christian Robert Huyck,,,nesyws2012.txt
+5,2012,paper,A Neural-Symbolic Cognitive Agent with a Mind's Eye,Leo de Penning; R. J. M. den Hollander; Henri Bouma; Gertjan J. Burghouts; Artur S. d'Avila Garcez,,,nesyws2012.txt
+5,2012,paper,Neural-Symbolic Rule-Based Monitoring,Alan Perotti; Artur S. d'Avila Garcez; Guido Boella; Daniele Rispoli,,,nesyws2012.txt
+5,2012,paper,Efficiently Merging Symbolic Rules into Integrated Rules,Jim Prentzas; Ioannis Hatzilygeroudis,,,nesyws2012.txt
+5,2012,paper,Twenty-Five Years of Combining Symbolic and Numeric Learning,Jude W. Shavlik,,,nesyws2012.txt
+5,2012,paper,Scalable Inverse Reinforcement Learning via Instructed Feature Construction,Tomás Singliar; Dragos D. Margineantu,,,nesyws2012.txt
+5,2012,paper,Unsurpervised Learning in Hybrid Cognitive Architectures,Yury Vinokurov; Christian Lebiere; Dean Wyatte; Seth A. Herd; Randall C. O'Reilly,,,nesyws2012.txt
+5,2012,session,Organizers,,,,nesyws2012.txt
+5,2012,talk,Organizing committee,Artur S. d'Avila Garcez (organizer); Pascal Hitzler (organizer); Luís C. Lamb (organizer),Organizers,,nesyws2012.txt
+6,2015,session,Organizers,,,,nesyws2015.txt
+6,2015,talk,Organizing committee,Tarek R. Besold (organizer); Luís C. Lamb (organizer); Thomas Icard (organizer); Risto Miikkulainen (organizer),Organizers,,nesyws2015.txt
+7,2019,paper,Injecting Prior Knowledge for Transfer Learning into Reinforcement Learning Algorithms using Logic Tensor Networks,Samy Badreddine; Michael Spranger,,,nesyws2019.txt
+7,2019,paper,Self-Organized Inductive Reasoning with NeMuS,Leonardo Augusto Picanço Barreto; Edjard Mota,,,nesyws2019.txt
+7,2019,paper,Towards Explainable Neural-Symbolic Visual Reasoning,Adrien Bennetot; Jean-Luc Laurent; Raja Chatila; Natalia Díaz Rodríguez,,,nesyws2019.txt
+7,2019,paper,Deep Semantics for Explainable Visuospatial Intelligence: Perspectives on Integrating Commonsense Spatial Abstractions and Low-Level Neural Features,Mehul Bhatt; Jakob Suchan; Srikrishna Varadarajan,,,nesyws2019.txt
+7,2019,paper,Neural Variational Inference For Estimating Knowledge Graph Embedding Uncertainty,Alexander I. Cowen-Rivers; Pasquale Minervini; Sebastian Riedel; Tim Rocktäschel; Jun Wang; Matko Bosnjak,,,nesyws2019.txt
+7,2019,paper,Local ABox Consistency Prediction with Transparent TBoxes Using Gated Graph Neural Networks,Yu Gu; Jeff Z. Pan; Gong Cheng; Heiko Paulheim; Giorgos Stoilos,,,nesyws2019.txt
+7,2019,paper,T-PRISM: A tensorized logic programming language for data modelling,Ryosuke Kojima; Taisuke Sato,,,nesyws2019.txt
+7,2019,paper,Effective Integration of Symbolic and Connectionist Approaches through a Hybrid Representation,Márcio Ferreira Moreno; Daniel Civitarese; Rafael Brandão; Renato Cerqueira,,,nesyws2019.txt
+7,2019,paper,Efficient Predicate Invention using Shared NeMuS,Edjard Mota; Jacob M. Howe; Ana Schramm; Artur S. d'Avila Garcez,,,nesyws2019.txt
+7,2019,paper,Neuro-Symbolic = Neural + Logical + Probabilistic,Luc De Raedt; Robin Manhaeve; Sebastijan Dumancic; Thomas Demeester; Angelika Kimmig,,,nesyws2019.txt
+7,2019,paper,Tensor Product Representations of Subregular Formal Languages,Jonathan Rawski,,,nesyws2019.txt
+7,2019,paper,Using neural models to perform inference,Felipe de Souza Salvatore; Sandro Preto; Marcelo Finger; Roberto Hirata Jr.,,,nesyws2019.txt
+7,2019,paper,Scaling up relational templated neural models,Gustav Sourek; Filip Zelezný; Ondrej Kuzelka,,,nesyws2019.txt
+7,2019,paper,One-shot Information Extraction from Document Images using Neuro-Deductive Program Synthesis,Vishal Sunder; Ashwin Srinivasan; Lovekesh Vig; Gautam Shroff; Rohit Rahul,,,nesyws2019.txt
+7,2019,paper,Revisiting Neural-Symbolic Learning Cycle,Martin Svatos; Gustav Sourek; Filip Zelezný,,,nesyws2019.txt
+7,2019,session,Organizers,,,,nesyws2019.txt
+7,2019,talk,Organizing committee,Derek Doran (organizer); Artur S. d'Avila Garcez (organizer); Freddy Lécué (organizer),Organizers,,nesyws2019.txt

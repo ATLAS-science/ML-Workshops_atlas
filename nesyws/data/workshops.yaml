@@ -10,5 +10,10 @@
 # host     the conference it was held together with: in the joint atlas the galaxy of the workshop
 #          touches the galaxies of its hosts
 
-- {n: 1, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2318", program: "nesyws2010.txt", checked: true, host: aaai}
-- {n: 2, year: 2012, dates: "July 22-26, 2012", place: "Toronto, Canada", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5351", program: "nesyws2012.txt", checked: true, host: aaai}
+- {n: 1, year: 2007, dates: "January 6-12, 2007", place: "Hyderabad, India", web: "https://ceur-ws.org/Vol-230", program: "nesyws2007.txt", checked: true, host: ijcai}
+- {n: 2, year: 2009, dates: "July 11-17, 2009", place: "Pasadena, CA, USA", web: "https://ceur-ws.org/Vol-481", program: "nesyws2009.txt", checked: true, host: ijcai}
+- {n: 3, year: 2010, dates: "July 11-15, 2010", place: "Atlanta, GA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2318", program: "nesyws2010.txt", checked: true, host: aaai}
+- {n: 4, year: 2011, dates: "July 16-22, 2011", place: "Barcelona, Spain", web: "https://ceur-ws.org/Vol-764", program: "nesyws2011.txt", checked: true, host: ijcai}
+- {n: 5, year: 2012, dates: "July 22-26, 2012", place: "Toronto, Canada", web: "http://www.aaai.org/ocs/index.php/WS/AAAIW12/paper/view/5351", program: "nesyws2012.txt", checked: true, host: aaai}
+- {n: 6, year: 2015, dates: "July 25-31, 2015", place: "Buenos Aires, Argentina", web: "https://ijcai-15.org", program: "nesyws2015.txt", checked: true, host: ijcai}
+- {n: 7, year: 2019, dates: "August 10-16, 2019", place: "Macao, China", web: "https://drive.google.com/file/d/1HcPIXDwlZRu6zm0srwxEqVXYbdh4QiNT/view", program: "nesyws2019.txt", checked: true, host: ijcai}

@@ -1,0 +1,47 @@
+edition,year,kind,title,people,session,track,programme
+1,2009,session,Organizers,,,,gkr2009.txt
+1,2009,talk,Organizing committee,Madalina Croitoru (organizer); Christophe Gonzales (organizer); Jérôme Lang (organizer); Boris Motik (organizer); Marie-Laure Mugnier (organizer),Organizers,,gkr2009.txt
+2,2011,paper,Local Characterizations of Causal Bayesian Networks,Elias Bareinboim; Carlos Brito; Judea Pearl,,,gkr2011.txt
+2,2011,paper,Boolean Formulas of Simple Conceptual Graphs ( $\mathcal{SGBF}$ ),Olivier Carloni,,,gkr2011.txt
+2,2011,paper,"Conflict, Consistency and Truth-Dependencies in Graph Representations of Answer Set Logic Programs",Stefania Costantini; Alessandro Provetti,,,gkr2011.txt
+2,2011,paper,Bucket and Mini-bucket Schemes for M Best Solutions over Graphical Models,Natalia Flerova; Emma Rollon; Rina Dechter,,,gkr2011.txt
+2,2011,paper,Supporting Argumentation Systems by Graph Representation and Computation,Jérôme Fortin; Rallou Thomopoulos; Jean-Rémi Bourguet; Marie-Laure Mugnier,,,gkr2011.txt
+2,2011,paper,Representing CSPs with Set-Labeled Diagrams: A Compilation Map,Alexandre Niveau; Hélène Fargier; Cédric Pralet,,,gkr2011.txt
+2,2011,paper,A Semantic Web Interface Using Patterns: The SWIP System,Camille Pradel; Ollivier Haemmerlé; Nathalie Hernandez,,,gkr2011.txt
+2,2011,paper,"Visually Interacting with a Knowledge Base Using Frames, Logic, and Propositional Graphs",Daniel R. Schlegel; Stuart C. Shapiro,,,gkr2011.txt
+2,2011,session,Organizers,,,,gkr2011.txt
+2,2011,talk,Organizing committee,Madalina Croitoru (organizer); Sebastian Rudolph (organizer); Nic Wilson (organizer); John Howse (organizer); Olivier Corby (organizer),Organizers,,gkr2011.txt
+3,2013,paper,Implementation of a Knowledge Representation and Reasoning Tool Using Default Rules for a Decision Support System in Agronomy Applications,Patrice Buche; Virginie Cucheval; Awa Diattara; Jérôme Fortin; Alain Gutierrez,,,gkr2013.txt
+3,2013,paper,Information Revelation Strategies in Abstract Argument Frameworks Using Graph Based Reasoning,Madalina Croitoru; Nir Oren,,,gkr2013.txt
+3,2013,paper,Different Classes of Graphs to Represent Microstructures for CSPs,Achref El Mouelhi; Philippe Jégou; Cyril Terrioux,,,gkr2013.txt
+3,2013,paper,Finding Maximal Common Sub-parse Thickets for Multi-sentence Search,Boris A. Galitsky; Dmitry Ilvovsky; Sergei O. Kuznetsov; Fedor Strok,,,gkr2013.txt
+3,2013,paper,Intrusion Detection with Hypergraph-Based Attack Models,Antonella Guzzo; Andrea Pugliese; Antonino Rullo; Domenico Saccà,,,gkr2013.txt
+3,2013,paper,Structural Consistency: A New Filtering Approach for Constraint Networks,Philippe Jégou; Cyril Terrioux,,,gkr2013.txt
+3,2013,paper,Inductive Triple Graphs: A Purely Functional Approach to Represent RDF,José Emilio Labra Gayo; Johan Jeuring; José María Álvarez Rodríguez,,,gkr2013.txt
+3,2013,paper,A Depth-First Branch and Bound Algorithm for Learning Optimal Bayesian Networks,Brandon M. Malone; Changhe Yuan,,,gkr2013.txt
+3,2013,paper,Learning Bayes Nets for Relational Data with Link Uncertainty,Zhensong Qian; Oliver Schulte,,,gkr2013.txt
+3,2013,paper,Concurrent Reasoning with Inference Graphs,Daniel R. Schlegel; Stuart C. Shapiro,,,gkr2013.txt
+3,2013,paper,Formal Concept Analysis over Graphs and Hypergraphs,John G. Stell,,,gkr2013.txt
+3,2013,paper,Automatic Strengthening of Graph-Structured Knowledge Bases - Or: How to Identify Inherited Content in Concept Graphs,Vinay K. Chaudhri; Nikhil Dinesh; Stijn Heymans; Michael A. Wessel,,,gkr2013.txt
+3,2013,session,Organizers,,,,gkr2013.txt
+3,2013,talk,Organizing committee,Madalina Croitoru (organizer); Sebastian Rudolph (organizer); Stefan Woltran (organizer); Christophe Gonzales (organizer),Organizers,,gkr2013.txt
+4,2015,paper,Designing a Knowledge Representation Tool for Subject Matter Structuring,Giovanni Adorni; Frosina Koceva,,,gkr2015.txt
+4,2015,paper,Aligning Experientially Grounded Ontologies Using Language Games,Michael Anslow; Michael Rovatsos,,,gkr2015.txt
+4,2015,paper,An Overview of Argumentation Frameworks for Decision Support,Lucas Carstens; Xiuyi Fan; Yang Gao; Francesca Toni,,,gkr2015.txt
+4,2015,paper,Learning Bayesian Networks with Non-Decomposable Scores,Eunice Yuh-Jie Chen; Arthur Choi; Adnan Darwiche,,,gkr2015.txt
+4,2015,paper,Combinatorial Results on Directed Hypergraphs for the SAT Problem,Cornelius Croitoru; Madalina Croitoru,,,gkr2015.txt
+4,2015,paper,Conceptual Graphs for Formally Managing and Discovering Complementary Competences,Nacer Boudjlida; Badrina Guessoum-Boumezoued,,,gkr2015.txt
+4,2015,paper,Subjective Networks: Perspectives and Challenges,Magdalena Ivanovska; Audun Jøsang; Lance M. Kaplan; Francesco Sambo,,,gkr2015.txt
+4,2015,paper,RDF-SQ: Mixing Parallel and Sequential Computation for Top-Down OWL RL Inference,Jacopo Urbani; Ceriel J. H. Jacobs,,,gkr2015.txt
+4,2015,paper,Bring User Interest to Related Entity Recommendation,Zhongyuan Wang; Fang Wang; Ji-Rong Wen; Zhoujun Li,,,gkr2015.txt
+4,2015,session,Organizers,,,,gkr2015.txt
+4,2015,talk,Organizing committee,Madalina Croitoru (organizer); Pierre Marquis (organizer); Sebastian Rudolph (organizer); Gem Stapleton (organizer),Organizers,,gkr2015.txt
+5,2017,paper,"Exploring, Reasoning with and Validating Directed Graphs by Applying Formal Concept Analysis to Conceptual Graphs",Simon Andrews; Simon Polovina,,,gkr2017.txt
+5,2017,paper,Subjective Bayesian Networks and Human-in-the-Loop Situational Understanding,Dave Braines; Anna Thomas; Lance M. Kaplan; Murat Sensoy; Jonathan Z. Bakdash; Magdalena Ivanovska; Alun D. Preece; Federico Cerutti,,,gkr2017.txt
+5,2017,paper,Counting and Conjunctive Queries in the Lifted Junction Tree Algorithm,Tanya Braun; Ralf Möller,,,gkr2017.txt
+5,2017,paper,Representing and Reasoning About Logical Network Topologies,Shaun Voigt; Catherine Howard; Dean Philp; Christopher Penny,,,gkr2017.txt
+5,2017,paper,From Enterprise Concepts to Formal Concepts: A University Case Study,Jamie Caine; Simon Polovina,,,gkr2017.txt
+5,2017,paper,Visualizing ALC Using Concept Diagrams,Gem Stapleton; Aidan J. Delaney; Michael Compton; Peter Chapman,,,gkr2017.txt
+5,2017,paper,Graph Theoretical Properties of Logic Based Argumentation Frameworks: Proofs and General Results,Bruno Yun; Madalina Croitoru; Srdjan Vesic; Pierre Bisquert,,,gkr2017.txt
+5,2017,session,Organizers,,,,gkr2017.txt
+5,2017,talk,Organizing committee,Madalina Croitoru (organizer); Pierre Marquis (organizer); Sebastian Rudolph (organizer); Gem Stapleton (organizer),Organizers,,gkr2017.txt

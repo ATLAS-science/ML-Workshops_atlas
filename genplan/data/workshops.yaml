@@ -12,4 +12,6 @@
 
 - {n: 1, year: 2011, dates: "August 7-11, 2011", place: "San Francisco, CA, USA", web: "https://ojs.aaai.org/aimagazine/index.php/aimagazine/article/view/2390", program: "genplan2011.txt", checked: true, host: aaai}
 - {n: 2, year: 2020, dates: "February 7-12, 2020", place: "New York, NY, USA", web: "https://sites.google.com/view/genplan20/home/accepted-papers", program: "genplan2020.txt", checked: true, host: aaai}
-- {n: 3, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66542", program: "genplan2023.txt", checked: true, host: neurips}
+- {n: 3, year: 2021, dates: "August 19-27, 2021", place: "online (Montreal, Canada)", web: "https://ijcai-21.org", program: "genplan2021.txt", checked: true, host: ijcai}
+- {n: 4, year: 2022, dates: "July 23-29, 2022", place: "Vienna, Austria", web: "https://ijcai-22.org", program: "genplan2022.txt", checked: true, host: ijcai}
+- {n: 5, year: 2023, dates: "December 10-16, 2023", place: "New Orleans, LA, USA", web: "https://neurips.cc/virtual/2023/workshop/66542", program: "genplan2023.txt", checked: true, host: neurips}

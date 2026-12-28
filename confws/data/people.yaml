@@ -1,0 +1,35 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alexey-voronov-dblpjgxhgbj, dblp: "96/7619"}
+  - {id: name:alois-haselbock-dblpgexegfa, dblp: "64/4650"}
+  - {id: name:andreas-a-falkner-dblpidxjfhf, dblp: "83/9575"}
+  - {id: name:anna-ryabokon-dblpjaxjfff, dblp: "90/9555"}
+  - {id: name:christian-w-probst-dblppxchristianwprobst, dblp: "p/ChristianWProbst"}
+  - {id: name:dario-campagna-dblpbcxdajb, dblp: "12/3091"}
+  - {id: name:dietmar-jannach-dblpjxdietmarjannach, dblp: "j/DietmarJannach"}
+  - {id: name:franz-wotawa-dblpwxfranzwotawa, dblp: "w/FranzWotawa"}
+  - {id: name:fredrik-ekstedt-dblpbgjxbfhd, dblp: "169/1573"}
+  - {id: name:gerhard-friedrich-dblpehxbjif, dblp: "47/1985"}
+  - {id: name:gottfried-schenner-dblpfixjfhc, dblp: "58/9572"}
+  - {id: name:herwig-schreiner-dblpaixdbjj, dblp: "08/3199"}
+  - {id: name:iulia-nica-dblphdxfeag, dblp: "73/5406"}
+  - {id: name:knut-akesson-dblpjfxghgh, dblp: "95/6767"}
+  - {id: name:kostyantyn-m-shchekotykhin-dblpbiixfhfj, dblp: "188/5759"}
+  - {id: name:laurent-ricci-dblpiixjfbc, dblp: "88/9512"}
+  - {id: name:lothar-hotz-dblpjfxgjfd, dblp: "95/6953"}
+  - {id: name:lukas-kalabis-dblpbbixhfgj, dblp: "118/7569"}
+  - {id: name:markus-stumptner-dblpsxmarkusstumptner, dblp: "s/MarkusStumptner"}
+  - {id: name:markus-zanker-dblpjaxdbeh, dblp: "90/3147"}
+  - {id: name:matthieu-queva-dblpggxjfbd, dblp: "66/9513"}
+  - {id: name:stephanie-von-riegen-dblpjixbbcjc, dblp: "98/11292"}
+  - {id: name:tomi-mannisto-dblpdbxdgib, dblp: "31/3681"}
