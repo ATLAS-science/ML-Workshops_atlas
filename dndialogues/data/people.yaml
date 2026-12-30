@@ -1,0 +1,41 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:ahmed-khalifa-dblpcgxbagheyb, dblp: "26/10674-1"}
+  - {id: name:alessandra-sciutti-dblphjxfbd, dblp: "79/513"}
+  - {id: name:alexandre-pereira-dblpbidxeiai, dblp: "183/4808"}
+  - {id: name:antonios-liapis-dblpafxbaijb, dblp: "05/10891"}
+  - {id: name:bruno-fernandes-dblpbdjxihbe, dblp: "139/8714"}
+  - {id: name:connor-gade-dblpcejxiebf, dblp: "249/8415"}
+  - {id: name:daniel-weiner-dblpcadxecac, dblp: "203/4202"}
+  - {id: name:eduardo-benitez-sandoval-dblpbexjcff, dblp: "14/9255"}
+  - {id: name:emmanouil-xylakis-dblpcddxihci, dblp: "233/8728"}
+  - {id: name:francesco-rea-dblpaexbbadd, dblp: "04/11033"}
+  - {id: name:gabriel-silva-dblpdfxbbdee, dblp: "35/11344"}
+  - {id: name:georgios-n-yannakakis-dblpafxcfhg, dblp: "05/2576"}
+  - {id: name:guyonne-rogier-dblpeaexggbi, dblp: "404/6618"}
+  - {id: name:jan-gerrit-habekost-dblpdehxcfeg, dblp: "347/2546"}
+  - {id: name:laura-triglia-dblpeaexffhg, dblp: "404/5576"}
+  - {id: name:leandro-h-de-s-silva-dblpcgbxbjhe, dblp: "261/1974"}
+  - {id: name:leticia-berto-dblpciexhdeg, dblp: "284/7346"}
+  - {id: name:mariana-da-silva-barros-dblpdahxjddj, dblp: "307/9339"}
+  - {id: name:matthew-barthet-dblpdadxahbb, dblp: "303/0711"}
+  - {id: name:matthias-kerzel-dblphaxbbaed, dblp: "70/11043"}
+  - {id: name:nathalia-cauas-dblpdgixibha, dblp: "368/8170"}
+  - {id: name:nikhil-churamani-dblpcacxgcbf, dblp: "202/6215"}
+  - {id: name:ozge-nilay-yalcin-dblpcaexcdif, dblp: "204/2385"}
+  - {id: name:pablo-barros-dblpbcjxccig, dblp: "129/2286"}
+  - {id: name:pietro-gravino-dblpgfxbbeej, dblp: "65/11449"}
+  - {id: name:raj-korpan-dblpcagxgcaj, dblp: "206/6209"}
+  - {id: name:roberto-gallotta-dblpdcaxegib, dblp: "320/4681"}
+  - {id: name:stefan-wermter-dblpadxdjbe, dblp: "03/3914"}
+  - {id: name:vittorio-guerrieri-dblpeaexgchd, dblp: "404/6273"}

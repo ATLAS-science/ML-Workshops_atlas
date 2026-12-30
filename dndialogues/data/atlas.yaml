@@ -1,0 +1,24 @@
+# Settings of the Dungeons, Neurons & Dialogues atlas. It has no repository of its own: it lives in
+# the folder dndialogues/ of the atlas of machine learning workshops, and its page is docs/dndialogues/
+# (build: ATLAS_SUB=dndialogues). Made by tools/import_workshops.py.
+id: dndialogues
+short: "Dungeons, Neurons & Dialogues"
+name: "Workshop on Dungeons, Neurons, and Dialogues: Social Interaction Dynamics in Contextual Games"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/ML-Workshops_atlas
+site: https://atlas-science.github.io/ML-Workshops_atlas/dndialogues/
+intro: >-
+  Every circle is a person who took part in Dungeons, Neurons & Dialogues (Workshop on Dungeons, Neurons, and Dialogues: Social Interaction Dynamics in Contextual Games).
+  It is about what computers and robots can learn about people while playing board and card games with them.
+  It was held together with ACII, the International Conference on Affective Computing and Intelligent Interaction (2024) and HRI, the ACM/IEEE International Conference on Human-Robot Interaction (2025) and ICANN, the International Conference on Artificial Neural Networks (2026), and has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers, talks and organizers come from the pages of the workshop on the site of the conference and from
+  dblp, the computer science bibliography, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the workshops held with other conferences than ACII and HRI and ICANN.
+talks_note: >-
+  Talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.

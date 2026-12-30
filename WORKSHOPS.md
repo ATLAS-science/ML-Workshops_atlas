@@ -48,6 +48,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [DLG4NLP](https://atlas-science.github.io/ML-Workshops_atlas/dlg4nlp/) | Deep Learning on Graphs for Natural Language Processing | 2022 | 0 |
 | [DMLR (DCAI, DataPerf)](https://atlas-science.github.io/ML-Workshops_atlas/dmlr/) | Data-centric Machine Learning Research | 2021-2024 | 202 |
 | [DMML](https://atlas-science.github.io/ML-Workshops_atlas/dmml/) | Challenges in Deploying and Monitoring Machine Learning Systems | 2020-2022 | 28 |
+| [Dungeons, Neurons & Dialogues](https://atlas-science.github.io/ML-Workshops_atlas/dndialogues/) | Workshop on Dungeons, Neurons, and Dialogues: Social Interaction Dynamics in Contextual Games | 2024-2026 | 11 |
 | [EIML](https://atlas-science.github.io/ML-Workshops_atlas/eiml/) | Epistemic Intelligence in Machine Learning | 2026 | 10 |
 | [EMC2](https://atlas-science.github.io/ML-Workshops_atlas/emc2/) | Workshop on Energy Efficient Machine Learning and Cognitive Computing | 2019 | 16 |
 | [EmeCom](https://atlas-science.github.io/ML-Workshops_atlas/emecom/) | Emergent Communication Workshop | 2022 | 14 |
