@@ -2,7 +2,7 @@
 
 **Open the list: https://atlas-science.github.io/ML-Workshops_atlas/**
 
-Maps of the people of 139 workshops on machine learning and artificial intelligence that were held together with several conferences: NeurIPS, ICLR,
+Maps of the people of 141 workshops on machine learning and artificial intelligence that were held together with several conferences: NeurIPS, ICLR,
 ICML or others. Machine learning means that a computer learns from examples instead of following rules
 written by hand. Each workshop has its own organizers and programme committee, so each has a map of its own.
 
@@ -15,12 +15,13 @@ The list of the workshops is in [WORKSHOPS.md](WORKSHOPS.md). Workshops that wer
 [ICML_atlas](https://github.com/ATLAS-science/ICML_atlas), only together with AAAI in
 [AAAI_atlas](https://github.com/ATLAS-science/AAAI_atlas), and only together with IJCAI in
 [IJCAI_atlas](https://github.com/ATLAS-science/IJCAI_atlas), only together with ICANN in
-[ICANN_atlas](https://github.com/ATLAS-science/ICANN_atlas).
+[ICANN_atlas](https://github.com/ATLAS-science/ICANN_atlas), only together with ICDL in
+[ICDL_atlas](https://github.com/ATLAS-science/ICDL_atlas).
 
 ## What is inside
 
 The editions held with NeurIPS (2007-2026), ICML (2005-2026) and ICLR (2019-2026), four held with ACL
-(2021-2026), those held with AAAI (2002-2025) and IJCAI (1995-2026), one held with CVPR (2024), and one held with ACII (2024), HRI (2025) and ICANN (2026): papers, invited talks, panels and organizers. The editions held with other conferences are not here yet.
+(2021-2026), those held with AAAI (2002-2025) and IJCAI (1995-2026), one held with CVPR (2024), one held with ACII (2024), HRI (2025) and ICANN (2026), and two held with ICDL (2021-2026), ICRA (2024) and TAROS (2026): papers, invited talks, panels and organizers. The editions held with other conferences are not here yet.
 
 ## Where the data come from
 
@@ -29,6 +30,7 @@ The editions held with NeurIPS (2007-2026), ICML (2005-2026) and ICLR (2019-2026
 - [ACL Anthology](https://aclanthology.org/), the open library of ACL: the workshops held with ACL.
 - The yearly workshop reports of the [AI Magazine](https://ojs.aaai.org/aimagazine/): the organizers of the workshops held with AAAI.
 - The [web site](https://dnd-sidc.github.io/) of the workshop *Dungeons, Neurons, and Dialogues*.
+- The web sites of the workshops [HARL](https://harlworkshop.github.io/) and [AI:CogDev](https://sites.google.com/view/aicogdev-workshop/).
 - The web sites of IJCAI (2009-2023) and [CEUR-WS](https://ceur-ws.org/): the organizers of the workshops held with IJCAI.
 - [dblp](https://dblp.org/), the computer science bibliography (licence CC0). It gives every author an id of their own,
   so two people with the same name stay two circles. Where a workshop has a book of its own in dblp, its papers come from there.

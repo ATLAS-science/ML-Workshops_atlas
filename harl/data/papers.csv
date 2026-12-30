@@ -1,0 +1,41 @@
+edition,year,kind,title,people,session,track,programme
+1,2021,paper,Should I Trust You? Incorporating Unreliable Expert Advice in Human-Agent Interaction,Tamlin Love; Ritesh Ajoodha; Benjamin Rosman,,,harl2021.txt
+1,2021,paper,Mixing Human Demonstrations with Self-Exploration in Experience Replay for Deep Reinforcement Learning,Dylan Klein; Akansel Cosgun,,,harl2021.txt
+1,2021,paper,"Explanations In, Explanations Out: Human-in-the-Loop Social Navigation Learning",Jakob Karalus; Amar Halilovic; Felix Lindner,,,harl2021.txt
+1,2021,paper,Learning Proxemic Behavior Using Reinforcement Learning with Cognitive Agents,Cristian Camilo Millán Arias; Bruno Fernandes; Francisco Cruz,,,harl2021.txt
+1,2021,paper,Policy Regularization for Legible Behavior,Michele Persiani,,,harl2021.txt
+1,2021,paper,Explainable Deep Reinforcement Learning Using Introspection in a Non-Episodic Task,Angel Ayala; Francisco Cruz; Bruno Fernandes; Richard Dazeley,,,harl2021.txt
+1,2021,session,Talks and panels,,,,harl2021.txt
+1,2021,invited,Multiobjective Approaches to Human-Aligned Reinforcement Learning,Peter Vamplew,Talks and panels,,harl2021.txt
+1,2021,invited,Hybrid Neural Learning for Interactive Robots,Cornelius Weber,Talks and panels,,harl2021.txt
+1,2021,invited,Modelling Imprecise Human Collaborators,Benjamin Rosman,Talks and panels,,harl2021.txt
+1,2021,invited,Reinforcement Learning with Interactive Corrections,Jens Kober,Talks and panels,,harl2021.txt
+1,2021,invited,Broad-XAI: Human-Aligned Conversational Explanations,Richard Dazeley,Talks and panels,,harl2021.txt
+1,2021,invited,More Humane Learning,Alessandra Sciutti,Talks and panels,,harl2021.txt
+1,2021,invited,Reinforcement Learning for Robot Control and Interaction,Bruno Fernandes,Talks and panels,,harl2021.txt
+1,2021,invited,Agents Learning from Humans: What the Heck Do You Want Me to Do?,Matthew E. Taylor,Talks and panels,,harl2021.txt
+1,2021,invited,Grounded Symbolic Representations for Human-Robot Communication,George Konidaris,Talks and panels,,harl2021.txt
+1,2021,invited,Reward (Mis)design for Autonomous Driving,W. Bradley Knox,Talks and panels,,harl2021.txt
+1,2021,invited,Constructivism in Tightly Coupled Human Machine Interfaces,Patrick M. Pilarski,Talks and panels,,harl2021.txt
+1,2021,invited,Action Advising for Accelerating Multiagent Reinforcement Learning,Felipe Leno da Silva,Talks and panels,,harl2021.txt
+1,2021,session,Organizers,,,,harl2021.txt
+1,2021,talk,Organizing committee,Francisco Cruz (organizer); Thommen George Karimpanal (organizer); Miguel Solis (organizer); Pablo V. A. Barros (organizer); Richard Dazeley (organizer),Organizers,,harl2021.txt
+2,2024,paper,Towards Interpretable Reinforcement Learning with Constrained Normalizing Flow Policies,Finn Rietz; Erik Schaffernicht; Stefan Heinrich; Johannes A. Stork,,,harl2024.txt
+2,2024,paper,NLBAC: A Neural Ordinary Differential Equations-Based Framework for Stable and Safe Reinforcement Learning in Human-Aligned Tasks,Liqun Zhao; Keyan Miao; Konstantinos Gatsis; Antonis Papachristodoulou,,,harl2024.txt
+2,2024,paper,Safety Optimized Reinforcement Learning via Multi-Objective Policy Optimization,Homayoun Honari; Mehran Ghafarian Tamizi; Homayoun Najjaran,,,harl2024.txt
+2,2024,paper,Zero-Shot Personalisation via Dynamic Policy Fusion,Ajsal Shereef Palattuparambil; Thommen George Karimpanal; Santu Rana,,,harl2024.txt
+2,2024,paper,Contextual Affordances for Safe Exploration in Robotic Scenarios,William Z. Ye; Eduardo B. Sandoval; Pamela Carreno-Medrano; Francisco Cruz,,,harl2024.txt
+2,2024,paper,Adaptive Robot Navigation: A Human-Centered and Multi-Objective Approach with Demonstrations,Jorge de Heuvel; Tharun Sethuraman; Maren Bennewitz,,,harl2024.txt
+2,2024,paper,Learning Interactive Viewpoint Planning for Foresighted Object Discovery Considering Human Preferences,Nils Dengler; Sicong Pan; Vamsi Kalagaturu; Rohit Menon; Murad Dawood; Maren Bennewitz,,,harl2024.txt
+2,2024,paper,Adaptive Human-Aware Local Planner with Reinforcement Learning,Mauro Martini; Noé Pérez-Higueras; Andrea Ostuni; Marcello Chiaberge; Fernando Caballero; Luis Merino,,,harl2024.txt
+2,2024,paper,Imperfect Dataset is Enough: Reinforcement Learning with Selective Imitation from Prior Data,Chanin Eom; Dongsu Lee; Minhae Kwon,,,harl2024.txt
+2,2024,paper,OffNav: Offline Reinforcement Learning for Visual Semantic Navigation,Carlos Gutiérrez-Álvarez; Rafael Flor-Rodríguez-Rabadán; Asako Kanezaki; Roberto Javier López-Sastre,,,harl2024.txt
+2,2024,session,Talks and panels,,,,harl2024.txt
+2,2024,invited,Safe and Coordinated Human-Robot Interactions,Georgia Chalvatzaki,Talks and panels,,harl2024.txt
+2,2024,invited,Interpretable and Interactive Reinforcement Learning in Human-Robot Teaming,Matthew C. Gombolay,Talks and panels,,harl2024.txt
+2,2024,invited,Reinforcement Learning for HRI: The Role of Simulations,Dana Kulic,Talks and panels,,harl2024.txt
+2,2024,invited,Human-in-the-Loop Policy Learning by Co-Evolution of Human and Generative Imitation Learning,Eiji Uchibe,Talks and panels,,harl2024.txt
+2,2024,invited,Human-in-the-Loop Sensorimotor Learning,Pulkit Agrawal,Talks and panels,,harl2024.txt
+2,2024,panel,Panel Discussion,Pablo V. A. Barros; Eiji Uchibe; Pulkit Agrawal; Priya Sundaresan; Jens Kober,Talks and panels,,harl2024.txt
+2,2024,session,Organizers,,,,harl2024.txt
+2,2024,talk,Organizing committee,Francisco Cruz (organizer); Miguel Solis (organizer); Pamela Carreno-Medrano (organizer); Srijita Das (organizer); Thommen George Karimpanal (organizer),Organizers,,harl2024.txt

@@ -14666,3 +14666,58 @@ hri	2025	dndialogues	organizer	Organizing committee	Pablo Barros#129/2286;Nikhil
 icann	2026	dndialogues	invited	From Learning to Teamwork: Toward Cognitive Robots That Grow, Adapt, and Collaborate	Letícia Berto#284/7346		https://dnd-sidc.github.io
 icann	2026	dndialogues	paper	Reading the Table: Sim-to-Real Game State Detection for the Chef's Hat Card Game	Connor Gäde#249/8415;Matthias Kerzel#70/11043;Hauke Bünning#;Jan-Gerrit Habekost#347/2546;Mariana da Silva Barros#307/9339;Stefan Wermter#03/3914		https://dnd-sidc.github.io
 icann	2026	dndialogues	organizer	Organizing committee	Pablo Barros#129/2286;Nikhil Churamani#202/6215;Laura Triglia#404/5576;Matthias Kerzel#70/11043;Pietro Gravino#65/11449		https://dnd-sidc.github.io
+icdl	2021	harl	invited	Multiobjective Approaches to Human-Aligned Reinforcement Learning	Peter Vamplew#v/PeterVamplew		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Hybrid Neural Learning for Interactive Robots	Cornelius Weber#57/6298		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Modelling Imprecise Human Collaborators	Benjamin Rosman#45/4591		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Reinforcement Learning with Interactive Corrections	Jens Kober#69/6636		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Broad-XAI: Human-Aligned Conversational Explanations	Richard Dazeley#30/1736		https://harlworkshop.github.io/
+icdl	2021	harl	invited	More Humane Learning	Alessandra Sciutti#79/513		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Reinforcement Learning for Robot Control and Interaction	Bruno Fernandes#139/8714		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Agents Learning from Humans: What the Heck Do You Want Me to Do?	Matthew E. Taylor#46/4287		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Grounded Symbolic Representations for Human-Robot Communication	George Konidaris#56/6762		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Reward (Mis)design for Autonomous Driving	W. Bradley Knox#29/853		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Constructivism in Tightly Coupled Human Machine Interfaces	Patrick M. Pilarski#60/4273		https://harlworkshop.github.io/
+icdl	2021	harl	invited	Action Advising for Accelerating Multiagent Reinforcement Learning	Felipe Leno da Silva#177/9513		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Should I Trust You? Incorporating Unreliable Expert Advice in Human-Agent Interaction	Tamlin Love#348/8825;Ritesh Ajoodha#223/2725;Benjamin Rosman#45/4591		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Mixing Human Demonstrations with Self-Exploration in Experience Replay for Deep Reinforcement Learning	Dylan Klein#297/4160;Akansel Cosgun#27/10332		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Explanations In, Explanations Out: Human-in-the-Loop Social Navigation Learning	Jakob Karalus#298/7830;Amar Halilovic#296/8164;Felix Lindner#25/2707-1		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Learning Proxemic Behavior Using Reinforcement Learning with Cognitive Agents	Cristian Camilo Millán Arias#;Bruno Fernandes#139/8714;Francisco Cruz#14/5509		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Policy Regularization for Legible Behavior	Michele Persiani#201/9999		https://harlworkshop.github.io/
+icdl	2021	harl	paper	Explainable Deep Reinforcement Learning Using Introspection in a Non-Episodic Task	Angel Ayala#244/7761;Francisco Cruz#14/5509;Bruno Fernandes#139/8714;Richard Dazeley#30/1736		https://harlworkshop.github.io/
+icdl	2021	harl	organizer	Organizing committee	Francisco Cruz#14/5509;Thommen George Karimpanal#133/3358;Miguel Solis#;Pablo V. A. Barros#129/2286;Richard Dazeley#30/1736		https://harlworkshop.github.io/
+icra	2024	harl	invited	Safe and Coordinated Human-Robot Interactions	Georgia Chalvatzaki#145/3334		https://harlworkshop.github.io/
+icra	2024	harl	invited	Interpretable and Interactive Reinforcement Learning in Human-Robot Teaming	Matthew C. Gombolay#144/1022		https://harlworkshop.github.io/
+icra	2024	harl	invited	Reinforcement Learning for HRI: The Role of Simulations	Dana Kulic#07/3042		https://harlworkshop.github.io/
+icra	2024	harl	invited	Human-in-the-Loop Policy Learning by Co-Evolution of Human and Generative Imitation Learning	Eiji Uchibe#37/6513		https://harlworkshop.github.io/
+icra	2024	harl	invited	Human-in-the-Loop Sensorimotor Learning	Pulkit Agrawal#149/2672-1		https://harlworkshop.github.io/
+icra	2024	harl	panel	Panel Discussion	Pablo V. A. Barros#129/2286;Eiji Uchibe#37/6513;Pulkit Agrawal#149/2672-1;Priya Sundaresan#249/3032;Jens Kober#69/6636		https://harlworkshop.github.io/
+icra	2024	harl	paper	Towards Interpretable Reinforcement Learning with Constrained Normalizing Flow Policies	Finn Rietz#298/6359;Erik Schaffernicht#85/5178;Stefan Heinrich#30/2130;Johannes A. Stork#135/8461		https://harlworkshop.github.io/
+icra	2024	harl	paper	NLBAC: A Neural Ordinary Differential Equations-Based Framework for Stable and Safe Reinforcement Learning in Human-Aligned Tasks	Liqun Zhao#137/4200;Keyan Miao#335/1943;Konstantinos Gatsis#96/8776;Antonis Papachristodoulou#92/6742		https://harlworkshop.github.io/
+icra	2024	harl	paper	Safety Optimized Reinforcement Learning via Multi-Objective Policy Optimization	Homayoun Honari#344/3771;Mehran Ghafarian Tamizi#328/7994;Homayoun Najjaran#29/4944		https://harlworkshop.github.io/
+icra	2024	harl	paper	Zero-Shot Personalisation via Dynamic Policy Fusion	Ajsal Shereef Palattuparambil#388/2036;Thommen George Karimpanal#133/3358;Santu Rana#57/6712		https://harlworkshop.github.io/
+icra	2024	harl	paper	Contextual Affordances for Safe Exploration in Robotic Scenarios	William Z. Ye#377/9000;Eduardo B. Sandoval#14/9255;Pamela Carreno-Medrano#146/4180;Francisco Cruz#14/5509		https://harlworkshop.github.io/
+icra	2024	harl	paper	Adaptive Robot Navigation: A Human-Centered and Multi-Objective Approach with Demonstrations	Jorge de Heuvel#317/4779;Tharun Sethuraman#359/6623;Maren Bennewitz#20/6426		https://harlworkshop.github.io/
+icra	2024	harl	paper	Learning Interactive Viewpoint Planning for Foresighted Object Discovery Considering Human Preferences	Nils Dengler#251/4275;Sicong Pan#309/4213;Vamsi Kalagaturu#342/1693;Rohit Menon#;Murad Dawood#330/5038;Maren Bennewitz#20/6426		https://harlworkshop.github.io/
+icra	2024	harl	paper	Adaptive Human-Aware Local Planner with Reinforcement Learning	Mauro Martini#298/0552;Noé Pérez-Higueras#138/9292;Andrea Ostuni#345/1603;Marcello Chiaberge#52/4091;Fernando Caballero#69/2874;Luis Merino#82/3604		https://harlworkshop.github.io/
+icra	2024	harl	paper	Imperfect Dataset is Enough: Reinforcement Learning with Selective Imitation from Prior Data	Chanin Eom#374/8462;Dongsu Lee#95/11178;Minhae Kwon#119/8973		https://harlworkshop.github.io/
+icra	2024	harl	paper	OffNav: Offline Reinforcement Learning for Visual Semantic Navigation	Carlos Gutiérrez-Álvarez#348/3614;Rafael Flor-Rodríguez-Rabadán#394/3674;Asako Kanezaki#37/7634;Roberto Javier López-Sastre#28/6696		https://harlworkshop.github.io/
+icra	2024	harl	organizer	Organizing committee	Francisco Cruz#14/5509;Miguel Solis#;Pamela Carreno-Medrano#146/4180;Srijita Das#180/1598;Thommen George Karimpanal#133/3358		https://harlworkshop.github.io/
+icdl	2024	aicogdev	invited	The Developmental Route to Synthetic Consciousness	Jochen Triesch#24/2918		https://sites.google.com/view/aicogdev-workshop/
+icdl	2024	aicogdev	invited	Interplay of Learning and Scaffolding in Human and Robot Development	Yukie Nagai#02/6465		https://sites.google.com/view/aicogdev-workshop/
+icdl	2024	aicogdev	paper	Memory-Feedback Controllers for Lifelong Sensorimotor Learning in Humanoid Robots	Magdalena Yordanova#322/3659;Verena V. Hafner#33/5345		https://sites.google.com/view/aicogdev-workshop/
+icdl	2024	aicogdev	organizer	Organizing committee	Letícia Berto#284/7346;Marco Gabriele Fedozzi#417/5823;Ana Tanevska#215/8839		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	invited	Architecting Interaction: Towards a Human-Aware Cognitive Architecture	Alessandra Sciutti#79/513		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	invited	Embodied Predictive World Models for Adaptive Cognitive Robotics	Esther Luna Colombini#63/6586		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	invited	Predictive Coding Light	Jochen Triesch#24/2918		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	paper	Touch as a Stress Buffer: A Bio-Inspired Robot Model for Adaptive Social Interaction Based on Hormone Regulation	Lorenzo Aloe#413/3130;Salvatore Maria Anzalone#06/2355;Elisabetta Zibetti#64/6219;Lola Cañamero#98/897		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	paper	Can a Robot Become Addicted? Modeling Addictive Behavior Using Incentive Salience Theory	Letícia Berto#284/7346;Ricardo Ribeiro Gudwin#20/6092		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	paper	Here We Go Again: Social Context Recognition and Prediction for Real-World Social Robots	Dario Pasquali#246/6985;Francesco Rea#04/11033;Giulio Sandini#54/672;Alessandra Sciutti#79/513		https://sites.google.com/view/aicogdev-workshop/
+icdl	2025	aicogdev	organizer	Organizing committee	Letícia Berto#284/7346;Marco Gabriele Fedozzi#417/5823;Renan Lima Baima#184/2955		https://sites.google.com/view/aicogdev-workshop/
+taros	2026	aicogdev	invited	Adapt to Humans though Mental States Acquisition	Mehdi Hellou#262/1884		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	invited	Keynote by Matej Hoffmann	Matej Hoffmann#32/8229		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	invited	Keynote by Francisco Cruz	Francisco Cruz#14/5509		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	invited	Keynote by Vieri Giuliano Santucci	Vieri Giuliano Santucci#124/0229		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	paper	Learning without Predefined Categories: A Developmental Robotic Approach to Audiovisual Primitives	Raphael D'Urso#418/6192;Sofiane Boucenna#52/7990;Alexandre Pitti#32/5355		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	paper	Miminko: A Physics-Grounded Synthetic Infant Video Generator	Francisco M. López#335/1285;Matej Hoffmann#32/8229		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	paper	CogScore: Developmental Cognitive Benchmarks for Embodied Cognitive Architectures	Leonardo de Lellis Rossi#284/7299;Esther Luna Colombini#63/6586;Ricardo Ribeiro Gudwin#20/6092		https://sites.google.com/view/aicogdev-workshop/
+icdl	2026	aicogdev	organizer	Organizing committee	Letícia Berto#284/7346;Marco Gabriele Fedozzi#417/5823;Renan Lima Baima#184/2955		https://sites.google.com/view/aicogdev-workshop/

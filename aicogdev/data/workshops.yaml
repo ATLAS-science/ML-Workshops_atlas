@@ -1,0 +1,16 @@
+# All AI:CogDev workshops known here, each held together with a conference, at the same place.
+#
+# n        entry number here (1, 2, 3...), not the workshop's own number
+# year     year it took place
+# dates    the days of the conference it was held with
+# place    the place of that conference
+# web      the page of the workshop on the site of the conference
+# program  the file in data/programs/ with its papers
+# checked  true when the days and the place were read on the record of the conference
+# host     the conference it was held together with: in the joint atlas the galaxy of the workshop
+#          touches the galaxies of its hosts
+
+- {n: 1, year: 2024, dates: "May 20-23, 2024", place: "Austin, Texas, USA", web: "https://sites.google.com/view/aicogdev-workshop/", program: "aicogdev2024.txt", checked: true, host: icdl}
+- {n: 2, year: 2025, dates: "September 16-19, 2025", place: "Prague, Czech Republic", web: "https://sites.google.com/view/aicogdev-workshop/", program: "aicogdev2025.txt", checked: true, host: icdl}
+- {n: 3, year: 2026, dates: "September 15-18, 2026", place: "Kyoto, Japan", web: "https://sites.google.com/view/aicogdev-workshop/", program: "aicogdev2026icdl.txt", checked: true, host: icdl}
+- {n: 4, year: 2026, dates: "September 7-9, 2026", place: "Manchester, UK", web: "https://sites.google.com/view/aicogdev-workshop/", program: "aicogdev2026taros.txt", checked: true, host: taros}
