@@ -1,0 +1,39 @@
+# Our own checked decisions about people. Read by tools/build_atlas.py.
+# Almost every person here is a dblp person (tools/import_workshops.py writes the dblp id of every
+# author), so write here only what dblp gets wrong.
+#
+# same:      these ids are ONE person
+# different: these ids are DIFFERENT people
+# info:      extra facts for one person
+
+same: []
+different: []
+info:
+# dblp ids, written by tools/import_workshops.py (do not edit by hand below this line)
+  - {id: name:alessandra-sciutti-dblphjxfbd, dblp: "79/513"}
+  - {id: name:alexandre-pitti-dblpdcxfdff, dblp: "32/5355"}
+  - {id: name:ana-tanevska-dblpcbfxiidj, dblp: "215/8839"}
+  - {id: name:dario-pasquali-dblpcegxgjif, dblp: "246/6985"}
+  - {id: name:elisabetta-zibetti-dblpgexgcbj, dblp: "64/6219"}
+  - {id: name:esther-luna-colombini-dblpgdxgfig, dblp: "63/6586"}
+  - {id: name:francesco-rea-dblpaexbbadd, dblp: "04/11033"}
+  - {id: name:francisco-cruz-dblpbexffaj, dblp: "14/5509"}
+  - {id: name:francisco-m-lopez-dblpddfxbcif, dblp: "335/1285"}
+  - {id: name:giulio-sandini-dblpfexghc, dblp: "54/672"}
+  - {id: name:jochen-triesch-dblpcexcjbi, dblp: "24/2918"}
+  - {id: name:leonardo-de-lellis-rossi-dblpciexhcjj, dblp: "284/7299"}
+  - {id: name:leticia-berto-dblpciexhdeg, dblp: "284/7346"}
+  - {id: name:lola-canamero-dblpjixijh, dblp: "98/897"}
+  - {id: name:lorenzo-aloe-dblpebdxdbda, dblp: "413/3130"}
+  - {id: name:magdalena-yordanova-dblpdccxdgfj, dblp: "322/3659"}
+  - {id: name:marco-gabriele-fedozzi-dblpebhxficd, dblp: "417/5823"}
+  - {id: name:matej-hoffmann-dblpdcxiccj, dblp: "32/8229"}
+  - {id: name:mehdi-hellou-dblpcgcxbiie, dblp: "262/1884"}
+  - {id: name:raphael-d-urso-dblpebixgbjc, dblp: "418/6192"}
+  - {id: name:renan-lima-baima-dblpbiexcjff, dblp: "184/2955"}
+  - {id: name:ricardo-ribeiro-gudwin-dblpcaxgajc, dblp: "20/6092"}
+  - {id: name:salvatore-maria-anzalone-dblpagxcdff, dblp: "06/2355"}
+  - {id: name:sofiane-boucenna-dblpfcxhjja, dblp: "52/7990"}
+  - {id: name:verena-v-hafner-dblpddxfdef, dblp: "33/5345"}
+  - {id: name:vieri-giuliano-santucci-dblpbcexaccj, dblp: "124/0229"}
+  - {id: name:yukie-nagai-dblpacxgegf, dblp: "02/6465"}

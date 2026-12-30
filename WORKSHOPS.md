@@ -17,6 +17,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [AI4Mat](https://atlas-science.github.io/ML-Workshops_atlas/ai4mat/) | AI for Accelerated Materials Design | 2022-2026 | 428 |
 | [AI4NextG](https://atlas-science.github.io/ML-Workshops_atlas/ai4nextg/) | AI and ML for Next-Generation Wireless Communications and Networking | 2025-2026 | 88 |
 | [AI4Science](https://atlas-science.github.io/ML-Workshops_atlas/ai4sci/) | AI for Science Workshop | 2021-2026 | 888 |
+| [AI:CogDev](https://atlas-science.github.io/ML-Workshops_atlas/aicogdev/) | Workshop on Architecting Intelligence: Exploring Intersections in Cognitive Robotics and Developmental Learning | 2024-2026 | 7 |
 | [AIH](https://atlas-science.github.io/ML-Workshops_atlas/aih/) | Joint Workshop on Artificial Intelligence in Health | 2018 | 26 |
 | [AITAmI](https://atlas-science.github.io/ML-Workshops_atlas/aitami/) | International Workshop on Artificial Intelligence Techniques for Ambient Intelligence | 2007, 2015 | 9 |
 | [AIWILD](https://atlas-science.github.io/ML-Workshops_atlas/aiwild/) | Agents in the Wild: Safety, Security, and Beyond | 2026 | 346 |
@@ -69,6 +70,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [Global South in AI](https://atlas-science.github.io/ML-Workshops_atlas/gsai/) | Global South in AI Workshop | 2022, 2024, 2026 | 120 |
 | [GRaM](https://atlas-science.github.io/ML-Workshops_atlas/gram/) | Geometry-grounded Representation Learning and Generative Modeling | 2024, 2026 | 169 |
 | [HAET](https://atlas-science.github.io/ML-Workshops_atlas/haet/) | Hardware-Aware Efficient Training of Deep Learning Models | 2021-2022 | 23 |
+| [HARL](https://atlas-science.github.io/ML-Workshops_atlas/harl/) | Workshop on Human-aligned Reinforcement Learning for Autonomous Agents and Robots | 2021, 2024 | 16 |
 | [HCOMP Workshop](https://atlas-science.github.io/ML-Workshops_atlas/hcompws/) | Human Computation Workshop | 2011-2012 | 55 |
 | [HiLL](https://atlas-science.github.io/ML-Workshops_atlas/hill/) | Human in the Loop Learning Workshop | 2019-2022 | 86 |
 | [HOO](https://atlas-science.github.io/ML-Workshops_atlas/hoo/) | Order Up! The Benefits of Higher-Order Optimization in Machine Learning | 2019-2022 | 30 |
