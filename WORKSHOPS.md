@@ -21,7 +21,7 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [AIH](https://atlas-science.github.io/ML-Workshops_atlas/aih/) | Joint Workshop on Artificial Intelligence in Health | 2018 | 26 |
 | [AITAmI](https://atlas-science.github.io/ML-Workshops_atlas/aitami/) | International Workshop on Artificial Intelligence Techniques for Ambient Intelligence | 2007, 2015 | 9 |
 | [AIWILD](https://atlas-science.github.io/ML-Workshops_atlas/aiwild/) | Agents in the Wild: Safety, Security, and Beyond | 2026 | 346 |
-| [AKBC](https://atlas-science.github.io/ML-Workshops_atlas/akbc/) | Workshop on Automated Knowledge Base Construction | 2014, 2017 | 22 |
+| [AKBC](https://atlas-science.github.io/ML-Workshops_atlas/akbc/) | Workshop on Automated Knowledge Base Construction | 2014, 2017, 2026 | 67 |
 | [ALOE](https://atlas-science.github.io/ML-Workshops_atlas/aloe/) | Agent Learning in Open-Endedness Workshop | 2022-2023 | 87 |
 | [AMEC](https://atlas-science.github.io/ML-Workshops_atlas/amec/) | International Workshop on Agent-Mediated Electronic Commerce | 1999 | 12 |
 | [AMHN](https://atlas-science.github.io/ML-Workshops_atlas/amhn/) | Associative Memory and Hopfield Networks | 2023, 2025-2026 | 116 |
@@ -144,4 +144,4 @@ Every workshop has a folder here with its data and a page of its own. Made by to
 | [WICED](https://atlas-science.github.io/ML-Workshops_atlas/wiced/) | Workshop on Intelligent Cinematography and Editing | 2014 | 13 |
 | [WikiAI](https://atlas-science.github.io/ML-Workshops_atlas/wikiai/) | Workshop on Wikipedia and Artificial Intelligence: Collaboratively-Built Knowledge Sources | 2008-2010 | 11 |
 | [WiML](https://atlas-science.github.io/ML-Workshops_atlas/wiml/) | Women in Machine Learning Workshop | 2020-2022, 2024-2026 | 849 |
-| [Wordplay](https://atlas-science.github.io/ML-Workshops_atlas/wordplay/) | Wordplay: When Language Meets Games | 2018, 2020 | 2 |
+| [Wordplay](https://atlas-science.github.io/ML-Workshops_atlas/wordplay/) | Wordplay: When Language Meets Games | 2018, 2020, 2025 | 2 |

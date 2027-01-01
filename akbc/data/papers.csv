@@ -25,3 +25,50 @@ edition,year,kind,title,people,session,track,programme
 2,2017,paper,Embedding Multimodal Relational Data,Pouya Pezeshkpour; Liyan Chen; Sameer Singh,,,akbc2017.txt
 2,2017,session,Organizers,,,,akbc2017.txt
 2,2017,talk,Organizing committee,Jay Pujara (organizer); Dor Arad (organizer); Bhavana Dalvi Mishra (organizer); Tim Rocktäschel (organizer),Organizers,,akbc2017.txt
+3,2026,paper,Epistemic Twins: Enabling a Symbolic Science of Language Model Knowledge,Simon Razniewski; Shrestha Ghosh; Luca Giordano; Yujia Hu; Josua Kowalzik; Tuan-Phong Nguyen,,,akbc2026.txt
+3,2026,paper,Auditing a KB Elicitation of Frontier LLM Knowledge: A Multi-dimensional Analysis of GPTKB v1.5,Shrestha Ghosh; Luca Giordano; Yujia Hu; Tuan-Phong Nguyen; Simon Razniewski,,,akbc2026.txt
+3,2026,paper,Edge Knowledge Bases for Sustainable and Explainable AI,Aparna S. Varde; Emil Njor; Francesco Daghero; Mahyar Tourchi Moghaddam,,,akbc2026.txt
+3,2026,paper,A Temporal Knowledge Graph for Music Festival Lineup Forecasting,Julia Gastinger; Thilo Dieing; Christian Meilicke; Heiner Stuckenschmidt,,,akbc2026.txt
+3,2026,paper,The Canonical Order Problem: When Large Language Models Are Unreliable Knowledge Bases for Multi-Valued Relations,Timo Pierre Schrader; Annemarie Friedrich; Simon Razniewski; Lukas Lange,,,akbc2026.txt
+3,2026,paper,FALCON: A Model and Dataset Agnostic Framework for Synthetic Data Generation for NL2SQL Pairs,Darian Lee; Shannon Rumsey; Jack St. Clair; Xinyi Tang; Aditya Bansal; Yuanming Shi,,,akbc2026.txt
+3,2026,paper,When Relevance Is Not Evidence: A Controlled Diagnostic of Claim-Conditioned Support Ranking,Ke Lu,,,akbc2026.txt
+3,2026,paper,Fine-Grained Table Retrieval Through the Lens of Complex Queries,Wojciech Kosiuk; Xingyu Ji; Yeounoh Chung; Fatma Özcan; Madelon Hulsebos,,,akbc2026.txt
+3,2026,paper,EventSocraticKG: Event-Centric Knowledge Graph Construction for Narrative Retrieval-Augmented Generation,William Rosengren,,,akbc2026.txt
+3,2026,paper,HTTP for Meaning: Towards Linguistically Complete Knowledge Representations with Knowledge State Protocol,Ian Yuen,,,akbc2026.txt
+3,2026,paper,When String Matching Stands In for a Knowledge Base: A Role-Aware Audit of WikiBigEdit,Edison Yang; Neel Marripalapu; Akshaj Agadi,,,akbc2026.txt
+3,2026,paper,MUSART: A Scalable Multi-Domain Benchmark for Measuring Factual Recall in Large Language Models,Rajaa El Hamdani; Thomas Bonald; Fragkiskos Malliaros,,,akbc2026.txt
+3,2026,paper,Scaling E-Commerce Attribute Extraction with Parallel Decoding,Nikhita Vedula; Dushyanta Dhyani; Bryan Wang; Shervin Malmasi,,,akbc2026.txt
+3,2026,paper,Evidence-Carrying Claims: Fail-Closed Verification Gates for Language-Model-Assisted Research as Knowledge Base Construction,Robert Sneiderman,,,akbc2026.txt
+3,2026,paper,Evidence-Guided Schema Normalization for Temporal Tabular Reasoning,Ashish Thanga; Vibhu Dixit; Abhilash Shankarampeta; Vivek Gupta,,,akbc2026.txt
+3,2026,paper,GRACE: Graph-Grounded Reflective Agent Copilot Engine for Expert-in-the-Loop Knowledge Expansion,John Seon Keun Yi; Joshua R. Minot; Dokyun Lee,,,akbc2026.txt
+3,2026,paper,Can We Do Interpretable NLI with Graphs Based on Atomic Propositions?,Younes Boufouss; Luc Pommeret; Thomas Gerald; Patrick Paroubek; Sophie Rosset,,,akbc2026.txt
+3,2026,paper,A Rhetorical Citation Graph Model for Characterizing Scientific Findings: Resource Construction and Application to Plant Health,Anne-Sophie Foussat; Robert Bossy; Vincent Guigue; Nicolas Sauvion; Claire Nédellec,,,akbc2026.txt
+3,2026,paper,Schema-Guided Extraction of Interaction Knowledge Bases from Narrative Text: A Folktale Case Study,Sergey Kovalchuk; Anastasia Ugleva; Oleg Kubryak,,,akbc2026.txt
+3,2026,paper,Operationalization Is Part of the Claim: Operationalization-Aware Knowledge in the Era of Generated Answers,Jan-Christoph Kalo,,,akbc2026.txt
+3,2026,paper,GRACE-Mem: Graph Retrieval with Agentic Curation of Evidence for Long-Term Conversational Memory,Heng Wang; Xuan Ni Chen; Pei-Yun Chang; Chih-Hsi Chen; Hsin-Yu Huang; Chienyi Lin; I-Ling Chung,,,akbc2026.txt
+3,2026,paper,Explaining Textual Entailment with Lexical Entailments: Using LLMs to Supply Lexical Relations for Formal Proofs,Jorryt de Jong; Stefan Morača; Ettore Cesari; Lasha Abzianidze,,,akbc2026.txt
+3,2026,paper,LMKG: a flexible method for ontology-aware Knowledge Graph Extraction from text,Gianmarco Pappacoda; Paolo Torroni,,,akbc2026.txt
+3,2026,paper,Zero-Shot Relation Classification with Large Language Models: Binary Prompting and Relevance Elicitation,Sheila Alemany; Danielle Sullivan-Pao; Olga Simek,,,akbc2026.txt
+3,2026,paper,Distill-RE: Few-Shot Relation Extraction via Teacher LLM Reasoning Distillation,Danielle Sullivan-Pao; Sheila Alemany; Olga Simek,,,akbc2026.txt
+3,2026,paper,From Imitation to Reasoning: Sample-Efficient LLM Agents for Knowledge Graph Completion,Chenjun Zheng; Zhigang Wang; Wenjia Zhang; Zhe Wang; Xiaolin Yang,,,akbc2026.txt
+3,2026,paper,Revisiting RAG Retrievers: An Information Theoretic Benchmark,Wenqing Zheng; Dmitri Kalaev; Noah Fatsi; Daniel Barcklow; Owen Reinert; Igor Melnyk; Senthil Kumar; C. Bayan Bruss,,,akbc2026.txt
+3,2026,paper,"Summary of the AKBC 2026 Shared Task: Language Models for Knowledge Base Construction (LM-KBC, 5th Edition)",Jan-Christoph Kalo; Simon Razniewski; Bohui Zhang; Tuan-Phong Nguyen,,,akbc2026.txt
+3,2026,paper,Closed-Book Knowledge Base Construction with Calibrated Abstention and Numeric Self-Consistency,Tanvir Ahmed,,,akbc2026.txt
+3,2026,paper,A Forced Answer Channel for Closed-Book Knowledge Base Construction at LM-KBC 2026,Yiqun Sun; Pengfei Wei; Lawrence B. Hsieh,,,akbc2026.txt
+3,2026,paper,REAP: Relation-Aware Elicitation and Parsing for Closed-Book Knowledge Base Construction from LLMs,Thanh-Dan Bui; Thanh-Trung Do; Tuan-Phong Nguyen,,,akbc2026.txt
+3,2026,paper,SetProbe: Description-First Relation-Wise Self-Consistency for Closed-Book Knowledge Base Construction,Jannic Alexander Cutura,,,akbc2026.txt
+3,2026,paper,Coverage Is Not Knowledge: Why Closed-Book Knowledge Base Construction Looks Selection Bound,Maksim Silchenko,,,akbc2026.txt
+3,2026,paper,Knowledge Base Construction from Language Models: Mechanisms and Calibrations for Multi-Object Relational Extraction under Parameter Budgets,Chengcheng Wei; Ze Chen; Jiewen Zheng; Jiarong He; Max Gao,,,akbc2026.txt
+3,2026,paper,Pre-training Aware Directed Reasoning for Closed-Book Knowledge Base Construction,Mikołaj Tym,,,akbc2026.txt
+3,2026,paper,"Exemplars Primarily Shift Retrieval, Verification Instructions Can Shift Rejection: An Anatomy of Inference-Time Interventions for Closed-Book Knowledge Base Construction",Takashi Sasaki,,,akbc2026.txt
+3,2026,paper,COVER-KBC: Evidence-Centric Adaptive Inference for Closed-Book Knowledge Base Construction,Quoc-Linh Vo,,,akbc2026.txt
+3,2026,paper,MAVE: Multi-Angle Voting for Emission in Closed-Book Knowledge Base Construction,Jonas Kunze; Andreas Both,,,akbc2026.txt
+3,2026,paper,MuseList: Confidence-Gated Multi-Surface Recall for Closed-Book Knowledge Base Construction,Adrian Zimmermann,,,akbc2026.txt
+3,2026,paper,The Instruction Tax on Factual Recall: Base Models Can Beat Their Instruction-Tuned Counterparts,Christophe Khalil; Aya Mourad,,,akbc2026.txt
+3,2026,paper,One Workflow Does Not Fit All Relations: A System Description for the AKBC 2026 LM-KBC Shared Task,Andreea-Elena Cochintele; Anca Dobrovăț; Sergiu Nisioi,,,akbc2026.txt
+3,2026,paper,CoRe: Construct-versus-Recall Routing for Knowledge Base Construction Under a Parameter Budget,Fatih Naufal Habibillah; Filbert Aurelian Tjiaranata,,,akbc2026.txt
+3,2026,paper,Ensembling Elicitation Strategies for Knowledge Base Construction,Vlad-Mădălin Ungureanu; Matei Neacșu; Ianis Belu,,,akbc2026.txt
+3,2026,paper,DataMind at AKBC Shared Task 2026: Relation-Specific Multiple Prompting for Closed-Book Knowledge Base Completion,Tanaree Patcharatrakul; Peerapon Vateekul,,,akbc2026.txt
+3,2026,paper,Relation-Specific Elicitation of a Base Model under a 32B Closed-Book Budget for LM-KBC 2026,Ruggero Marino Lazzaroni; Tim Booker; Pau Soler Valadés; Mathias Angermaier; Kirill Solovev,,,akbc2026.txt
+3,2026,session,Organizers,,,,akbc2026.txt
+3,2026,talk,Organizing committee,Jan-Christoph Kalo (organizer); Ndapa Nakashole (organizer); Simon Razniewski (organizer); Fabian M Suchanek (organizer); Andreas Vlachos (organizer); Andrew McCallum (organizer),Organizers,,akbc2026.txt
